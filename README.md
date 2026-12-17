@@ -1,6 +1,6 @@
-# Oscar Study
+# Chalk
 
-Free exam practice from Pre-KG to university, India first. Questions with worked solutions, difficulty levels and source attribution, plus links to official papers from CBSE, NCERT, CISCE, NTA and state boards. Built for students and for AI agents (Oscar uses it through its `study_search` tool).
+Free ICSE and ISC practice for Pre-KG to Class 12 (plus a university set): timed papers in the CISCE specimen pattern, worked solutions, streaks, and a tutor (Ask Chalk) that reads photos, PDFs and notes. Questions are generated or curated and link to official CISCE papers, which are never rehosted. Built for students and for AI agents (Oscar uses it through its `study_search` tool). Live at https://chalk-study.vercel.app
 
 Live: https://oscar-study.vercel.app
 

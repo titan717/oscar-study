@@ -1,65 +1,196 @@
 [
  {
-  "id": "cbse-sqp",
-  "name": "CBSE sample question papers and marking schemes",
-  "publisher": "CBSE Academic",
-  "url": "https://cbseacademic.nic.in/SQP_CLASSX_2024-25.html",
+  "id": "cisce-icse-sqp",
+  "name": "ICSE specimen question papers, Class IX and X",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/icse-specimen-question-papers/",
+  "levels": [
+   "9",
+   "10"
+  ],
+  "boards": [
+   "ICSE"
+  ],
+  "kind": "Specimen papers"
+ },
+ {
+  "id": "cisce-isc-sqp-2027",
+  "name": "ISC Class XII specimen papers 2027, with answer keys",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/specimen-question-papers-isc-class-xii-2027/",
+  "levels": [
+   "12"
+  ],
+  "boards": [
+   "ISC"
+  ],
+  "kind": "Specimen papers"
+ },
+ {
+  "id": "cisce-icse-ix-2026",
+  "name": "ICSE Class IX specimen papers 2026",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/specimen-question-papers-icse-class-ix-2026-2/",
+  "levels": [
+   "9"
+  ],
+  "boards": [
+   "ICSE"
+  ],
+  "kind": "Specimen papers"
+ },
+ {
+  "id": "cisce-icse-x-2025",
+  "name": "ICSE Class X specimen papers 2025 (question paper and marking scheme)",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/specimen-question-papers-icse-class-x-2025/",
   "levels": [
    "10"
   ],
   "boards": [
-   "CBSE"
+   "ICSE"
   ],
-  "kind": "Sample papers"
+  "kind": "Specimen papers"
  },
  {
-  "id": "cbse-sqp-12",
-  "name": "CBSE Class 12 sample question papers",
-  "publisher": "CBSE Academic",
-  "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2024-25.html",
+  "id": "icse-2027-eng1",
+  "name": "ICSE 2027 specimen paper, English Language, with draft marking scheme",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/wp-content/uploads/2026/09/ICSE-2027-SPECIMEN-011-ENG1-QP-MS.pdf",
   "levels": [
-   "12"
+   "10"
   ],
   "boards": [
-   "CBSE"
+   "ICSE"
   ],
-  "kind": "Sample papers"
+  "kind": "Specimen papers"
  },
  {
-  "id": "cbse-curriculum",
-  "name": "CBSE curriculum, Classes 9 to 12",
-  "publisher": "CBSE Academic",
-  "url": "https://cbseacademic.nic.in/curriculum_2025.html",
+  "id": "icse-2026-phy",
+  "name": "ICSE 2026 specimen paper, Physics (Science Paper 1)",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/wp-content/uploads/2025/07/ICSE-2026-SPECIMEN-521-SCI1.pdf",
+  "levels": [
+   "10"
+  ],
+  "boards": [
+   "ICSE"
+  ],
+  "kind": "Specimen papers"
+ },
+ {
+  "id": "icse-2026-bio",
+  "name": "ICSE 2026 specimen paper, Biology (Science Paper 3)",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/wp-content/uploads/2025/07/ICSE-2026-SPECIMEN-523-SCI3.pdf",
+  "levels": [
+   "10"
+  ],
+  "boards": [
+   "ICSE"
+  ],
+  "kind": "Specimen papers"
+ },
+ {
+  "id": "icse-2026-hc",
+  "name": "ICSE 2026 specimen paper, History and Civics (H.C.G. Paper 1)",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/wp-content/uploads/2025/07/ICSE-2026-SPECIMEN-501-HCG1.pdf",
+  "levels": [
+   "10"
+  ],
+  "boards": [
+   "ICSE"
+  ],
+  "kind": "Specimen papers"
+ },
+ {
+  "id": "icse-2026-geo",
+  "name": "ICSE 2026 specimen paper, Geography (H.C.G. Paper 2)",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/wp-content/uploads/2025/07/ICSE-2026-SPECIMEN-502-HCG2.pdf",
+  "levels": [
+   "10"
+  ],
+  "boards": [
+   "ICSE"
+  ],
+  "kind": "Specimen papers"
+ },
+ {
+  "id": "cisce-icse-syllabus-2027",
+  "name": "ICSE Regulations and Syllabuses 2027",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/regulations-and-syllabus-icse-2027/",
   "levels": [
    "9",
-   "10",
-   "11",
-   "12"
+   "10"
   ],
   "boards": [
-   "CBSE"
+   "ICSE"
   ],
   "kind": "Syllabus"
  },
  {
-  "id": "cbse-prev",
-  "name": "CBSE previous year question papers",
-  "publisher": "CBSE",
-  "url": "https://www.cbse.gov.in/cbsenew/question-paper.html",
+  "id": "cisce-icse-regs",
+  "name": "ICSE 2027 examination regulations (PDF)",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/wp-content/uploads/2025/03/1.-Regulations.pdf",
   "levels": [
-   "10",
+   "10"
+  ],
+  "boards": [
+   "ICSE"
+  ],
+  "kind": "Syllabus"
+ },
+ {
+  "id": "cisce-isc-regs",
+  "name": "ISC 2027 examination regulations (PDF)",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/wp-content/uploads/2025/02/1.-ISC-Regulations.pdf",
+  "levels": [
+   "11",
    "12"
   ],
   "boards": [
-   "CBSE"
+   "ISC"
+  ],
+  "kind": "Syllabus"
+ },
+ {
+  "id": "cisce-icse-pubs",
+  "name": "ICSE publications: syllabuses, previous papers and specimen papers",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/icse-publications/",
+  "levels": [
+   "9",
+   "10"
+  ],
+  "boards": [
+   "ICSE"
   ],
   "kind": "Previous papers"
  },
  {
-  "id": "ncert-books",
-  "name": "NCERT textbooks, Classes 1 to 12",
-  "publisher": "NCERT",
-  "url": "https://ncert.nic.in/textbook.php",
+  "id": "cisce-isc-pubs",
+  "name": "ISC publications: syllabuses, revised syllabus and practice questions",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/isc-publications/",
+  "levels": [
+   "11",
+   "12"
+  ],
+  "boards": [
+   "ISC"
+  ],
+  "kind": "Previous papers"
+ },
+ {
+  "id": "cisce-library",
+  "name": "CISCE library: item banks, competency-focused practice questions, curriculum for Classes I to VIII",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/library/",
   "levels": [
    "1",
    "2",
@@ -75,35 +206,31 @@
    "12"
   ],
   "boards": [
-   "CBSE",
-   "State board"
+   "ICSE",
+   "ISC"
   ],
-  "kind": "Textbooks"
+  "kind": "Practice questions"
  },
  {
-  "id": "ncert-exemplar",
-  "name": "NCERT exemplar problems",
-  "publisher": "NCERT",
-  "url": "https://ncert.nic.in/exemplar-problems.php",
+  "id": "cisce-exams",
+  "name": "CISCE examinations: previous years, specimen papers, analysis of pupil performance",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/examinations/",
   "levels": [
-   "6",
-   "7",
-   "8",
-   "9",
    "10",
-   "11",
    "12"
   ],
   "boards": [
-   "CBSE"
+   "ICSE",
+   "ISC"
   ],
-  "kind": "Practice problems"
+  "kind": "Previous papers"
  },
  {
-  "id": "diksha",
-  "name": "DIKSHA learning resources",
-  "publisher": "Ministry of Education",
-  "url": "https://diksha.gov.in/",
+  "id": "cisce-home",
+  "name": "Council for the Indian School Certificate Examinations",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/",
   "levels": [
    "pre-kg",
    "lkg",
@@ -122,336 +249,29 @@
    "12"
   ],
   "boards": [
-   "CBSE",
-   "State board"
+   "ICSE",
+   "ISC"
   ],
-  "kind": "Lessons and quizzes"
- },
- {
-  "id": "ecce",
-  "name": "Early childhood care and education curriculum",
-  "publisher": "NCERT",
-  "url": "https://ncert.nic.in/pdf/announcement/ECCEcurriculum.pdf",
-  "levels": [
-   "pre-kg",
-   "lkg",
-   "ukg"
-  ],
-  "boards": [
-   "All"
-  ],
-  "kind": "Curriculum"
- },
- {
-  "id": "cisce",
-  "name": "ICSE and ISC specimen papers",
-  "publisher": "CISCE",
-  "url": "https://cisce.org/",
-  "levels": [
-   "10",
-   "12"
-  ],
-  "boards": [
-   "ICSE / ISC"
-  ],
-  "kind": "Specimen papers"
- },
- {
-  "id": "nta-jee",
-  "name": "JEE Main question papers and answer keys",
-  "publisher": "National Testing Agency",
-  "url": "https://jeemain.nta.nic.in/",
-  "levels": [
-   "11",
-   "12"
-  ],
-  "exams": [
-   "jee-main"
-  ],
-  "kind": "Previous papers"
- },
- {
-  "id": "jee-adv",
-  "name": "JEE Advanced archive of papers",
-  "publisher": "IIT JEE Advanced",
-  "url": "https://jeeadv.ac.in/archive.html",
-  "levels": [
-   "11",
-   "12"
-  ],
-  "exams": [
-   "jee-adv"
-  ],
-  "kind": "Previous papers"
- },
- {
-  "id": "nta-neet",
-  "name": "NEET UG information and answer keys",
-  "publisher": "National Testing Agency",
-  "url": "https://neet.nta.nic.in/",
-  "levels": [
-   "11",
-   "12"
-  ],
-  "exams": [
-   "neet"
-  ],
-  "kind": "Previous papers"
- },
- {
-  "id": "cuet",
-  "name": "CUET UG",
-  "publisher": "National Testing Agency",
-  "url": "https://cuet.nta.nic.in/",
-  "levels": [
-   "12"
-  ],
-  "exams": [
-   "cuet"
-  ],
-  "kind": "Exam information"
- },
- {
-  "id": "gate",
-  "name": "GATE previous question papers",
-  "publisher": "IIT (organising institute)",
-  "url": "https://gate2026.iitg.ac.in/",
-  "levels": [
-   "ug"
-  ],
-  "exams": [
-   "gate"
-  ],
-  "kind": "Previous papers"
+  "kind": "Board"
  },
  {
   "id": "nptel",
-  "name": "NPTEL courses and assignments",
+  "name": "NPTEL courses",
   "publisher": "IITs and IISc",
   "url": "https://nptel.ac.in/",
   "levels": [
-   "ug",
-   "pg"
+   "ug"
   ],
   "kind": "Courses"
  },
  {
   "id": "swayam",
-  "name": "SWAYAM online courses",
+  "name": "SWAYAM courses",
   "publisher": "Ministry of Education",
   "url": "https://swayam.gov.in/",
   "levels": [
-   "9",
-   "10",
-   "11",
-   "12",
-   "ug",
-   "pg"
+   "ug"
   ],
   "kind": "Courses"
- },
- {
-  "id": "kseab",
-  "name": "Karnataka SSLC and PUC board",
-  "publisher": "KSEAB",
-  "url": "https://kseab.karnataka.gov.in/",
-  "levels": [
-   "10",
-   "12"
-  ],
-  "boards": [
-   "State board"
-  ],
-  "states": [
-   "Karnataka"
-  ],
-  "kind": "Model papers"
- },
- {
-  "id": "msbshse",
-  "name": "Maharashtra SSC and HSC board",
-  "publisher": "MSBSHSE",
-  "url": "https://mahahsscboard.in/",
-  "levels": [
-   "10",
-   "12"
-  ],
-  "boards": [
-   "State board"
-  ],
-  "states": [
-   "Maharashtra"
-  ],
-  "kind": "Board papers"
- },
- {
-  "id": "tn-dge",
-  "name": "Tamil Nadu Directorate of Government Examinations",
-  "publisher": "DGE Tamil Nadu",
-  "url": "https://dge.tn.gov.in/",
-  "levels": [
-   "10",
-   "11",
-   "12"
-  ],
-  "boards": [
-   "State board"
-  ],
-  "states": [
-   "Tamil Nadu"
-  ],
-  "kind": "Board papers"
- },
- {
-  "id": "kerala-scert",
-  "name": "Kerala SCERT textbooks",
-  "publisher": "SCERT Kerala",
-  "url": "https://scert.kerala.gov.in/",
-  "levels": [
-   "1",
-   "2",
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8",
-   "9",
-   "10"
-  ],
-  "boards": [
-   "State board"
-  ],
-  "states": [
-   "Kerala"
-  ],
-  "kind": "Textbooks"
- },
- {
-  "id": "upmsp",
-  "name": "UP Board high school and intermediate",
-  "publisher": "UPMSP",
-  "url": "https://upmsp.edu.in/",
-  "levels": [
-   "10",
-   "12"
-  ],
-  "boards": [
-   "State board"
-  ],
-  "states": [
-   "Uttar Pradesh"
-  ],
-  "kind": "Model papers"
- },
- {
-  "id": "bseap",
-  "name": "Andhra Pradesh SSC board",
-  "publisher": "BSE Andhra Pradesh",
-  "url": "https://bse.ap.gov.in/",
-  "levels": [
-   "10"
-  ],
-  "boards": [
-   "State board"
-  ],
-  "states": [
-   "Andhra Pradesh"
-  ],
-  "kind": "Model papers"
- },
- {
-  "id": "bse-telangana",
-  "name": "Telangana SSC board",
-  "publisher": "BSE Telangana",
-  "url": "https://bse.telangana.gov.in/",
-  "levels": [
-   "10"
-  ],
-  "boards": [
-   "State board"
-  ],
-  "states": [
-   "Telangana"
-  ],
-  "kind": "Model papers"
- },
- {
-  "id": "wbbse",
-  "name": "West Bengal Board of Secondary Education",
-  "publisher": "WBBSE",
-  "url": "https://wbbse.wb.gov.in/",
-  "levels": [
-   "10"
-  ],
-  "boards": [
-   "State board"
-  ],
-  "states": [
-   "West Bengal"
-  ],
-  "kind": "Board papers"
- },
- {
-  "id": "vtu",
-  "name": "VTU model and previous question papers",
-  "publisher": "Visvesvaraya Technological University",
-  "url": "https://vtu.ac.in/",
-  "levels": [
-   "ug"
-  ],
-  "kind": "University papers"
- },
- {
-  "id": "du-sol",
-  "name": "University of Delhi, School of Open Learning",
-  "publisher": "University of Delhi",
-  "url": "https://sol.du.ac.in/",
-  "levels": [
-   "ug"
-  ],
-  "kind": "Study material"
- },
- {
-  "id": "ib",
-  "name": "IB Diploma Programme curriculum",
-  "publisher": "International Baccalaureate",
-  "url": "https://www.ibo.org/programmes/diploma-programme/",
-  "levels": [
-   "11",
-   "12"
-  ],
-  "boards": [
-   "IB"
-  ],
-  "kind": "Curriculum"
- },
- {
-  "id": "cambridge",
-  "name": "Cambridge IGCSE past papers",
-  "publisher": "Cambridge International",
-  "url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-upper-secondary/cambridge-igcse/",
-  "levels": [
-   "9",
-   "10"
-  ],
-  "boards": [
-   "Cambridge"
-  ],
-  "kind": "Past papers"
- },
- {
-  "id": "upsc",
-  "name": "UPSC previous question papers",
-  "publisher": "Union Public Service Commission",
-  "url": "https://upsc.gov.in/examinations/previous-question-papers",
-  "levels": [
-   "ug",
-   "pg"
-  ],
-  "exams": [
-   "upsc"
-  ],
-  "kind": "Previous papers"
  }
 ]

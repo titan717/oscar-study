@@ -1,24 +1,29 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Nav, Foot } from "@/components/Nav";
+import { IconPaper } from "@/components/icons";
 import { sources, levelLabel } from "@/lib/data";
-export const metadata: Metadata = { title: "Official papers and sources" };
+export const metadata: Metadata = { title: "Official CISCE papers", description: "Links to CISCE specimen papers, syllabuses, regulations and publications for ICSE and ISC." };
 export default function Papers() {
   const all = sources(); const groups = [...new Set(all.map((s) => s.kind))];
+  const span = (l: string[]) => (l.length > 2 ? `${levelLabel(l[0])} to ${levelLabel(l.at(-1)!)}` : l.map(levelLabel).join(" and "));
   return (
     <><Nav at="/papers" />
-      <main className="wrap" style={{ paddingTop: 36, paddingBottom: 56 }}>
-        <h1 style={{ fontSize: 34, letterSpacing: "-0.03em", margin: "0 0 8px" }}>Official papers and sources</h1>
-        <p style={{ color: "var(--muted)", maxWidth: 640, margin: "0 0 30px" }}>Oscar Study links to the boards and agencies that publish exam papers, so you always get the original. Links are checked automatically every day.</p>
+      <main className="wrap narrow" style={{ paddingTop: 36, paddingBottom: 56 }}>
+        <h1 className="display" style={{ fontSize: "clamp(32px, 4.6vw, 46px)" }}>Official CISCE papers</h1>
+        <p className="lede" style={{ marginTop: 10, marginBottom: 32 }}>Chalk links straight to the council for specimen papers, syllabuses and regulations, so you always read the original. When you want to practise in the same shape, <Link href="/paper" style={{ color: "var(--accent)" }}>Paper mode</Link> sets a fresh one.</p>
         {groups.map((g) => (
-          <section key={g} style={{ marginBottom: 32 }}>
-            <h2 style={{ fontSize: 18, margin: "0 0 12px" }}>{g}</h2>
-            <div className="grid">{all.filter((s) => s.kind === g).map((s) => (
-              <a key={s.id} href={s.url} target="_blank" rel="noopener" className="card">
-                <div className="meta">{s.publisher}</div><h3 style={{ marginTop: 4 }}>{s.name}</h3>
-                <div className="row" style={{ marginTop: 10 }}>{(s.boards || s.exams || []).slice(0, 2).map((b) => <span key={b} className="pill">{b}</span>)}{s.states?.map((x) => <span key={x} className="pill accent">{x}</span>)}<span className="pill">{s.levels.length > 3 ? `${levelLabel(s.levels[0])} to ${levelLabel(s.levels.at(-1)!)}` : s.levels.map(levelLabel).join(", ")}</span></div>
+          <section key={g} style={{ marginBottom: 34 }}>
+            <h2 className="h3" style={{ marginBottom: 12 }}>{g}</h2>
+            <div className="list">{all.filter((s) => s.kind === g).map((s) => (
+              <a key={s.id} href={s.url} target="_blank" rel="noopener" className="qitem">
+                <span className="ic"><IconPaper size={20} /></span>
+                <span><p className="qt" style={{ marginBottom: 6 }}>{s.name}</p><span className="row" style={{ gap: 6 }}>{(s.boards || []).slice(0, 2).map((b) => <span key={b} className="pill">{b}</span>)}<span className="pill">{span(s.levels)}</span></span></span>
+                <span className="go" aria-hidden>↗</span>
               </a>))}</div>
           </section>
         ))}
-      </main><Foot /></>
+        <p className="faint" style={{ fontSize: 13.5 }}>Chalk is independent and is not affiliated with CISCE. Papers stay on cisce.org; Chalk does not rehost them.</p>
+      </main><Foot at="/papers" /></>
   );
 }

@@ -1,6 +1,6 @@
 // Checks every official source link and records its status, so the UI can flag a moved page.
 import { writeFileSync } from "node:fs";
-import { SOURCES } from "./curated.mjs";
+import { SOURCES_ICSE as SOURCES } from "./icse.mjs";
 const out = {};
 await Promise.all(SOURCES.map(async (s) => {
   const ac = new AbortController(); const t = setTimeout(() => ac.abort(), 15000);
