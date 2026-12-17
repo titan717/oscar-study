@@ -58,6 +58,8 @@ for (const [level, subject, topic, difficulty, q, answer, solution, options] of 
 // Normalise everything to ICSE and ISC: boards, subject names, exam tags and syllabus references.
 for (const lvl of Object.keys(shards)) for (const q of shards[lvl]) {
   q.boards = boardsFor(q.level); q.subject = subj(q.subject, q.level);
+  // ICSE teaches science as Physics, Chemistry and Biology from Class VI, so general Science items move by topic.
+  if (q.subject === "Science" && /^(6|7|8|9|10)$/.test(q.level)) q.subject = /light|electric|force|pressure|sound|gravit|motion|energy|magnet|heat|measure/i.test(q.topic) ? "Physics" : /separat|acid|atom|molecul|chemical|matter|element|reaction|metal|water|air/i.test(q.topic) ? "Chemistry" : "Biology";
   if (q.level !== "ug") q.exams = [];
   q.source.name = q.source.name.replace("Oscar Study", "Chalk");
   if (q.level !== "ug") q.source.ref = icseRef(q);

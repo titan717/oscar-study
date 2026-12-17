@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:41:23.891Z",
+ "updated": "2026-12-17T14:44:09.548Z",
  "total": 11714,
  "levels": {
   "1": {
@@ -51,49 +51,48 @@
    "count": 697,
    "subjects": {
     "Mathematics": 580,
-    "Science": 3,
+    "Biology": 6,
+    "Chemistry": 1,
     "Geography": 64,
     "English": 42,
-    "History and Civics": 3,
-    "Biology": 5
+    "Physics": 1,
+    "History and Civics": 3
    }
   },
   "7": {
    "count": 977,
    "subjects": {
     "Mathematics": 808,
-    "Physics": 76,
-    "Science": 3,
+    "Physics": 77,
+    "Biology": 5,
+    "Chemistry": 1,
     "Geography": 41,
     "Hindi": 1,
     "History and Civics": 3,
-    "English": 41,
-    "Biology": 4
+    "English": 41
    }
   },
   "8": {
    "count": 954,
    "subjects": {
     "Mathematics": 540,
-    "Science": 4,
+    "Biology": 6,
+    "Physics": 251,
     "Geography": 57,
     "English": 42,
     "Chemistry": 54,
-    "Physics": 249,
-    "History and Civics": 4,
-    "Biology": 4
+    "History and Civics": 4
    }
   },
   "9": {
    "count": 1897,
    "subjects": {
     "Mathematics": 391,
-    "Physics": 767,
-    "Chemistry": 422,
-    "Science": 3,
+    "Physics": 768,
+    "Chemistry": 423,
+    "Biology": 30,
     "Geography": 88,
     "Computer Applications": 121,
-    "Biology": 29,
     "History and Civics": 27,
     "English": 49
    }
@@ -102,13 +101,12 @@
    "count": 3237,
    "subjects": {
     "Mathematics": 1679,
-    "Physics": 861,
-    "Science": 5,
+    "Physics": 863,
+    "Chemistry": 164,
+    "Biology": 90,
     "Geography": 99,
     "English": 56,
-    "Chemistry": 163,
     "Computer Applications": 236,
-    "Biology": 88,
     "History and Civics": 50
    }
   },
@@ -181,17 +179,17 @@
   "Mathematics": 6834,
   "EVS": 39,
   "English": 440,
-  "Physics": 2273,
-  "Science": 22,
+  "Physics": 2280,
+  "Chemistry": 838,
+  "Biology": 162,
   "Geography": 402,
-  "Chemistry": 834,
   "Computer Applications": 357,
-  "Biology": 155,
   "History and Civics": 87,
   "Computer Science": 153,
   "Economics": 57,
   "Accounts": 33,
   "Commerce": 4,
+  "Science": 4,
   "Hindi": 2,
   "General awareness": 18,
   "Electrical engineering": 1,
