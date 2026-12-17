@@ -1,0 +1,457 @@
+[
+ {
+  "id": "cbse-sqp",
+  "name": "CBSE sample question papers and marking schemes",
+  "publisher": "CBSE Academic",
+  "url": "https://cbseacademic.nic.in/SQP_CLASSX_2024-25.html",
+  "levels": [
+   "10"
+  ],
+  "boards": [
+   "CBSE"
+  ],
+  "kind": "Sample papers"
+ },
+ {
+  "id": "cbse-sqp-12",
+  "name": "CBSE Class 12 sample question papers",
+  "publisher": "CBSE Academic",
+  "url": "https://cbseacademic.nic.in/SQP_CLASSXII_2024-25.html",
+  "levels": [
+   "12"
+  ],
+  "boards": [
+   "CBSE"
+  ],
+  "kind": "Sample papers"
+ },
+ {
+  "id": "cbse-curriculum",
+  "name": "CBSE curriculum, Classes 9 to 12",
+  "publisher": "CBSE Academic",
+  "url": "https://cbseacademic.nic.in/curriculum_2025.html",
+  "levels": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "boards": [
+   "CBSE"
+  ],
+  "kind": "Syllabus"
+ },
+ {
+  "id": "cbse-prev",
+  "name": "CBSE previous year question papers",
+  "publisher": "CBSE",
+  "url": "https://www.cbse.gov.in/cbsenew/question-paper.html",
+  "levels": [
+   "10",
+   "12"
+  ],
+  "boards": [
+   "CBSE"
+  ],
+  "kind": "Previous papers"
+ },
+ {
+  "id": "ncert-books",
+  "name": "NCERT textbooks, Classes 1 to 12",
+  "publisher": "NCERT",
+  "url": "https://ncert.nic.in/textbook.php",
+  "levels": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "boards": [
+   "CBSE",
+   "State board"
+  ],
+  "kind": "Textbooks"
+ },
+ {
+  "id": "ncert-exemplar",
+  "name": "NCERT exemplar problems",
+  "publisher": "NCERT",
+  "url": "https://ncert.nic.in/exemplar-problems.php",
+  "levels": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "boards": [
+   "CBSE"
+  ],
+  "kind": "Practice problems"
+ },
+ {
+  "id": "diksha",
+  "name": "DIKSHA learning resources",
+  "publisher": "Ministry of Education",
+  "url": "https://diksha.gov.in/",
+  "levels": [
+   "pre-kg",
+   "lkg",
+   "ukg",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "boards": [
+   "CBSE",
+   "State board"
+  ],
+  "kind": "Lessons and quizzes"
+ },
+ {
+  "id": "ecce",
+  "name": "Early childhood care and education curriculum",
+  "publisher": "NCERT",
+  "url": "https://ncert.nic.in/pdf/announcement/ECCEcurriculum.pdf",
+  "levels": [
+   "pre-kg",
+   "lkg",
+   "ukg"
+  ],
+  "boards": [
+   "All"
+  ],
+  "kind": "Curriculum"
+ },
+ {
+  "id": "cisce",
+  "name": "ICSE and ISC specimen papers",
+  "publisher": "CISCE",
+  "url": "https://cisce.org/",
+  "levels": [
+   "10",
+   "12"
+  ],
+  "boards": [
+   "ICSE / ISC"
+  ],
+  "kind": "Specimen papers"
+ },
+ {
+  "id": "nta-jee",
+  "name": "JEE Main question papers and answer keys",
+  "publisher": "National Testing Agency",
+  "url": "https://jeemain.nta.nic.in/",
+  "levels": [
+   "11",
+   "12"
+  ],
+  "exams": [
+   "jee-main"
+  ],
+  "kind": "Previous papers"
+ },
+ {
+  "id": "jee-adv",
+  "name": "JEE Advanced archive of papers",
+  "publisher": "IIT JEE Advanced",
+  "url": "https://jeeadv.ac.in/archive.html",
+  "levels": [
+   "11",
+   "12"
+  ],
+  "exams": [
+   "jee-adv"
+  ],
+  "kind": "Previous papers"
+ },
+ {
+  "id": "nta-neet",
+  "name": "NEET UG information and answer keys",
+  "publisher": "National Testing Agency",
+  "url": "https://neet.nta.nic.in/",
+  "levels": [
+   "11",
+   "12"
+  ],
+  "exams": [
+   "neet"
+  ],
+  "kind": "Previous papers"
+ },
+ {
+  "id": "cuet",
+  "name": "CUET UG",
+  "publisher": "National Testing Agency",
+  "url": "https://cuet.nta.nic.in/",
+  "levels": [
+   "12"
+  ],
+  "exams": [
+   "cuet"
+  ],
+  "kind": "Exam information"
+ },
+ {
+  "id": "gate",
+  "name": "GATE previous question papers",
+  "publisher": "IIT (organising institute)",
+  "url": "https://gate2026.iitg.ac.in/",
+  "levels": [
+   "ug"
+  ],
+  "exams": [
+   "gate"
+  ],
+  "kind": "Previous papers"
+ },
+ {
+  "id": "nptel",
+  "name": "NPTEL courses and assignments",
+  "publisher": "IITs and IISc",
+  "url": "https://nptel.ac.in/",
+  "levels": [
+   "ug",
+   "pg"
+  ],
+  "kind": "Courses"
+ },
+ {
+  "id": "swayam",
+  "name": "SWAYAM online courses",
+  "publisher": "Ministry of Education",
+  "url": "https://swayam.gov.in/",
+  "levels": [
+   "9",
+   "10",
+   "11",
+   "12",
+   "ug",
+   "pg"
+  ],
+  "kind": "Courses"
+ },
+ {
+  "id": "kseab",
+  "name": "Karnataka SSLC and PUC board",
+  "publisher": "KSEAB",
+  "url": "https://kseab.karnataka.gov.in/",
+  "levels": [
+   "10",
+   "12"
+  ],
+  "boards": [
+   "State board"
+  ],
+  "states": [
+   "Karnataka"
+  ],
+  "kind": "Model papers"
+ },
+ {
+  "id": "msbshse",
+  "name": "Maharashtra SSC and HSC board",
+  "publisher": "MSBSHSE",
+  "url": "https://mahahsscboard.in/",
+  "levels": [
+   "10",
+   "12"
+  ],
+  "boards": [
+   "State board"
+  ],
+  "states": [
+   "Maharashtra"
+  ],
+  "kind": "Board papers"
+ },
+ {
+  "id": "tn-dge",
+  "name": "Tamil Nadu Directorate of Government Examinations",
+  "publisher": "DGE Tamil Nadu",
+  "url": "https://dge.tn.gov.in/",
+  "levels": [
+   "10",
+   "11",
+   "12"
+  ],
+  "boards": [
+   "State board"
+  ],
+  "states": [
+   "Tamil Nadu"
+  ],
+  "kind": "Board papers"
+ },
+ {
+  "id": "kerala-scert",
+  "name": "Kerala SCERT textbooks",
+  "publisher": "SCERT Kerala",
+  "url": "https://scert.kerala.gov.in/",
+  "levels": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "boards": [
+   "State board"
+  ],
+  "states": [
+   "Kerala"
+  ],
+  "kind": "Textbooks"
+ },
+ {
+  "id": "upmsp",
+  "name": "UP Board high school and intermediate",
+  "publisher": "UPMSP",
+  "url": "https://upmsp.edu.in/",
+  "levels": [
+   "10",
+   "12"
+  ],
+  "boards": [
+   "State board"
+  ],
+  "states": [
+   "Uttar Pradesh"
+  ],
+  "kind": "Model papers"
+ },
+ {
+  "id": "bseap",
+  "name": "Andhra Pradesh SSC board",
+  "publisher": "BSE Andhra Pradesh",
+  "url": "https://bse.ap.gov.in/",
+  "levels": [
+   "10"
+  ],
+  "boards": [
+   "State board"
+  ],
+  "states": [
+   "Andhra Pradesh"
+  ],
+  "kind": "Model papers"
+ },
+ {
+  "id": "bse-telangana",
+  "name": "Telangana SSC board",
+  "publisher": "BSE Telangana",
+  "url": "https://bse.telangana.gov.in/",
+  "levels": [
+   "10"
+  ],
+  "boards": [
+   "State board"
+  ],
+  "states": [
+   "Telangana"
+  ],
+  "kind": "Model papers"
+ },
+ {
+  "id": "wbbse",
+  "name": "West Bengal Board of Secondary Education",
+  "publisher": "WBBSE",
+  "url": "https://wbbse.wb.gov.in/",
+  "levels": [
+   "10"
+  ],
+  "boards": [
+   "State board"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kind": "Board papers"
+ },
+ {
+  "id": "vtu",
+  "name": "VTU model and previous question papers",
+  "publisher": "Visvesvaraya Technological University",
+  "url": "https://vtu.ac.in/",
+  "levels": [
+   "ug"
+  ],
+  "kind": "University papers"
+ },
+ {
+  "id": "du-sol",
+  "name": "University of Delhi, School of Open Learning",
+  "publisher": "University of Delhi",
+  "url": "https://sol.du.ac.in/",
+  "levels": [
+   "ug"
+  ],
+  "kind": "Study material"
+ },
+ {
+  "id": "ib",
+  "name": "IB Diploma Programme curriculum",
+  "publisher": "International Baccalaureate",
+  "url": "https://www.ibo.org/programmes/diploma-programme/",
+  "levels": [
+   "11",
+   "12"
+  ],
+  "boards": [
+   "IB"
+  ],
+  "kind": "Curriculum"
+ },
+ {
+  "id": "cambridge",
+  "name": "Cambridge IGCSE past papers",
+  "publisher": "Cambridge International",
+  "url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-upper-secondary/cambridge-igcse/",
+  "levels": [
+   "9",
+   "10"
+  ],
+  "boards": [
+   "Cambridge"
+  ],
+  "kind": "Past papers"
+ },
+ {
+  "id": "upsc",
+  "name": "UPSC previous question papers",
+  "publisher": "Union Public Service Commission",
+  "url": "https://upsc.gov.in/examinations/previous-question-papers",
+  "levels": [
+   "ug",
+   "pg"
+  ],
+  "exams": [
+   "upsc"
+  ],
+  "kind": "Previous papers"
+ }
+]

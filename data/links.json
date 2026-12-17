@@ -1,0 +1,149 @@
+{
+ "nta-neet": {
+  "status": 403,
+  "ok": true,
+  "at": "2026-12-17T12:56:07.378Z"
+ },
+ "cisce": {
+  "status": 403,
+  "ok": true,
+  "at": "2026-12-17T12:56:07.398Z"
+ },
+ "jee-adv": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:07.414Z"
+ },
+ "ib": {
+  "status": 403,
+  "ok": true,
+  "at": "2026-12-17T12:56:07.672Z"
+ },
+ "nptel": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:07.673Z"
+ },
+ "cbse-prev": {
+  "status": 403,
+  "ok": true,
+  "at": "2026-12-17T12:56:07.689Z"
+ },
+ "nta-jee": {
+  "status": 403,
+  "ok": true,
+  "at": "2026-12-17T12:56:07.698Z"
+ },
+ "ncert-exemplar": {
+  "status": 502,
+  "ok": true,
+  "at": "2026-12-17T12:56:07.732Z"
+ },
+ "ncert-books": {
+  "status": 502,
+  "ok": true,
+  "at": "2026-12-17T12:56:07.749Z"
+ },
+ "ecce": {
+  "status": 502,
+  "ok": true,
+  "at": "2026-12-17T12:56:07.751Z"
+ },
+ "tn-dge": {
+  "status": 502,
+  "ok": true,
+  "at": "2026-12-17T12:56:07.803Z"
+ },
+ "cambridge": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:07.861Z"
+ },
+ "diksha": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:08.212Z"
+ },
+ "cbse-sqp": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:08.397Z"
+ },
+ "cbse-sqp-12": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:08.435Z"
+ },
+ "gate": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:08.459Z"
+ },
+ "du-sol": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:08.471Z"
+ },
+ "swayam": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:08.509Z"
+ },
+ "cbse-curriculum": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:08.533Z"
+ },
+ "cuet": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:08.815Z"
+ },
+ "upsc": {
+  "status": 403,
+  "ok": true,
+  "at": "2026-12-17T12:56:08.840Z"
+ },
+ "msbshse": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:09.024Z"
+ },
+ "kerala-scert": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:09.264Z"
+ },
+ "vtu": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:09.381Z"
+ },
+ "kseab": {
+  "status": 502,
+  "ok": true,
+  "at": "2026-12-17T12:56:17.328Z"
+ },
+ "bse-telangana": {
+  "status": 502,
+  "ok": true,
+  "at": "2026-12-17T12:56:17.598Z"
+ },
+ "wbbse": {
+  "status": 502,
+  "ok": true,
+  "at": "2026-12-17T12:56:17.601Z"
+ },
+ "upmsp": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-17T12:56:21.901Z"
+ },
+ "bseap": {
+  "status": 0,
+  "ok": true,
+  "unverified": true,
+  "error": "AbortError",
+  "at": "2026-12-17T12:56:22.283Z"
+ }
+}
