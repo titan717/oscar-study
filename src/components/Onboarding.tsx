@@ -11,7 +11,7 @@ const SUBJECTS_BY: Record<string, string[]> = {
   early: ["Mathematics", "English", "EVS", "General awareness"],
   primary: ["Mathematics", "English", "EVS", "Science", "Hindi"],
   middle: ["Mathematics", "Physics", "Chemistry", "Biology", "History and Civics", "Geography", "English", "Computer Applications"],
-  senior: ["Mathematics", "Physics", "Chemistry", "Biology", "Computer Science", "Economics", "English"],
+  senior: ["Mathematics", "Physics", "Chemistry", "Biology", "Computer Science", "Economics", "Accounts", "Commerce", "English"],
 };
 const band = (l?: string) => (!l ? "middle" : /pre-kg|lkg|ukg/.test(l) ? "early" : Number(l) <= 5 ? "primary" : Number(l) <= 10 ? "middle" : "senior");
 const GOALS: [string, string, number][] = [["light", "10 questions a day", 10], ["steady", "25 questions a day", 25], ["boards", "Board exam prep, 50 a day", 50]];

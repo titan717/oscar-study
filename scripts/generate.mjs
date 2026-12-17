@@ -6,6 +6,8 @@ import { GEN, rng } from "./generators.mjs";
 import { CURATED } from "./curated.mjs";
 import { GEN_ICSE } from "./icse.mjs";
 import { CURATED_ICSE } from "./curated-icse.mjs";
+import { GEN_ICSE2 } from "./icse-more.mjs";
+import { CURATED_ICSE2 } from "./curated-icse-2.mjs";
 
 const DIR = new URL("../data/questions/", import.meta.url);
 mkdirSync(DIR, { recursive: true });
@@ -20,7 +22,7 @@ const SUBJECT = { Maths: "Mathematics", "Social science": "Geography", Science: 
 const subj = (s, lvl) => (s === "Computer science" ? (/^(11|12|ug)$/.test(lvl) ? "Computer Science" : "Computer Applications") : SUBJECT[s] || s);
 const cls = (lvl) => (/^\d+$/.test(lvl) ? `Class ${["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"][+lvl]}` : lvl.toUpperCase());
 const icseRef = (q) => q.source.kind === "generated" ? `CISCE ${/^(11|12)$/.test(q.level) ? "ISC" : /^(9|10)$/.test(q.level) ? "ICSE" : "curriculum"} ${cls(q.level)}, ${q.subject}` : `Set against the CISCE ${q.subject} syllabus, ${cls(q.level)}`;
-const ALL = { ...GEN, ...GEN_ICSE };
+const ALL = { ...GEN, ...GEN_ICSE, ...GEN_ICSE2 };
 const hid = (s) => createHash("sha1").update(s).digest("hex").slice(0, 10);
 
 const shards = {};
@@ -38,7 +40,7 @@ for (const [gid, g] of Object.entries(ALL)) {
     const have = load(level).filter((x) => x.gen === gid).length;
     if (have >= CAP) continue;
     const r = rng(seed * 7919 + gid.length * 131 + level.length * 17 + [...gid].reduce((a, c) => a + c.charCodeAt(0), 0) + [...level].reduce((a, c) => a * 31 + c.charCodeAt(0), 7));
-    const k = GEN_ICSE[gid] ? perIcse : per;
+    const k = GEN_ICSE[gid] || GEN_ICSE2[gid] ? perIcse : per;
     for (let i = 0; i < k; i++) {
       const q = g.make(r);
       if (!q || q.options === undefined && q.type === "mcq") continue;
@@ -49,7 +51,7 @@ for (const [gid, g] of Object.entries(ALL)) {
 for (const [level, subject, topic, difficulty, q, answer, solution, options] of CURATED) {
   add({ id: `${level}-${hid(level + q)}`, level, subject, topic, type: options ? "mcq" : "short", difficulty, q, options, answer, solution, marks: difficulty === "hard" ? 3 : difficulty === "medium" ? 2 : 1, boards: boardsFor(level), exams: [], source: { kind: "curated", name: `Chalk concept bank, ${subject}` }, added: "2026-12-17" });
 }
-for (const [level, subject, topic, difficulty, q, answer, solution, options] of CURATED_ICSE) {
+for (const [level, subject, topic, difficulty, q, answer, solution, options] of [...CURATED_ICSE, ...CURATED_ICSE2]) {
   const r = rng([...q].reduce((a, c) => a * 31 + c.charCodeAt(0), 7) >>> 0);
   add({ id: `${level}-${hid(level + q)}`, level, subject, topic, type: "mcq", difficulty, q, options: r.shuffle(options), answer, solution, marks: difficulty === "hard" ? 3 : difficulty === "medium" ? 2 : 1, boards: boardsFor(level), exams: [], source: { kind: "curated", name: `Chalk ICSE concept bank, ${subject}` }, added: "2026-12-17" });
 }

@@ -133,6 +133,19 @@ export const SUBJECT_ICONS: Record<string, (p: P) => ReactNode> = {
       <path d="m6 12 7-6 5 3.6L26 4" strokeWidth={1.3} />
     </Svg>
   ),
+  Accounts: (p) => (
+    <Svg {...p}>
+      <rect x="6" y="4" width="20" height="24" rx="2.4" fill={F} />
+      <path d="M16 4v24M10 10h3M10 15h3M10 20h3M19 10h3M19 15h3M19 22h3" strokeWidth={1.3} />
+      <path d="M18.5 19.5h4.5" />
+    </Svg>
+  ),
+  Commerce: (p) => (
+    <Svg {...p}>
+      <path d="M5 13h22l-2 4H7z" fill={F} />
+      <path d="M6 13 9 6h14l3 7M8 17v10h16V17M13 27v-6h6v6" />
+    </Svg>
+  ),
 };
 export const subjectKeys = Object.keys(SUBJECT_ICONS);
 export function SubjectIcon({ subject, size = 24, className }: P & { subject: string }) {
