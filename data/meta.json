@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T14:48:54.818Z",
- "total": 14318,
+ "updated": "2026-12-17T14:52:59.341Z",
+ "total": 14465,
  "levels": {
   "1": {
    "count": 125,
@@ -85,29 +85,29 @@
    }
   },
   "9": {
-   "count": 2322,
+   "count": 2368,
    "subjects": {
     "Mathematics": 447,
     "Physics": 919,
     "Chemistry": 493,
-    "Biology": 34,
+    "Biology": 56,
     "Geography": 135,
     "Computer Applications": 175,
-    "History and Civics": 34,
+    "History and Civics": 58,
     "English": 85
    }
   },
   "10": {
-   "count": 3866,
+   "count": 3967,
    "subjects": {
     "Mathematics": 1961,
     "Physics": 1008,
     "Chemistry": 173,
-    "Biology": 134,
+    "Biology": 170,
     "Geography": 128,
     "English": 95,
     "Computer Applications": 304,
-    "History and Civics": 63
+    "History and Civics": 128
    }
   },
   "11": {
@@ -183,10 +183,10 @@
   "English": 676,
   "Physics": 2798,
   "Chemistry": 1072,
-  "Biology": 251,
+  "Biology": 309,
   "Geography": 567,
   "Computer Applications": 479,
-  "History and Civics": 122,
+  "History and Civics": 211,
   "Computer Science": 293,
   "Economics": 122,
   "Accounts": 95,
@@ -200,9 +200,9 @@
   "Medicine": 1
  },
  "difficulty": {
-  "easy": 8353,
-  "medium": 5431,
-  "hard": 534
+  "easy": 8376,
+  "medium": 5548,
+  "hard": 541
  },
  "sources": 19
 }

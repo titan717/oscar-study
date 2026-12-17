@@ -2,6 +2,7 @@
 // Format: [level, subject, topic, difficulty, question, answer, solution, options]. Options include the answer and are shuffled at build time.
 import { CURATED_ICSE3 } from "./curated-icse-3.mjs";
 import { CURATED_ICSE4 } from "./curated-icse-4.mjs";
+import { CURATED_ICSE5 } from "./curated-icse-5.mjs";
 const B = [
   // ---------- Biology, ICSE IX ----------
   ["9", "Biology", "Cell: the unit of life", "easy", "Which organelle is called the powerhouse of the cell?", "Mitochondrion", "Mitochondria carry out aerobic respiration and release most of the cell's energy as ATP.", ["Mitochondrion", "Ribosome", "Golgi apparatus", "Nucleolus"]],
@@ -137,4 +138,4 @@ const B = [
   ["8", "Geography", "Resources", "medium", "Which of these is a renewable resource?", "Solar energy", "Solar energy is replenished naturally; coal, petroleum and natural gas take millions of years to form.", ["Solar energy", "Coal", "Petroleum", "Natural gas"]],
   ["8", "Geography", "Agriculture", "medium", "Growing a single cash crop on a large estate, such as tea or rubber, is called", "Plantation agriculture", "Plantation farming needs large capital, labour and good transport; it is common in Assam and Kerala.", ["Plantation agriculture", "Shifting cultivation", "Subsistence farming", "Mixed farming"]],
 ];
-export const CURATED_ICSE2 = [...B, ...CURATED_ICSE3, ...CURATED_ICSE4];
+export const CURATED_ICSE2 = [...B, ...CURATED_ICSE3, ...CURATED_ICSE4, ...CURATED_ICSE5];
