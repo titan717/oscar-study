@@ -35,7 +35,17 @@ const STOP = new Set(["the", "a", "an", "of", "for", "and", "to", "in", "on", "w
 
 export type Filters = { q?: string; level?: string; subject?: string; difficulty?: string; exam?: string; board?: string; type?: string };
 /** Ranked keyword search with filters. Small enough to hold in memory, so every query is a few milliseconds. */
+export function normLevel(v?: string) {
+  if (!v) return undefined;
+  const t = v.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  if (/^(pre ?kg|nursery|playgroup)$/.test(t)) return "pre-kg";
+  if (/^(lkg|ukg)$/.test(t)) return t;
+  if (/^(ug|uni|university|college|degree|btech|be|bsc|engineering)/.test(t)) return "ug";
+  const m = t.match(/(\d{1,2})/); if (m && +m[1] >= 1 && +m[1] <= 12) return m[1];
+  return LEVELS.some((l) => l.id === v) ? v : undefined;
+}
 export function search(f: Filters, limit = 20, offset = 0) {
+  f = { ...f, level: normLevel(f.level) };
   const { all, text } = bank();
   const lvlFromQ = f.q?.match(/\b(?:class|grade|std)\s*(\d{1,2})\b/i)?.[1];
   const level = f.level || lvlFromQ;
@@ -67,6 +77,7 @@ export function search(f: Filters, limit = 20, offset = 0) {
 
 export function practice(o: { level?: string; subjects?: string[]; difficulty?: string; n?: number; seed?: number }) {
   const { all } = bank();
+  o = { ...o, level: normLevel(o.level) };
   const pool = all.filter((q) => (!o.level || q.level === o.level) && (!o.subjects?.length || o.subjects.includes(q.subject)) && (!o.difficulty || q.difficulty === o.difficulty) && q.type === "mcq");
   let s = (o.seed || Date.now()) >>> 0; const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
   const picked: Question[] = []; const topics = new Map<string, number>();
