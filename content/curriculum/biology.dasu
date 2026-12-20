@@ -123,6 +123,30 @@ A cell in water becomes **turgid**. In a strong salt solution it loses water and
 :tf Active transport needs energy. | T
 :fill Swelling of dry seeds in water is called ___ . | imbibition | osmosis, plasmolysis, diffusion
 
+@lesson Osmosis experiments and turgor
+:card Water movement in plants
+**Osmosis**: movement of water from a **dilute** solution to a **concentrated** one through a **semi-permeable membrane**.
+**Endosmosis** (into the cell) makes it **turgid**; **exosmosis** causes **plasmolysis**: the cytoplasm shrinks away from the cell wall. Placing the cell back in water reverses it (**deplasmolysis**).
+**Potato osmoscope**: sugar solution in a potato cup rises as water enters by osmosis.
+**Root pressure** pushes water up; **imbibition** is how dry seeds swell. **Wilting**: loss of turgor.
+
+:mcq A cell placed in a concentrated salt solution shows
++ plasmolysis
+- deplasmolysis
+- turgidity
+- imbibition
+:mcq Raisins swell in water because of
++ endosmosis
+- exosmosis
+- transpiration
+- active transport
+:tf Dry seeds absorb water by imbibition. | T
+:mcq In a potato osmoscope with sugar solution inside, the level of the solution
++ rises
+- falls
+- stays the same
+- disappears
+
 @unit transpiration | Transpiration | bank: Transpiration
 @lesson Water loss from leaves
 :card Transpiration | diagram: bio-stomata
@@ -172,6 +196,29 @@ Experiments show the need for light (black paper strip), CO₂ (KOH absorbs CO�
 - nucleus
 :tf A plant is destarched by keeping it in the dark. | T
 :fill Starch gives a ___ colour with iodine. | blue-black | red, yellow, green
+
+@lesson Experiments and the two phases
+:card Light and dark reactions
+**Light phase** (in the **grana**): chlorophyll absorbs light; **photolysis** of water releases **O₂**; ATP and NADPH form.
+**Dark phase** (in the **stroma**): CO₂ is fixed into **glucose** using ATP and NADPH.
+Experiments: **destarch** the plant by keeping it in the dark for 24-48 hours first. **Variegated leaf** shows chlorophyll is needed. **Ganong's/Moll's half-leaf** with **KOH** (absorbs CO₂) shows CO₂ is needed. Test for starch: boil in water, then **alcohol** to remove chlorophyll, then **iodine** turns starch **blue-black**.
+
+:mcq Oxygen released in photosynthesis comes from
++ water
+- carbon dioxide
+- glucose
+- chlorophyll
+:mcq A plant is destarched before an experiment by
++ keeping it in the dark for 24-48 hours
+- boiling it
+- giving it extra light
+- adding KOH
+:mcq KOH is used in Moll's experiment because it
++ absorbs carbon dioxide
+- absorbs oxygen
+- produces starch
+- kills the leaf
+:tf The dark reaction takes place in the stroma. | T
 
 @unit coordination-plants | Chemical coordination in plants | bank: Chemical coordination in plants
 @lesson Plant hormones and tropisms
@@ -233,6 +280,36 @@ Right atrium
 Right ventricle
 Pulmonary artery
 
+@lesson Heart, blood vessels and blood groups
+:card The double circulation
+**Pulmonary circulation**: right ventricle → **pulmonary artery** (deoxygenated blood) → lungs → **pulmonary vein** (oxygenated) → left atrium.
+**Systemic circulation**: left ventricle → **aorta** → body → **venae cavae** → right atrium.
+Valves: **tricuspid** (right), **bicuspid/mitral** (left), **semilunar** valves at the base of the aorta and pulmonary artery. The **left ventricle** has the thickest wall.
+**Lub** is the closing of the AV valves; **dub** is the closing of the semilunar valves.
+**Hepatic portal vein** carries blood from the intestine to the liver. Blood groups: **A, B, AB, O**; **O** is the universal donor, **AB** the universal recipient.
+
+:mcq The only artery that carries deoxygenated blood is the
++ pulmonary artery
+- aorta
+- renal artery
+- hepatic artery
+:mcq The "dub" sound is caused by the closing of the
++ semilunar valves
+- tricuspid valve
+- bicuspid valve
+- venae cavae
+:mcq The universal donor blood group is
++ O
+- AB
+- A
+- B
+:mcq Which chamber has the thickest wall?
++ left ventricle
+- right ventricle
+- left atrium
+- right atrium
+:tf The hepatic portal vein carries blood from the intestine to the liver. | T
+
 @unit excretory | The excretory system | bank: The excretory system; Excretory system
 @lesson Kidneys and the nephron
 :card The urinary system | diagram: bio-nephron
@@ -259,6 +336,30 @@ Kidney
 Ureter
 Urinary bladder
 Urethra
+
+@lesson Inside the nephron
+:card How urine is made
+**Ultrafiltration** in the **glomerulus** inside **Bowman's capsule**: blood under high pressure (afferent arteriole is wider than the efferent) forces water, glucose, salts and urea out.
+**Selective reabsorption** in the **tubules**: all glucose and most water and salts are taken back.
+**Tubular secretion**: extra substances like potassium ions and some drugs are secreted into the tubule.
+Urine: about **95% water**, **urea** and salts. Path: kidney → **ureter** → urinary bladder → **urethra**.
+
+:mcq Ultrafiltration occurs in the
++ glomerulus
+- loop of Henle
+- collecting duct
+- ureter
+:mcq Glucose is normally absent from urine because it is
++ completely reabsorbed in the tubules
+- not filtered
+- broken down in the bladder
+- stored in the kidney
+:order Arrange the path of urine
+kidney
+ureter
+urinary bladder
+urethra
+:tf The afferent arteriole is wider than the efferent arteriole. | T
 
 @unit nervous | The nervous system | bank: The nervous system; Nervous system
 @lesson Brain, spinal cord and reflexes
@@ -291,6 +392,31 @@ Spinal cord
 Motor neuron
 Effector
 :num How many pairs of spinal nerves are there in humans? | 31 | 
+
+@lesson The brain and the reflex arc
+:card Parts of the brain
+**Cerebrum**: thinking, memory, intelligence, voluntary actions. **Cerebellum**: **balance** and coordination of muscles. **Medulla oblongata**: involuntary actions like **heartbeat, breathing, swallowing, coughing**.
+**Reflex arc**: receptor → **sensory neuron** → spinal cord (**relay/interneuron**) → **motor neuron** → effector (muscle or gland).
+Reflexes are quick, automatic and protective, e.g. pulling back the hand from a hot object, knee jerk.
+**Conditioned reflexes** are learnt, e.g. mouth watering at the smell of food.
+
+:mcq Balance of the body is maintained by the
++ cerebellum
+- cerebrum
+- medulla oblongata
+- spinal cord
+:order Arrange the parts of a reflex arc
+receptor
+sensory neuron
+interneuron in the spinal cord
+motor neuron
+effector
+:mcq Coughing and sneezing are controlled by the
++ medulla oblongata
+- cerebrum
+- cerebellum
+- thalamus
+:tf Salivating at the sight of food is a conditioned reflex. | T
 
 @unit sense | Sense organs | bank: Sense organs
 @lesson The eye
@@ -356,6 +482,29 @@ Insulin = Pancreas
 Growth hormone = Pituitary
 :tf Iodine deficiency can cause goitre. | T
 
+@lesson Hormones and their disorders
+:card Glands, hormones, defects
+**Pancreas (islets of Langerhans)**: **insulin** lowers blood sugar; deficiency causes **diabetes mellitus**.
+**Thyroid**: **thyroxine** controls metabolism; deficiency in children causes **cretinism**, in adults **myxoedema**; lack of **iodine** causes **goitre**.
+**Adrenal medulla**: **adrenaline**, the "fight or flight" hormone; raises heartbeat and blood sugar.
+**Pituitary**: the **master gland**; growth hormone. Too much in childhood: **gigantism**; too little: **dwarfism**. **ADH** reduces urine; its lack causes **diabetes insipidus**.
+
+:mcq Deficiency of insulin causes
++ diabetes mellitus
+- diabetes insipidus
+- goitre
+- cretinism
+:mcq The "emergency hormone" is
++ adrenaline
+- insulin
+- thyroxine
+- ADH
+:match Match the disorder with the cause
+Goitre = lack of iodine
+Gigantism = excess growth hormone in childhood
+Diabetes insipidus = lack of ADH
+:tf The pituitary is called the master gland. | T
+
 @unit reproductive | The reproductive system | bank: The reproductive system; Reproductive system
 @lesson Human reproduction
 :card Organs and fertilisation | diagram: bio-reproduction
@@ -376,6 +525,26 @@ Gestation lasts about **280 days**.
 - two eggs fertilised by two sperms
 - one egg fertilised by two sperms
 - two eggs and one sperm
+
+@lesson Menstrual cycle and fertilisation
+:card Key events
+**Ovulation** happens around **day 14** of a 28-day cycle. **Menstruation** (days 1-5) is the shedding of the uterine lining if fertilisation does not occur.
+**Fertilisation** occurs in the **fallopian tube (oviduct)**; the zygote divides and **implants** in the uterine wall.
+The **placenta** supplies nutrients and oxygen and removes wastes; the **umbilical cord** joins the foetus to the placenta. **Amniotic fluid** protects the foetus from shocks.
+Male: **testes** make sperms and **testosterone**; the **scrotum** keeps testes 2-3°C cooler than the body.
+
+:mcq Fertilisation in humans occurs in the
++ fallopian tube
+- uterus
+- ovary
+- vagina
+:num On which day of a 28-day menstrual cycle does ovulation usually occur? | 14 | 
+:mcq The function of amniotic fluid is to
++ protect the foetus from shocks
+- supply oxygen
+- make hormones
+- digest food
+:tf The scrotum keeps the testes at a temperature lower than the body. | T
 
 @section Health and Environment
 @unit population | Population | bank: Population

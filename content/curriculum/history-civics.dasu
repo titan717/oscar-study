@@ -38,6 +38,31 @@ Rajya Sabha = Permanent house
 Speaker = Presides over Lok Sabha
 Vice-President = Chairs Rajya Sabha
 
+@lesson Powers, sessions and special bills
+:card How Parliament controls the executive
+**Lok Sabha**: maximum **550** elected members (the 2 nominated Anglo-Indian seats ended in 2020), term **5 years**, minimum age **25**. **Rajya Sabha**: maximum **250** (12 nominated by the President), a **permanent house**; one-third retire every **2 years**; age **30**.
+**Quorum**: one-tenth of the total members. The **Speaker** presides over the Lok Sabha; the **Vice-President** is the ex officio Chairman of the Rajya Sabha.
+A **Money Bill** can be introduced only in the **Lok Sabha**; the Rajya Sabha can delay it for at most **14 days**. The Speaker decides whether a bill is a money bill.
+Controls: **Question Hour**, **adjournment motion**, **no-confidence motion** (only in the Lok Sabha), budget approval.
+
+:mcq A no-confidence motion can be moved in
++ the Lok Sabha only
+- the Rajya Sabha only
+- both Houses
+- the Supreme Court
+:num For how many days at most can the Rajya Sabha delay a Money Bill? | 14 | days
+:mcq Who decides whether a bill is a Money Bill?
++ the Speaker of the Lok Sabha
+- the President
+- the Prime Minister
+- the Chief Justice
+:mcq The quorum of either House is
++ one-tenth of its total members
+- one-half
+- one-third
+- two-thirds
+:tf The Rajya Sabha is a permanent house that cannot be dissolved. | T
+
 @unit executive | The Union Executive | bank: The Union Executive
 @lesson President, Prime Minister and Cabinet
 :card The President and Vice-President
@@ -62,6 +87,34 @@ The PM is appointed by the President as the leader of the majority in the Lok Sa
 = Only elected MPs and elected MLAs form the electoral college.
 :fill The President can be removed by a process called ___ . | impeachment | dismissal, recall, resignation
 
+@lesson President, Prime Minister and the Cabinet
+:card Who holds real power
+The **President** is the **nominal** head; elected indirectly by an **electoral college** (elected MPs and MLAs). Term **5 years**; removed by **impeachment**. Powers: appoints the PM, **ordinances** when Parliament is not in session, **emergency powers** (Articles 352, 356, 360), pardoning power.
+The **Prime Minister** is the **real** head; leader of the majority party in the Lok Sabha.
+The **Council of Ministers** is **collectively responsible** to the Lok Sabha. The **Cabinet** is its inner core of senior ministers.
+The **Vice-President** is elected by **both Houses** of Parliament.
+
+:mcq The President of India is elected by
++ an electoral college of elected MPs and MLAs
+- the people directly
+- the Lok Sabha only
+- the Rajya Sabha only
+:mcq The Council of Ministers is collectively responsible to
++ the Lok Sabha
+- the President
+- the Rajya Sabha
+- the Supreme Court
+:mcq An ordinance is issued by the President when
++ Parliament is not in session
+- the Supreme Court asks for it
+- the Prime Minister resigns
+- a bill is defeated
+:mcq A national emergency is declared under Article
++ 352
+- 356
+- 360
+- 370
+
 @unit judiciary | The Judiciary | bank: The Judiciary
 @lesson The courts of India
 :card Supreme Court | diagram: civ-courts
@@ -80,6 +133,27 @@ Below High Courts are **subordinate courts**: district and sessions courts. **Lo
 Supreme Court
 High Court
 District Court
+
+@lesson Jurisdiction and judicial review
+:card What the courts can do
+**Supreme Court**: Chief Justice and other judges; retire at **65**. **High Court** judges retire at **62**.
+**Original jurisdiction**: disputes between the Centre and states. **Appellate**: appeals from High Courts. **Advisory**: opinion on a matter referred by the President.
+**Writs** (Article 32 for the SC, 226 for HCs): **habeas corpus**, mandamus, prohibition, certiorari, quo warranto.
+**Judicial review**: striking down laws that violate the Constitution. **Court of record**: its judgements are evidence and it can punish for contempt.
+**Lok Adalats** give quick, cheap settlement of cases by compromise.
+
+:mcq A writ of habeas corpus is issued to
++ produce a detained person before the court
+- order an official to do his duty
+- stop a lower court from exceeding jurisdiction
+- ask by what authority a person holds office
+:num At what age does a Supreme Court judge retire? | 65 | years
+:mcq A dispute between the Centre and a state goes to the Supreme Court under its
++ original jurisdiction
+- appellate jurisdiction
+- advisory jurisdiction
+- writ jurisdiction
+:tf Lok Adalats settle cases through mutual compromise. | T
 
 @section The Indian National Movement
 @unit revolt1857 | The First War of Independence, 1857 | bank: The First War of Independence, 1857
@@ -166,6 +240,33 @@ Quit India Movement
 :fill Gandhi's call during the Quit India Movement was "Do or ___". | Die | Win, Fight, Go
 :num In which year did the Quit India Movement begin? | 1942 | 
 
+@lesson Three mass movements
+:card Non-Cooperation, Civil Disobedience, Quit India
+**Non-Cooperation (1920)**: boycott of foreign goods, schools, courts and titles; called off after **Chauri Chaura** (1922).
+**Civil Disobedience (1930)**: began with the **Dandi March** to break the **salt law**; Gandhi-Irwin Pact (1931).
+**Quit India (1942)**: "**Do or Die**" call after the failure of the **Cripps Mission**.
+Gandhi's methods: **satyagraha** (truth and non-violence), **swadeshi**, removal of untouchability.
+
+:mcq The Non-Cooperation Movement was called off after
++ the Chauri Chaura incident
+- the Dandi March
+- the Cripps Mission
+- the Jallianwala Bagh massacre
+:mcq The Civil Disobedience Movement began with
++ the Dandi March
+- the Khilafat movement
+- the Quit India resolution
+- the Simon Commission
+:order Arrange in order
+Non-Cooperation Movement
+Dandi March
+Quit India Movement
+:mcq "Do or Die" was Gandhi's call during the
++ Quit India Movement
+- Non-Cooperation Movement
+- Civil Disobedience Movement
+- Champaran Satyagraha
+
 @unit ina | Forward Bloc and the INA | bank: Forward Bloc and the INA
 @lesson Subhas Chandra Bose
 :card Netaji
@@ -217,6 +318,30 @@ Triple Alliance = Germany, Austria-Hungary, Italy
 Triple Entente = Britain, France, Russia
 Central Powers = Germany and its allies in the war
 
+@lesson Causes and Treaty of Versailles
+:card Why war came, and how it ended
+Causes: **militarism**, **alliances** (Triple Alliance: Germany, Austria-Hungary, Italy; Triple Entente: Britain, France, Russia), **imperialism**, **nationalism**.
+Immediate cause: assassination of **Archduke Franz Ferdinand** at **Sarajevo** (28 June 1914).
+**Treaty of Versailles (1919)**: Germany accepted **war guilt**, paid **reparations**, lost **Alsace-Lorraine** to France, the **Saar** coalfields went under the League for 15 years, the army was limited to **100,000**, and the **Rhineland** was demilitarised.
+The **League of Nations** was formed in 1920.
+
+:mcq The immediate cause of the First World War was
++ the assassination of Archduke Franz Ferdinand
+- the invasion of Poland
+- the Treaty of Versailles
+- the attack on Pearl Harbour
+:num The Treaty of Versailles limited the German army to how many soldiers? | 100000 | 
+:mcq Under the Treaty of Versailles, Alsace-Lorraine went to
++ France
+- Britain
+- Belgium
+- Poland
+:match Match the term with its meaning
+Sarajevo = assassination of Franz Ferdinand
+Versailles = peace treaty of 1919
+Triple Entente = Britain, France and Russia
+:tf The League of Nations was formed after the First World War. | T
+
 @unit dictatorships | Rise of dictatorships | bank: Rise of dictatorships
 @lesson Fascism and Nazism
 :card Two dictators
@@ -267,6 +392,26 @@ UNICEF = Children's welfare
 WHO = Health
 UNESCO = Education and culture
 :fill UN Day is celebrated on 24 ___ . | October | June, August, December
+
+@lesson UN organs and agencies
+:card The six main organs
+**General Assembly**: all members, one vote each. **Security Council**: **15** members, **5 permanent** (USA, UK, France, Russia, China) with **veto**, 10 elected for **2 years**.
+**Secretariat** headed by the **Secretary-General**; **International Court of Justice** at **The Hague** (15 judges); **ECOSOC**; Trusteeship Council.
+Agencies: **UNESCO** (education, science, culture), **UNICEF** (children), **WHO** (health; eradicated smallpox).
+The UN was founded on **24 October 1945**.
+
+:num How many permanent members does the Security Council have? | 5 | 
+:mcq The International Court of Justice sits at
++ The Hague
+- New York
+- Geneva
+- Paris
+:mcq UNICEF works mainly for
++ children
+- refugees only
+- trade
+- nuclear energy
+:tf The UN came into existence in 1945. | T
 
 @unit nam | Non-Aligned Movement | bank: Non-Aligned Movement
 @lesson Non-alignment
