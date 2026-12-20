@@ -40,6 +40,36 @@ Yellow = Cultivated land
 Green = Vegetation
 :num On a 1 : 50,000 map, what area in km² does one grid square of 2 cm × 2 cm show? | 1 | km²
 
+@unit mapindia | Map of India | bank: Map of India
+@lesson Marking the outline map
+:card What the board asks you to mark
+Latitudes and longitudes: **Tropic of Cancer** (23.5°N) and **Standard Meridian** (82.5°E).
+Mountains: **Himalayas, Karakoram, Aravallis, Vindhyas, Satpuras, Western and Eastern Ghats**, the **Garo, Khasi, Jaintia** hills. Peaks: **Mt. Godwin-Austen (K2)**.
+Plateaus: **Deccan, Chota Nagpur, Malwa**. Rivers: Indus, Ganga, Brahmaputra, **Narmada and Tapti** (flow west), Mahanadi, Godavari, Krishna, Kaveri (flow east).
+Water bodies: **Gulf of Kutch, Gulf of Khambhat, Gulf of Mannar, Palk Strait, Chilka Lake**.
+Winds: **south-west monsoon** and **north-east monsoon**. Passes: **Karakoram, Nathu La, Khyber, Bolan**.
+
+:mcq Which river flows westward into the Arabian Sea?
++ Narmada
+- Godavari
+- Mahanadi
+- Kaveri
+:mcq The Standard Meridian of India is
++ 82.5° E
+- 23.5° N
+- 68° E
+- 97° E
+:mcq Palk Strait separates India from
++ Sri Lanka
+- Myanmar
+- Maldives
+- Bangladesh
+:match Match the feature with its region
+Chota Nagpur = Plateau of Jharkhand
+Garo, Khasi, Jaintia = Hills of Meghalaya
+Chilka = Lake in Odisha
+:tf The Tropic of Cancer passes through India. | T
+
 @section Physical Geography of India
 @unit climate | Climate of India | bank: Climate of India
 @lesson The monsoon
@@ -216,3 +246,47 @@ Durgapur = United Kingdom
 - railways
 - roadways
 - waterways
+
+@section Environment
+@unit waste | Waste management | bank: Waste management
+@lesson Waste: sources and impact
+:card Kinds of waste and their effects
+Sources: **domestic, industrial, agricultural, hospital (biomedical), e-waste, nuclear**.
+**Biodegradable** waste (food, paper) is broken down by microbes; **non-biodegradable** waste (plastics, glass, metals) is not.
+Effects: foul smell, **breeding of flies and mosquitoes** (spread of disease), soil and **groundwater contamination**, choked drains causing floods, release of **methane** from dumps.
+
+:mcq Which is non-biodegradable?
++ polythene bags
+- vegetable peels
+- paper
+- cow dung
+:mcq Hospital waste should be disposed of by
++ incineration
+- open dumping
+- composting
+- throwing into rivers
+:tf Open dumps release methane, a greenhouse gas. | T
+
+@lesson Safe disposal and the 3 Rs
+:card Methods of disposal
+**Segregation** at source: wet (green bin) and dry (blue bin).
+**Composting** and **vermicomposting** (using earthworms) turn wet waste into manure.
+**Sanitary landfill**: waste spread in layers and covered with soil. **Incineration**: burning at high temperature (for hospital waste).
+The **3 Rs**: **Reduce** (use less), **Reuse** (use again), **Recycle** (make new products). Composting saves landfill space and gives manure.
+
+:mcq Vermicomposting uses
++ earthworms
+- bacteria only
+- fire
+- chemicals
+:order Arrange the 3 Rs in order of preference
+Reduce
+Reuse
+Recycle
+:mcq Segregation of waste means
++ separating wet and dry waste at the source
+- burning all waste
+- dumping in landfills
+- exporting waste
+:fill Burning waste at high temperature is called ___. | incineration | composting, landfill, segregation
+

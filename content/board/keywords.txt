@@ -126,3 +126,5 @@ economics.consumer-eco: consumer exploitation | adulteration | agmark | consumer
 computer.datatypes: data type | primitive | type ?cast|casting | implicit | explicit
 computer.conditionals: switch | if ?\( | ternary | else
 computer.methods: overload | return type | prototype | actual parameter|formal parameter | call by value
+geography.mapindia: outline map | mark | label | map of india
+geography.waste: waste | segregat | compost | biodegradable | landfill
