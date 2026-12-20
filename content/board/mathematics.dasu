@@ -1,0 +1,198 @@
+// Board-style questions for each unit, on the ideas CISCE asks most often.
+@board gst
+:num A shopkeeper buys an article for ₹2,000 and sells it for ₹2,500 in the same state. GST is 12%. How much GST (in ₹) does the shopkeeper pay to the government? | 60 | ₹
+= Output tax 12% of 2,500 = 300. Input tax 12% of 2,000 = 240. Net GST = 300 − 240 = ₹60.
+:num A sells goods worth ₹5,000 to B in the same state at 18% GST. Find the CGST in ₹. | 450 | ₹
+= GST = 900, split equally: CGST ₹450 and SGST ₹450.
+:mcq For an inter-state sale, GST is charged as
++ IGST
+- CGST and SGST
+- only SGST
+- VAT
+@board banking
+:num Mr Rao deposits ₹500 a month in a recurring deposit for 2 years at 8% p.a. Find the maturity value in ₹. | 13000 | ₹
+= Interest = P × n(n+1)/(2 × 12) × r/100 = 500 × 24 × 25/24 × 8/100 = ₹1,000. Maturity = 500 × 24 + 1,000 = ₹13,000.
+:num Find the interest on a recurring deposit of ₹1,000 a month for 12 months at 6% p.a. | 390 | ₹
+= 1000 × (12 × 13)/(2 × 12) × 6/100 = 1000 × 6.5 × 0.06 = ₹390.
+@board shares
+:num A man buys 200 shares of ₹100 each paying 10% dividend. Find his annual income in ₹. | 2000 | ₹
+= Dividend is on face value: 200 × 10% of 100 = ₹2,000.
+:num ₹100 shares paying 10% dividend are bought at ₹125. What is the rate of return (%)? | 8 | %
+= Return = 10 ÷ 125 × 100 = 8%.
+:tf A share is at a premium when its market value is more than its face value. | T
+@board inequations
+:mcq Solve 2x − 3 < 7, x ∈ N
++ {1, 2, 3, 4}
+- {1, 2, 3, 4, 5}
+- {0, 1, 2, 3, 4}
+- {5, 6, 7, …}
+:mcq Solve −3 < 2x + 1 ≤ 7, x ∈ R
++ −2 < x ≤ 3
+- −2 ≤ x < 3
+- −1 < x ≤ 4
+- x ≤ 3
+:tf Multiplying both sides of an inequation by a negative number reverses the sign. | T
+@board quadratic
+:mcq The roots of x² − 5x + 6 = 0 are
++ 2 and 3
+- −2 and −3
+- 1 and 6
+- −1 and 6
+:mcq The equation 2x² − 4x + 3 = 0 has
++ no real roots
+- two equal real roots
+- two distinct real roots
+- one root zero
+= Discriminant b² − 4ac = 16 − 24 = −8 < 0.
+:num For what positive value of k does x² + kx + 9 = 0 have equal roots? | 6 | 
+= Equal roots: k² − 36 = 0, so k = ±6.
+@board ratio
+:num Find the mean proportional between 4 and 9. | 6 | 
+= √(4 × 9) = 6.
+:num Find the third proportional to 2 and 6. | 18 | 
+= 2 : 6 = 6 : x gives x = 36/2 = 18.
+:mcq If a/b = c/d, then by componendo and dividendo
++ (a + b)/(a − b) = (c + d)/(c − d)
+- (a + b)/(c + d) = (a − b)/(c − d) always equals 1
+- a + b = c + d
+- ab = cd
+@board factor
+:num Find the remainder when x³ − 2x² + 4 is divided by (x − 2). | 4 | 
+= f(2) = 8 − 8 + 4 = 4.
+:num Find k if (x − 1) is a factor of x³ + kx² − x − 2. | 2 | 
+= f(1) = 1 + k − 1 − 2 = 0, so k = 2.
+@board matrices
+:num If A = [1 2; 3 4], find the top-left element of A². | 7 | 
+= Row 1 × column 1 = 1×1 + 2×3 = 7.
+:mcq A 2 × 3 matrix is multiplied by a 3 × 1 matrix. The product has order
++ 2 × 1
+- 3 × 3
+- 1 × 2
+- not defined
+@board ap
+:num Find the 10th term of the AP 3, 7, 11, … | 39 | 
+= a + 9d = 3 + 36 = 39.
+:num Find the sum of the first 15 terms of the AP 2, 5, 8, … | 345 | 
+= S = 15/2 × (2 × 2 + 14 × 3) = 7.5 × 46 = 345.
+@board gp
+:num Find the 6th term of the GP 2, 6, 18, … | 486 | 
+= ar⁵ = 2 × 243 = 486.
+:mcq The common ratio of the GP 81, 27, 9, … is
++ 1/3
+- 3
+- −3
+- 1/9
+@board reflection
+:mcq The image of (3, −4) on reflection in the x-axis is
++ (3, 4)
+- (−3, −4)
+- (−3, 4)
+- (4, 3)
+:mcq The image of (2, 5) on reflection in the origin is
++ (−2, −5)
+- (2, −5)
+- (−2, 5)
+- (5, 2)
+:tf Points that are invariant under reflection in the y-axis lie on the y-axis. | T
+@board section
+:mcq The mid-point of the line joining (2, 4) and (6, 8) is
++ (4, 6)
+- (8, 12)
+- (2, 2)
+- (3, 5)
+:mcq In what ratio does the x-axis divide the join of (2, −3) and (5, 6)?
++ 1 : 2
+- 2 : 1
+- 3 : 5
+- 1 : 1
+= On the x-axis y = 0: (6k − 3)/(k + 1) = 0 gives k = 1/2, so 1 : 2.
+@board line
+:num Find the slope of the line through (1, 2) and (3, 8). | 3 | 
+:mcq The slope of 2x + 3y = 6 is
++ −2/3
+- 2/3
+- 3/2
+- −3/2
+:tf Two lines are perpendicular when the product of their slopes is −1. | T
+@board similarity
+:mcq Two similar triangles have corresponding sides in the ratio 2 : 3. Their areas are in the ratio
++ 4 : 9
+- 2 : 3
+- 8 : 27
+- 3 : 2
+:num On a map with scale 1 : 50,000, two towns are 4 cm apart. What is the actual distance in km? | 2 | km
+@board loci
+:mcq The locus of points equidistant from two fixed points is
++ the perpendicular bisector of the line joining them
+- a circle through both points
+- the line joining them
+- an angle bisector
+:mcq The locus of points equidistant from two intersecting lines is
++ the pair of bisectors of the angles between them
+- a parallel line
+- a circle
+- the perpendicular from the point of intersection
+@board circles
+:num What is the angle in a semicircle (in degrees)? | 90 | °
+:num One angle of a cyclic quadrilateral is 75°. Find the opposite angle. | 105 | °
+:num A tangent is drawn from a point 13 cm from the centre of a circle of radius 5 cm. Find the tangent length in cm. | 12 | cm
+= The tangent is perpendicular to the radius: √(13² − 5²) = 12.
+:tf Tangents drawn from an external point to a circle are equal in length. | T
+@board constructions
+:mcq To construct the incircle of a triangle you draw the
++ bisectors of two angles
+- perpendicular bisectors of two sides
+- medians
+- altitudes
+:mcq To draw tangents from an external point P to a circle with centre O, first
++ bisect OP and draw a circle on OP as diameter
+- draw a radius parallel to OP
+- extend OP to double its length
+- draw the perpendicular bisector of a chord
+@board mensuration
+:num Find the volume of a cone with radius 7 cm and height 12 cm (π = 22/7), in cm³. | 616 | cm³
+= ⅓ × 22/7 × 49 × 12 = 616.
+:num Find the surface area of a sphere of radius 7 cm (π = 22/7), in cm². | 616 | cm²
+:num A cone has radius 6 cm and height 8 cm. Find its slant height in cm. | 10 | cm
+@board trig
+:mcq (1 − cos²θ) sec²θ equals
++ tan²θ
+- sin²θ
+- 1
+- cot²θ
+:tf sec²θ − tan²θ = 1 | T
+:mcq sin θ / (1 + cos θ) equals
++ (1 − cos θ)/sin θ
+- (1 + cos θ)/sin θ
+- tan θ
+- cosec θ − 1
+@board heights
+:num From a point 50 m from the foot of a tower, the angle of elevation of its top is 45°. Find the height in m. | 50 | m
+:num The angle of elevation of the top of a pole from a point 10√3 m away is 60°. Find its height in m. | 30 | m
+= h = 10√3 × tan 60° = 10√3 × √3 = 30.
+:tf The angle of depression from A to B equals the angle of elevation from B to A. | T
+@board stats
+:num Find the median of 3, 7, 9, 12, 15, 18. | 10.5 | 
+= Even count: mean of the 3rd and 4th values, (9 + 12)/2.
+:num Find the mode of 2, 3, 3, 5, 7, 3, 5. | 3 | 
+:mcq An ogive is used to estimate the
++ median and quartiles
+- mode only
+- mean only
+- range
+@board prob
+:mcq Two coins are tossed. The probability of at least one head is
++ 3/4
+- 1/2
+- 1/4
+- 1
+:mcq A card is drawn from a pack of 52. The probability that it is a king is
++ 1/13
+- 1/4
+- 1/52
+- 4/13
+:mcq A die is thrown. The probability of getting a prime number is
++ 1/2
+- 1/3
+- 2/3
+- 1/6

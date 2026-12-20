@@ -1,0 +1,189 @@
+@board periodic
+:mcq Across a period from left to right, atomic size
++ decreases
+- increases
+- stays the same
+- first rises then falls
+:mcq The most electronegative element is
++ fluorine
+- chlorine
+- oxygen
+- caesium
+:mcq Down a group, metallic character
++ increases
+- decreases
+- does not change
+- disappears
+:tf Ionisation potential generally increases across a period. | T
+@board bonding
+:mcq Which compound is electrovalent (ionic)?
++ NaCl
+- CH₄
+- HCl gas
+- NH₃
+:mcq A coordinate bond is present in
++ the ammonium ion, NH₄⁺
+- methane, CH₄
+- chlorine, Cl₂
+- sodium chloride
+:num How many lone pairs of electrons are on the nitrogen atom in NH₃? | 1 | 
+@board acids
+:mcq NaHSO₄ is an example of
++ an acid salt
+- a normal salt
+- a basic salt
+- a double salt
+:mcq An insoluble salt like BaSO₄ is best prepared by
++ precipitation (double decomposition)
+- direct combination
+- action of acid on metal
+- neutralisation and crystallisation
+:mcq Phenolphthalein in an alkaline solution turns
++ pink
+- colourless
+- yellow
+- blue
+:tf A solution with pH 3 is acidic. | T
+@board analytical
+:mcq NaOH added to a solution of Zn²⁺ gives
++ a white precipitate that dissolves in excess
+- a pale blue precipitate insoluble in excess
+- a reddish-brown precipitate
+- no change
+:mcq Excess NH₄OH added to Cu²⁺ solution gives
++ an inky (deep) blue solution
+- a white precipitate
+- a green precipitate
+- a colourless solution
+:mcq Fe³⁺ ions with NaOH give a
++ reddish-brown precipitate
+- dirty green precipitate
+- white precipitate
+- blue solution
+:mcq An amphoteric oxide is
++ ZnO
+- Na₂O
+- SO₂
+- CaO
+@board mole
+:num How many litres does 4 g of hydrogen gas occupy at STP? | 44.8 | L
+= 4 g H₂ = 2 mol; 2 × 22.4 L.
+:num Find the percentage of nitrogen in NH₄NO₃ (N = 14, H = 1, O = 16). | 35 | %
+= Molar mass 80; nitrogen 28. 28/80 × 100 = 35%.
+:num Find the gram molecular mass of H₂SO₄ (H = 1, S = 32, O = 16), in g. | 98 | g
+:mcq 44 g of CO₂ contains how many molecules?
++ 6.022 × 10²³
+- 3.011 × 10²³
+- 44 × 10²³
+- 22.4
+@board electrolysis
+:mcq In electroplating a spoon with silver, the spoon is made the
++ cathode
+- anode
+- electrolyte
+- salt bridge
+:mcq Electrolysis of acidified water gives hydrogen and oxygen by volume in the ratio
++ 2 : 1
+- 1 : 2
+- 1 : 1
+- 3 : 1
+:tf Oxidation takes place at the anode. | T
+:mcq During electrolysis of CuSO₄ with copper electrodes, the anode
++ dissolves (gets thinner)
+- gets a deposit of copper
+- gives off oxygen
+- stays unchanged
+@board metallurgy
+:mcq Cryolite is added in the Hall-Héroult process to
++ lower the melting point and increase conductivity
+- remove impurities
+- act as a reducing agent
+- form the cathode
+:mcq Bauxite is concentrated by
++ Baeyer's process
+- froth flotation
+- magnetic separation
+- Haber's process
+:match Match the alloy with its metals
+Brass = Copper and zinc
+Bronze = Copper and tin
+Duralumin = Aluminium, copper, magnesium, manganese
+:tf In the Hall-Héroult process the graphite anodes must be replaced because they are oxidised. | T
+@board hcl
+:mcq HCl gas gives dense white fumes with
++ ammonia
+- oxygen
+- water vapour
+- nitrogen
+:mcq The fountain experiment with HCl shows that it is
++ highly soluble in water
+- lighter than air
+- a reducing agent
+- insoluble
+:mcq HCl gas is dried using
++ concentrated sulphuric acid
+- quicklime
+- phosphorus pentoxide only
+- caustic soda
+@board ammonia
+:mcq The catalyst in Haber's process is
++ finely divided iron with molybdenum as promoter
+- platinum
+- vanadium pentoxide
+- nickel
+:mcq Ammonia is dried using
++ quicklime (CaO)
+- concentrated H₂SO₄
+- P₂O₅
+- anhydrous CaCl₂
+= Ammonia is basic and reacts with acidic drying agents and with CaCl₂.
+:mcq Ammonia is collected by
++ downward displacement of air
+- upward displacement of air
+- over water
+- over mercury only
+@board nitric
+:mcq Nitric acid is stored in dark bottles because
++ it decomposes in light giving brown NO₂
+- it reacts with glass
+- it is volatile in dark
+- it freezes in light
+:mcq The catalyst in Ostwald's process is
++ platinum-rhodium gauze
+- iron
+- V₂O₅
+- nickel
+:tf An all-glass apparatus is used to make nitric acid in the lab because its vapours attack rubber and cork. | T
+@board sulphuric
+:mcq The catalyst in the contact process is
++ vanadium pentoxide (V₂O₅)
+- iron
+- platinum-rhodium
+- nickel
+:mcq SO₃ is dissolved in concentrated H₂SO₄, not water, because
++ with water it forms a dense mist that is hard to condense
+- it does not dissolve in water
+- water is costly
+- the reaction is too slow
+:mcq Charring of sugar by concentrated H₂SO₄ shows it is a
++ dehydrating agent
+- reducing agent
+- drying agent only
+- catalyst
+@board organic
+:mcq The general formula of alkanes is
++ CₙH₂ₙ₊₂
+- CₙH₂ₙ
+- CₙH₂ₙ₋₂
+- CₙHₙ
+:mcq Ethene decolourises bromine water because it undergoes
++ an addition reaction
+- a substitution reaction
+- combustion
+- neutralisation
+:num How many structural isomers does butane (C₄H₁₀) have? | 2 | 
+:mcq The functional group of an aldehyde is
++ −CHO
+- −OH
+- −COOH
+- −CO−

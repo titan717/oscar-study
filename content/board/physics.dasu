@@ -1,0 +1,142 @@
+@board force
+:num A force of 10 N acts at 0.5 m from the pivot. Find the moment in N m. | 5 | N m
+:mcq Two equal, opposite, parallel forces not in the same line form a
++ couple
+- pair of action and reaction
+- balanced force
+- lever
+:tf In uniform circular motion the speed is constant but the velocity changes. | T
+:mcq The SI unit of moment of force is
++ N m
+- N
+- J s
+- kg m
+@board work
+:num A 2 kg mass is lifted through 5 m (g = 10 m s⁻²). Find the work done in J. | 100 | J
+:num A machine does 600 J of work in 30 s. Find its power in W. | 20 | W
+:num Find the kinetic energy of a 2 kg ball moving at 3 m s⁻¹, in J. | 9 | J
+:mcq In a hydroelectric power station the energy change is
++ potential → kinetic → electrical
+- chemical → heat → electrical
+- nuclear → heat → electrical
+- light → electrical
+@board machines
+:num A machine lifts a load of 600 N with an effort of 150 N. Find its mechanical advantage. | 4 | 
+:num A pulley system has MA 3 and VR 4. Find its efficiency in %. | 75 | %
+:mcq In a class III lever
++ the effort is between the fulcrum and the load, so MA < 1
+- the load is between fulcrum and effort
+- the fulcrum is between load and effort
+- MA is always greater than 1
+:mcq The velocity ratio of a block and tackle with 4 pulleys is
++ 4
+- 2
+- 8
+- 1
+@board refraction
+:num Light travels at 2 × 10⁸ m s⁻¹ in glass. Find the refractive index of glass (c = 3 × 10⁸ m s⁻¹). | 1.5 | 
+:num A coin is at a real depth of 12 cm in water (μ = 4/3). Find its apparent depth in cm. | 9 | cm
+:mcq Total internal reflection needs light to go from
++ a denser to a rarer medium at an angle greater than the critical angle
+- a rarer to a denser medium
+- a denser to a rarer medium at any angle
+- vacuum to glass
+@board lenses
+:num An object is 20 cm from a convex lens of focal length 10 cm. Find the image distance in cm. | 20 | cm
+= 1/v − 1/u = 1/f gives 1/v = 1/10 − 1/20 = 1/20.
+:num Find the power of a convex lens of focal length 50 cm, in dioptre. | 2 | D
+:mcq A concave lens always forms an image that is
++ virtual, erect and diminished
+- real and inverted
+- virtual and magnified
+- real and the same size
+:mcq A convex lens acts as a magnifying glass when the object is
++ between the optical centre and the focus
+- at 2F
+- beyond 2F
+- at infinity
+@board spectrum
+:mcq In the spectrum from a prism, the colour deviated most is
++ violet
+- red
+- yellow
+- green
+:mcq The sky looks blue because blue light
++ is scattered more, since scattering ∝ 1/λ⁴
+- is absorbed by air
+- is reflected by the sea
+- travels fastest
+:mcq Radiation used in TV remote controls is
++ infrared
+- ultraviolet
+- X-rays
+- gamma rays
+@board sound
+:num A boy hears an echo 2 s after he shouts. Speed of sound is 340 m s⁻¹. How far is the wall in m? | 340 | m
+= Sound travels to the wall and back: d = 340 × 2 / 2.
+:mcq Loudness of a sound depends on its
++ amplitude
+- frequency
+- waveform
+- speed
+:tf Resonance is a special case of forced vibrations. | T
+:mcq Quality (timbre) of a note depends on its
++ waveform
+- amplitude
+- frequency
+- wavelength only
+@board current
+:num Resistors of 2 Ω, 3 Ω and 5 Ω are in series. Find the total resistance in Ω. | 10 | Ω
+:num Resistors of 6 Ω and 3 Ω are in parallel. Find the equivalent resistance in Ω. | 2 | Ω
+:num A cell of emf 12 V and internal resistance 1 Ω is connected to a 5 Ω resistor. Find the current in A. | 2 | A
+= I = E ÷ (R + r) = 12 ÷ 6.
+@board household
+:num A 1,000 W heater runs for 5 hours. At ₹6 per unit, what is the cost in ₹? | 30 | ₹
+= Energy = 1 kW × 5 h = 5 kWh = 5 units.
+:mcq A fuse is connected in the
++ live wire
+- neutral wire
+- earth wire
+- any wire
+:tf A fuse wire has a low melting point. | T
+:mcq The earth wire protects the user by
++ carrying leaking current safely to the ground
+- increasing the voltage
+- making the appliance work faster
+- storing charge
+@board magnetism
+:mcq Fleming's left-hand rule gives the direction of
++ force on a current-carrying conductor (motor)
+- induced current (generator)
+- magnetic field of a solenoid
+- current in a fuse
+:mcq A step-up transformer has
++ more turns in the secondary than the primary
+- fewer turns in the secondary
+- equal turns in both coils
+- no core
+:tf The core of an electromagnet is made of soft iron. | T
+@board calorimetry
+:num Find the heat needed to raise 0.5 kg of water by 20 °C (c = 4,200 J kg⁻¹ °C⁻¹), in J. | 42000 | J
+:num Find the heat needed to melt 10 g of ice at 0 °C (L = 336 J g⁻¹), in J. | 3360 | J
+:mcq Water is used as a coolant in car radiators because it has
++ a high specific heat capacity
+- a low boiling point
+- a high density
+- low specific heat capacity
+@board nucleus
+:mcq When a nucleus emits an alpha particle, its mass number and atomic number
++ fall by 4 and 2
+- fall by 2 and 4
+- stay the same
+- rise by 1 each
+:mcq Beta emission changes the atomic number by
++ +1, mass number unchanged
+- −1, mass number −4
+- 0
+- +2
+:mcq The Sun's energy comes from
++ nuclear fusion
+- nuclear fission
+- burning gases
+- radioactive decay of uranium

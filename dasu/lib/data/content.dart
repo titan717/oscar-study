@@ -28,6 +28,9 @@ class Question {
   final String? unitLabel;
   final String? source;
   final bool authored;
+
+  /// Written in the style of recurring board questions for this topic.
+  final bool board;
   Question({
     required this.id,
     required this.type,
@@ -42,6 +45,7 @@ class Question {
     this.unitLabel,
     this.source,
     this.authored = false,
+    this.board = false,
   });
 
   factory Question.fromJson(Map<String, dynamic> j, {String? unit, bool authored = false}) {
@@ -61,6 +65,7 @@ class Question {
       unitLabel: j['un'],
       source: j['src'],
       authored: authored,
+      board: j['b'] == 1,
     );
   }
 }
@@ -79,8 +84,17 @@ class Unit {
   final String? section;
   final List<Lesson> lessons;
   final List<Question> bank;
-  Unit(this.id, this.title, this.section, this.lessons, this.bank);
-  List<Question> get allQuestions => [for (final l in lessons) ...l.questions, ...bank];
+
+  /// Board-style questions for this unit.
+  final List<Question> board;
+
+  /// Years this unit's ideas appeared in past ICSE papers, out of [boardOf] papers checked.
+  final List<int> boardYears;
+  final int boardOf;
+  Unit(this.id, this.title, this.section, this.lessons, this.bank, {this.board = const [], this.boardYears = const [], this.boardOf = 0});
+  List<Question> get allQuestions => [for (final l in lessons) ...l.questions, ...board, ...bank];
+  double get boardRate => boardOf == 0 ? 0 : boardYears.length / boardOf;
+  String? get boardNote => boardOf == 0 || boardYears.isEmpty ? null : 'Asked in ${boardYears.length} of $boardOf papers';
 }
 
 class SubjectMeta {
@@ -112,9 +126,14 @@ class UnitMeta {
   final String id, title;
   final String? section;
   final List<({String id, String title})> lessons;
-  final int bankCount;
+  final int bankCount, boardCount;
+  final List<int> boardYears;
+  final int boardOf;
   UnitMeta.fromJson(Map<String, dynamic> j)
       : id = j['id'],
+        boardCount = j['boardCount'] ?? 0,
+        boardYears = ((j['bf']?['y'] as List?) ?? const []).map((e) => e as int).toList(),
+        boardOf = j['bf']?['of'] ?? 0,
         title = j['title'],
         section = j['section'],
         bankCount = j['bankCount'] ?? 0,
@@ -189,10 +208,27 @@ class ContentRepo {
           (l['questions'] as List).map((q) => Question.fromJson(Map<String, dynamic>.from(q), unit: uid, authored: true)).toList(),
         ));
       }
-      list.add(Unit(uid, u['title'], u['section'], lessons, bank[uid] ?? []));
+      list.add(Unit(
+        uid,
+        u['title'],
+        u['section'],
+        lessons,
+        bank[uid] ?? [],
+        board: ((u['bq'] as List?) ?? const []).map((q) => Question.fromJson(Map<String, dynamic>.from(q), unit: uid, authored: true)).toList(),
+        boardYears: ((u['bf']?['y'] as List?) ?? const []).map((e) => e as int).toList(),
+        boardOf: u['bf']?['of'] ?? 0,
+      ));
     }
     _units[subjectId] = list;
     return list;
+  }
+
+  /// A unit that is already loaded, without waiting.
+  Unit? loadedUnit(String unitId) {
+    for (final u in _units[unitId.split('.').first] ?? const <Unit>[]) {
+      if (u.id == unitId) return u;
+    }
+    return null;
   }
 
   Future<Unit?> unit(String unitId) async {

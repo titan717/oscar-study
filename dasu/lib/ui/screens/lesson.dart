@@ -434,6 +434,7 @@ class _LessonScreenState extends State<LessonScreen> {
           padding: const EdgeInsets.only(bottom: 8),
           child: Row(children: [const DIcon('target', size: 20), const SizedBox(width: 6), Text('PREVIOUS MISTAKE', style: DasuText.small(DasuColors.streak).copyWith(fontWeight: FontWeight.w900, letterSpacing: .8))]),
         ),
+      if (q.board && !step.review) _BoardRibbon(note: ContentRepo.instance.loadedUnit(q.unit)?.boardNote),
       Text(_prompt(q), style: DasuText.h2(pal.ink)),
       const SizedBox(height: 16),
       if (q.type != 'match' && q.type != 'fill')
@@ -828,4 +829,34 @@ Future<bool> showOutOfHearts(BuildContext context, {bool midLesson = false}) asy
     ),
   );
   return r == true;
+}
+
+
+/// Marks a question written in the style of recurring board questions.
+class _BoardRibbon extends StatelessWidget {
+  final String? note;
+  const _BoardRibbon({this.note});
+  @override
+  Widget build(BuildContext context) {
+    final pal = Dasu.of(context);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Wrap(crossAxisAlignment: WrapCrossAlignment.center, spacing: 8, runSpacing: 4, children: [
+        Container(
+          padding: const EdgeInsets.fromLTRB(8, 4, 10, 4),
+          decoration: BoxDecoration(
+            color: pal.dark ? const Color(0xFF3B2A4F) : const Color(0xFFF3E8FF),
+            borderRadius: BorderRadius.circular(10),
+            border: Border.all(color: const Color(0xFFB66DF0), width: 2),
+          ),
+          child: Row(mainAxisSize: MainAxisSize.min, children: [
+            const DIcon('nav-papers', size: 18),
+            const SizedBox(width: 6),
+            Text('BOARD LIKELY', style: DasuText.small(const Color(0xFF9B4BD9)).copyWith(fontWeight: FontWeight.w900, letterSpacing: .8)),
+          ]),
+        ),
+        if (note != null) Text(note!, style: DasuText.small(pal.soft).copyWith(fontWeight: FontWeight.w800)),
+      ]),
+    );
+  }
 }

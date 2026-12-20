@@ -63,6 +63,14 @@ class _PracticeScreenState extends State<PracticeScreen> {
             onTap: () async => LessonScreen.open(context, await reviewSession(p)),
           ),
           const SizedBox(height: 12),
+          _bigCard(
+            color: const Color(0xFFB66DF0),
+            icon: 'nav-papers',
+            title: 'Board booster: ${repo.subject(subject)?.short ?? ''}',
+            sub: 'Most likely board questions, from the topics CISCE asked most in 2011 to 2026 papers. Weak topics come first.',
+            onTap: () async => LessonScreen.open(context, await boardSession(p, subject: subject)),
+          ),
+          const SizedBox(height: 12),
           Row(children: [
             Expanded(
               child: _smallCard(
@@ -146,7 +154,10 @@ class _PracticeScreenState extends State<PracticeScreen> {
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                         Text(u.title, style: DasuText.body1(pal.ink).copyWith(fontWeight: FontWeight.w900)),
                         const SizedBox(height: 2),
-                        Text('${u.allQuestions.length} questions', style: DasuText.small(pal.soft)),
+                        Text([
+                          '${u.allQuestions.length} questions',
+                          if (u.boardNote != null) u.boardNote!,
+                        ].join(' · '), style: DasuText.small(u.boardRate >= .6 ? const Color(0xFF9B4BD9) : pal.soft).copyWith(fontWeight: u.boardRate >= .6 ? FontWeight.w800 : null)),
                         const SizedBox(height: 8),
                         DasuProgressBar(value: p.unitMastery(u.id), height: 8, color: repo.subject(subject)?.color ?? DasuColors.green),
                       ]),

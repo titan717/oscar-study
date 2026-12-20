@@ -1,0 +1,201 @@
+@board cell
+:order Order the stages of mitosis
+Prophase
+Metaphase
+Anaphase
+Telophase
+:mcq Chromosomes line up at the equator during
++ metaphase
+- prophase
+- anaphase
+- telophase
+:mcq Meiosis produces
++ four haploid cells
+- two diploid cells
+- four diploid cells
+- two haploid cells
+:tf Crossing over takes place in prophase I of meiosis. | T
+@board genetics
+:mcq The F₂ phenotypic ratio of a monohybrid cross is
++ 3 : 1
+- 1 : 2 : 1
+- 9 : 3 : 3 : 1
+- 1 : 1
+:mcq The F₂ phenotypic ratio of a dihybrid cross is
++ 9 : 3 : 3 : 1
+- 3 : 1
+- 1 : 2 : 1
+- 1 : 1 : 1 : 1
+:mcq The sex of a child is decided by the
++ chromosome from the father (X or Y)
+- chromosome from the mother
+- diet of the mother
+- number of autosomes
+:tf Colour blindness is a sex-linked (X-linked) disorder. | T
+@board absorption
+:mcq Root hairs absorb water mainly by
++ osmosis
+- active transport only
+- diffusion of gases
+- transpiration
+:mcq Swelling of dry seeds soaked in water is due to
++ imbibition
+- plasmolysis
+- guttation
+- transpiration
+:tf A cell placed in a hypertonic solution becomes plasmolysed. | T
+@board transpiration
+:mcq Transpiration increases when
++ temperature and wind speed rise
+- humidity rises
+- light falls
+- stomata close
+:mcq Ganong's potometer measures the rate of
++ water uptake (taken as transpiration)
+- photosynthesis
+- respiration
+- germination
+:mcq Loss of water as drops through hydathodes is called
++ guttation
+- bleeding
+- transpiration
+- imbibition
+@board photosynthesis
+:mcq The oxygen released in photosynthesis comes from
++ water
+- carbon dioxide
+- glucose
+- chlorophyll
+:mcq The light reaction takes place in the
++ grana
+- stroma
+- mitochondria
+- nucleus
+:mcq A plant is destarched by
++ keeping it in the dark for 48 hours
+- adding iodine
+- watering it heavily
+- placing it in sunlight
+@board coordination-plants
+:match Match the plant hormone with its role
+Auxin = Cell elongation and phototropism
+Cytokinin = Cell division
+Abscisic acid = Dormancy and stress
+Ethylene = Fruit ripening
+:mcq Gibberellins mainly cause
++ stem elongation
+- leaf fall
+- fruit ripening
+- closing of stomata
+@board circulatory
+:mcq The pulmonary vein carries
++ oxygenated blood from the lungs to the heart
+- deoxygenated blood to the lungs
+- blood to the brain
+- lymph
+:mcq The universal blood donor group is
++ O
+- AB
+- A
+- B
+:mcq The bicuspid (mitral) valve is between the
++ left atrium and left ventricle
+- right atrium and right ventricle
+- left ventricle and aorta
+- right ventricle and pulmonary artery
+:tf Mature human red blood cells have no nucleus. | T
+@board excretory
+:mcq The functional unit of the kidney is the
++ nephron
+- neuron
+- alveolus
+- villus
+:mcq Ultrafiltration takes place in the
++ glomerulus (Bowman's capsule)
+- loop of Henle
+- collecting duct
+- ureter
+:mcq ADH increases
++ reabsorption of water in the kidney
+- urine output
+- blood sugar
+- heart rate
+@board nervous
+:order Order the parts of a reflex arc
+Receptor
+Sensory neuron
+Spinal cord (relay neuron)
+Motor neuron
+Effector
+:match Match the part of the brain with its job
+Cerebrum = Thinking and memory
+Cerebellum = Balance and coordination
+Medulla oblongata = Breathing and heartbeat
+@board sense
+:mcq Myopia is corrected by a
++ concave lens
+- convex lens
+- cylindrical lens
+- bifocal only
+:mcq Balance of the body is maintained by the
++ semicircular canals
+- cochlea
+- ear drum
+- ear ossicles
+:mcq The blind spot has
++ no rods or cones
+- only rods
+- only cones
+- the most cones
+@board endocrine
+:mcq Insulin is secreted by the
++ islets of Langerhans in the pancreas
+- adrenal gland
+- thyroid
+- pituitary
+:mcq Deficiency of iodine causes
++ goitre
+- diabetes mellitus
+- dwarfism
+- night blindness
+:mcq The "emergency hormone" is
++ adrenaline
+- thyroxine
+- insulin
+- oestrogen
+:tf The pituitary is called the master gland. | T
+@board reproductive
+:mcq Fertilisation in humans takes place in the
++ fallopian tube (oviduct)
+- uterus
+- ovary
+- vagina
+:mcq The embryo is attached to the uterus wall by the
++ placenta
+- amnion
+- ovary
+- cervix
+:tf Testes produce both sperms and testosterone. | T
+@board population
+:mcq The study of human population is called
++ demography
+- ecology
+- ethnology
+- epidemiology
+:tf A rapid rise in population with limited resources is called a population explosion. | T
+@board pollution
+:mcq Acid rain is mainly caused by
++ sulphur dioxide and nitrogen oxides
+- carbon monoxide
+- methane
+- ozone
+:mcq The ozone layer is damaged mainly by
++ CFCs
+- carbon dioxide
+- water vapour
+- nitrogen
+:mcq Noise is measured in
++ decibels
+- hertz
+- watts
+- joules

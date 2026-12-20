@@ -93,21 +93,47 @@ class Session {
 
 int _targetDifficulty(double mastery) => mastery < .4 ? 1 : (mastery < .75 ? 2 : 3);
 
-List<Question> _pickBank(List<Question> pool, int n, double mastery, Progress p, Random r) {
+/// Questions shown recently in this run, newest last, so the next session
+/// does not open with something the learner just saw.
+final List<String> _recent = [];
+void _remember(Iterable<Question> qs) {
+  _recent.addAll(qs.map((q) => q.id));
+  if (_recent.length > 120) _recent.removeRange(0, _recent.length - 120);
+}
+
+/// Same question with only the numbers changed.
+String _template(Question q) => q.q.replaceAll(RegExp(r'[0-9][0-9.,]*'), '#').toLowerCase();
+
+List<Question> _pickBank(List<Question> pool, int n, double mastery, Progress p, Random r, {Set<String>? avoid}) {
   if (pool.isEmpty || n <= 0) return [];
   final target = _targetDifficulty(mastery);
+  final today = dayNumber();
+  final recent = _recent.toSet();
   final scored = [...pool]..shuffle(r);
   double score(Question q) {
     final s = p.srs[q.id];
-    var v = -(q.difficulty - target).abs() * 1.0;
+    var v = -(q.difficulty - target).abs() * .8;
+    if (q.board) v += .7; // board-likely questions lead
+    if (q.authored) v += .3;
     if (s == null) v += .6; // fresh questions first
     if (s != null && s.box >= 3) v -= 1.2; // already well known
     if (s != null && s.wrong > 0) v += .4;
+    if (s != null && s.wrong == 0 && s.due > today) v -= .8; // answered right recently, not due yet
+    if (recent.contains(q.id)) v -= 2;
     return v + r.nextDouble() * .5;
   }
 
   scored.sort((a, b) => score(b).compareTo(score(a)));
-  return scored.take(n).toList();
+  final out = <Question>[];
+  final templates = <String>{...?avoid};
+  for (final q in scored) {
+    if (out.length >= n) break;
+    final t = _template(q);
+    if (!templates.add(t)) continue;
+    out.add(q);
+  }
+  _remember(out);
+  return out;
 }
 
 /// Lesson: teach cards interleaved with the authored questions, then a few
@@ -131,8 +157,14 @@ Session lessonSession(PathNode node, Progress p) {
   final rest = authored.sublist(qi)..shuffle(r);
   steps.addAll(rest.map((q) => Step.q(q)));
   final m = p.unitMastery(node.unit.id);
-  final extra = _pickBank(node.unit.bank, repeat ? 6 : max(2, 9 - authored.length), m, p, r);
+  // Every lesson ends with board-style questions on this unit, so learners
+  // practise the way CISCE asks while the idea is fresh.
+  final used = {for (final q in authored) _template(q)};
+  final board = _pickBank(node.unit.board, repeat ? 4 : 3, m, p, r, avoid: used);
+  used.addAll(board.map(_template));
+  final extra = _pickBank(node.unit.bank, repeat ? 3 : max(0, 6 - authored.length - board.length), m, p, r, avoid: used);
   steps.addAll(extra.map((q) => Step.q(q)));
+  steps.addAll(board.map((q) => Step.q(q)));
   if (repeat) {
     final qs = steps.where((s) => !s.isCard).toList()..shuffle(r);
     return Session(kind: SessionKind.lesson, nodeId: node.id, title: l.title, steps: qs.take(10).toList(), subject: node.unit.id.split('.').first);
@@ -182,6 +214,33 @@ Future<Session> reviewSession(Progress p, {int n = 12}) async {
   }
   picked = picked.take(n).toList();
   return Session(kind: SessionKind.review, nodeId: '', title: 'Smart review', steps: picked.map((q) => Step.q(q)).toList(), usesHearts: false);
+}
+
+/// Board booster: board-style questions from the units CISCE asks most,
+/// weighted towards the ones the learner is weakest in.
+Future<Session> boardSession(Progress p, {String? subject, int n = 12}) async {
+  final repo = ContentRepo.instance;
+  final r = Random();
+  final ids = subject != null ? [subject] : (p.subjects.isEmpty ? repo.subjects.map((e) => e.id).toList() : p.subjects);
+  final units = <Unit>[];
+  for (final s in ids) {
+    units.addAll((await repo.units(s)).where((u) => u.board.isNotEmpty));
+  }
+  double weight(Unit u) => (u.boardOf == 0 ? .5 : u.boardRate) * (1.3 - p.unitMastery(u.id)) + r.nextDouble() * .25;
+  units.sort((a, b) => weight(b).compareTo(weight(a)));
+  final picked = <Question>[];
+  var round = 0;
+  while (picked.length < n && round < 4) {
+    for (final u in units.take(8)) {
+      final left = u.board.where((q) => !picked.contains(q)).toList();
+      if (left.isEmpty) continue;
+      picked.add(_pickBank(left, 1, p.unitMastery(u.id), p, r).first);
+      if (picked.length >= n) break;
+    }
+    round++;
+  }
+  picked.shuffle(r);
+  return Session(kind: SessionKind.review, nodeId: '', title: 'Board booster', steps: picked.map((q) => Step.q(q)).toList(), usesHearts: false, subject: subject);
 }
 
 Future<Session> mistakesSession(Progress p) async {

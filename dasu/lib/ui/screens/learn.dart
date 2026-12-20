@@ -116,7 +116,7 @@ class _LearnScreenState extends State<LearnScreen> {
     final c = meta.color;
     final lip = DasuColors.darken(c, .12);
     return Container(
-      height: 84,
+      constraints: const BoxConstraints(minHeight: 84),
       decoration: BoxDecoration(color: c, borderRadius: BorderRadius.circular(16), boxShadow: [BoxShadow(color: lip, offset: const Offset(0, 4))]),
       padding: const EdgeInsets.only(left: 18),
       child: Row(children: [
@@ -125,6 +125,19 @@ class _LearnScreenState extends State<LearnScreen> {
             Text('${(up.unit.section ?? meta.name).toUpperCase()}, UNIT ${up.number}', maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.small(Colors.white.withValues(alpha: .85)).copyWith(fontWeight: FontWeight.w900, letterSpacing: .6)),
             const SizedBox(height: 2),
             Text(up.unit.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.h3(Colors.white).copyWith(fontSize: 20)),
+            if (up.unit.boardNote != null && up.unit.boardRate >= .5)
+              Padding(
+                padding: const EdgeInsets.only(top: 3),
+                child: Row(children: [
+                  Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
+                    decoration: BoxDecoration(color: Colors.white.withValues(alpha: .22), borderRadius: BorderRadius.circular(6)),
+                    child: Text('BOARD FAVOURITE', style: DasuText.small(Colors.white).copyWith(fontSize: 9.5, fontWeight: FontWeight.w900, letterSpacing: .5)),
+                  ),
+                  const SizedBox(width: 6),
+                  Flexible(child: Text(up.unit.boardNote!, maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.small(Colors.white.withValues(alpha: .9)).copyWith(fontSize: 11, fontWeight: FontWeight.w800))),
+                ]),
+              ),
           ]),
         ),
         Container(width: 2, height: 84, color: lip),

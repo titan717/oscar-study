@@ -11,6 +11,10 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const srcDir = path.join(root, 'content/curriculum');
 const outDir = path.join(root, 'dasu/assets/content');
 const diagDir = path.join(root, 'dasu/assets/diagrams');
+const boardDir = path.join(root, 'content/board');
+// How often each unit's ideas appeared in past board papers (scripts/board-freq.mjs).
+const freqFile = path.join(root, 'content/board/frequency.json');
+const freq = fs.existsSync(freqFile) ? JSON.parse(fs.readFileSync(freqFile, 'utf8')).units : {};
 fs.mkdirSync(outDir, { recursive: true });
 
 const bankRaw = JSON.parse(fs.readFileSync(path.join(root, 'data/questions/10.json'), 'utf8'));
@@ -20,9 +24,10 @@ const errors = [];
 const err = (file, line, msg) => errors.push(`${path.basename(file)}:${line}: ${msg}`);
 const hash = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 10);
 
-function parse(file) {
+function parse(file, into = null) {
   const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/);
-  const subject = { units: [] };
+  const subject = into || { units: [] };
+  const boardFile = !!into;
   let unit = null, lesson = null, block = null;
   const close = () => {
     if (!block) return;
@@ -31,6 +36,7 @@ function parse(file) {
       lesson.cards.push(block.data({ body: block.body }));
     } else {
       const q = block.finish();
+      if (q && lesson.board) q.b = 1;
       if (q) lesson.questions.push(q);
     }
     block = null;
@@ -39,6 +45,16 @@ function parse(file) {
     const ln = i + 1;
     const line = raw.replace(/\s+$/, '');
     if (line.startsWith('//')) return;
+    if (line.startsWith('@board ')) {
+      close();
+      const id = `${subject.id}.${line.slice(7).trim()}`;
+      unit = subject.units.find((u) => u.id === id);
+      if (!unit) { err(file, ln, `unknown unit ${id}`); lesson = null; return; }
+      unit.bq = unit.bq || [];
+      lesson = { cards: [], questions: unit.bq, board: true };
+      return;
+    }
+    if (boardFile && !line.startsWith(':') && !lesson) { if (line.trim()) err(file, ln, 'board file: expected @board'); return; }
     if (line.startsWith('@subject ')) { subject.id = line.slice(9).trim(); return; }
     if (!unit && /^[a-z]+:\s/.test(line)) {
       const [k, ...v] = line.split(':');
@@ -67,6 +83,7 @@ function parse(file) {
     if (line.startsWith(':')) {
       close();
       if (!lesson) return err(file, ln, 'block outside lesson');
+      if (lesson.board && line.startsWith(':card')) return err(file, ln, 'board files hold questions only');
       const m = line.match(/^:(\w+)\s*(.*)$/);
       const kind = m[1], arg = m[2];
       const parts = arg.split('|').map((s) => s.trim());
@@ -130,8 +147,19 @@ function bankFor(subjectName, units) {
   const byTopic = new Map();
   for (const u of units) for (const t of u.bank) byTopic.set(t.toLowerCase(), u.id);
   const out = [];
+  // Generated questions often share a template with only the numbers changed.
+  // Keep at most two per template (one easier, one harder) so practice never
+  // feels like the same question again.
+  const perTemplate = new Map();
+  const seenText = new Set();
   for (const b of bank) {
     if (b.subject !== subjectName) continue;
+    const key = String(b.q).replace(/[0-9][0-9.,]*/g, '#').replace(/\s+/g, ' ').trim().toLowerCase();
+    const text = String(b.q).trim().toLowerCase();
+    if (seenText.has(text)) continue;
+    const have = perTemplate.get(key) || [];
+    if (have.length >= 2 || have.includes(b.difficulty)) continue;
+    have.push(b.difficulty); perTemplate.set(key, have); seenText.add(text);
     const uid = byTopic.get(String(b.topic).toLowerCase());
     if (!uid) continue;
     if (!b.q || b.answer == null) continue;
@@ -150,25 +178,32 @@ const files = (fs.existsSync(srcDir) ? fs.readdirSync(srcDir).filter((f) => f.en
   .map((f) => ({ f, o: Number((fs.readFileSync(path.join(srcDir, f), 'utf8').match(/^order:\s*(\d+)/m) || [0, 99])[1]) }))
   .sort((a, b) => a.o - b.o || a.f.localeCompare(b.f)).map((x) => x.f);
 const catalog = { version: 0, generated: new Date().toISOString().slice(0, 10), subjects: [] };
-let totals = { lessons: 0, cards: 0, authored: 0, bank: 0 };
+let totals = { lessons: 0, cards: 0, authored: 0, bank: 0, board: 0 };
 for (const f of files) {
   const s = parse(path.join(srcDir, f));
+  const bf = path.join(boardDir, f);
+  if (fs.existsSync(bf)) parse(bf, s);
+  for (const u of s.units) {
+    const fr = freq[u.id];
+    if (fr) u.bf = fr;
+  }
   const bq = bankFor(s.name, s.units);
   const counts = {};
   for (const q of bq) counts[q.u] = (counts[q.u] || 0) + 1;
   const full = { id: s.id, name: s.name, units: s.units.map((u) => ({ ...u, bankCount: counts[u.id] || 0 })), bank: bq };
   fs.writeFileSync(path.join(outDir, `${s.id}.json`), JSON.stringify(full));
   const lessons = s.units.reduce((n, u) => n + u.lessons.length, 0);
-  const authored = s.units.reduce((n, u) => n + u.lessons.reduce((m, l) => m + l.questions.length, 0), 0);
+  const authored = s.units.reduce((n, u) => n + u.lessons.reduce((m, l) => m + l.questions.length, 0) + (u.bq?.length || 0), 0);
+  const board = s.units.reduce((n, u) => n + (u.bq?.length || 0), 0);
   const cards = s.units.reduce((n, u) => n + u.lessons.reduce((m, l) => m + l.cards.length, 0), 0);
-  totals.lessons += lessons; totals.cards += cards; totals.authored += authored; totals.bank += bq.length;
+  totals.lessons += lessons; totals.cards += cards; totals.authored += authored; totals.bank += bq.length; totals.board += board;
   catalog.subjects.push({
     id: s.id, name: s.name, short: s.short || s.name, hindi: s.hindi || null, paper: s.paper || '', code: s.code || '',
     icon: s.icon || `subj-${s.id}`, color: s.color || '#1CB0F6', group: s.group || 'core', optional: s.optional === 'yes',
-    blurb: s.blurb || '', units: s.units.map((u) => ({ id: u.id, title: u.title, section: u.section, lessons: u.lessons.map((l) => ({ id: l.id, title: l.title })), bankCount: counts[u.id] || 0 })),
-    stats: { lessons, cards, authored, bank: bq.length },
+    blurb: s.blurb || '', units: s.units.map((u) => ({ id: u.id, title: u.title, section: u.section, lessons: u.lessons.map((l) => ({ id: l.id, title: l.title })), bankCount: counts[u.id] || 0, ...(u.bf ? { bf: u.bf } : {}), boardCount: u.bq?.length || 0 })),
+    stats: { lessons, cards, authored, bank: bq.length, board },
   });
-  console.log(`${s.id.padEnd(14)} units ${String(s.units.length).padStart(2)}  lessons ${String(lessons).padStart(3)}  cards ${String(cards).padStart(3)}  authored ${String(authored).padStart(4)}  bank ${bq.length}`);
+  console.log(`${s.id.padEnd(14)} units ${String(s.units.length).padStart(2)}  lessons ${String(lessons).padStart(3)}  cards ${String(cards).padStart(3)}  authored ${String(authored).padStart(4)}  board ${String(board).padStart(3)}  bank ${bq.length}`);
 }
 catalog.version = parseInt(hash(JSON.stringify(catalog.subjects)).slice(0, 7), 16);
 catalog.totals = totals;
