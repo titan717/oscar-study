@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.2.0
+
+Board study planner and deep syllabus update.
+
+- Board plan: a personal day-by-day timetable built from the days left to your first paper, your hours per day, rest days and what you have already studied. It rebuilds itself as you learn and moves into past papers and last-minute revision just before each exam
+- Study reminders: a daily notification at the time you choose, telling you what to study for the boards
+- Honest marks estimate: a cautious range for each subject based on your real answers to board questions, with units you have not practised counted as weak. It is an estimate, not a promise
+- Last-minute revision sheets for every subject, for the morning of the paper
+- Oscar remembers: the AI tutor keeps your recent chat and the facts you share (goals, weak topics) and uses your progress to personalise answers
+- Notes are never locked: read any lesson, guide or note at any time
+- Deep, syllabus-matched lessons for every subject and unit (384 lessons, 776 concept cards), for example drip and sprinkler irrigation with advantages and disadvantages, toposheet reading, heating of nitrates and the brown ring test, Faraday and Lenz, construction steps, accounting rules and consumer rights
+- 1,270 board-likely questions written in board style from the CISCE syllabus, plus about 3,200 practice questions
+- New syllabus units for Commercial Studies and Hindi (एकांकी, लेखन)
+- Hand-drawn diagram style and new diagrams (electromagnetic induction, drainage patterns)
+- Six new achievements
+- New app logo: Dasu with a graduation cap
+
 ## 1.1.0
 
 Board-preparation update.
