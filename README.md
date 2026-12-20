@@ -1,8 +1,26 @@
-# Chalk
+# Dasu
 
-Free ICSE and ISC practice for Pre-KG to Class 12 (plus a university set): timed papers in the CISCE specimen pattern, worked solutions, streaks, and a tutor (Ask Chalk) that reads photos, PDFs and notes. Questions are generated or curated and link to official CISCE papers, which are never rehosted. Built for students and for AI agents (Oscar uses it through its `study_search` tool). Live at https://chalk-study.vercel.app
+Dasu is a gamified study app for ICSE Class 10, in the style of Duolingo. It is a fully native Flutter app (no web view) for Android, Windows, macOS and Linux. Dasu the fox guides you along one learning path per subject, made of short lessons with diagrams, streaks, hearts, XP, gems, daily quests and weekly leagues. Practice adapts to what you get wrong. Official CISCE specimen papers are built in, and Oscar, the AI tutor, answers questions inside the app.
 
-Live: https://oscar-study.vercel.app
+- Website and downloads: https://oscar-study.vercel.app
+- Releases: https://github.com/titan717/oscar-study/releases/latest
+- App source and docs: [`dasu/`](dasu/README.md)
+
+## Repository layout
+
+| Path | What it is |
+|--|--|
+| `dasu/` | The Flutter app (Android, Windows, macOS, Linux) |
+| `content/curriculum/*.dasu` | Course source for all 12 subjects: units, lessons, concept cards and questions |
+| `scripts/app-content.mjs`, `scripts/diagrams.mjs` | Compile the courses and diagrams into `dasu/assets/content` |
+| `src/app/page.tsx`, `src/app/landing/` | The Dasu landing page (Next.js, on Vercel) |
+| `src/app/api/` | Public API, including `/api/ask` (Oscar tutor, persona `dasu`) |
+| `data/questions/` | The question bank that practice draws on |
+| `.github/workflows/release.yml` | Builds and publishes every platform when a `v*` tag is pushed |
+
+## Chalk (question bank and API)
+
+The question bank started life as Chalk, which is still available at `/chalk`.
 
 ## How the data works
 - `scripts/generators.mjs`: computed questions (maths, physics, chemistry numericals, early years). The answer and the working are calculated, so they always agree.
