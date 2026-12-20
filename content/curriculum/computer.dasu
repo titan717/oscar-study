@@ -35,6 +35,48 @@ private = Same class only
 public = Everywhere
 protected = Package and subclasses
 
+@lesson Encapsulation, access specifiers and scope
+:card Access specifiers
+**private**: visible only **inside the class**; used to **hide data** (encapsulation).
+**default** (no keyword): visible within the same **package**.
+**protected**: same package **plus subclasses** in other packages.
+**public**: visible **everywhere**.
+Good design: **private** data members, **public** methods to read and change them (getters and setters).
+
+:card Scope of variables
+**Local variables**: declared **inside a method or block**; exist only while it runs; must be **initialised** before use.
+**Instance variables**: declared in the class, outside methods, **without static**; each **object** has its own copy.
+**Class variables**: declared with **static**; **one copy shared** by all objects.
+**Argument variables**: the **parameters** of a method.
+$ class Student { static int count; String name; void set(String n) { int len = n.length(); name = n; } }
+Here count is a class variable, name an instance variable, n an argument variable, len a local variable.
+
+:mcq Which access specifier makes a member visible only within its class?
++ private
+- public
+- protected
+- default
+:mcq A variable declared with static inside a class is a
++ class variable
+- local variable
+- instance variable
+- argument variable
+:mcq Each object gets its own copy of
++ instance variables
+- class variables
+- static methods
+- constants only
+:mcq Which must be initialised before use?
++ local variables
+- instance variables
+- class variables
+- array elements
+:match Match the specifier with its visibility
+private = Same class only
+default = Same package
+protected = Package and subclasses
+public = Everywhere
+
 @unit datatypes | Values, data types and input | bank: Values and data types
 @lesson Primitive types and literals
 :card Eight primitive types
@@ -79,6 +121,46 @@ Errors: **syntax** (missing semicolon), **runtime** (division by zero), **logica
 - no error
 :tf A logical error stops the program from compiling. | F
 = Logical errors compile and run but give wrong output.
+
+@lesson Type conversion and tricky expressions
+:card Implicit and explicit conversion
+**Implicit (widening / coercion)**: smaller type converts to a larger one automatically: byte → short → int → long → float → double.
+**Explicit (type casting)**: the programmer forces a conversion, which may **lose data**.
+$ double d = 7;          // 7.0 (implicit)
+$ int n = (int) 3.99;    // 3 (decimal part dropped)
+$ char c = (char) 66;    // 'B'
+$ int k = 'A' + 1;       // 66
+In an expression, **byte, short and char** are promoted to **int**.
+
+:card String concatenation order
+Java evaluates **left to right**. Once a String appears, **+** joins text.
+$ System.out.println("5" + 3 + 2);   // 532
+$ System.out.println(3 + 2 + "5");   // 55
+$ System.out.println("Sum " + (3 + 2)); // Sum 5
+
+:card Postfix and prefix
+$ int a = 7; int b = a++ + ++a;   // 7 + 9 = 16, a = 9
+$ int x = 5; x += x++ * 2;        // x = 5 + 10 = 15
+**a++** uses the old value then increases; **++a** increases first then uses it.
+
+:num What is printed by System.out.println(4 + 5 + "6"); ? | 96 |
+:num int a = 7; int b = a++ + ++a; What is b? | 16 |
+:num int x = 5; x += x++ * 2; What is x? | 15 |
+:mcq (int) 9.99 gives
++ 9
+- 10
+- 9.99
+- an error
+:mcq Converting int to double automatically is
++ implicit conversion (widening)
+- explicit casting
+- narrowing
+- boxing
+:mcq What is printed by System.out.println("A" + 1 + 2); ?
++ A12
+- A3
+- 66
+- 68
 
 @unit operators | Operators in Java | bank: Operators in Java
 @lesson Operators and expressions
@@ -200,6 +282,43 @@ If you write no constructor, Java supplies a default one.
 :tf Constructors can be overloaded. | T
 :fill A constructor is invoked when an object is created using the keyword ___ . | new | this, class, static
 
+@lesson Constructor types and the this keyword
+:card Features
+A constructor has the **same name as the class**, **no return type** (not even void), and is **called automatically** when an object is created with **new**.
+**Default constructor**: takes no parameters; if none is written, Java supplies one that sets data members to **default values** (0, 0.0, false, null).
+**Parameterised constructor**: takes parameters to initialise members with given values.
+**Constructor overloading**: a class has **more than one constructor** with different parameter lists.
+
+:card The this keyword
+**this** refers to the **current object**. It is used when a parameter has the **same name** as an instance variable.
+$ class Box { int len;
+$   Box() { len = 1; }
+$   Box(int len) { this.len = len; } }
+$ Box b = new Box(5);   // b.len is 5
+**Constructor vs method**: a constructor has no return type, has the class name and runs automatically; a method has a return type, any name, and must be called.
+
+:mcq A constructor has
++ the same name as the class and no return type
+- any name and void return type
+- the same name as the class and int return type
+- a static return type
+:mcq If no constructor is written, Java provides
++ a default constructor
+- a parameterised constructor
+- no constructor
+- a static method
+:mcq Two constructors with different parameter lists in one class show
++ constructor overloading
+- inheritance
+- encapsulation
+- recursion
+:mcq this.len = len; uses this to refer to the
++ current object's instance variable
+- local variable
+- class itself
+- parameter
+:tf A constructor is called automatically when an object is created. | T
+
 @unit methods | User-defined methods | bank: User-defined methods
 @lesson Writing and calling methods
 :card Anatomy of a method
@@ -243,6 +362,49 @@ Board favourite: overload **volume()** for a sphere (double r), cylinder (double
 - data hiding
 :tf Two methods differing only in return type are overloaded. | F
 
+@lesson Pure vs impure, static vs non-static, call by value vs reference
+:card Pure and impure methods
+A **pure method** does **not change** the state of the object (it only reads/returns values); also called an **accessor**.
+An **impure method** **changes** the state of the object (modifies data members); also called a **mutator**.
+
+:card Static and non-static methods
+**static** methods belong to the **class**; called with the class name (Math.sqrt); can use only static members directly.
+**Non-static (instance)** methods need an **object**; can use both instance and static members.
+
+:card Call by value vs call by reference
+**Call by value**: **primitive** arguments are **copied**; changes inside the method **do not affect** the caller.
+**Call by reference**: **objects and arrays** are passed by reference; changes to their contents **are seen** by the caller.
+$ void change(int x) { x = 10; }          // caller's variable unchanged
+$ void change(int a[]) { a[0] = 10; }     // caller's array changed
+**Method signature**: the method **name** plus the **number, type and order of parameters** (return type is not part of it). **Actual parameters** are in the call; **formal parameters** are in the definition.
+
+:mcq A method that modifies the object's data members is
++ an impure method (mutator)
+- a pure method
+- a static method always
+- a constructor
+:mcq Passing an int to a method uses
++ call by value
+- call by reference
+- autoboxing
+- recursion
+:mcq Changes made to an array inside a method are
++ reflected in the caller
+- lost
+- a syntax error
+- copied only
+:mcq Which is NOT part of a method signature?
++ the return type
+- the method name
+- the number of parameters
+- the types of parameters
+:mcq Parameters in the method definition are
++ formal parameters
+- actual parameters
+- local constants
+- class variables
+:tf A static method can be called using the class name. | T
+
 @section Data
 @unit library | Library classes | bank: Library classes
 @lesson Wrapper classes and Math
@@ -260,6 +422,58 @@ $ Math.sqrt(16) → 4.0, Math.pow(2, 3) → 8.0, Math.round(2.5) → 3, Math.cei
 - a char
 - an error always
 :tf Converting a primitive into its wrapper object automatically is called autoboxing. | T
+
+@lesson Math and Character methods: exact outputs
+:card Math outputs to memorise
+$ Math.round(2.5) → 3      Math.round(-2.5) → -2
+$ Math.ceil(-4.5) → -4.0   Math.floor(-4.5) → -5.0
+$ Math.rint(2.5) → 2.0     Math.rint(3.5) → 4.0
+$ Math.max(3, 7.0) → 7.0   Math.min(-2, 5) → -2
+$ Math.cbrt(27) → 3.0      Math.sqrt(25) → 5.0
+$ Math.abs(-9.5) → 9.5     Math.pow(2, 0) → 1.0
+**ceil, floor, rint, sqrt, cbrt, pow** return **double**; **round** of a double returns **long**.
+
+:card Character methods
+$ Character.isLetter('a') → true      Character.isDigit('7') → true
+$ Character.isLetterOrDigit('$') → false
+$ Character.isWhitespace(' ') → true  Character.isUpperCase('Q') → true
+$ Character.toUpperCase('b') → 'B'    Character.toLowerCase('Z') → 'z'
+
+:card Wrapper classes, autoboxing and unboxing
+Each primitive has a **wrapper class**: int → **Integer**, char → **Character**, double → **Double**, boolean → **Boolean**.
+**Autoboxing**: primitive → object automatically. **Unboxing**: object → primitive.
+$ Integer obj = 10;      // autoboxing
+$ int v = obj;           // unboxing
+$ int p = Integer.parseInt("45");        // 45
+$ double q = Double.parseDouble("2.5");  // 2.5
+$ String s = Integer.toString(12);       // "12"
+
+:mcq Math.round(-2.5) returns
++ -2
+- -3
+- -2.0
+- 2
+:mcq Math.floor(-4.5) returns
++ -5.0
+- -4.0
+- -4
+- -5
+:mcq Math.max(3, 7.0) returns
++ 7.0
+- 7
+- 3
+- 3.0
+:mcq Character.isLetterOrDigit('$') returns
++ false
+- true
+- '$'
+- an error
+:mcq Converting int to Integer automatically is called
++ autoboxing
+- unboxing
+- casting
+- parsing
+:num What does Math.cbrt(64) return? | 4 |
 
 @unit arrays | Arrays | bank: Arrays
 @lesson Arrays, searching and sorting
@@ -304,6 +518,50 @@ Array length: **arr.length** (no brackets). Index starts at **0**, last index is
 - 0
 - null
 
+@lesson Selection sort, binary search traces and 2D arrays
+:card Selection sort trace
+Sort {5, 3, 8, 1} ascending.
+**Pass 1**: smallest is 1; swap with 5 → {1, 3, 8, 5}.
+**Pass 2**: smallest in {3, 8, 5} is 3; already in place → {1, 3, 8, 5}.
+**Pass 3**: smallest in {8, 5} is 5; swap → {1, 3, 5, 8}.
+Compare: **bubble sort** pass 1 on {5, 3, 8, 1} gives {3, 5, 1, 8}.
+
+:card Binary search trace
+Array {2, 5, 8, 12, 16, 23, 38, 56, 72, 91}, search **23**.
+low 0, high 9 → mid 4 (16); 23 > 16 so low = 5.
+low 5, high 9 → mid 7 (56); 23 < 56 so high = 6.
+low 5, high 6 → mid 5 (23): **found** after **3** comparisons. Linear search would need **6**.
+$ mid = (low + high) / 2;
+
+:card Double-dimensional arrays
+$ int m[][] = new int[3][4];   // 3 rows, 4 columns, 12 elements
+**m.length** = number of **rows** (3); **m[0].length** = number of **columns** (4).
+$ for (int i = 0; i < 3; i++) for (int j = 0; j < 3; j++) if (i == j) sum += m[i][j];   // left diagonal
+The **right diagonal** of an n × n matrix has i + j = n − 1.
+
+:mcq After pass 1 of selection sort (ascending) on {9, 4, 7, 2}, the array is
++ {2, 4, 7, 9}
+- {4, 9, 7, 2}
+- {4, 7, 2, 9}
+- {9, 4, 2, 7}
+:mcq After pass 1 of bubble sort (ascending) on {9, 4, 7, 2}, the array is
++ {4, 7, 2, 9}
+- {2, 4, 7, 9}
+- {4, 9, 2, 7}
+- {9, 4, 7, 2}
+:num int m[][] = new int[4][5]; How many elements does m have? | 20 |
+:num int m[][] = new int[4][5]; What is m[0].length? | 5 |
+:mcq In an n × n matrix, elements on the right diagonal satisfy
++ i + j = n - 1
+- i == j
+- i > j
+- j = 0
+:mcq Binary search on a sorted array of 16 elements needs at most about
++ 5 comparisons
+- 16 comparisons
+- 8 comparisons
+- 1 comparison
+
 @unit strings | String handling | bank: String handling
 @lesson String methods
 :card Common String methods
@@ -344,3 +602,48 @@ $ "abc".compareTo("abd") → −1
 - L
 :num What is "BOARD EXAM".indexOf('A')? | 2 | 
 :tf "Java".equals("java") is true. | F
+
+@lesson String methods: exact outputs for board questions
+:card Extracting
+$ "COMPUTER".substring(3) → "PUTER"
+$ "COMPUTER".substring(2, 5) → "MPU"   (end index excluded)
+$ "COMPUTER".indexOf('U') → 4
+$ "MISSISSIPPI".lastIndexOf('S') → 6
+$ "MISSISSIPPI".indexOf("SS", 3) → 5
+$ "  hi  ".trim().length() → 2
+
+:card Comparing
+$ "apple".compareTo("apricot") → -2   ('p' 112 − 'r' 114)
+$ "ABC".compareTo("ABCDE") → -2       (difference in length)
+$ "Java".equals("java") → false
+$ "Java".equalsIgnoreCase("java") → true
+$ "Dog".startsWith("Do") → true, "Dog".endsWith("g") → true
+**compareTo** returns 0 if equal, a negative number if the first comes earlier in dictionary order, a positive number if later.
+
+:card Changing (returns a new String)
+$ "BANANA".replace('A', 'O') → "BONONO"
+$ "Java".concat("Script") → "JavaScript"
+$ "Hello".toUpperCase() → "HELLO"
+$ String.valueOf(25) + 5 → "255"
+Strings are **immutable**: methods return a **new** string; the original is unchanged unless reassigned.
+
+:num What is "COMPUTER".indexOf('P')? | 3 |
+:num What is "apple".compareTo("apricot")? | -2 |
+:mcq "COMPUTER".substring(2, 5) gives
++ MPU
+- MPUT
+- OMP
+- PUT
+:mcq "BANANA".replace('A', 'O') gives
++ BONONO
+- BANANA
+- BONANA
+- OBONON
+:mcq "Java".equals("java") returns
++ false
+- true
+- 0
+- an error
+:num What is "MISSISSIPPI".lastIndexOf('S')? | 6 |
+:tf Strings in Java are immutable. | T
+
