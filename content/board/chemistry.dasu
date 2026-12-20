@@ -461,3 +461,168 @@ Duralumin = Aluminium, copper, magnesium, manganese
 - it is a saturated compound
 - it is heavier than air
 :tf 1,2-dibromoethane is formed when ethene reacts with bromine. | T
+@board mole
+:num How many moles are there in 22 g of carbon dioxide? (C 12, O 16) | 0.5 | mol
+:num A gas has a relative molecular mass of 64. Find its vapour density. | 32 | 
+:num Find the volume in litres occupied by 0.25 mol of a gas at STP. | 5.6 | L
+:num Find the percentage of nitrogen in ammonium nitrate, NH₄NO₃. (N 14, H 1, O 16) | 35 | %
+:num Find the percentage of water of crystallisation in CuSO₄·5H₂O (take M = 250). | 36 | %
+:num What volume of oxygen in cm³ is needed to burn 100 cm³ of hydrogen? 2H₂ + O₂ → 2H₂O | 50 | cm³
+:num Find the mass of quicklime in g formed by heating 50 g of CaCO₃. (Ca 40, C 12, O 16) | 28 | g
+:mcq A compound has C 40%, H 6.67% and O 53.3%. Its empirical formula is
++ CH₂O
+- CHO
+- C₂H₄O
+- CH₃O
+@board periodic
+:mcq Across a period from left to right, atomic size
++ decreases
+- increases
+- stays the same
+- first increases then decreases
+:mcq The most electronegative element is
++ fluorine
+- oxygen
+- chlorine
+- caesium
+:num An element has electronic configuration 2, 8, 1. In which period is it? | 3 | 
+:mcq Down a group, ionisation potential
++ decreases
+- increases
+- stays the same
+- becomes zero
+@board bonding
+:mcq The ion that contains a coordinate bond is
++ the ammonium ion, NH₄⁺
+- the chloride ion
+- the sodium ion
+- the oxide ion
+:num How many lone pairs are on the oxygen atom in a water molecule? | 2 | 
+:tf Electrovalent compounds conduct electricity in the molten state. | T
+@board acids
+:num Find the basicity of phosphoric acid, H₃PO₄. | 3 | 
+:mcq Which of these is an acid salt?
++ NaHSO₄
+- Na₂SO₄
+- NaCl
+- Na₂CO₃
+:mcq The pH of a neutral solution at 25 °C is
++ 7
+- 0
+- 1
+- 14
+@board analytical
+:mcq Sodium hydroxide added to an iron(II) salt solution gives a
++ dirty green precipitate
+- reddish-brown precipitate
+- pale blue precipitate
+- white precipitate
+:mcq Sodium hydroxide added to an iron(III) salt solution gives a
++ reddish-brown precipitate
+- dirty green precipitate
+- white precipitate soluble in excess
+- deep blue solution
+:mcq A white precipitate that dissolves in excess sodium hydroxide shows the presence of
++ zinc or lead ions
+- calcium ions
+- iron(II) ions
+- copper ions
+:mcq Excess ammonium hydroxide added to a copper(II) salt solution gives
++ a deep (inky) blue solution
+- a white precipitate
+- a dirty green precipitate
+- no change
+:tf Calcium hydroxide precipitate does not dissolve in excess sodium hydroxide. | T
+@board electrolysis
+:mcq In the electrolysis of acidified water, the ratio of the volumes of hydrogen and oxygen is
++ 2 : 1
+- 1 : 2
+- 1 : 1
+- 3 : 1
+:tf In the electrolysis of copper sulphate with copper electrodes, the anode dissolves. | T
+:mcq In the electrolysis of molten lead bromide, the product at the anode is
++ reddish-brown bromine vapour
+- grey lead metal
+- hydrogen gas
+- oxygen gas
+@board metallurgy
+:mcq Cryolite is added to alumina in the Hall–Héroult process to
++ lower the fusion temperature and increase conductivity
+- remove impurities as slag
+- act as a reducing agent
+- form the anode
+:mcq The anodes in the extraction of aluminium are replaced from time to time because
++ oxygen formed at the anode burns them away
+- they melt
+- aluminium sticks to them
+- they dissolve in cryolite
+:match Match the alloy with its main metals
+Brass = Copper and zinc
+Bronze = Copper and tin
+Solder = Lead and tin
+Duralumin = Aluminium, copper, magnesium, manganese
+@board hcl
+:mcq The fountain experiment shows that hydrogen chloride is
++ highly soluble in water
+- lighter than air
+- a reducing agent
+- insoluble in water
+:mcq Hydrogen chloride gas is dried by passing it through
++ concentrated sulphuric acid
+- quicklime
+- phosphorus pentoxide only
+- water
+@board ammonia
+:mcq Ammonia gas is dried using
++ quicklime
+- concentrated sulphuric acid
+- phosphorus pentoxide
+- anhydrous calcium chloride
+:mcq In the Haber process, the catalyst and promoter are
++ finely divided iron with molybdenum
+- platinum with rhodium
+- vanadium pentoxide with potassium
+- nickel with copper
+:mcq Ammonia is collected by the downward displacement of air because it is
++ lighter than air and very soluble in water
+- heavier than air
+- insoluble in water
+- coloured
+@board sulphuric
+:mcq Concentrated sulphuric acid turns sugar black because it is a
++ dehydrating agent
+- reducing agent
+- weak acid
+- drying agent only
+:mcq In the Contact process, sulphur trioxide is absorbed in concentrated sulphuric acid, not water, because
++ with water it forms a dense mist that is hard to condense
+- water is costly
+- it does not react with water
+- it is insoluble in sulphuric acid
+:mcq The catalyst in the Contact process is
++ vanadium pentoxide
+- iron
+- platinum gauze
+- nickel
+@board organic
+:mcq The general formula of alkynes is
++ CₙH₂ₙ₋₂
+- CₙH₂ₙ₊₂
+- CₙH₂ₙ
+- CₙHₙ
+:mcq The IUPAC name of CH₃CHO is
++ ethanal
+- methanal
+- ethanol
+- ethanoic acid
+:num How many structural isomers does butane, C₄H₁₀, have? | 2 | 
+:mcq An unsaturated hydrocarbon is identified by
++ decolourising bromine water
+- turning lime water milky
+- turning litmus red
+- a brown ring
+:mcq Ethanol reacts with sodium to give
++ sodium ethoxide and hydrogen
+- sodium ethanoate and water
+- ethene and water
+- ethane
