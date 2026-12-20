@@ -1,0 +1,125 @@
+# Paper-style patterns per unit (case-insensitive regex, separated by " | ").
+# A paper counts as a hit when it matches at least 2 patterns (1 if the unit lists 3 or fewer).
+mathematics.gst: gst | input tax | cgst | sgst | igst
+mathematics.banking: recurring deposit | maturity value | monthly instal
+mathematics.shares: dividend | shares? of | market value | face value
+mathematics.inequations: inequation | solution set | number line
+mathematics.quadratic: quadratic | discriminant | real roots | x\s*[²2]\s*[-+]
+mathematics.ratio: proportion | componendo | mean proportional | continued proportion
+mathematics.factor: remainder theorem | factor theorem | is a factor of | factorise
+mathematics.matrices: matri(x|ces) | order 2 ?x ?2 | identity matrix
+mathematics.ap: arithmetic progression | a\.p\b | common difference
+mathematics.gp: geometric progression | g\.p\b | common ratio
+mathematics.reflection: reflect | invariant | mirror line | origin
+mathematics.section: section formula | divides? the (line|join|segment) | mid-?point
+mathematics.line: slope | gradient | equation of (a|the) line | perpendicular to | parallel to
+mathematics.similarity: similar | scale factor | model | ratio of (the )?areas?
+mathematics.loci: locus | equidistant
+mathematics.circles: cyclic quadrilateral | tangent | chord | alternate segment | concyclic
+mathematics.constructions: construct | circumscribe | inscribe | using ruler and compass
+mathematics.mensuration: cylinder | cone | sphere | hemisphere | volume
+mathematics.trig: cos[ec]*\s*[aθ]|sin\s*[aθ] | identit(y|ies) | prove that
+mathematics.heights: angle of elevation | angle of depression | height of the (tower|building|pole)
+mathematics.stats: median | quartile | ogive | histogram | mean | mode
+mathematics.prob: probability | card | dice|die | at random
+physics.force: moment of (a )?force | couple | centre of gravity | uniform circular
+physics.work: kinetic energy | potential energy | power | conservation of energy
+physics.machines: pulley | lever | mechanical advantage | velocity ratio | efficiency
+physics.refraction: refractive index | critical angle | total internal reflection | prism
+physics.lenses: convex lens | concave lens | focal length | magnif
+physics.spectrum: spectrum | ultraviolet | infra-?red | scattering | dispersion
+physics.sound: echo | resonance | amplitude | loudness | pitch | natural vibration
+physics.current: resist(ance|or) | ohm | e\.?m\.?f | internal resistance | series
+physics.household: fuse | earth wire | live wire | kwh | three pin|ring system
+physics.magnetism: solenoid | electromagnet | motor | generator|dynamo | transformer
+physics.calorimetry: specific heat | latent heat | calorimet | heat capacity
+physics.nucleus: radioactiv | alpha | beta | gamma | nuclear
+chemistry.periodic: periodic table | ionisation|ionization | electron affinity | atomic (size|radius) | electronegativ
+chemistry.bonding: covalent | electrovalent|ionic bond | lone pair | coordinate bond
+chemistry.acids: acid | base | salt | precipitat | indicator
+chemistry.analytical: ammonium hydroxide | sodium hydroxide | precipitate | amphoteric
+chemistry.mole: mole | avogadro | vapour density | empirical formula | gay[- ]lussac
+chemistry.electrolysis: electrolysis | electrolyte | cathode | anode | electroplat
+chemistry.metallurgy: bauxite | hall|heroult | alloy | baeyer | cryolite
+chemistry.hcl: hydrogen chloride | hydrochloric acid | fountain experiment
+chemistry.ammonia: ammonia | haber | ammonium
+chemistry.nitric: nitric acid | ostwald | nitrate
+chemistry.sulphuric: sulphuric acid|sulfuric acid | contact process | dehydrat
+chemistry.organic: alkane | alkene | alkyne | ethanol | homologous | iupac
+biology.cell: mitosis | meiosis | chromosome | cell cycle
+biology.genetics: allele | dominant | recessive | monohybrid|dihybrid | mendel
+biology.absorption: osmosis | root hair | imbibition | diffusion | turgid
+biology.transpiration: transpiration | stomata | potometer | guttation
+biology.photosynthesis: photosynthesis | chlorophyll | light reaction|photolysis | starch
+biology.coordination-plants: tropism | auxin | phototropism | geotropism | hydrotropism
+biology.circulatory: heart | blood | artery|arteries | vein | lymph
+biology.excretory: kidney | nephron | urine | ultrafiltration | bowman
+biology.nervous: neuron | reflex | brain|cerebrum | synapse | spinal
+biology.sense: eye | ear | retina | cochlea | myopia|hypermetropia
+biology.endocrine: hormone | insulin | thyroxine | adrenaline | pituitary
+biology.reproductive: testis|testes | ovary | menstrua | fertilis|fertiliz | placenta
+biology.population: population | birth rate | death rate | family planning
+biology.pollution: pollution | pollutant | ozone | acid rain | biodegradable
+english.composition: composition
+english.letters: letter
+english.notice: notice
+english.comprehension: read the (following )?passage | answer the following questions
+english.tenses: correct form of the verb | appropriate form | words? given in brackets
+english.prepositions: appropriate word | blank spaces?
+english.transformation: rewrite | without changing the meaning | begin(ning)? with
+english.voice: passive | voice
+english.speech: reported | indirect speech | said
+literature.caesar3: caesar | brutus | antony | cassius
+literature.caesar45: brutus | cassius | octavius | philippi | ghost
+literature.stories: story|stories | short story | author
+literature.poems: poem | poet | stanza
+history-civics.parliament: lok sabha | rajya sabha | speaker | no.?confidence | money bill
+history-civics.executive: president | prime minister | council of ministers | vice.?president
+history-civics.judiciary: supreme court | high court | judicial review | lok adalat | writ
+history-civics.revolt1857: 1857 | doctrine of lapse | greased cartridge | subsidiary alliance
+history-civics.nationalism: indian national congress | early nationalist | moderate | dadabhai naoroji
+history-civics.bengal: partition of bengal | swadeshi | muslim league | lucknow pact
+history-civics.gandhi: non.?cooperation | civil disobedience | quit india | gandhi
+history-civics.ina: forward bloc | i\.?n\.?a\b | subhas | azad hind
+history-civics.independence: mountbatten | independence act | cabinet mission | partition
+history-civics.ww1: first world war | triple alliance | triple entente | versailles | sarajevo
+history-civics.dictatorships: fascism | nazism | hitler | mussolini
+history-civics.ww2: second world war | pearl harbour|pearl harbor | appeasement | hiroshima
+history-civics.un: united nations | security council | general assembly | unesco|unicef|who
+history-civics.nam: non.?aligned | nehru | tito | nasser
+geography.topo: toposheet|topo sheet | contour | grid reference | 4-?figure|6-?figure | scale
+geography.climate: monsoon | climate | rainfall | western disturbance | loo
+geography.soils: soil | alluvial | laterite | black soil | red soil
+geography.vegetation: forest | vegetation | mangrove | tropical (evergreen|deciduous)
+geography.water: irrigation | rainwater harvesting | tank|canal|well | conservation
+geography.minerals: iron ore | manganese | coal | petroleum | bauxite
+geography.agriculture: rice | wheat | cotton | sugarcane | tea|coffee
+geography.industries: industr | iron and steel | cotton textile | sugar industr | petrochemical
+geography.transport: railway | roadway | waterway | airway | pipeline | waste
+computer.oop: object | class | encapsulation | inheritance | polymorphism
+computer.operators: operator | ternary | \+\+ | precedence
+computer.loops: for ?\( | while | do-?while | loop
+computer.constructors: constructor | default constructor | parameteri[sz]ed
+computer.library: wrapper | autobox|unbox | integer\.parseint | character\.is
+computer.arrays: array | binary search | linear search | bubble sort | selection sort
+computer.strings: string | charat | substring | indexof | equals
+commerce.marketing: marketing | product | brand | packag
+commerce.consumer: consumer | protection act | consumer court|commission
+commerce.accounts: journal | ledger | debit | credit | trial balance
+commerce.banking-com: bank | insurance | cheque | overdraft | fixed deposit
+commerce.stakeholders: stakeholder | creditors | shareholders | non.?commercial
+commerce.hrm: recruitment | selection | training | human resource
+commerce.capital: capital | debenture | preference share | equity share
+commerce.expenditure: capital expenditure | revenue expenditure | revenue receipt | capital receipt
+commerce.final-accounts: trading account | profit and loss | balance sheet | gross profit
+commerce.advertising: advertis | sales promotion | personal selling | publicity
+economics.demand: demand curve | law of demand | elasticity | giffen
+economics.factors: factors? of production | land | entrepreneur | capital formation
+economics.banking: central bank | commercial bank | reserve bank|rbi | cash reserve ratio
+economics.determinants: determinants | shift | income effect | substitution
+economics.labour: division of labour | efficiency of labour | labour
+economics.markets: perfect competition | monopoly | oligopoly | monopolistic
+economics.money: barter | medium of exchange | store of value | credit creation
+economics.public-finance: direct tax | indirect tax | public debt | progressive
+economics.inflation: inflation | demand.?pull | cost.?push | deflation
+economics.consumer-eco: consumer exploitation | adulteration | agmark | consumer awareness
