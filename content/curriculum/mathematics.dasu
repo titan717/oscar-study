@@ -59,6 +59,24 @@ In a savings account interest is calculated on the **minimum balance between the
 :tf In an RD the interest is compound interest. | F
 = Banks calculate RD interest in ICSE as simple interest on the monthly balances.
 
+@lesson Working backwards in RD sums
+:card Find P, r or n
+Interest **I = P × n(n + 1)/2 × r/1200**, maturity **MV = Pn + I**.
+To find **P**: write MV = Pn + P × n(n + 1)/2 × r/1200 and factor out P.
+To find **r**: compute I = MV − Pn, then r = I × 1200 ÷ (P × n(n + 1)/2).
+Remember n is in **months**.
+
+:num Monthly deposit ₹1000 for 12 months at 8% p.a. Find the maturity value in ₹. | 12520 | ₹
+= I = 1000 × 78 × 8/1200 = 520, MV = 12,000 + 520.
+:num ₹400 per month for 3 years earns interest ₹1998. Find the rate in % p.a. | 9 | %
+= n = 36, n(n + 1)/2 = 666. r = 1998 × 1200 ÷ (400 × 666) = 9.
+:num An RD at 8% p.a. for 12 months matures to ₹12,520. Find the monthly instalment in ₹. | 1000 | ₹
+:mcq For an RD of 18 months, n(n + 1)/2 equals
++ 171
+- 153
+- 162
+- 190
+
 @unit shares | Shares and dividend | bank: Shares and dividend
 @lesson Shares, dividend and return
 :card Shares | diagram: math-shares
@@ -110,6 +128,27 @@ For x ∈ Z or W, mark dots on the integers. For x ∈ R, draw a thick line, wit
 :tf If −3x ≥ 9, then x ≥ −3. | F
 = Dividing by −3 reverses the sign: x ≤ −3.
 :fill On the number line, x ≤ 2 for x ∈ R is drawn with a ___ circle at 2. | filled | hollow, dotted, red
+
+@lesson Solving and graphing inequations
+:card Rules and replacement sets
+Add or subtract the same number on both sides freely. **Multiplying or dividing by a negative number reverses the sign**.
+Check the **replacement set**: N = {1, 2, 3, …}, W = {0, 1, 2, …}, Z includes negatives, R is all real numbers.
+On the number line, a **filled dot** means the point is included (≤, ≥); for R draw a **thick line**.
+For a combined inequation like −3 ≤ 2x + 1 < 7, solve both parts together.
+
+:num How many values of x ∈ N satisfy 2x − 3 < 7? | 4 | values
+= 2x < 10, x < 5: {1, 2, 3, 4}.
+:mcq Solve −3 ≤ 2x + 1 < 7, x ∈ R.
++ −2 ≤ x < 3
+- −2 < x ≤ 3
+- −1 ≤ x < 3
+- −2 ≤ x ≤ 3
+:mcq −2x > 6 gives
++ x < −3
+- x > −3
+- x > 3
+- x < 3
+:tf For x ∈ W, the solution of x < 2 is {0, 1}. | T
 
 @unit quadratic | Quadratic equations | bank: Quadratic equations
 @lesson Roots and the discriminant
@@ -220,6 +259,26 @@ A² means A × A, and is possible only for square matrices.
 :num A row matrix (1 2) is multiplied by the column matrix with entries 3 and 4. What is the single element of the product? | 11 | 
 = 1 × 3 + 2 × 4 = 11.
 :fill A matrix with equal numbers of rows and columns is called a ___ matrix. | square | row, column, null
+
+@lesson Matrix sums from the board paper
+:card Multiplication, square and equations
+Order rule: (m × n)(n × p) gives **m × p**. A (2 × 2) times a (2 × 1) gives a **2 × 1** matrix.
+**A²** = A × A. To solve [a b; c d][x; y] = [p; q], multiply out to get two linear equations and solve.
+To find unknowns in a matrix equation, compare **corresponding elements**.
+
+:num If A = [2 1; 0 3], find the top-right element of A². | 5 | 
+= A² = [2·2 + 1·0, 2·1 + 1·3; 0, 9] = [4 5; 0 9].
+:mcq The product of a 2 × 3 matrix and a 3 × 1 matrix has order
++ 2 × 1
+- 3 × 3
+- 1 × 2
+- not defined
+:num [x 0; 0 y] = [3 0; 0 5]. Find x + y. | 8 | 
+:mcq If A is 2 × 2 and B is 3 × 2, which product is defined?
++ BA
+- AB
+- both
+- neither
 
 @unit ap | Arithmetic progression | bank: Arithmetic progressions
 @lesson Terms and sums of an AP
@@ -342,6 +401,23 @@ c is the y-intercept. To find the slope of ax + by + c = 0, rewrite it as y = (�
 :num Find the slope of the line 3x − y + 4 = 0. | 3 | 
 = y = 3x + 4.
 
+@lesson Line equations: board sums
+:card A step-by-step recipe
+1. Find the **slope** from two points, from an angle (m = tan θ) or from a given line (y = mx + c form).
+2. For a **parallel** line use the same m; for a **perpendicular** line use **−1/m**.
+3. Substitute the point in **y − y₁ = m(x − x₁)** and simplify to ax + by + c = 0.
+x-intercept: put **y = 0**. y-intercept: put **x = 0**. A point lies on a line if its coordinates **satisfy** the equation.
+
+:mcq The slope of 2x − 3y + 6 = 0 is
++ 2/3
+- −2/3
+- 3/2
+- −3/2
+:num Find the slope of the line through (2, 3) and (4, 7). | 2 | 
+:num A line through (1, 2) has slope 3. Find its y-intercept. | -1 | 
+:num The slope of a line perpendicular to one with slope 2/3 is? | -1.5 | 
+:num Find the slope of a line inclined at 45° to the x-axis. | 1 | 
+
 @section Geometry
 @unit similarity | Similarity | bank: Similarity
 @lesson Similar triangles
@@ -408,6 +484,24 @@ The angle between a tangent and a chord equals the angle in the **alternate segm
 - 180°
 - 60°
 
+@lesson Circle theorems in board sums
+:card Spot the theorem
+1. Angle at the **centre** is double the angle at the circumference on the same arc.
+2. **Cyclic quadrilateral**: opposite angles sum to **180°**.
+3. **Tangent ⟂ radius**: use Pythagoras with OP, the radius and the tangent.
+4. **Tangent-secant**: PT² = PA × PB. **Intersecting chords**: PA × PB = PC × PD.
+5. **Alternate segment**: angle between tangent and chord equals the angle in the opposite segment.
+
+:num Angle AOB at the centre is 110°. Find angle ACB at the circumference on the major arc, in degrees. | 55 | °
+:num In a cyclic quadrilateral ABCD, ∠A = 75°. Find ∠C in degrees. | 105 | °
+:num A tangent is drawn from P, 13 cm from the centre of a circle of radius 5 cm. Find the tangent length in cm. | 12 | cm
+:num PA = 4 cm and PB = 9 cm on a secant from P; PT is a tangent. Find PT in cm. | 6 | cm
+:mcq The angle in a semicircle is
++ 90°
+- 180°
+- 60°
+- 45°
+
 @unit constructions | Constructions | bank: Constructions
 @lesson Tangents and circles by construction
 :card What ICSE asks you to construct | diagram: math-construct
@@ -455,6 +549,22 @@ When a solid is **melted and recast**, the volume stays the same. Use π = 22/7 
 - number of faces
 - radius
 
+@lesson Melting, recasting and combined solids
+:card Volume is conserved
+When a solid is **melted and recast**, the total volume is unchanged: number of small solids = big volume ÷ small volume.
+For **combined solids** (a cone on a hemisphere, a cylinder with hemispherical ends), add the **curved** surfaces that are exposed, not the flat faces that are joined.
+Water **rising in a cylinder** when a solid is dropped in: πR²h = volume of the solid.
+
+:num A sphere of radius 3 cm is melted into a cone of base radius 3 cm. Find the height of the cone in cm. | 12 | cm
+:num How many spherical balls of radius 1 cm can be made from a sphere of radius 6 cm? | 216 | balls
+:num Find the volume of a cylinder of radius 7 cm and height 10 cm, in cm³ (π = 22/7). | 1540 | cm³
+:num Find the total surface area of a solid hemisphere of radius 7 cm, in cm² (π = 22/7). | 462 | cm²
+:mcq For a toy made of a cone on a hemisphere, the surface area is
++ CSA of cone + CSA of hemisphere
+- TSA of cone + TSA of hemisphere
+- CSA of cone only
+- volume of cone + volume of hemisphere
+
 @section Trigonometry
 @unit trig | Trigonometric identities | bank: Trigonometry
 @lesson Identities
@@ -479,6 +589,33 @@ sin 30° = 1/2, sin 45° = 1/√2, sin 60° = √3/2, tan 45° = 1.
 - sec θ
 :tf tan(90° − θ) = cot θ. | T
 
+@lesson Board-style identity proofs and values
+:card A proof toolkit
+1. Replace **sec θ = 1/cos θ**, **cosec θ = 1/sin θ**, **tan θ = sin θ/cos θ**.
+2. Use **1 − cos²θ = sin²θ**, **sec²θ − 1 = tan²θ**, **cosec²θ − 1 = cot²θ**.
+3. For fractions, take an **LCM**; for a ± in the denominator, **multiply by the conjugate**.
+4. If tan θ = 3/4, draw a right triangle with sides 3, 4 and hypotenuse **5**: sin θ = 3/5, cos θ = 4/5.
+$ (sec²θ − 1)(cosec²θ − 1) = tan²θ · cot²θ = 1
+
+:mcq (1 − cos²θ) sec²θ simplifies to
++ tan²θ
+- sin²θ
+- 1
+- cot²θ
+:num Find the value of sin²30° + cos²60°. | 0.5 | 
+:num If tan θ = 3/4 and θ is acute, find sin θ. | 0.6 | 
+:mcq (sec²θ − 1)(cosec²θ − 1) equals
++ 1
+- 0
+- tan²θ
+- sec²θ cosec²θ
+:mcq sin 35° / cos 55° equals
++ 1
+- 0
+- tan 35°
+- 2
+= cos 55° = cos(90° − 35°) = sin 35°.
+
 @unit heights | Heights and distances | bank: Heights and distances
 @lesson Angles of elevation and depression
 :card Elevation and depression | diagram: math-heights
@@ -496,6 +633,27 @@ Use tan θ = opposite/adjacent for most sums. Draw a neat figure first.
 - 60°
 - 90°
 - 150°
+
+@lesson Two-position height problems
+:card The standard set-ups
+**One observer**: h = d × tan θ. At 45°, height = distance.
+**Two positions** on the same side (angles α and β): write tan for each triangle, then eliminate the unknown distance.
+**Tower on a building**: two angles from the same point; subtract the heights.
+Values: tan 30° = 1/√3 ≈ 0.577, tan 45° = 1, tan 60° = √3 ≈ 1.732. Give answers **correct to the required decimal place**.
+
+:num From a point 30 m from the foot of a tower, the angle of elevation of the top is 45°. Find the height in m. | 30 | m
+:mcq From 10 m away, the angle of elevation of a pole's top is 60°. The height of the pole is
++ 10√3 m
+- 10/√3 m
+- 10 m
+- 20 m
+:mcq As an observer walks 20 m towards a tower, the angle of elevation changes from 30° to 60°. The tower's height is
++ 10√3 m
+- 20√3 m
+- 10 m
+- 20 m
+= h cot 30° − h cot 60° = 20, so h(√3 − 1/√3) = 20, giving h = 10√3 m.
+:num A 10 m pole casts a shadow when the sun's elevation is 45°. Find the shadow length in m. | 10 | m
 
 @section Statistics and Probability
 @unit stats | Statistics | bank: Statistics (mean and median)
@@ -526,6 +684,24 @@ $ Inter-quartile range = Q₃ − Q₁
 - line of best fit
 - frequency polygon only
 
+@lesson Median, quartiles and mode: worked sums
+:card Quick methods
+**Raw data**: 2, 4, 4, 6, 9. Mean = 25 ÷ 5 = **5**; median (3rd value) = **4**; mode = **4**.
+For an **even** number of values, the median is the mean of the two middle values.
+**Ogive** with n = 40: median at the **20th** value, Q₁ at the **10th**, Q₃ at the **30th**. Plot cumulative frequency against the **upper class boundary**.
+**Histogram mode**: join the top corners of the tallest bar to the adjacent bars crosswise; drop a perpendicular from the crossing point.
+
+:num Find the median of 3, 8, 5, 10, 7, 12. | 7.5 | 
+= Arranged: 3, 5, 7, 8, 10, 12; median = (7 + 8)/2 = 7.5.
+:num For an ogive with total frequency 60, Q₃ is read at which cumulative frequency? | 45 | 
+:num The mean of 6, 8, x, 10, 12 is 9. Find x. | 9 | 
+:mcq In an ogive, cumulative frequency is plotted against
++ the upper limits of the classes
+- the class marks
+- the lower limits only
+- the frequencies
+:num Find the mode of 2, 3, 3, 5, 7, 3, 8, 5. | 3 | 
+
 @unit prob | Probability | bank: Probability
 @lesson Chance of an event
 :card Probability | diagram: math-probability
@@ -547,3 +723,33 @@ A deck has 52 cards: 4 suits of 13, with 26 red and 26 black. There are 12 face 
 :tf The probability of an event can be 1.2. | F
 = Probability always lies between 0 and 1.
 :num If P(E) = 0.35, find P(not E). | 0.65 | 
+
+@lesson Cards, dice and coins
+:card The sample spaces to know
+**One die**: 6 outcomes. **Two dice**: 36 outcomes; a sum of **7** comes 6 ways.
+**Two coins**: HH, HT, TH, TT (4 outcomes). **Three coins**: 8 outcomes.
+**Cards**: 52 = 4 suits of 13; 26 red, 26 black; 4 aces; **12 face cards**; 2 red kings.
+Write the answer as a **fraction in lowest terms**.
+
+:mcq Two dice are thrown. P(sum = 7) is
++ 1/6
+- 1/12
+- 7/36
+- 1/36
+:mcq A card is drawn from a pack of 52. P(red king) is
++ 1/26
+- 1/13
+- 1/52
+- 2/13
+:mcq A card is drawn from a pack of 52. P(face card) is
++ 3/13
+- 1/13
+- 12/13
+- 4/13
+:mcq Two coins are tossed. P(at least one head) is
++ 3/4
+- 1/2
+- 1/4
+- 1
+:num A bag has 3 red and 5 blue balls. One is drawn. P(red) as a decimal? | 0.375 | 
+
