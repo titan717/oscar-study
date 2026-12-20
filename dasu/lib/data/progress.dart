@@ -337,6 +337,9 @@ class Progress extends ChangeNotifier {
   bool get doneToday => lastDay == dayNumber();
   int get todayXp => xpByDay[dayNumber()] ?? 0;
   bool get goalMet => todayXp >= dailyGoal;
+  int get goalDays => xpByDay.values.where((v) => v >= dailyGoal).length;
+  int get boardCorrect => unitStats.values.fold(0, (a, s) => a + (s.length > 3 ? s[3] : 0));
+  int get unitsMastered => mastery.values.where((m) => m >= .8).length;
   bool get streakAtRisk => streak > 0 && !doneToday;
 
   /// Returns true if this completion started/extended the streak today.

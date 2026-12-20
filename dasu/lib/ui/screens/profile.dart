@@ -28,6 +28,12 @@ class ProfileScreen extends StatelessWidget {
         _Badge('papers', 'Examiner', 'nav-papers', 'Open 5 official papers', p.papersOpened.length, 5),
         _Badge('oscar', 'Curious', 'oscar', 'Ask Oscar 10 questions', p.askCount, 10),
         _Badge('league', 'Champion', 'trophy', 'Reach the Diamond league', p.leagueTier, 7),
+        _Badge('goal', 'Goal Getter', 'nav-plan', 'Hit your daily goal on 14 days', p.goalDays, 14),
+        _Badge('board', 'Board Ready', 'node-trophy', 'Answer 300 board questions right', p.boardCorrect, 300),
+        _Badge('notes', 'Bookworm', 'node-book', 'Read the notes of 25 units', p.notesRead.length, 25),
+        _Badge('master', 'Grandmaster', 'crown', 'Master 20 units (80%+)', p.unitsMastered, 20),
+        _Badge('time', 'Marathoner', 'node-dumbbell', 'Study for 10 hours in total', p.minutesStudied, 600),
+        _Badge('ace', 'Ace', 'check', 'Answer 1,000 questions right', p.questionsCorrect, 1000),
       ];
 
   @override
@@ -80,7 +86,7 @@ class ProfileScreen extends StatelessWidget {
                   SizedBox(width: 44, child: Text('${(_subjectMastery(p, s) * 100).round()}%', style: DasuText.small(pal.soft), textAlign: TextAlign.right)),
                 ]),
               ),
-            const SectionTitle('Achievements'),
+            SectionTitle('Achievements · ${_badges(p).where((b) => b.earned).length}/${_badges(p).length}'),
             TileCard(
               padding: EdgeInsets.zero,
               child: Column(children: [
