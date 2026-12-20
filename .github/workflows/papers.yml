@@ -1,0 +1,41 @@
+name: Fetch CISCE papers
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download official PDFs
+        run: |
+          set +e
+          cd app/assets/papers
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          get() { [ -s "$1" ] && return; curl -sSL --retry 3 -A "$UA" -H "Referer: https://cisce.org/" -o "$1.tmp" "$2"; if head -c4 "$1.tmp" | grep -q '%PDF'; then mv "$1.tmp" "$1"; echo "ok $1"; else rm -f "$1.tmp"; echo "FAIL $1"; fi; }
+          C=https://cisce.org/wp-content/uploads
+          get english-2027-specimen.pdf $C/2026/09/ICSE-2027-SPECIMEN-011-ENG1-QP-MS.pdf
+          get physics-2026-specimen.pdf $C/2025/07/ICSE-2026-SPECIMEN-521-SCI1.pdf
+          get biology-2026-specimen.pdf $C/2025/07/ICSE-2026-SPECIMEN-523-SCI3.pdf
+          get history-civics-2026-specimen.pdf $C/2025/07/ICSE-2026-SPECIMEN-501-HCG1.pdf
+          get geography-2026-specimen.pdf $C/2025/07/ICSE-2026-SPECIMEN-502-HCG2.pdf
+          get computer-specimen.pdf $C/2022/10/Computer-Applications_Specimen_2020.pdf
+          get english-syllabus.pdf $C/2025/03/2.-English.pdf
+          get mathematics-syllabus.pdf $C/2025/03/9.-Mathematics.pdf
+          get physics-syllabus.pdf $C/2025/03/10.-Physics.pdf
+          get chemistry-syllabus.pdf $C/2025/03/11.-Chemistry.pdf
+          get biology-syllabus.pdf $C/2025/03/12.-Biology.pdf
+          get commerce-syllabus.pdf $C/2025/03/14.-Commercial-Studies.pdf
+          get computer-syllabus.pdf $C/2025/03/18.-Computer-Applications.pdf
+          get economics-syllabus.pdf $C/2025/03/19.-Economic-Applications.pdf
+          get history-civics-syllabus.pdf $C/2025/03/ICSE-History-Civics.pdf
+          get regulations.pdf $C/2025/03/1.-Regulations.pdf
+          get prescribed-books.pdf $C/2025/02/34.-Appendix-I-List-of-Prescribed-Books.pdf
+          ls -la
+      - name: Commit
+        run: |
+          git config user.name "dasu-bot"
+          git config user.email "dasu-bot@users.noreply.github.com"
+          git add app/assets/papers
+          git diff --cached --quiet || (git commit -m "Papers: fetch official CISCE PDFs" && git pull --rebase && git push)
