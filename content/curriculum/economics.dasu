@@ -77,3 +77,293 @@ The **central bank** (RBI in India) issues currency, is the banker to the govern
 - sellers of goods
 - producers
 :tf Commercial banks can create credit. | T
+
+@section Demand and Supply in Depth
+@unit determinants | Determinants and shifts | 
+@lesson What changes demand
+:card Determinants of demand
+$ Price of the good itself
+$ Income of the consumer
+$ Prices of related goods (substitutes and complements)
+$ Tastes and preferences
+$ Expectations of future prices
+$ Population and its composition
+A change in **price** causes **movement along** the curve (extension or contraction).
+A change in **any other factor** causes a **shift** of the curve (increase or decrease).
+
+:card Related goods
+**Substitutes** (tea and coffee): price of coffee rises → demand for tea rises.
+**Complements** (car and petrol): price of petrol rises → demand for cars falls.
+**Normal goods**: demand rises with income. **Inferior goods**: demand falls as income rises (coarse grain).
+:mcq A fall in the price of a good itself leads to
++ extension of demand (movement down the curve)
+- an increase in demand (rightward shift)
+- a decrease in demand
+- a leftward shift
+:mcq If the price of petrol rises sharply, demand for cars will
++ fall
+- rise
+- stay the same
+- become perfectly elastic
+:match Match the pair with the relation
+Tea and coffee = Substitutes
+Pen and ink = Complements
+Coarse grain = Inferior good
+:tf A rise in consumer income shifts the demand curve for a normal good to the right. | T
+
+@lesson Measuring elasticity
+:card Methods
+**Percentage method**: Ed = % change in Qd ÷ % change in P.
+**Total outlay (expenditure) method**: if price falls and total spending **rises**, demand is elastic; if spending is **unchanged**, unitary; if it **falls**, inelastic.
+**Point (geometric) method**: Ed at a point = lower segment ÷ upper segment of a straight-line demand curve.
+$ Perfectly elastic: horizontal curve, Ed = ∞
+$ Perfectly inelastic: vertical curve, Ed = 0
+:card Factors affecting elasticity
+Nature of the good (necessity or luxury), availability of substitutes, number of uses, share of income spent, habits, time period.
+:num Price falls from ₹10 to ₹8 and quantity rises from 100 to 150 units. Find Ed by the percentage method. | 2.5 | 
+:mcq Price falls and total expenditure stays the same. Demand is
++ unitary elastic
+- elastic
+- inelastic
+- perfectly elastic
+:mcq A vertical demand curve shows
++ perfectly inelastic demand
+- perfectly elastic demand
+- unitary demand
+- elastic demand
+:tf Goods with many close substitutes tend to have elastic demand. | T
+
+@lesson Supply and its elasticity
+:card Law of supply
+Other things being equal, **higher price → more quantity supplied**. The supply curve slopes **upward**.
+**Determinants**: price, cost of production, technology, prices of other goods, government policy (taxes, subsidies), number of firms, natural factors.
+Tax on a good raises cost → supply **decreases** (shifts left). A subsidy shifts it right.
+$ Es = % change in Qs ÷ % change in P
+:mcq A new technology that lowers cost will
++ increase supply (shift right)
+- decrease supply
+- cause a contraction of supply
+- not affect supply
+:num Price rises by 20% and quantity supplied rises by 10%. What is Es? | 0.5 | 
+:tf A subsidy to producers shifts the supply curve to the left. | F
+
+@section Factors of Production
+@unit labour | Labour and capital | 
+@lesson Labour and its efficiency
+:card Features of labour
+Labour is **inseparable** from the labourer, **perishable** (a day lost is lost), has **weak bargaining power**, and is less mobile.
+**Efficiency** depends on health, education and training, working conditions, wages, and the quality of other factors.
+**Division of labour**: splitting work into small tasks. **Merits**: skill, speed, use of machines. **Demerits**: monotony, loss of craftsmanship, unemployment risk.
+:mcq "A day's labour lost is lost forever" shows that labour is
++ perishable
+- mobile
+- fixed in supply
+- a gift of nature
+:mcq A drawback of division of labour is
++ monotony of work
+- more skill
+- saving of time
+- better use of machines
+:tf Better working conditions raise the efficiency of labour. | T
+
+@lesson Capital and capital formation
+:card Capital
+Capital is man-made wealth used to produce more wealth (machines, tools, buildings).
+**Fixed capital**: used many times (machines). **Working capital**: used up in one go (raw materials).
+**Capital formation** = adding to the stock of capital. Steps: **saving**, **mobilising** savings through banks, **investing** in real assets.
+Low capital formation in India: low incomes, low savings, inflation, weak financial institutions.
+:order Order the stages of capital formation
+Creation of savings
+Mobilisation of savings
+Investment of savings
+:mcq Raw material in a factory is
++ working capital
+- fixed capital
+- land
+- entrepreneurship
+:tf Capital is a man-made factor of production. | T
+
+@lesson The entrepreneur
+:card Functions
+Initiates the business, **bears risk and uncertainty**, organises other factors, innovates, decides what and how to produce.
+Profit is the reward for bearing **uncertainty**, which cannot be insured.
+:mcq The main reason an entrepreneur earns profit is
++ bearing uncertainty
+- working the longest hours
+- owning land
+- lending money
+:tf Innovation is a function of an entrepreneur. | T
+
+@section Markets
+@unit markets | Market structures | 
+@lesson Perfect competition and monopoly
+:card Perfect competition
+Very many buyers and sellers, **homogeneous** product, free entry and exit, perfect knowledge, a single market price. The firm is a **price taker**; its demand curve is **horizontal**.
+:card Monopoly and monopolistic competition
+**Monopoly**: a single seller, no close substitutes, barriers to entry, **price maker**, downward sloping demand. Example: Indian Railways.
+**Monopolistic competition**: many sellers, **differentiated** products (brands of soap), selling costs (advertising).
+**Oligopoly**: a few big sellers (telecom).
+:match Match the market with its feature
+Perfect competition = Homogeneous product
+Monopoly = Single seller
+Monopolistic competition = Product differentiation
+Oligopoly = Few sellers
+:mcq Under perfect competition a firm is a
++ price taker
+- price maker
+- single seller
+- government body
+:mcq Heavy advertising is most typical of
++ monopolistic competition
+- perfect competition
+- pure monopoly
+- barter
+:tf A monopolist faces a downward sloping demand curve. | T
+
+@section Money, Banking and Public Finance
+@unit money | Money and credit | 
+@lesson Money and its functions
+:card From barter to money
+**Barter** problems: lack of double coincidence of wants, no common measure of value, indivisibility, difficulty storing value.
+Functions of money:
+$ Primary: medium of exchange, measure of value
+$ Secondary: store of value, standard of deferred payment, transfer of value
+$ Contingent: basis of credit, distribution of income
+:mcq The biggest problem of barter is
++ lack of double coincidence of wants
+- too much money
+- inflation
+- high interest
+:match Match the function with the type
+Medium of exchange = Primary
+Store of value = Secondary
+Basis of credit = Contingent
+:tf Money acts as a standard of deferred payments. | T
+
+@lesson Credit creation and credit control
+:card How banks create credit
+Banks keep a fraction of deposits as reserves (**CRR**) and lend the rest; loans return as new deposits.
+$ Credit multiplier = 1 ÷ CRR
+With ₹1,000 deposit and CRR 10%, total deposits can rise to ₹10,000.
+:card How the RBI controls credit
+**Quantitative**: bank rate / repo rate, open market operations, CRR, SLR.
+**Qualitative (selective)**: margin requirements, credit rationing, moral suasion, direct action.
+To fight inflation the RBI **raises** repo rate, CRR or SLR and **sells** securities.
+:num A bank receives a primary deposit of ₹5,000. CRR is 20%. What are total deposits created in ₹? | 25000 | ₹
+:mcq To control inflation the RBI will
++ raise the repo rate
+- cut the CRR
+- buy government securities
+- lower margin requirements
+:mcq Moral suasion is a
++ qualitative method of credit control
+- quantitative method
+- type of deposit
+- kind of tax
+:tf Open market operations mean buying and selling government securities. | T
+
+@unit public-finance | Public finance | 
+@lesson Taxes, spending and debt
+:card Taxes
+**Direct tax**: impact and incidence on the same person (income tax, corporation tax).
+**Indirect tax**: burden can be shifted (GST, customs duty).
+$ Progressive: rate rises with income
+$ Proportional: same rate for all
+$ Regressive: rate falls as income rises
+:card Public expenditure and debt
+Government spends on defence, administration, health, education, subsidies. **Productive** (development) vs **unproductive**.
+**Public debt**: internal (from people and banks within India) and external (from abroad); redeemable or irredeemable.
+:mcq GST is a
++ indirect tax
+- direct tax
+- progressive tax
+- capital receipt
+:mcq In a progressive tax system the tax rate
++ rises as income rises
+- falls as income rises
+- is the same for everyone
+- is zero
+:match Match the tax with its type
+Income tax = Direct
+GST = Indirect
+Customs duty = Indirect
+:tf In a direct tax the burden can easily be shifted to others. | F
+
+@unit inflation | Inflation | 
+@lesson Causes, effects and control
+:card Types and causes
+$ Creeping: about 2–3% a year
+$ Walking: under 10%
+$ Running: 10–20%
+$ Galloping / hyperinflation: very high, out of control
+**Demand-pull**: too much money chasing too few goods (deficit financing, rising incomes).
+**Cost-push**: rising costs of wages, raw materials, fuel.
+:card Effects and remedies
+**Gainers**: debtors, producers, traders. **Losers**: creditors, fixed-income groups, savers.
+**Monetary measures**: raise repo rate, CRR, sell securities. **Fiscal measures**: cut government spending, raise taxes, public borrowing. **Other**: raise production, control prices, ration.
+:mcq A rise in the price of crude oil leading to higher prices is
++ cost-push inflation
+- demand-pull inflation
+- deflation
+- creeping deflation
+:mcq During inflation, who gains?
++ debtors
+- creditors
+- pensioners
+- salaried workers
+:tf Cutting government spending is a fiscal measure to control inflation. | T
+
+@unit consumer-eco | Consumer awareness | 
+@lesson Consumer exploitation and protection
+:card Why consumers are exploited
+Lack of awareness, limited information, few competitors, adulteration, false weights, misleading ads.
+Protection: **Consumer Protection Act, 2019**, Central Consumer Protection Authority, standards marks.
+$ ISI: industrial goods
+$ AGMARK: agricultural products
+$ BIS Hallmark: gold jewellery
+$ FSSAI: packaged food
+:match Match the product with its quality mark
+Gold jewellery = Hallmark
+Honey = AGMARK
+Electric iron = ISI
+:mcq The quality mark on agricultural produce is
++ AGMARK
+- ISI
+- Hallmark
+- Eco mark
+:tf Adulteration is a form of consumer exploitation. | T
+
+@section Board Booster
+@unit booster-eco | Most likely board questions | 
+@lesson Frequent questions
+:card Recurring board topics
+$ Law of demand with schedule and diagram; exceptions
+$ Movement along vs shift of the demand curve
+$ Elasticity: methods, numericals, factors
+$ Determinants of supply; effect of tax or subsidy
+$ Features of labour; division of labour merits/demerits
+$ Capital formation stages
+$ Perfect competition vs monopoly
+$ Functions of money; barter problems
+$ Credit creation numerical; RBI credit control tools
+$ Direct vs indirect; progressive vs proportional tax
+$ Demand-pull vs cost-push inflation; remedies
+Draw neat labelled diagrams: CISCE gives marks for axes, labels and the curve.
+
+:num Price rises from ₹20 to ₹25 and quantity demanded falls from 400 to 300. Find Ed (ignore sign). | 1 | 
+:mcq An increase in demand is shown by
++ a rightward shift of the demand curve
+- a movement down the curve
+- a movement up the curve
+- a leftward shift
+:mcq Which is an example of a Veblen good?
++ diamonds bought as status symbols
+- salt
+- coarse rice
+- bread
+:mcq A rise in CRR will
++ reduce credit creation
+- increase credit creation
+- have no effect
+- abolish banks
+:tf Indivisibility of goods is a difficulty of barter. | T

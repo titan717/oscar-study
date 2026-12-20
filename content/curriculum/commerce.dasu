@@ -69,3 +69,323 @@ Bank deposits: **savings**, **current** (for businesses, no interest usually), *
 - pensioners only
 - children
 :tf Utmost good faith is a principle of insurance. | T
+
+@lesson Types of banks and e-banking
+:card Kinds of banks
+**Central bank**: the **Reserve Bank of India** (RBI), banker to the government and to banks, issues currency.
+**Commercial banks**: accept deposits and lend to the public (public sector, private sector, foreign banks).
+**Cooperative banks**, **Regional Rural Banks** and **development banks** (like NABARD, SIDBI) serve special groups.
+
+:card Functions of a commercial bank
+**Primary**: accepting deposits, lending (loans, cash credit, overdraft, discounting bills).
+**Secondary**: agency functions (collecting cheques, paying bills, acting as trustee) and utility functions (lockers, drafts, letters of credit).
+**E-banking**: **NEFT** (batches), **RTGS** (real time, large amounts, minimum ₹2 lakh), **IMPS** and **UPI** (instant, 24 × 7), ATMs and debit/credit cards.
+
+:mcq Which transfer is meant for large amounts settled one by one in real time?
++ RTGS
+- NEFT
+- a demand draft
+- a crossed cheque
+= RTGS settles each transaction individually and immediately; the minimum is ₹2 lakh.
+:mcq An overdraft is allowed on a
++ current account
+- fixed deposit
+- recurring deposit
+- savings bank account only for minors
+:match Match the function with its type
+Accepting deposits = Primary function
+Collecting cheques for customers = Agency function
+Providing lockers = Utility function
+:tf The RBI is the banker to the Government of India. | T
+:mcq Which is a development bank for agriculture and rural areas?
++ NABARD
+- SBI
+- SEBI
+- IRDAI
+
+@lesson Insurance in practice
+:card Types of insurance
+**Life insurance**: a contract of **assurance**; whole life and endowment policies. Not a contract of indemnity.
+**General insurance**: fire, marine, motor, health. These are contracts of **indemnity**: you are paid the actual loss, no more.
+**Premium** is the price paid for insurance; the **policy** is the document.
+
+:card Principles to remember
+$ Utmost good faith: disclose every material fact
+$ Insurable interest: you must stand to lose
+$ Indemnity: compensate, not profit
+$ Contribution: several insurers share a loss
+$ Subrogation: the insurer takes over your rights after paying
+$ Causa proxima: the nearest cause of loss decides the claim
+
+:mcq Life insurance is not a contract of indemnity because
++ the value of a human life cannot be measured in money
+- no premium is paid
+- the policy has no document
+- only companies can buy it
+:mcq After paying a claim, the insurer takes over the insured's rights against a third party. This is
++ subrogation
+- contribution
+- indemnity
+- insurable interest
+:match Match the principle with the idea
+Utmost good faith = Disclose all facts
+Contribution = Insurers share the loss
+Causa proxima = Nearest cause decides
+:tf Marine insurance is a type of general insurance. | T
+
+@section Business Organisation
+@unit stakeholders | Commercial organisations and stakeholders | 
+@lesson Stakeholders and their interests
+:card Who are stakeholders?
+A **commercial organisation** works for profit; a **non-commercial** one (like a school trust or NGO) works for service.
+**Internal stakeholders**: owners or shareholders, employees, managers.
+**External stakeholders**: customers, suppliers, creditors, government, the community and society.
+
+:card What each stakeholder wants
+$ Shareholders: dividend and growth
+$ Employees: fair wages, safety, job security
+$ Customers: quality at a fair price
+$ Creditors: timely repayment and interest
+$ Government: taxes and following the law
+$ Community: jobs, a clean environment
+
+:match Match the stakeholder with its main expectation
+Shareholders = Dividend
+Customers = Quality at a fair price
+Government = Payment of taxes
+Creditors = Timely repayment
+:mcq Which of these is an internal stakeholder?
++ employees
+- suppliers
+- the government
+- local community
+:tf A hospital run by a charitable trust is a non-commercial organisation. | T
+:mcq A business that pollutes a river fails mainly in its duty towards
++ the community
+- shareholders
+- creditors
+- managers
+
+@unit hrm | Human resource management | 
+@lesson Recruitment, selection and training
+:card From vacancy to job
+**Recruitment** searches for candidates and gets them to apply (it is positive: it attracts).
+**Selection** chooses the best from those who applied (it is negative: it rejects).
+Sources: **internal** (promotion, transfer) and **external** (advertisement, campus placement, employment exchange, placement agencies).
+
+:order Order the selection process
+Application form
+Written or preliminary test
+Interview
+Medical examination
+Appointment letter
+:mcq Promotion is an example of
++ an internal source of recruitment
+- an external source of recruitment
+- training
+- a performance appraisal
+:mcq Selection is called a negative process because it
++ rejects unsuitable candidates
+- attracts many applicants
+- reduces salaries
+- avoids interviews
+:card Training and appraisal
+**Training** improves skills for the present job; **development** prepares for future roles.
+Methods: **on-the-job** (apprenticeship, job rotation, coaching) and **off-the-job** (lectures, simulation, vestibule training).
+**Performance appraisal** measures how well an employee works, to decide pay, promotion and training needs.
+:tf Vestibule training is an off-the-job method. | T
+:mcq Moving an employee between different jobs to learn many skills is
++ job rotation
+- induction
+- demotion
+- vestibule training
+
+@section Capital and Accounting
+@unit capital | Sources of finance | 
+@lesson Owned and borrowed funds
+:card Shares and debentures
+**Owned funds** belong to owners: **equity shares** and **preference shares**, retained earnings.
+**Borrowed funds** must be repaid: **debentures**, bank loans, public deposits, trade credit.
+**Equity shareholders** are owners with voting rights and get a variable dividend. **Preference shareholders** get a fixed dividend first and capital back before equity on winding up.
+**Debenture holders** are **creditors**; they get fixed interest whether or not there is profit.
+
+:match Match the security with its return
+Equity share = Variable dividend
+Preference share = Fixed dividend
+Debenture = Fixed interest
+:mcq Who are the real owners of a company?
++ equity shareholders
+- debenture holders
+- banks
+- trade creditors
+:mcq Interest on debentures must be paid
++ even if the company makes a loss
+- only from profits
+- only when shareholders agree
+- never
+:tf Trade credit is a source of short-term finance. | T
+:card Short, medium and long term
+$ Short term (under 1 year): trade credit, bank overdraft, cash credit
+$ Medium term (1 to 5 years): bank loans, public deposits
+$ Long term (over 5 years): shares, debentures, retained earnings
+**Working capital** = current assets − current liabilities. It funds day-to-day work.
+:num Current assets are ₹5,00,000 and current liabilities are ₹3,20,000. What is working capital in ₹? | 180000 | ₹
+
+@unit expenditure | Capital and revenue expenditure | 
+@lesson Capital vs revenue
+:card Telling them apart
+**Capital expenditure** buys or improves a long-lasting asset (machinery, building, a new extension). Benefit lasts many years. Shown in the **Balance Sheet**.
+**Revenue expenditure** keeps the business running (wages, rent, repairs, electricity). Benefit is used up within the year. Shown in the **Profit and Loss Account**.
+Likewise **capital receipts** (sale of an old machine, a loan) vs **revenue receipts** (sales, commission received).
+
+:mcq Purchase of a delivery van by a shop is
++ capital expenditure
+- revenue expenditure
+- a revenue receipt
+- a deferred loss
+:mcq Repairs to a machine to keep it working are
++ revenue expenditure
+- capital expenditure
+- a capital receipt
+- an asset
+:match Classify the item
+Wages paid = Revenue expenditure
+Building purchased = Capital expenditure
+Cash from sales = Revenue receipt
+Loan from bank = Capital receipt
+:tf Revenue expenditure is shown in the Profit and Loss Account. | T
+
+@unit final-accounts | Trial balance and final accounts | 
+@lesson From ledger to final accounts
+:card Trial balance
+A **trial balance** lists every ledger balance in debit and credit columns. If totals agree, the books are **arithmetically** correct.
+It does not catch errors of **omission**, **principle**, **compensating** errors or errors of **original entry**.
+Debit side: assets, expenses, drawings, losses. Credit side: capital, liabilities, incomes, gains.
+
+:card Trading, P&L and Balance Sheet
+$ Gross profit = Net sales − Cost of goods sold
+$ Cost of goods sold = Opening stock + Purchases + Direct expenses − Closing stock
+$ Net profit = Gross profit + Other incomes − Indirect expenses
+The **Balance Sheet** shows assets and liabilities on a date.
+:num Opening stock ₹20,000, purchases ₹80,000, closing stock ₹30,000, sales ₹1,10,000. Find gross profit in ₹. | 40000 | ₹
+:mcq Which error will not be revealed by a trial balance?
++ a transaction completely left out
+- a wrong total of the sales book
+- posting only the debit side
+- a wrong balance carried down
+:mcq Drawings appear on which side of the trial balance?
++ debit
+- credit
+- neither
+- both
+:tf A balance sheet is prepared for a period, like a year. | F
+= It shows the position on a particular date; the P&L covers a period.
+
+@lesson The cash book
+:card Types of cash book
+A **cash book** is both a journal and a ledger for cash.
+**Simple** cash book: only the cash column. **Double column**: cash and bank. **Petty cash book**: small payments under the **imprest system**.
+**Contra entry**: when cash is deposited in or withdrawn from the bank, both sides of the double-column cash book are used, marked **C**.
+:mcq Cash deposited into the bank is a
++ contra entry
+- revenue receipt
+- capital expense
+- credit purchase
+:mcq Under the imprest system the petty cashier is
++ given a fixed amount, reimbursed for what was spent
+- paid a salary from sales
+- not allowed to keep records
+- given unlimited cash
+:tf The cash book always shows a debit balance or nil for cash. | T
+
+@section Advertising and Selling
+@unit advertising | Advertising and sales promotion | 
+@lesson Media and methods
+:card Advertising media
+**Print**: newspapers, magazines (cheap, wide reach, short life).
+**Broadcast**: TV and radio (sight and sound, costly).
+**Outdoor**: hoardings, transit ads. **Digital**: social media, search ads (targeted, measurable).
+**Objections** to advertising: increases cost, encourages unwanted buying, can mislead.
+
+:card Sales promotion tools
+$ Discounts and coupons
+$ Free samples
+$ Buy one get one (premiums)
+$ Contests and lucky draws
+$ Exchange offers and rebates
+Sales promotion is short-term; advertising builds long-term demand.
+:mcq Which medium can target an exact age group and location most easily?
++ digital advertising
+- a hoarding
+- a newspaper
+- a radio jingle
+:mcq Giving away small packets of a new shampoo is
++ free sampling
+- personal selling
+- publicity
+- branding
+:match Match the tool with an example
+Coupon = ₹20 off on the next pack
+Premium = Free mug with coffee
+Contest = Win a car by answering
+:tf Publicity is a paid form of promotion. | F
+= Publicity is unpaid news coverage; advertising is paid.
+
+@lesson Marketing vs selling
+:card Two different ideas
+**Selling** focuses on the **product** and pushing it to buyers; it ends with the sale.
+**Marketing** focuses on the **customer's needs**; it starts before production and continues after the sale (after-sales service, feedback).
+**Market research** finds out what customers want before launching a product.
+:mcq Marketing starts
++ before the product is made
+- only after production
+- only at the shop counter
+- after the customer complains
+:tf Selling is a part of marketing. | T
+:mcq The main aim of market research is to
++ understand customer needs
+- fix the salaries of salesmen
+- prepare the balance sheet
+- pay taxes
+
+@section Board Booster
+@unit booster-com | Most likely board questions | 
+@lesson Frequent short answers
+:card Topics CISCE asks almost every year
+These come up again and again in Section A:
+$ Stakeholders and their expectations
+$ Recruitment vs selection; sources of recruitment
+$ Equity vs preference shares; shares vs debentures
+$ Capital vs revenue expenditure (classify items)
+$ RTGS vs NEFT; functions of commercial banks
+$ Principles of insurance
+$ Consumer rights and redressal agencies
+$ Advertising vs sales promotion
+Learn one clear difference for each pair and one example.
+
+:mcq A complaint about a ₹30 lakh car goes to the
++ District Commission
+- State Commission
+- National Commission
+- Supreme Court directly
+= Under the 2021 rules of the Consumer Protection Act, 2019, the District Commission hears claims up to ₹50 lakh, the State Commission ₹50 lakh to ₹2 crore, and the National Commission above ₹2 crore.
+:mcq "Debit what comes in, credit what goes out" applies to
++ real accounts
+- personal accounts
+- nominal accounts
+- all accounts
+:mcq A shareholder of a company is
++ an owner
+- a creditor
+- an employee
+- a customer
+:mcq Payment of salary is a
++ revenue expenditure
+- capital expenditure
+- capital receipt
+- revenue receipt
+:tf Selection comes before recruitment. | F
+:match Match the pair of terms with their difference
+Recruitment = Attracts candidates
+Selection = Chooses candidates
+Training = Improves skills
