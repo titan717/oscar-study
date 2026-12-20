@@ -96,7 +96,7 @@ class ShopScreen extends StatelessWidget {
                       return;
                     }
                     if (p.buy(item)) {
-                      Sfx.play('chest');
+                      Sfx.play('unlock');
                       ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('$title: done.')));
                     }
                   },

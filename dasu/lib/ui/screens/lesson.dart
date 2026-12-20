@@ -165,7 +165,7 @@ class _LessonScreenState extends State<LessonScreen> {
       if (firstTry) correct++;
       combo++;
       p.recordCombo(combo);
-      Sfx.play('correct');
+      Sfx.play(const {3, 5, 10, 15, 20}.contains(combo) ? 'combo' : 'correct');
       Sfx.haptic();
     } else {
       hadMistake = true;
