@@ -369,3 +369,164 @@
 - heavy nuclei like uranium
 - low pressure
 :tf In nuclear fission, a small amount of mass is converted into energy. | T
+@board force
+:num A uniform metre rule is pivoted at the 40 cm mark and balances when 20 g hangs at the 10 cm mark. Find the mass of the rule in g. | 60 | g
+:num A force produces a moment of 20 N m. If the force is 50 N, find its perpendicular distance from the pivot in m. | 0.4 | m
+:mcq The centre of gravity of a uniform ring lies
++ at the centre of the ring, outside its material
+- on the rim of the ring
+- anywhere on the ring
+- nowhere, a ring has no centre of gravity
+= The centre of gravity need not lie inside the material of the body.
+:tf In circular motion the centripetal force does no work on the body. | T
+@board work
+:num 1 kWh is equal to how many joules? | 3600000 | J
+:num A 4 kg body has a kinetic energy of 200 J. Find its speed in m s⁻¹. | 10 | m s⁻¹
+:num A 0.2 kg ball is dropped from 20 m (g = 10 m s⁻²). Find its kinetic energy just before it hits the ground, in J. | 40 | J
+:num If the momentum of a body is doubled, its kinetic energy becomes how many times? | 4 | times
+:num A motor lifts 50 kg through 12 m in 20 s (g = 10 m s⁻²). Find its power in W. | 300 | W
+:mcq Work done by a force is zero when the angle between force and displacement is
++ 90°
+- 0°
+- 180°
+- 45°
+@board machines
+:num A machine has efficiency 80% and velocity ratio 5. Find its mechanical advantage. | 4 | 
+:num A block and tackle has 4 pulleys and 80% efficiency. Find the effort needed to raise a load of 1000 N, in N. | 312.5 | N
+:mcq The efficiency of a block and tackle is less than 100% mainly because of
++ the weight of the movable block and friction
+- the weight of the load
+- the length of the string
+- the fixed pulley block
+:mcq A wheelbarrow is a lever of
++ class II, with the load between the fulcrum and the effort
+- class I
+- class III
+- no class
+@board refraction
+:num The refractive index of glass is 1.5. Find the speed of light in glass, in units of 10⁸ m s⁻¹. | 2 | × 10⁸ m s⁻¹
+:num A coin lies 12 cm below the water surface (n = 4/3). Find its apparent depth in cm. | 9 | cm
+:num A tank appears 6 cm deep when filled with water (n = 4/3). Find its real depth in cm. | 8 | cm
+:mcq The critical angle for glass of refractive index 1.5 is about
++ 42°
+- 30°
+- 48°
+- 60°
+= sin c = 1/n = 0.67, so c ≈ 42°.
+:mcq Total internal reflection needs light to travel from
++ a denser to a rarer medium at an angle of incidence greater than the critical angle
+- a rarer to a denser medium at any angle
+- a denser to a rarer medium at an angle smaller than the critical angle
+- air into glass along the normal
+@board lenses
+:num Find the power in dioptre of a convex lens of focal length 25 cm. | 4 | D
+:num A lens has power −2 D. Find the magnitude of its focal length in cm. | 50 | cm
+:num An object is 15 cm from a convex lens of focal length 10 cm. Find the image distance in cm. | 30 | cm
+:mcq To use a convex lens as a magnifying glass the object must be placed
++ between the optical centre and the focus
+- at the focus
+- between F and 2F
+- beyond 2F
+:tf A concave lens always forms a virtual, erect and diminished image of a real object. | T
+@board spectrum
+:mcq In the spectrum formed by a prism, the colour deviated the most is
++ violet
+- red
+- yellow
+- green
+:mcq Radiation used to sterilise surgical instruments is
++ ultraviolet
+- infrared
+- microwave
+- radio waves
+:mcq Danger signals are red because red light
++ is scattered the least and travels farthest through fog and dust
+- is scattered the most
+- has the highest frequency
+- is absorbed by air
+@board sound
+:num A person hears the echo of a clap after 2 s. If sound travels at 340 m s⁻¹, how far away is the wall, in m? | 340 | m
+:num Find the minimum distance in m from a reflector needed to hear an echo, if sound travels at 340 m s⁻¹. | 17 | m
+:num A sound of frequency 500 Hz travels at 340 m s⁻¹. Find its wavelength in m. | 0.68 | m
+:mcq Resonance is a special case of forced vibration in which
++ the applied frequency equals the natural frequency of the body
+- the amplitude becomes zero
+- the body vibrates at its own frequency without a force
+- the frequency keeps decreasing
+:mcq The quality (timbre) of a sound depends on
++ the waveform, that is, the overtones present
+- the amplitude only
+- the frequency only
+- the speed of sound
+@board current
+:num Find the equivalent resistance of three 6 Ω resistors in parallel, in Ω. | 2 | Ω
+:num A 2 V cell of internal resistance 0.5 Ω is joined to a 3.5 Ω resistor. Find the current in A. | 0.5 | A
+:num In a cell of emf 2 V and internal resistance 0.5 Ω joined to 3.5 Ω, find the terminal voltage in V. | 1.75 | V
+:num A 100 W bulb runs 5 h a day for 30 days. Find the energy used in kWh. | 15 | kWh
+:num Find the resistance of a bulb rated 220 V, 100 W, in Ω. | 484 | Ω
+:num Find the heat produced in J when 2 A flows through 4 Ω for 5 s. | 80 | J
+@board household
+:mcq The switch in a household circuit is always connected in the
++ live wire
+- neutral wire
+- earth wire
+- any wire
+:mcq A 1 kW heater runs on 220 V. The most suitable fuse is
++ 5 A
+- 1 A
+- 15 A
+- 30 A
+= I = P/V ≈ 4.5 A, so use the next rating above it.
+:tf In a three-pin plug, the earth pin is longer and thicker than the other two. | T
+:mcq In the new colour code, the live wire is
++ brown
+- light blue
+- green
+- black
+@board magnetism
+:mcq Fleming's left-hand rule gives the direction of
++ the force on a current-carrying conductor in a magnetic field
+- the induced current in a generator
+- the magnetic field around a straight wire
+- the current in a transformer
+:num A transformer has 200 primary turns on 220 V and 1000 secondary turns. Find the secondary voltage in V. | 1100 | V
+:mcq The core of an electromagnet is made of soft iron because it
++ is magnetised strongly and loses magnetism quickly
+- keeps its magnetism for long
+- is a poor conductor of heat
+- cannot be magnetised
+:mcq A step-up transformer has
++ more turns in the secondary than in the primary
+- fewer turns in the secondary than in the primary
+- equal turns in both coils
+- no iron core
+@board calorimetry
+:num Find the heat needed to raise 2 kg of water by 10 °C (c = 4200 J kg⁻¹ K⁻¹), in J. | 84000 | J
+:num Find the heat needed to melt 50 g of ice at 0 °C (L = 336 J g⁻¹), in J. | 16800 | J
+:num 100 g of water at 60 °C is mixed with 50 g of water at 30 °C. Find the final temperature in °C. | 50 | °C
+:num 500 J raises the temperature of 100 g of a metal by 10 K. Find its specific heat capacity in J kg⁻¹ K⁻¹. | 500 | J kg⁻¹ K⁻¹
+:mcq Hot water bottles use water because water has
++ a high specific heat capacity
+- a low specific heat capacity
+- a high boiling point only
+- a low density
+:mcq It feels colder when snow melts than when it falls because
++ melting ice absorbs latent heat from the surroundings
+- melting ice gives out heat
+- snow is colder than ice
+- the sun is hidden
+@board nucleus
+:num U-238 (Z = 92) emits one alpha particle. Find the atomic number of the new nucleus. | 90 | 
+:num U-238 emits one alpha particle. Find the mass number of the new nucleus. | 234 | 
+:num A nucleus with Z = 83 emits one beta particle. Find the new atomic number. | 84 | 
+:mcq The radiation that is most penetrating is
++ gamma rays
+- alpha particles
+- beta particles
+- all are equal
+:tf Gamma rays are not deflected by an electric field. | T
+:mcq The energy of the Sun comes from
++ nuclear fusion of hydrogen into helium
+- nuclear fission of uranium
+- burning of gases
+- radioactive decay of carbon
