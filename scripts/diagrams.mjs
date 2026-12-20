@@ -18,12 +18,79 @@ const C = {
 const W = 400, H = 240;
 const svg = (body, w = W, h = H) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">${body}</svg>`;
 const r2 = (n) => Math.round(n * 10) / 10;
-const ln = (x1, y1, x2, y2, c = C.ink, w = 3, dash) => `<line x1="${r2(x1)}" y1="${r2(y1)}" x2="${r2(x2)}" y2="${r2(y2)}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`;
-const pl = (pts, c = C.ink, w = 3, fill = 'none', dash) => `<polyline points="${pts.map((p) => p.map(r2).join(',')).join(' ')}" fill="${fill}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`;
-const pg = (pts, fill, c = 'none', w = 0) => `<polygon points="${pts.map((p) => p.map(r2).join(',')).join(' ')}" fill="${fill}" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/>`;
-const rc = (x, y, w, h, fill, rx = 8, c = 'none', sw = 0) => `<rect x="${r2(x)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" rx="${rx}" fill="${fill}" stroke="${c}" stroke-width="${sw}"/>`;
-const ci = (x, y, r, fill, c = 'none', w = 0) => `<circle cx="${r2(x)}" cy="${r2(y)}" r="${r2(r)}" fill="${fill}" stroke="${c}" stroke-width="${w}"/>`;
-const pa = (d, fill = 'none', c = C.ink, w = 3, dash) => `<path d="${d}" fill="${fill}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`;
+// Hand-drawn look: shapes are traced as slightly wobbly paths from a seeded random
+// generator, so each diagram looks sketched by a teacher but renders identically every build.
+let seed = 1;
+const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+const jig = (a) => (rnd() * 2 - 1) * a;
+const dash_ = (dash) => (dash ? ` stroke-dasharray="${dash}"` : '');
+// Closed smooth curve through points (Catmull-Rom to cubic Bézier).
+function smooth(pts, closed = true) {
+  const n = pts.length, P = (i) => pts[closed ? (i + n) % n : Math.max(0, Math.min(n - 1, i))];
+  let d = `M${r2(pts[0][0])} ${r2(pts[0][1])}`;
+  for (let i = 0; i < (closed ? n : n - 1); i++) {
+    const p0 = P(i - 1), p1 = P(i), p2 = P(i + 1), p3 = P(i + 2);
+    d += `C${r2(p1[0] + (p2[0] - p0[0]) / 6)} ${r2(p1[1] + (p2[1] - p0[1]) / 6)} ${r2(p2[0] - (p3[0] - p1[0]) / 6)} ${r2(p2[1] - (p3[1] - p1[1]) / 6)} ${r2(p2[0])} ${r2(p2[1])}`;
+  }
+  return d + (closed ? 'Z' : '');
+}
+const wob = (len) => Math.min(1.8, 0.5 + len / 160);
+function ln(x1, y1, x2, y2, c = C.ink, w = 3, dash) {
+  const len = Math.hypot(x2 - x1, y2 - y1);
+  if (len < 14) return `<line x1="${r2(x1)}" y1="${r2(y1)}" x2="${r2(x2)}" y2="${r2(y2)}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"${dash_(dash)}/>`;
+  const a = wob(len), nx = -(y2 - y1) / len, ny = (x2 - x1) / len, bend = jig(a);
+  const mx = (x1 + x2) / 2 + nx * bend, my = (y1 + y2) / 2 + ny * bend;
+  return `<path d="M${r2(x1 + jig(0.6))} ${r2(y1 + jig(0.6))}Q${r2(mx)} ${r2(my)} ${r2(x2 + jig(0.6))} ${r2(y2 + jig(0.6))}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"${dash_(dash)}/>`;
+}
+// Straight-edged shapes keep crisp corners: each edge is its own gentle curve.
+function edges(pts, closed) {
+  let d = `M${r2(pts[0][0])} ${r2(pts[0][1])}`;
+  const m = closed ? pts.length : pts.length - 1;
+  for (let i = 0; i < m; i++) {
+    const a = pts[i], b = pts[(i + 1) % pts.length], len = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    if (len < 14) { d += `L${r2(b[0])} ${r2(b[1])}`; continue; }
+    const k = jig(wob(len)), nx = -(b[1] - a[1]) / len, ny = (b[0] - a[0]) / len;
+    d += `Q${r2((a[0] + b[0]) / 2 + nx * k)} ${r2((a[1] + b[1]) / 2 + ny * k)} ${r2(b[0])} ${r2(b[1])}`;
+  }
+  return d + (closed ? 'Z' : '');
+}
+const pl = (pts, c = C.ink, w = 3, fill = 'none', dash) => `<path d="${edges(pts, false)}" fill="${fill}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"${dash_(dash)}/>`;
+const pg = (pts, fill, c = 'none', w = 0) => (pts.length <= 3 && w <= 2
+  ? `<polygon points="${pts.map((p) => p.map(r2).join(',')).join(' ')}" fill="${fill}" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/>`
+  : `<path d="${edges(pts, true)}" fill="${fill}" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/>`);
+// Low-frequency wobble along an outline: looks hand-drawn, never spiky.
+function wobbler(amp) {
+  const f1 = 0.02 + rnd() * 0.02, f2 = 0.05 + rnd() * 0.03, p1 = rnd() * 6.28, p2 = rnd() * 6.28;
+  return (t) => amp * (0.7 * Math.sin(t * f1 + p1) + 0.3 * Math.sin(t * f2 + p2));
+}
+function rc(x, y, w, h, fill, rx = 8, c = 'none', sw = 0) {
+  // Full-bleed backgrounds and tiny marks stay crisp.
+  if (w < 16 || h < 10 || (x <= 0 && w >= W - 1)) return `<rect x="${r2(x)}" y="${r2(y)}" width="${r2(w)}" height="${r2(h)}" rx="${rx}" fill="${fill}" stroke="${c}" stroke-width="${sw}"/>`;
+  const r = Math.max(1.5, Math.min(rx, w / 2, h / 2));
+  const amp = Math.min(1.3, 0.35 + Math.max(w, h) / 260), wv = wobbler(amp), pts = [];
+  let t = 0;
+  const push = (px, py, nx, ny) => { const o = wv(t); pts.push([px + nx * o, py + ny * o]); };
+  const sideN = (x1, y1, x2, y2, nx, ny) => {
+    const len = Math.hypot(x2 - x1, y2 - y1), n = Math.max(1, Math.round(len / 14));
+    for (let i = 0; i < n; i++) { const k = i / n; push(x1 + (x2 - x1) * k, y1 + (y2 - y1) * k, nx, ny); t += len / n; }
+  };
+  const arc = (cx, cy, a0) => {
+    const n = Math.max(2, Math.round(r / 3));
+    for (let i = 0; i < n; i++) { const a = a0 + (i / n) * (Math.PI / 2); push(cx + Math.cos(a) * r, cy + Math.sin(a) * r, Math.cos(a), Math.sin(a)); t += (r * Math.PI / 2) / n; }
+  };
+  sideN(x + r, y, x + w - r, y, 0, -1); arc(x + w - r, y + r, -Math.PI / 2);
+  sideN(x + w, y + r, x + w, y + h - r, 1, 0); arc(x + w - r, y + h - r, 0);
+  sideN(x + w - r, y + h, x + r, y + h, 0, 1); arc(x + r, y + h - r, Math.PI / 2);
+  sideN(x, y + h - r, x, y + r, -1, 0); arc(x + r, y + r, Math.PI);
+  return `<path d="${smooth(pts)}" fill="${fill}" stroke="${c}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+}
+function ci(x, y, r, fill, c = 'none', w = 0) {
+  if (r < 9) return `<circle cx="${r2(x)}" cy="${r2(y)}" r="${r2(r)}" fill="${fill}" stroke="${c}" stroke-width="${w}"/>`;
+  const n = Math.max(12, Math.min(40, Math.round(r / 3))), wv = wobbler(Math.min(1.4, 0.4 + r / 60)), pts = [], L = 2 * Math.PI * r;
+  for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2, rr = r + wv((i / n) * L); pts.push([x + Math.cos(a) * rr, y + Math.sin(a) * rr]); }
+  return `<path d="${smooth(pts)}" fill="${fill}" stroke="${c}" stroke-width="${w}"/>`;
+}
+const pa = (d, fill = 'none', c = C.ink, w = 3, dash) => `<path d="${d}" fill="${fill}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"${dash_(dash)}/>`;
 const tx = (x, y, s, o = {}) => `<text x="${r2(x)}" y="${r2(y)}" font-family="Nunito" font-weight="${o.w || 800}" font-size="${o.size || 15}" fill="${o.c || C.ink}" text-anchor="${o.a || 'middle'}">${String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')}</text>`;
 function ar(x1, y1, x2, y2, c = C.ink, w = 3, head = 10) {
   const a = Math.atan2(y2 - y1, x2 - x1);
@@ -642,5 +709,5 @@ D['geo-sprinkler'] = () => svg(
 );
 
 let n = 0;
-for (const [id, fn] of Object.entries(D)) { fs.writeFileSync(path.join(outDir, `${id}.svg`), fn()); n++; }
+for (const [id, fn] of Object.entries(D)) { seed = [...id].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) % 2147483646, 7) + 1; fs.writeFileSync(path.join(outDir, `${id}.svg`), fn()); n++; }
 console.log('diagrams:', n);
