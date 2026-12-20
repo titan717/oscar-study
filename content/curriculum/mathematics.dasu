@@ -35,6 +35,40 @@ Example: SP ₹2,000 at 12% GST, sold within Maharashtra. CGST = 6% = ₹120, SG
 = Output GST − input GST = 270 − 180 = ₹90.
 :fill Under GST a dealer claims credit for tax paid on purchases. This is called ___ tax credit. | input | output, export, service
 
+@lesson GST in a supply chain: input tax credit solved
+:card Intra-state vs inter-state
+**Intra-state** sale (within one state): GST is split equally into **CGST + SGST**. At 18%: CGST 9% + SGST 9%.
+**Inter-state** sale (between states): only **IGST** at the full rate (18%).
+**Input tax credit (ITC)**: tax paid on purchases is deducted from tax collected on sales.
+$ Net GST payable = output GST − input GST
+
+:card Worked chain
+**Q**: A (Delhi) sells an item to B (Delhi) for ₹ 10 000. B sells it to C (Delhi) for ₹ 12 000. GST 12%. Find the GST paid by B to the government and the total tax received by the government.
+A's output tax = 12% of 10 000 = ₹ 1200 (CGST 600 + SGST 600). This is B's input tax.
+B's output tax = 12% of 12 000 = ₹ 1440.
+**B pays** 1440 − 1200 = **₹ 240** (CGST 120 + SGST 120).
+Government gets 1200 + 240 = **₹ 1440** in total (= tax on the final price).
+**Key**: the total tax always equals GST on the **final selling price** to the consumer.
+
+:card Price with GST and discount
+Discount is applied **first**, then GST on the reduced price.
+**Q**: Marked price ₹ 5000, discount 10%, GST 18%. Price paid = 5000 × 0.9 × 1.18 = **₹ 5310**.
+
+:num A sells goods worth ₹ 8000 to B within the state at 18% GST. Find the CGST in ₹. | 720 | ₹
+:num In the chain above (A sells at ₹ 8000, B sells at ₹ 10 000, GST 18%), find the GST paid by B in ₹. | 360 | ₹
+:num An article has marked price ₹ 2000, discount 20% and GST 12%. Find the amount paid in ₹. | 1792 | ₹
+:mcq For an inter-state sale, the tax charged is
++ IGST
+- CGST and SGST
+- only CGST
+- only SGST
+:mcq The total GST collected by the government on a chain of sales equals GST on
++ the final selling price to the consumer
+- the first sale price
+- the sum of all sale prices
+- the profit of each dealer
+:tf Discount is given before GST is calculated. | T
+
 @unit banking | Banking: recurring deposits | bank: Banking (recurring deposit)
 @lesson Recurring deposit accounts
 :card Recurring deposit | diagram: math-rd
@@ -77,6 +111,29 @@ Remember n is in **months**.
 - 162
 - 190
 
+@lesson Recurring deposit: formula and full solutions
+:card Formula
+$ Interest I = P × n(n + 1) ÷ (2 × 12) × r ÷ 100
+$ Maturity value = P × n + I
+P = monthly instalment, n = number of months, r = rate % per annum.
+**n(n + 1)/2** is the total "months of money" (equivalent principal for 1 month).
+
+:card Worked examples
+**Q1**: ₹ 500 per month for 2 years at 8%. n = 24. I = 500 × 24 × 25 ÷ 24 × 8 ÷ 100 = 500 × 25 × 8 ÷ 100 = **₹ 1000**. Maturity = 500 × 24 + 1000 = **₹ 13 000**.
+**Q2 (find P)**: Maturity ₹ 6195 after 1 year at 6%. n = 12. I = P × 12 × 13 ÷ 24 × 6 ÷ 100 = 0.39P. Maturity = 12P + 0.39P = 12.39P = 6195 → **P = ₹ 500**.
+**Q3 (find r)**: P = ₹ 400, 2 years, I = ₹ 1000. 400 × 24 × 25 ÷ 24 × r ÷ 100 = 100r = 1000 → **r = 10%**.
+
+:num Find the interest in ₹ on an RD of ₹ 1000 per month for 1 year at 6%. | 390 | ₹
+:num Find the maturity value in ₹ of ₹ 1000 per month for 1 year at 6%. | 12390 | ₹
+:num A man deposits ₹ 600 per month for 2 years and gets ₹ 1500 interest. Find the rate in %. | 10 | %
+:num An RD of ₹ x per month for 12 months at 6% gives maturity ₹ 6195. Find x in ₹. | 500 | ₹
+:mcq In an RD for 3 years, the value of n is
++ 36
+- 3
+- 12
+- 18
+:tf In a recurring deposit, the same amount is deposited every month. | T
+
 @unit shares | Shares and dividend | bank: Shares and dividend
 @lesson Shares, dividend and return
 :card Shares | diagram: math-shares
@@ -105,6 +162,34 @@ A ₹100 share paying 10% bought at ₹125 earns ₹10 a year, which is an 8% re
 ₹100 share at ₹120 = Premium
 ₹100 share at ₹100 = Par
 ₹100 share at ₹90 = Discount
+
+@lesson Shares: formulas and mixed problems
+:card Terms and formulas
+**Nominal (face) value (NV)**: printed value. **Market value (MV)**: price in the market. At **premium** MV > NV; at **discount** MV < NV; at **par** MV = NV.
+$ Number of shares = investment ÷ MV
+$ Dividend per share = rate% × NV
+$ Annual income = number of shares × dividend per share
+$ Return % (yield) = (dividend per share ÷ MV) × 100
+**Remember**: dividend is always on **NV**; buying and selling are at **MV**.
+
+:card Worked example
+**Q**: A man invests ₹ 11 200 in ₹ 100 shares at ₹ 140. Dividend 15%. Find (i) shares bought, (ii) income, (iii) return %.
+(i) 11 200 ÷ 140 = **80 shares**. (ii) Dividend per share = 15% of 100 = ₹ 15; income = 80 × 15 = **₹ 1200**. (iii) Return = 15 ÷ 140 × 100 = **10.71%**.
+
+:card Selling and reinvesting
+**Q**: He sells the 80 shares at ₹ 160 and invests the money in ₹ 50 shares at ₹ 40 paying 10%. Change in income?
+Money = 80 × 160 = ₹ 12 800. New shares = 12 800 ÷ 40 = 320. New income = 320 × 10% × 50 = 320 × 5 = ₹ 1600. **Increase = ₹ 400**.
+
+:num How many ₹ 50 shares at ₹ 60 can be bought for ₹ 9000? | 150 | 
+:num Find the annual dividend in ₹ on 200 shares of ₹ 10 each paying 12%. | 240 | ₹
+:num A ₹ 100 share paying 8% dividend is bought at ₹ 125. Find the return in %. | 6.4 | %
+:num A ₹ 20 share is at a premium of 25%. Find its market value in ₹. | 25 | ₹
+:mcq Dividend is calculated on the
++ nominal value
+- market value
+- investment
+- return
+:tf A share selling at a discount has market value less than its face value. | T
 
 @section Algebra
 @unit inequations | Linear inequations | bank: Linear inequations
@@ -150,6 +235,32 @@ For a combined inequation like −3 ≤ 2x + 1 < 7, solve both parts together.
 - x < 3
 :tf For x ∈ W, the solution of x < 2 is {0, 1}. | T
 
+@lesson Inequations with replacement sets: board sums
+:card Rules
+You can add or subtract the same number on both sides. Multiplying or dividing by a **negative number reverses the sign**.
+**Replacement set**: the numbers x may take (N, W, Z, R). The **solution set** is the subset satisfying the inequation.
+On a number line: **filled dot** for included (≤, ≥), **hollow circle** for excluded (<, >); for R draw a thick line.
+
+:card Worked example
+**Q**: Solve −3 ≤ (2x − 1)/3 < 2, x ∈ R, and show on a number line.
+Multiply by 3: −9 ≤ 2x − 1 < 6 → −8 ≤ 2x < 7 → **−4 ≤ x < 3.5**.
+**Q**: Solve 2x − 5 ≤ 5x + 4 < 11, x ∈ I.
+2x − 5 ≤ 5x + 4 → −9 ≤ 3x → x ≥ −3. 5x + 4 < 11 → x < 1.4. So x ∈ {**−3, −2, −1, 0, 1**}.
+
+:num Solve 3x − 7 > 2, x ∈ N. What is the smallest value of x? | 4 | 
+:num Find the largest integer x such that 5 − 2x ≥ −3. | 4 | 
+:mcq The solution of −2x > 6 is
++ x < −3
+- x > −3
+- x < 3
+- x > 3
+:mcq The solution set of 2x − 5 ≤ 5x + 4 < 11, x ∈ I, is
++ {−3, −2, −1, 0, 1}
+- {−3, −2, −1, 0, 1, 2}
+- {−2, −1, 0, 1}
+- {0, 1}
+:tf On a number line, a hollow circle shows that the number is not included. | T
+
 @unit quadratic | Quadratic equations | bank: Quadratic equations
 @lesson Roots and the discriminant
 :card Solving a quadratic | diagram: math-parabola
@@ -186,6 +297,32 @@ Group: 2x(x + 2) − 1(x + 2) = 0
 Factorise: (2x − 1)(x + 2) = 0
 Solve: x = 1/2 or x = −2
 
+@lesson Quadratic word problems solved
+:card Method
+1. Let the unknown be x. 2. Form the equation. 3. Bring to **ax² + bx + c = 0**. 4. Solve by factorising or by the formula. 5. **Reject** values that make no sense (negative length, fraction of people).
+$ x = (−b ± √(b² − 4ac)) ÷ 2a
+
+:card Worked examples
+**Age**: The product of a son's age two years ago and three years later is 84. x² + x − 6 = 84 → x² + x − 90 = 0 → (x + 10)(x − 9) = 0 → **x = 9** years.
+**Speed**: A train travels 300 km. If its speed were 5 km/h more, it would take 2 hours less. 300/x − 300/(x + 5) = 2 → 1500 = 2x(x + 5) → x² + 5x − 750 = 0 → (x + 30)(x − 25) = 0 → **25 km/h**.
+**Formula to 2 decimals**: 2x² − 5x − 1 = 0: D = 25 + 8 = 33, √33 = 5.745. x = (5 ± 5.745) ÷ 4 → **2.69** or **−0.19**.
+
+:card Nature of roots
+D = b² − 4ac. **D > 0**: real and distinct. **D = 0**: real and equal (x = −b/2a). **D < 0**: no real roots.
+**Q**: Find k if kx² − 6x + 1 = 0 has equal roots: 36 − 4k = 0 → **k = 9**.
+
+:num The product of two consecutive positive integers is 132. Find the smaller integer. | 11 | 
+:num Find k if x² − kx + 16 = 0 has equal roots and k is positive. | 8 | 
+:num Solve x² − 7x + 12 = 0 and give the larger root. | 4 | 
+:num Solve x² − 4x − 3 = 0 and give the positive root to 2 decimal places. | 4.65 | 
+:num The sides of a right triangle are x, x + 7 and the hypotenuse is 13 cm. Find x in cm. | 5 | cm
+:mcq If the discriminant is negative, the roots are
++ not real
+- real and equal
+- real and distinct
+- rational
+:tf A quadratic equation can have at most two roots. | T
+
 @unit ratio | Ratio and proportion | bank: Ratio and proportion
 @lesson Proportions and properties
 :card Proportion | diagram: math-ratio
@@ -213,6 +350,30 @@ This property turns many "prove that" sums into one-line answers. Also remember 
 = (2x)/(6) = 8/2 gives x/3 = 4, so x = 12.
 :tf If a : b = c : d then ad = bc. | T
 
+@lesson Componendo, dividendo and continued proportion
+:card Key properties
+If **a/b = c/d**:
+**Invertendo**: b/a = d/c. **Alternendo**: a/c = b/d.
+**Componendo**: (a + b)/b = (c + d)/d. **Dividendo**: (a − b)/b = (c − d)/d.
+**Componendo and dividendo**: (a + b)/(a − b) = (c + d)/(c − d).
+**Continued proportion**: a : b = b : c → **b² = ac** (b is the **mean proportional**). **Third proportional** to a, b is c = b²/a. **Fourth proportional** to a, b, c is d = bc/a.
+
+:card Worked examples
+**Q**: Find x if (x + 3)/(x − 3) = 5/2. Cross-multiply: 2x + 6 = 5x − 15 → **x = 7**. (Check with C and D: x/3 = 7/3, so x = 7.)
+**Q (C and D)**: Solve (√(x + 5) + √(x − 5)) ÷ (√(x + 5) − √(x − 5)) = 3. C and D: √(x + 5)/√(x − 5) = 4/2 = 2 → (x + 5) = 4(x − 5) → **x = 25/3**.
+**Q**: Mean proportional of 4 and 9 = √36 = **6**. Third proportional to 4 and 6 = 36/4 = **9**. Fourth proportional to 2, 3, 4 = 3 × 4 ÷ 2 = **6**.
+
+:num Find the mean proportional between 9 and 16. | 12 | 
+:num Find the third proportional to 3 and 6. | 12 | 
+:num Find the fourth proportional to 3, 5 and 9. | 15 | 
+:num If a : b = 3 : 4, find the value of (2a + b) ÷ (a + b) as a decimal to 2 places. | 1.43 | 
+:mcq If a/b = c/d, then (a + b)/(a − b) = (c + d)/(c − d) is called
++ componendo and dividendo
+- alternendo
+- invertendo
+- dividendo only
+:tf If a, b, c are in continued proportion, then b² = ac. | T
+
 @unit factor | Factorisation and the remainder theorem | bank: Factorisation (remainder theorem)
 @lesson Remainder and factor theorems
 :card Remainder theorem | diagram: math-remainder
@@ -235,6 +396,34 @@ To factorise a cubic: find one value a with f(a) = 0 by trial (try ±1, ±2, ±3
 - f(1)
 :tf x + 2 is a factor of x² − 4. | T
 = f(−2) = 4 − 4 = 0.
+
+@lesson Factorising cubics step by step
+:card Method
+1. Try x = 1, −1, 2, −2, ... (factors of the constant term) until f(a) = 0.
+2. Then **(x − a)** is a factor.
+3. Divide (long division or synthetic) to get a quadratic.
+4. Factorise the quadratic.
+
+:card Worked examples
+**Q**: Factorise x³ − 6x² + 11x − 6. f(1) = 1 − 6 + 11 − 6 = 0, so (x − 1) is a factor. Dividing: x² − 5x + 6 = (x − 2)(x − 3). Answer: **(x − 1)(x − 2)(x − 3)**.
+**Q (find k)**: If (x − 2) is a factor of x³ + kx² − 4x + 4... f(2) = 8 + 4k − 8 + 4 = 0 → **k = −1**.
+**Q (remainder)**: Remainder when 2x³ − 3x² + 4x − 5 is divided by (x + 1): f(−1) = −2 − 3 − 4 − 5 = **−14**.
+**Q (two unknowns)**: If (x − 1) and (x + 2) are factors of x³ + ax² + bx − 6... use f(1) = 0 and f(−2) = 0: a + b = 5 and 4a − 2b = 14 → **a = 4, b = 1**.
+
+:num Find the remainder when x³ − 2x² + 3x − 4 is divided by x − 2. | 2 | 
+:num Find k if (x + 1) is a factor of 2x³ + kx² + 3x + 4. | 1 | 
+:num Find the remainder when 3x² − 5x + 7 is divided by x + 2. | 29 | 
+:mcq (x − 3) is a factor of f(x) if
++ f(3) = 0
+- f(−3) = 0
+- f(0) = 3
+- f(3) = 3
+:mcq x³ − 7x + 6 factorises as
++ (x − 1)(x − 2)(x + 3)
+- (x + 1)(x + 2)(x − 3)
+- (x − 1)(x + 2)(x − 3)
+- (x − 1)²(x + 6)
+:tf The remainder when f(x) is divided by (2x − 1) is f(1/2). | T
 
 @unit matrices | Matrices | bank: Matrices
 @lesson Working with matrices
@@ -280,6 +469,32 @@ To find unknowns in a matrix equation, compare **corresponding elements**.
 - both
 - neither
 
+@lesson Matrix multiplication and solving for unknown matrices
+:card Rules
+Order m × n means m rows and n columns. **A + B** needs the **same order**.
+**AB** exists only if the **columns of A = rows of B**; order of AB is (rows of A) × (columns of B).
+In general **AB ≠ BA**. **AI = IA = A**, where I is the identity matrix.
+Element in row i, column j of AB = (row i of A) · (column j of B).
+
+:card Worked examples
+**Q**: A = [[2, 1], [3, 4]], B = [[1, 0], [2, 5]]. AB = [[2·1 + 1·2, 2·0 + 1·5], [3·1 + 4·2, 3·0 + 4·5]] = **[[4, 5], [11, 20]]**.
+**Q (find X)**: If [[2, 1], [0, 3]] X = [[5], [6]], X must be 2 × 1, say [[a], [b]]. Then 2a + b = 5 and 3b = 6 → b = 2, **a = 1.5**.
+**Q (A² − 5A + 7I)**: For A = [[3, 1], [−1, 2]]: A² = [[8, 5], [−5, 3]]. 5A = [[15, 5], [−5, 10]]. A² − 5A + 7I = [[8 − 15 + 7, 0], [0, 3 − 10 + 7]] = **zero matrix**.
+
+:num If A = [[1, 2], [3, 4]], find the element in row 2, column 1 of A². | 15 | 
+:num If [[x, 2], [3, 4]] + [[1, 0], [0, 1]] = [[5, 2], [3, 5]], find x. | 4 | 
+:mcq If A is 2 × 3 and B is 3 × 1, the order of AB is
++ 2 × 1
+- 3 × 3
+- 1 × 2
+- AB does not exist
+:mcq If A is 2 × 2 and B is 3 × 2, then
++ BA exists but AB does not
+- AB exists but BA does not
+- both exist
+- neither exists
+:tf For matrices, AB is always equal to BA. | F
+
 @unit ap | Arithmetic progression | bank: Arithmetic progressions
 @lesson Terms and sums of an AP
 :card Arithmetic progression | diagram: math-ap
@@ -301,6 +516,29 @@ Three numbers in AP are best taken as a − d, a, a + d.
 :tf 2, 4, 8, 16 is an AP. | F
 = The differences are 2, 4, 8, which are not equal. It is a GP.
 
+@lesson AP problems in board style
+:card Formulas
+$ tₙ = a + (n − 1)d
+$ Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l)
+**nth term from the end** = l − (n − 1)d. Three terms in AP: **a − d, a, a + d**. tₙ = Sₙ − Sₙ₋₁.
+
+:card Worked examples
+**Q**: Which term of 3, 8, 13, ... is 248? 248 = 3 + (n − 1)5 → n − 1 = 49 → **n = 50**.
+**Q**: The 4th term is 11 and the 9th is 26. a + 3d = 11, a + 8d = 26 → d = 3, a = 2. **t₂₀ = 2 + 19 × 3 = 59**.
+**Q**: Sum of first 20 odd numbers = n² = **400**.
+**Q**: How many terms of 24, 21, 18, ... give sum 78? n/2[48 − 3(n − 1)] = 78 → 3n² − 51n + 156 = 0 → n² − 17n + 52 = 0 → n = 4 or 13 (both valid: terms after the 9th are negative and cancel).
+
+:num Find the 15th term of 7, 11, 15, ... | 63 | 
+:num Find the sum of the first 25 terms of 2, 5, 8, ... | 950 | 
+:num How many two-digit numbers are divisible by 7? | 13 | 
+:num Find the sum of all natural numbers from 1 to 100. | 5050 | 
+:mcq If the nth term of an AP is 3n + 2, its common difference is
++ 3
+- 2
+- 5
+- n
+:tf The sum of the first n odd natural numbers is n². | T
+
 @unit gp | Geometric progression | bank: Geometric progression
 @lesson Terms and sums of a GP
 :card Geometric progression | diagram: math-gp
@@ -320,6 +558,27 @@ The **geometric mean** of a and b is √(ab).
 - 1/9
 :num Find the geometric mean of 4 and 16. | 8 | 
 = √64 = 8.
+
+@lesson GP problems in board style
+:card Formulas
+$ tₙ = a rⁿ⁻¹
+$ Sₙ = a(rⁿ − 1) ÷ (r − 1) for r > 1;  a(1 − rⁿ) ÷ (1 − r) for r < 1
+Three terms in GP: **a/r, a, ar**. If a, b, c are in GP, **b² = ac**.
+
+:card Worked examples
+**Q**: Find the 8th term of 2, 6, 18, ... r = 3, t₈ = 2 × 3⁷ = **4374**.
+**Q**: Which term of 1/4, −1/2, 1, ... is −128? r = −2. (1/4)(−2)ⁿ⁻¹ = −128 → (−2)ⁿ⁻¹ = −512 = (−2)⁹ → **n = 10**.
+**Q**: Sum of the first 6 terms of 1, 2, 4, ... = (2⁶ − 1) ÷ 1 = **63**.
+
+:num Find the 6th term of the GP 3, 6, 12, ... | 96 | 
+:num Find the sum of the first 5 terms of 1, 3, 9, ... | 121 | 
+:num The 3rd term of a GP is 12 and the 5th is 48. Find the positive common ratio. | 2 | 
+:mcq If 4, x, 9 are in GP, x is
++ 6 or −6
+- 6.5
+- 13
+- 36
+:tf In a GP, the ratio of any term to the previous term is constant. | T
 
 @section Coordinate Geometry
 @unit reflection | Reflection | bank: Reflection
@@ -348,6 +607,31 @@ x-axis = (1, −2)
 y-axis = (−1, 2)
 origin = (−1, −2)
 
+@lesson Reflection rules and invariant points
+:card Rules
+**x-axis (y = 0)**: (x, y) → (x, −y). **y-axis (x = 0)**: (x, y) → (−x, y). **Origin**: (x, y) → (−x, −y).
+**Line x = a**: (x, y) → (2a − x, y). **Line y = b**: (x, y) → (x, 2b − y).
+**Invariant points**: points that **do not move** under the reflection: points **on the mirror line**. e.g. (3, 0) is invariant in the x-axis.
+
+:card Worked example
+**Q**: A(2, 3) is reflected in the x-axis to A′, and A′ in the y-axis to A″. A′ = (2, −3), A″ = (−2, −3). A single transformation from A to A″ is **reflection in the origin**.
+**Q**: Reflect P(4, −1) in x = 2: P′ = (2 × 2 − 4, −1) = **(0, −1)**.
+Name the figure: A(1, 1), its images in the x-axis, origin and y-axis form a **square** of side 2.
+
+:num P(5, 2) is reflected in the line x = 1. Find the x-coordinate of the image. | -3 | 
+:num P(3, 4) is reflected in y = −1. Find the y-coordinate of the image. | -6 | 
+:mcq The image of (−3, 5) in the origin is
++ (3, −5)
+- (−3, −5)
+- (3, 5)
+- (5, −3)
+:mcq Which point is invariant on reflection in the y-axis?
++ (0, 7)
+- (7, 0)
+- (1, 1)
+- (−7, 0)
+:tf Reflection in the x-axis followed by reflection in the y-axis is the same as reflection in the origin. | T
+
 @unit section | Section and mid-point formula | bank: Section and mid-point formula; Coordinate geometry
 @lesson Dividing a line segment
 :card Section formula | diagram: math-section
@@ -372,6 +656,28 @@ A point on the x-axis has y = 0; use this to find the ratio in which the x-axis 
 = (1 + 3 + 5)/3 = 3.
 :tf The centroid divides each median in the ratio 1 : 2 from the vertex. | F
 = It is 2 : 1 from the vertex.
+
+@lesson Section formula, ratio by an axis and centroid
+:card Formulas
+$ Point dividing AB in m : n internally = ((m x₂ + n x₁)/(m + n), (m y₂ + n y₁)/(m + n))
+$ Mid-point = ((x₁ + x₂)/2, (y₁ + y₂)/2)
+$ Centroid = ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3)
+**Ratio in which an axis divides AB**: on the **x-axis, y = 0**; on the **y-axis, x = 0**. Let the ratio be k : 1.
+
+:card Worked examples
+**Q**: In what ratio does the x-axis divide A(2, −3) and B(5, 6)? y = (6k − 3)/(k + 1) = 0 → k = 1/2 → **1 : 2**. The point: x = (5 × 1 + 2 × 2)/3 = 3 → **(3, 0)**.
+**Q**: The mid-point of (a, 4) and (6, b) is (2, 5). a = −2, b = 6.
+**Q**: Centroid of (1, 2), (3, 5), (5, 2) = **(3, 3)**.
+
+:num Find the x-coordinate of the point dividing (2, 3) and (8, 9) in the ratio 1 : 2. | 4 | 
+:num The mid-point of (x, 3) and (5, 7) is (4, 5). Find x. | 3 | 
+:num Find the y-coordinate of the centroid of (0, 0), (4, 6) and (2, 9). | 5 | 
+:mcq The y-axis divides the join of (−3, 1) and (6, 4) in the ratio
++ 1 : 2
+- 2 : 1
+- 1 : 1
+- 3 : 4
+:tf Any point on the x-axis has y-coordinate zero. | T
 
 @unit line | Equation of a line | bank: Equation of a line
 @lesson Slope and equation of a line
@@ -418,6 +724,30 @@ x-intercept: put **y = 0**. y-intercept: put **x = 0**. A point lies on a line i
 :num The slope of a line perpendicular to one with slope 2/3 is? | -1.5 | 
 :num Find the slope of a line inclined at 45° to the x-axis. | 1 | 
 
+@lesson Parallel, perpendicular and intercept problems
+:card Forms and conditions
+**Slope** m = (y₂ − y₁)/(x₂ − x₁) = tan θ (θ = inclination). For ax + by + c = 0, **m = −a/b**.
+**Slope-intercept**: y = mx + c. **Point-slope**: y − y₁ = m(x − x₁).
+**Parallel**: m₁ = m₂. **Perpendicular**: m₁ × m₂ = −1.
+**x-intercept**: put y = 0; **y-intercept**: put x = 0.
+
+:card Worked examples
+**Q**: Find the equation of the line through (2, 3) parallel to 3x − 4y + 5 = 0. m = 3/4. y − 3 = (3/4)(x − 2) → **3x − 4y + 6 = 0**.
+**Q**: Line through (1, −2) perpendicular to 2x + 3y = 7. m = −2/3, so the perpendicular m = 3/2. y + 2 = (3/2)(x − 1) → **3x − 2y − 7 = 0**.
+**Q**: Perpendicular bisector of A(1, 2), B(5, 6): mid-point (3, 4); slope AB = 1; required slope −1: **x + y = 7**.
+**Q**: Inclination 45° and y-intercept 3: **y = x + 3**.
+
+:num Find the slope of the line 4x − 2y + 7 = 0. | 2 | 
+:num Find the y-intercept of 3x + 5y = 15. | 3 | 
+:num The lines 2x + ky = 5 and 4x + 6y = 1 are parallel. Find k. | 3 | 
+:num The lines 3x − y = 2 and x + ky = 4 are perpendicular. Find k. | 3 | 
+:mcq The slope of a line with inclination 60° is
++ √3
+- 1/√3
+- 1
+- 0
+:tf A line parallel to the x-axis has slope zero. | T
+
 @section Geometry
 @unit similarity | Similarity | bank: Similarity
 @lesson Similar triangles
@@ -438,6 +768,29 @@ For a map with scale 1 : k, actual length = k × map length and actual area = k�
 = Areas are 9 : 25, so 18 × 25/9 = 50 cm².
 :tf All equilateral triangles are similar. | T
 = All their angles are 60°.
+
+@lesson Similarity: area ratios and maps
+:card Key results
+**Criteria**: AA, SAS (ratio of two sides and included angle), SSS (all three ratios equal).
+**Basic proportionality theorem**: a line parallel to one side of a triangle divides the other two sides **proportionally**.
+**Areas**: the ratio of the areas of similar triangles = **square of the ratio of corresponding sides** (also of altitudes, medians).
+**Maps and models**: scale 1 : k. Lengths ×k, **areas ×k²**, **volumes ×k³**.
+
+:card Worked examples
+**Q**: In △ABC, DE ∥ BC, AD = 3, DB = 2, AE = 4.5. Find EC: 3/2 = 4.5/EC → **EC = 3**.
+**Q**: △ABC ~ △PQR, AB : PQ = 2 : 3. Area ratio = **4 : 9**.
+**Q**: Map scale 1 : 20 000. A field has area 3 cm² on the map. Actual area = 3 × 20 000² cm² = 1.2 × 10⁹ cm² = **12 hectares** (1 ha = 10⁸ cm²).
+**Q**: A model ship is 1 : 200. The model deck is 20 cm long: real length 40 m. Model volume 30 cm³: real volume 30 × 200³ cm³ = **240 m³**.
+
+:num Two similar triangles have sides in the ratio 3 : 5. If the smaller has area 18 cm², find the larger area in cm². | 50 | cm²
+:num A map has scale 1 : 50 000. A road is 4 cm on the map. Find its actual length in km. | 2 | km
+:num In △ABC, DE ∥ BC with AD = 2 cm, DB = 3 cm and AE = 4 cm. Find EC in cm. | 6 | cm
+:mcq The criterion that needs two angles equal is
++ AA
+- SAS
+- SSS
+- RHS
+:tf Congruent triangles are always similar. | T
 
 @unit loci | Loci | bank: Loci
 @lesson Locus of a point
@@ -460,6 +813,42 @@ The **circumcentre** is where perpendicular bisectors of the sides meet; it is e
 - centroid
 - orthocentre
 :tf The locus of a point at 3 cm from a fixed point is a circle of radius 3 cm. | T
+
+@lesson Locus theorems and construction sums
+:card Standard loci
+**Fixed distance from a point**: a **circle** with that point as centre.
+**Fixed distance from a line**: a pair of **parallel lines**.
+**Equidistant from two points A and B**: the **perpendicular bisector** of AB.
+**Equidistant from two intersecting lines**: the pair of **angle bisectors**.
+**Equidistant from two parallel lines**: the line **midway** and parallel to both.
+**Theorems**: (1) Any point on the perpendicular bisector of AB is equidistant from A and B. (2) Any point on the bisector of an angle is equidistant from its arms.
+
+:card Using loci in triangles
+**Circumcentre**: meet of **perpendicular bisectors** of the sides; equidistant from the **vertices**.
+**Incentre**: meet of **angle bisectors**; equidistant from the **sides**.
+**Q**: Find a point P equidistant from A and B and also equidistant from lines AB and AC: draw the perpendicular bisector of AB and the bisector of ∠A; P is their intersection.
+
+:mcq The locus of points 3 cm from a fixed point O is
++ a circle of radius 3 cm with centre O
+- a straight line
+- two parallel lines
+- an angle bisector
+:mcq The locus of points equidistant from two intersecting lines is
++ the pair of angle bisectors
+- the perpendicular bisector
+- a circle
+- a parallel line
+:mcq The point equidistant from the vertices of a triangle is the
++ circumcentre
+- incentre
+- centroid
+- orthocentre
+:mcq The point equidistant from the sides of a triangle is the
++ incentre
+- circumcentre
+- centroid
+- mid-point of a side
+:tf The locus of points equidistant from two points is the perpendicular bisector of the line joining them. | T
 
 @unit circles | Circles and tangents | bank: Circles
 @lesson Angle properties of circles
@@ -501,6 +890,30 @@ The angle between a tangent and a chord equals the angle in the **alternate segm
 - 180°
 - 60°
 - 45°
+
+@lesson Tangent, secant and alternate segment sums
+:card Tangent and secant properties
+A **tangent is perpendicular to the radius** at the point of contact.
+The two **tangents from an external point are equal**, and they make **equal angles** with the line joining the point to the centre.
+**Intersecting chords**: if chords AB and CD meet at P inside, **PA × PB = PC × PD**.
+**Tangent-secant**: if PT is a tangent and PAB a secant, **PT² = PA × PB**.
+**Alternate segment theorem**: the angle between a tangent and a chord equals the angle in the **alternate segment**.
+
+:card Worked examples
+**Q**: PT is a tangent; PAB is a secant with PA = 4 cm and AB = 5 cm. PT² = 4 × 9 = 36 → **PT = 6 cm**.
+**Q**: Chords AB and CD intersect at P; PA = 3, PB = 8, PC = 4. PD = 3 × 8 ÷ 4 = **6**.
+**Q**: Tangents PA and PB from P; ∠APB = 70°. Then ∠AOB = 180° − 70° = **110°** (OAPB is a cyclic quadrilateral with two right angles).
+
+:num A tangent from a point 13 cm from the centre of a circle of radius 5 cm. Find the tangent length in cm. | 12 | cm
+:num Chords AB and CD meet at P. PA = 6, PB = 4, PC = 8. Find PD. | 3 | 
+:num PAB is a secant with PA = 3 cm and PB = 12 cm. Find the tangent PT in cm. | 6 | cm
+:num Tangents from P make an angle of 50° at P. Find the angle in degrees subtended by the contact points at the centre. | 130 | °
+:mcq The angle between a tangent and the radius at the point of contact is
++ 90°
+- 45°
+- 60°
+- 180°
+:tf The opposite angles of a cyclic quadrilateral add up to 180°. | T
 
 @unit constructions | Constructions | bank: Constructions
 @lesson Tangents and circles by construction
@@ -565,6 +978,26 @@ Water **rising in a cylinder** when a solid is dropped in: πR²h = volume of th
 - CSA of cone only
 - volume of cone + volume of hemisphere
 
+@lesson Mensuration formulas and conversions
+:card Formulas
+**Cylinder**: CSA 2πrh; TSA 2πr(r + h); volume πr²h. **Hollow cylinder**: volume π(R² − r²)h.
+**Cone**: slant height l = √(r² + h²); CSA πrl; TSA πr(l + r); volume ⅓πr²h.
+**Sphere**: SA 4πr²; volume (4/3)πr³. **Hemisphere**: CSA 2πr²; TSA 3πr²; volume (2/3)πr³.
+**Conversions**: 1 m³ = 1000 L; 1 L = 1000 cm³.
+**Recasting**: volume stays the same. Number of small solids = big volume ÷ small volume.
+
+:card Worked examples
+**Q**: A metal sphere of radius 6 cm is melted into a cylinder of radius 4 cm. Height? (4/3)π6³ = π4²h → 288 = 16h → **h = 18 cm**.
+**Q**: How many spheres of radius 1 cm can be made from a sphere of radius 4 cm? (4/1)³ = **64**.
+**Q**: A cone of height 24 cm and radius 7 cm: l = √(49 + 576) = **25 cm**; CSA = 22/7 × 7 × 25 = **550 cm²**.
+
+:num A cylinder has radius 7 cm and height 10 cm. Find its volume in cm³ (π = 22/7). | 1540 | cm³
+:num Find the slant height in cm of a cone with radius 5 cm and height 12 cm. | 13 | cm
+:num How many lead balls of radius 1 cm can be made from a sphere of radius 3 cm? | 27 | 
+:num A cone and a cylinder have the same base and height. The cylinder holds 300 cm³. How much in cm³ does the cone hold? | 100 | cm³
+:num Find the total surface area in cm² of a hemisphere of radius 7 cm (π = 22/7). | 462 | cm²
+:tf When a solid is melted and recast, its volume stays the same. | T
+
 @section Trigonometry
 @unit trig | Trigonometric identities | bank: Trigonometry
 @lesson Identities
@@ -616,6 +1049,29 @@ $ (sec²θ − 1)(cosec²θ − 1) = tan²θ · cot²θ = 1
 - 2
 = cos 55° = cos(90° − 35°) = sin 35°.
 
+@lesson Identities: proof strategies
+:card Identities and strategy
+$ sin²θ + cos²θ = 1;  1 + tan²θ = sec²θ;  1 + cot²θ = cosec²θ
+**Strategy**: start from the **more complicated side**; convert everything to **sin and cos**; use (a + b)(a − b) = a² − b²; take LCM for fractions; multiply by the **conjugate**.
+**Complementary angles**: sin(90° − θ) = cos θ; tan(90° − θ) = cot θ; sec(90° − θ) = cosec θ.
+
+:card Worked proofs
+**Prove**: (1 − cos²A) cosec²A = 1. LHS = sin²A × 1/sin²A = **1**.
+**Prove**: (sin A)/(1 + cos A) + (1 + cos A)/(sin A) = 2 cosec A. LCM: [sin²A + (1 + cos A)²] ÷ [sin A (1 + cos A)] = [sin²A + 1 + 2cos A + cos²A] ÷ [...] = [2 + 2 cos A] ÷ [sin A (1 + cos A)] = 2/sin A = **2 cosec A**.
+**Prove**: √((1 + sin A)/(1 − sin A)) = sec A + tan A. Multiply inside by (1 + sin A): √((1 + sin A)²/cos²A) = (1 + sin A)/cos A = **sec A + tan A**.
+**Evaluate**: sin 35°/cos 55° = sin 35°/sin 35° = **1**.
+
+:num Find the value of sin²30° + cos²30°. | 1 | 
+:num Find the value of sec²60° − tan²60°. | 1 | 
+:num Find tan 45° + sin 30° as a decimal. | 1.5 | 
+:num Evaluate cos 40° ÷ sin 50°. | 1 | 
+:mcq (1 + tan²θ) cos²θ equals
++ 1
+- sin²θ
+- tan²θ
+- 0
+:tf sin(90° − θ) = cos θ. | T
+
 @unit heights | Heights and distances | bank: Heights and distances
 @lesson Angles of elevation and depression
 :card Elevation and depression | diagram: math-heights
@@ -654,6 +1110,28 @@ Values: tan 30° = 1/√3 ≈ 0.577, tan 45° = 1, tan 60° = √3 ≈ 1.732. Gi
 - 20 m
 = h cot 30° − h cot 60° = 20, so h(√3 − 1/√3) = 20, giving h = 10√3 m.
 :num A 10 m pole casts a shadow when the sun's elevation is 45°. Find the shadow length in m. | 10 | m
+
+@lesson Heights and distances: setting up the figure
+:card Method
+1. Draw the figure: the **vertical** object, the **horizontal** ground, the **line of sight**.
+2. **Angle of elevation** is measured **up** from the horizontal; **angle of depression** **down** from the horizontal at the observer's eye. Angle of depression from A to B = **angle of elevation from B to A** (alternate angles).
+3. Use **tan** when the height and horizontal distance are involved.
+Values: tan 30° = 1/√3 ≈ 0.577; tan 45° = 1; tan 60° = √3 ≈ 1.732.
+
+:card Worked examples
+**Q**: From a point 30 m from the foot of a tower, the elevation of the top is 60°. Height = 30 tan 60° = 30√3 ≈ **51.96 m**.
+**Q (two positions)**: The elevation of a tower top changes from 30° to 60° as a man walks 40 m towards it. Let height h, distance from the nearer point x. h = x√3 and h = (x + 40)/√3 → 3x = x + 40 → x = 20 → **h = 20√3 ≈ 34.64 m**.
+**Q (depression)**: From a 100 m cliff the angle of depression of a boat is 45°: distance = **100 m**.
+
+:num A ladder makes 60° with the ground and reaches 10√3 ≈ 17.32 m up a wall. Find the length of the ladder in m. | 20 | m
+:num A kite string is 100 m long and makes 30° with the ground. Find the height of the kite in m. | 50 | m
+:num From the top of a 50 m tower, the angle of depression of a car is 45°. Find the distance of the car from the tower foot in m. | 50 | m
+:mcq The angle of depression of a point from a tower top equals
++ the angle of elevation of the tower top from that point
+- 90° minus the angle of elevation
+- twice the angle of elevation
+- zero
+:tf As you walk towards a tower, the angle of elevation of its top increases. | T
 
 @section Statistics and Probability
 @unit stats | Statistics | bank: Statistics (mean and median)
@@ -701,6 +1179,34 @@ For an **even** number of values, the median is the mean of the two middle value
 - the lower limits only
 - the frequencies
 :num Find the mode of 2, 3, 3, 5, 7, 3, 8, 5. | 3 | 
+
+@lesson Mean by three methods, ogive and quartiles
+:card Mean of grouped data
+**Direct**: x̄ = Σfx ÷ Σf (x = class mark).
+**Short-cut (assumed mean A)**: d = x − A; x̄ = A + Σfd ÷ Σf.
+**Step-deviation**: t = (x − A)/i; x̄ = A + (Σft ÷ Σf) × i.
+**Class mark** = (lower + upper) ÷ 2.
+
+:card Median, quartiles and ogive
+**Ungrouped median**: arrange in order; if n is odd, the (n + 1)/2 th term; if even, the mean of the n/2 th and (n/2 + 1)th terms.
+**Ogive**: plot **upper class limits** against **cumulative frequency**; join with a smooth curve.
+From the ogive (n = Σf): **median** at n/2; **lower quartile Q₁** at n/4; **upper quartile Q₃** at 3n/4. **Inter-quartile range** = Q₃ − Q₁.
+**Mode from a histogram**: draw lines from the corners of the tallest bar to the adjacent bars; the x-value of their crossing is the mode.
+
+:card Worked example
+Marks 0–10, 10–20, 20–30, 30–40, 40–50 with frequencies 3, 5, 9, 5, 3 (Σf = 25). Class marks 5, 15, 25, 35, 45. Σfx = 15 + 75 + 225 + 175 + 135 = 625. **Mean = 25**.
+Median position = 12.5, which lies in the 20–30 class (cumulative 8, 17).
+
+:num Find the mean of 4, 7, 9, 12 and 18. | 10 | 
+:num Find the median of 3, 8, 5, 12, 10, 7. | 7.5 | 
+:num Find the class mark of the class 20–30. | 25 | 
+:num In an ogive with total frequency 80, at what cumulative frequency is the upper quartile read? | 60 | 
+:mcq An ogive is drawn using
++ upper class limits and cumulative frequency
+- class marks and frequency
+- lower limits and frequency
+- mean and median
+:tf The mode can be estimated from a histogram. | T
 
 @unit prob | Probability | bank: Probability
 @lesson Chance of an event
@@ -752,4 +1258,32 @@ Write the answer as a **fraction in lowest terms**.
 - 1/4
 - 1
 :num A bag has 3 red and 5 blue balls. One is drawn. P(red) as a decimal? | 0.375 | 
+
+@lesson Probability: full sample spaces
+:card Rules
+$ P(E) = favourable outcomes ÷ total outcomes
+0 ≤ P(E) ≤ 1. P(sure event) = 1; P(impossible) = 0. **P(not E) = 1 − P(E)**.
+**Two coins**: {HH, HT, TH, TT} (4). **Three coins**: 8 outcomes. **Two dice**: 36 outcomes.
+**Pack of 52 cards**: 4 suits (spades ♠, clubs ♣ black; hearts ♥, diamonds ♦ red) of 13 each; **12 face cards** (J, Q, K); 4 aces.
+
+:card Worked examples
+**Two dice**: P(sum 8) = {(2,6), (3,5), (4,4), (5,3), (6,2)} = **5/36**. P(doublet) = 6/36 = **1/6**. P(sum > 10) = {(5,6), (6,5), (6,6)} = 3/36 = **1/12**.
+**Cards**: P(red face card) = 6/52 = **3/26**. P(not an ace) = 48/52 = **12/13**.
+**Bag**: 5 red, 3 blue, 2 green balls. P(not red) = 5/10 = **1/2**.
+**Numbers 1 to 30**: P(multiple of 3 or 5) = {3, 6, ..., 30 (10), 5, 10, ..., 30 (6), both 15, 30 (2)} = 14/30 = **7/15**.
+
+:num Two dice are thrown. Find the probability of getting a sum of 7 (as a decimal to 3 places). | 0.167 | 
+:num Find the probability of getting at least one head when two coins are tossed (as a decimal). | 0.75 | 
+:num A card is drawn from a pack of 52. Find the number of favourable outcomes for drawing a king or a queen. | 8 | 
+:mcq The probability of getting a prime number on a die is
++ 1/2
+- 1/3
+- 2/3
+- 1/6
+:mcq The probability of an impossible event is
++ 0
+- 1
+- 1/2
+- −1
+:tf The probability of an event cannot be more than 1. | T
 
