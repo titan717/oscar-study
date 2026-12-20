@@ -196,3 +196,145 @@
 - 1/3
 - 2/3
 - 1/6
+
+@board gst
+:num A shopkeeper in Mumbai buys goods for ₹ 15 000 and sells them in Mumbai for ₹ 18 000. GST is 18%. Find the SGST he pays to the state in ₹. | 270 | ₹
+:num A retailer buys an article for ₹ 4000 (GST 12% extra) from another state and sells it within his state for ₹ 5000 plus GST. Find the net GST (IGST credit used) he pays in ₹. | 120 | ₹
+:mcq A Delhi dealer sells to a Haryana dealer. The tax charged is
++ IGST
+- CGST and SGST
+- only CGST
+- no tax
+@board banking
+:num Mohan deposits ₹ 800 per month for 3 years in an RD at 6%. Find the interest in ₹. | 2664 | ₹
+:num Find the maturity value in ₹ of ₹ 800 per month for 3 years at 6%. | 31464 | ₹
+:num An RD of ₹ 250 per month for x months at 8% earns ₹ 500 interest. Find x. | 24 | months
+@board shares
+:num A man buys ₹ 75 shares at ₹ 100. The dividend is 12%. Find his return in %. | 9 | %
+:num Find the investment in ₹ needed to get an annual income of ₹ 1500 from ₹ 100 shares paying 10% bought at ₹ 120. | 18000 | ₹
+:mcq Which is the better investment: 10% ₹ 100 shares at ₹ 125, or 8% ₹ 50 shares at ₹ 40?
++ the 8% shares at ₹ 40 (return 10%)
+- the 10% shares at ₹ 125 (return 8%)
+- both give the same return
+- cannot be compared
+@board inequations
+:num Solve −1 ≤ 3 + 4x < 23, x ∈ I. How many integers are in the solution set? | 6 | 
+:mcq The solution set of 2x + 3 ≥ x + 5 > 3, x ∈ R, is
++ x ≥ 2
+- x > −2
+- −2 < x ≤ 2
+- x ≤ 2
+@board quadratic
+:num A shopkeeper buys books for ₹ 80. If he had bought 4 more for the same money, each would cost ₹ 1 less. How many books did he buy? | 16 | 
+:num The sum of a number and its reciprocal is 10/3. Find the larger number. | 3 | 
+:num Solve 3x² − x − 7 = 0 and give the positive root to 2 decimal places. | 1.70 | 
+:mcq The roots of 2x² − 4x + 3 = 0 are
++ not real
+- real and equal
+- real and distinct
+- both zero
+@board ratio
+:num If x : y = 4 : 5, find (3x + 2y) ÷ (2x + y) as a decimal to 2 places. | 1.69 | 
+:num What number must be added to 6, 15, 20 and 43 so that they are in proportion? | 3 | 
+:mcq If b is the mean proportional between a and c, then
++ b² = ac
+- a² = bc
+- c² = ab
+- b = a + c
+@board factor
+:num Find a if (x − 2) is a factor of 2x³ − x² − ax − 2. | 5 | 
+:mcq The factors of 2x³ + x² − 13x + 6 are
++ (x − 2)(x + 3)(2x − 1)
+- (x + 2)(x − 3)(2x + 1)
+- (x − 2)(x − 3)(2x − 1)
+- (x + 2)(x + 3)(2x + 1)
+:num Find the remainder when x³ + 3x² − 5x + 4 is divided by (x − 1). | 3 | 
+@board matrices
+:num If A = [[2, 3], [5, 7]], find the element in row 1, column 2 of A². | 27 | 
+:mcq If A = [[1, 0], [0, 1]], then A² equals
++ A
+- 2A
+- zero matrix
+- −A
+:num If [[x, 0], [0, y]] [[2], [3]] = [[4], [9]], find x + y. | 5 | 
+@board ap
+:num The 5th term of an AP is 20 and the sum of its 7th and 11th terms is 64. Find the common difference. | 3 | 
+:num How many terms of 5, 9, 13, ... make a sum of 230? | 10 | 
+:num Find the sum of all three-digit numbers divisible by 9. | 55350 | 
+@board gp
+:num The sum of the first 4 terms of a GP with a = 2 and r = 3 is | 80 | 
+:num Find the 7th term of the GP 64, 32, 16, ... | 1 | 
+:mcq If x, 2x + 2, 3x + 3 are in GP, x is
++ −4
+- 4
+- −1
+- 1
+@board reflection
+:num A(3, 2) is reflected in the x-axis to B. Then B is reflected in the origin to C. Find the y-coordinate of C. | 2 | 
+:mcq The image of P(a, b) in the line y = 2 is (3, 5). Then (a, b) is
++ (3, −1)
+- (3, 1)
+- (−3, 5)
+- (1, 5)
+@board section
+:num Find the ratio k in k : 1 in which (1, 3) divides the join of (−1, 7) and (4, −3). | 0.67 | 
+:num The centroid of a triangle with vertices (3, 4), (x, 6) and (5, y) is (4, 5). Find x + y. | 9 | 
+:mcq The mid-point of (−2, 4) and (6, −8) is
++ (2, −2)
+- (4, −4)
+- (2, 2)
+- (−2, 2)
+@board line
+:num Find the slope of the line perpendicular to the line joining (2, 5) and (4, 9). | -0.5 | 
+:num The line through (k, 3) and (2, 7) has slope 2. Find k. | 0 | 
+:mcq The equation of the line with slope −1 and y-intercept 4 is
++ x + y = 4
+- x − y = 4
+- y = x − 4
+- y = −x − 4
+@board similarity
+:num △ABC ~ △DEF, AB = 6 cm, DE = 9 cm. If area of △DEF is 54 cm², find the area of △ABC in cm². | 24 | cm²
+:num A model of a tank is made to scale 1 : 50. The model holds 2 litres. How many cubic metres does the real tank hold? | 250 | m³
+@board circles
+:num ABCD is a cyclic quadrilateral with ∠A = 75°. Find ∠C in degrees. | 105 | °
+:num In a circle, the angle at the centre on arc AB is 140°. Find the angle in degrees subtended by AB at a point on the major arc. | 70 | °
+:mcq The angle in a semicircle is
++ 90°
+- 180°
+- 60°
+- 45°
+@board mensuration
+:num A solid consists of a cone on a hemisphere, both of radius 3.5 cm. Total height 9.5 cm. Find its volume in cm³ (π = 22/7, give to nearest whole). | 167 | cm³
+:num A hollow cylindrical pipe is 21 cm long; external and internal radii are 5 cm and 4 cm. Find its volume in cm³ (π = 22/7). | 594 | cm³
+:num Water flows at 6 km/h through a pipe of radius 7 cm. Find the volume in litres that flows in 10 minutes (π = 22/7). | 15400 | L
+@board trig
+:mcq (sec A − tan A)(sec A + tan A) equals
++ 1
+- 0
+- sec²A
+- tan²A
+:mcq √((1 − cos A)/(1 + cos A)) equals
++ cosec A − cot A
+- cosec A + cot A
+- sec A − tan A
+- sin A
+:num Evaluate 2 tan 45° + cos 60° − sin 30°. | 2 | 
+@board heights
+:num The shadow of a tower is 30 m when the sun's elevation is 30° and x m when it is 60°. Find x in m. | 10 | m
+:num From the top of a 60 m building, the angles of depression of the top and bottom of a tower are 30° and 60°. Find the tower's height in m. | 40 | m
+@board stats
+:num The mean of 6, 8, x + 2, 10, 2x − 1 and 2 is 9. Find x. | 9 | 
+:num Find the median of 12, 7, 9, 15, 10, 8, 11. | 10 | 
+:mcq For a frequency distribution, the upper quartile is read from the ogive at
++ 3n/4
+- n/2
+- n/4
+- n
+@board prob
+:num A bag has 6 red and 4 green balls. Find the probability of drawing a green ball (as a decimal). | 0.4 | 
+:num Two dice are thrown. Find the probability that the product of the numbers is 6 (as a decimal to 3 places). | 0.111 | 
+:mcq From a pack of 52 cards, the probability of getting a black king is
++ 1/26
+- 1/13
+- 1/52
+- 1/4
