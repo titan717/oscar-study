@@ -182,6 +182,61 @@ Precedence: unary, then * / %, then + −, then relational, then logical, then a
 - ++
 :tf The expression (5 > 3 && 2 > 4) is true. | F
 
+@lesson Tracing tricky expressions
+:card Prefix, postfix and shorthand
+**Postfix** a++ gives the **old** value, then adds 1. **Prefix** ++a adds 1 first, then gives the **new** value.
+Shorthand: a += b means a = a + b, and it **casts automatically**: char c = 'A'; c += 2; makes c = 'C'.
+In a += expr, Java **saves the old value of a first**, then works out expr:
+$ int a = 10; a += a++ + --a;
+$ // saved a = 10; a++ gives 10 (a = 11); --a gives 10 (a = 10)
+$ // a = 10 + (10 + 10) = 30
+Trace on paper with a small table of each variable after every step.
+
+:card Short circuit and the ternary operator
+**&&** stops if the left side is **false**; **||** stops if the left side is **true**. The right side is then **not evaluated**, so increments in it do not happen.
+$ int a = 5; boolean b = (a > 10) && (++a > 5); // a stays 5
+**Ternary** can be nested: (8 > 5) ? (3 > 4 ? 1 : 2) : 3 gives **2**.
+
+:card Mixed types and strings
+**int / int** is integer division even if stored in a double: double d = 7 / 2; gives **3.0**. Write 7.0 / 2 to get 3.5.
+A **char in arithmetic** uses its code: 'a' + 1 is **98** ('A' is 65, 'a' is 97, '0' is 48).
+**+ with strings** works left to right: 5 + 3 + "Java" is **"8Java"**, but "Java" + 5 + 3 is **"Java53"**.
+**% keeps the sign of the left operand**: −7 % 3 is −1 and 7 % −3 is 1.
+
+:card Precedence you must know
+1. Postfix a++ a--
+2. Unary ++a --a + − !
+3. * / %
+4. + −
+5. Relational < > <= >= then == !=
+6. && then ||
+7. Ternary ?:
+8. Assignment = += −= *= /= %=
+Operators of equal precedence work **left to right**, except assignment, which works **right to left**.
+
+:num int x = 5; int y = x++ * 2 + --x; What is y? | 15 | 
+= x++ gives 5 (x = 6), 5 × 2 = 10, --x gives 5, so y = 15.
+:num int a = 10; a += a++ + --a; What is a? | 30 | 
+:num int a = 5; boolean b = (a > 10) && (++a > 5); What is a after this? | 5 | 
+:num What is the value of (8 > 5) ? (3 > 4 ? 1 : 2) : 3 ? | 2 | 
+:num int p = 'a' + 1; What is p? | 98 | 
+:mcq What is printed by System.out.println(5 + 3 + "Java");
++ 8Java
+- 53Java
+- Java8
+- Java53
+:mcq double d = 7 / 2; What is d?
++ 3.0
+- 3.5
+- 3
+- 4.0
+:mcq The value of −7 % 3 in Java is
++ −1
+- 1
+- 2
+- −2
+:tf In a || b, b is not evaluated when a is true. | T
+
 @section Control and Methods
 @unit conditionals | Conditional constructs | bank: Conditional constructs in Java
 @lesson if, else if and the ternary operator
