@@ -436,8 +436,8 @@ class _NavItem extends StatelessWidget {
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 220),
         curve: Curves.easeOutBack,
-        padding: EdgeInsets.fromLTRB(8, on ? 4 : 6, 8, on ? 3 : 6),
-        margin: const EdgeInsets.symmetric(horizontal: 3),
+        padding: EdgeInsets.fromLTRB(5, on ? 4 : 6, 5, on ? 3 : 6),
+        margin: const EdgeInsets.symmetric(horizontal: 2),
         decoration: BoxDecoration(
           color: on ? fill : Colors.transparent,
           borderRadius: BorderRadius.circular(14),
@@ -458,7 +458,8 @@ class _NavItem extends StatelessWidget {
           if (on)
             Padding(
               padding: const EdgeInsets.only(top: 1),
-              child: Text(label.toUpperCase(), maxLines: 1, overflow: TextOverflow.clip, style: DasuText.small(DasuColors.skyDark).copyWith(fontSize: 9.5, fontWeight: FontWeight.w900, letterSpacing: .4, height: 1.1)),
+              // Scale long labels (PRACTICE, PROFILE) down instead of clipping them.
+              child: FittedBox(fit: BoxFit.scaleDown, child: Text(label.toUpperCase(), maxLines: 1, softWrap: false, style: DasuText.small(DasuColors.skyDark).copyWith(fontSize: 9.5, fontWeight: FontWeight.w900, letterSpacing: .2, height: 1.1))),
             ),
         ]),
       ),
