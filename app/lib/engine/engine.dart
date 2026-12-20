@@ -1,0 +1,231 @@
+import 'dart:math';
+
+import '../data/content.dart';
+import '../data/progress.dart';
+
+enum NodeKind { lesson, practice, chest, test }
+
+enum NodeState { locked, active, done }
+
+class PathNode {
+  final String id;
+  final NodeKind kind;
+  final String title;
+  final Unit unit;
+  final Lesson? lesson;
+  final int index; // position inside the unit
+  NodeState state = NodeState.locked;
+  PathNode(this.id, this.kind, this.title, this.unit, this.lesson, this.index);
+}
+
+class UnitPath {
+  final Unit unit;
+  final int number;
+  final List<PathNode> nodes;
+  UnitPath(this.unit, this.number, this.nodes);
+  bool get done => nodes.every((n) => n.state == NodeState.done);
+  int get doneCount => nodes.where((n) => n.state == NodeState.done).length;
+}
+
+/// Builds the Duolingo-style single path for a subject: for every unit
+/// lesson nodes, a practice node, a reward chest and a unit test trophy.
+List<UnitPath> buildPath(List<Unit> units, Progress p) {
+  final out = <UnitPath>[];
+  var number = 0;
+  for (final u in units) {
+    number++;
+    final nodes = <PathNode>[];
+    var i = 0;
+    for (final l in u.lessons) {
+      nodes.add(PathNode('${l.id}#L', NodeKind.lesson, l.title, u, l, i++));
+      if (nodes.length == 2) nodes.add(PathNode('${u.id}#C', NodeKind.chest, 'Reward chest', u, null, i++));
+    }
+    if (u.bank.length + u.lessons.fold<int>(0, (n, l) => n + l.questions.length) >= 8) {
+      nodes.add(PathNode('${u.id}#P', NodeKind.practice, 'Practice: ${u.title}', u, null, i++));
+    }
+    if (!nodes.any((n) => n.kind == NodeKind.chest)) nodes.add(PathNode('${u.id}#C', NodeKind.chest, 'Reward chest', u, null, i++));
+    nodes.add(PathNode('${u.id}#T', NodeKind.test, 'Unit ${number} review', u, null, i++));
+    out.add(UnitPath(u, number, nodes));
+  }
+  // Linear unlock: first not-done node is active, the rest locked.
+  var activeSet = false;
+  for (final up in out) {
+    for (final n in up.nodes) {
+      final done = n.kind == NodeKind.chest ? p.chests.contains(n.id) : p.nodeDone(n.id);
+      if (done) {
+        n.state = NodeState.done;
+      } else if (!activeSet) {
+        n.state = NodeState.active;
+        activeSet = true;
+      } else {
+        n.state = NodeState.locked;
+      }
+    }
+  }
+  return out;
+}
+
+/// One step of a session: a teaching card or a question.
+class Step {
+  final TeachCard? card;
+  final Question? question;
+  final bool review; // a retry of a question missed earlier in this session
+  Step.card(this.card)
+      : question = null,
+        review = false;
+  Step.q(this.question, {this.review = false}) : card = null;
+  bool get isCard => card != null;
+}
+
+enum SessionKind { lesson, practice, test, review, mistakes, drill, jump, placement }
+
+class Session {
+  final SessionKind kind;
+  final String nodeId;
+  final String title;
+  final List<Step> steps;
+  final bool usesHearts;
+  final int? seconds; // time limit for drills
+  final String? subject;
+  Session({required this.kind, required this.nodeId, required this.title, required this.steps, this.usesHearts = true, this.seconds, this.subject});
+  int get questionCount => steps.where((s) => !s.isCard).length;
+}
+
+int _targetDifficulty(double mastery) => mastery < .4 ? 1 : (mastery < .75 ? 2 : 3);
+
+List<Question> _pickBank(List<Question> pool, int n, double mastery, Progress p, Random r) {
+  if (pool.isEmpty || n <= 0) return [];
+  final target = _targetDifficulty(mastery);
+  final scored = [...pool]..shuffle(r);
+  double score(Question q) {
+    final s = p.srs[q.id];
+    var v = -(q.difficulty - target).abs() * 1.0;
+    if (s == null) v += .6; // fresh questions first
+    if (s != null && s.box >= 3) v -= 1.2; // already well known
+    if (s != null && s.wrong > 0) v += .4;
+    return v + r.nextDouble() * .5;
+  }
+
+  scored.sort((a, b) => score(b).compareTo(score(a)));
+  return scored.take(n).toList();
+}
+
+/// Lesson: teach cards interleaved with the authored questions, then a few
+/// adaptive bank questions. Repeats of a finished lesson skip the cards.
+Session lessonSession(PathNode node, Progress p) {
+  final l = node.lesson!;
+  final r = Random();
+  final repeat = p.nodeDone(node.id);
+  final steps = <Step>[];
+  final authored = [...l.questions];
+  final cards = repeat ? <TeachCard>[] : l.cards;
+  // Show each card, then 1–3 of the related questions, so learning is "teach a bit, test a bit".
+  final per = cards.isEmpty ? 0 : (authored.length / cards.length).ceil().clamp(1, 4);
+  var qi = 0;
+  for (final c in cards) {
+    steps.add(Step.card(c));
+    for (var k = 0; k < per && qi < authored.length; k++) {
+      steps.add(Step.q(authored[qi++]));
+    }
+  }
+  final rest = authored.sublist(qi)..shuffle(r);
+  steps.addAll(rest.map((q) => Step.q(q)));
+  final m = p.unitMastery(node.unit.id);
+  final extra = _pickBank(node.unit.bank, repeat ? 6 : max(2, 9 - authored.length), m, p, r);
+  steps.addAll(extra.map((q) => Step.q(q)));
+  if (repeat) {
+    final qs = steps.where((s) => !s.isCard).toList()..shuffle(r);
+    return Session(kind: SessionKind.lesson, nodeId: node.id, title: l.title, steps: qs.take(10).toList(), subject: node.unit.id.split('.').first);
+  }
+  return Session(kind: SessionKind.lesson, nodeId: node.id, title: l.title, steps: steps, subject: node.unit.id.split('.').first);
+}
+
+Session practiceSession(PathNode node, Progress p) {
+  final r = Random();
+  final pool = node.unit.allQuestions;
+  final qs = _pickBank(pool, 10, p.unitMastery(node.unit.id), p, r);
+  return Session(kind: SessionKind.practice, nodeId: node.id, title: 'Practice', steps: qs.map((q) => Step.q(q)).toList(), subject: node.unit.id.split('.').first);
+}
+
+Session unitTest(PathNode node, Progress p) {
+  final r = Random();
+  final pool = node.unit.allQuestions;
+  final hard = _pickBank(pool, 12, max(.8, p.unitMastery(node.unit.id)), p, r);
+  return Session(kind: SessionKind.test, nodeId: node.id, title: '${node.unit.title}: unit review', steps: hard.map((q) => Step.q(q)).toList(), subject: node.unit.id.split('.').first);
+}
+
+/// "Jump here": test out of a unit. Passing marks the whole unit as done.
+Session jumpTest(Unit u, Progress p) {
+  final r = Random();
+  final qs = _pickBank(u.allQuestions, 10, .9, p, r);
+  return Session(kind: SessionKind.jump, nodeId: u.id, title: 'Jump ahead: ${u.title}', steps: qs.map((q) => Step.q(q)).toList(), usesHearts: false, subject: u.id.split('.').first);
+}
+
+/// Spaced-repetition review across all subjects the learner picked.
+Future<Session> reviewSession(Progress p, {int n = 12}) async {
+  final repo = ContentRepo.instance;
+  final due = p.dueIds().toSet();
+  final all = <Question>[];
+  for (final s in p.subjects.isEmpty ? repo.subjects.map((e) => e.id) : p.subjects) {
+    all.addAll(await repo.allQuestions(s));
+  }
+  final r = Random();
+  var picked = all.where((q) => due.contains(q.id)).toList()..shuffle(r);
+  if (picked.length < n) {
+    // Top up with weakest-unit questions.
+    final weak = [...all]..sort((a, b) => p.unitMastery(a.unit).compareTo(p.unitMastery(b.unit)));
+    final seen = picked.map((q) => q.id).toSet();
+    for (final q in weak.take(400).toList()..shuffle(r)) {
+      if (picked.length >= n) break;
+      if (seen.add(q.id)) picked.add(q);
+    }
+  }
+  picked = picked.take(n).toList();
+  return Session(kind: SessionKind.review, nodeId: '', title: 'Smart review', steps: picked.map((q) => Step.q(q)).toList(), usesHearts: false);
+}
+
+Future<Session> mistakesSession(Progress p) async {
+  final repo = ContentRepo.instance;
+  final want = p.mistakes.take(40).toSet();
+  final all = <Question>[];
+  for (final s in repo.subjects) {
+    all.addAll((await repo.allQuestions(s.id)).where((q) => want.contains(q.id)));
+  }
+  all.shuffle();
+  return Session(kind: SessionKind.mistakes, nodeId: '', title: 'Fix your mistakes', steps: all.take(10).map((q) => Step.q(q)).toList(), usesHearts: false);
+}
+
+Future<Session> drillSession(Progress p, String subjectId, {int seconds = 120}) async {
+  final qs = (await ContentRepo.instance.allQuestions(subjectId)).where((q) => q.type == 'mcq' || q.type == 'tf' || q.type == 'num').toList()..shuffle();
+  return Session(kind: SessionKind.drill, nodeId: '', title: 'Speed drill', steps: qs.take(40).map((q) => Step.q(q)).toList(), usesHearts: false, seconds: seconds, subject: subjectId);
+}
+
+Future<Session> unitPractice(Progress p, Unit u) async {
+  final qs = _pickBank(u.allQuestions, 10, p.unitMastery(u.id), p, Random());
+  return Session(kind: SessionKind.practice, nodeId: '', title: u.title, steps: qs.map((q) => Step.q(q)).toList(), usesHearts: false, subject: u.id.split('.').first);
+}
+
+/// Normalises an answer for comparison: lower case, trimmed, no spaces or trailing dot.
+String norm(String s) => s.toLowerCase().replaceAll(RegExp(r'\s+'), ' ').replaceAll(RegExp(r'[.]$'), '').trim();
+
+bool checkNumeric(String given, String answer) {
+  final g = double.tryParse(given.replaceAll(',', '').trim());
+  final a = double.tryParse(answer.replaceAll(',', '').trim());
+  if (g == null || a == null) return norm(given) == norm(answer);
+  final tol = max(1e-6, a.abs() * 0.01);
+  return (g - a).abs() <= tol;
+}
+
+/// Weakest units across the learner's subjects, for the "For you" card.
+Future<List<({Unit unit, double mastery, String subject})>> weakUnits(Progress p, {int n = 3}) async {
+  final repo = ContentRepo.instance;
+  final out = <({Unit unit, double mastery, String subject})>[];
+  for (final s in p.subjects) {
+    for (final u in await repo.units(s)) {
+      if (!p.mastery.containsKey(u.id)) continue;
+      out.add((unit: u, mastery: p.unitMastery(u.id), subject: s));
+    }
+  }
+  out.sort((a, b) => a.mastery.compareTo(b.mastery));
+  return out.take(n).toList();
+}

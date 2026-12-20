@@ -1,0 +1,466 @@
+@subject physics
+name: Physics
+short: Physics
+paper: Science Paper 1
+code: 521
+color: #A560E8
+group: core
+blurb: Forces, light, sound, electricity and the nucleus
+
+@section Mechanics
+@unit force | Force | bank: Force (moment of a force); Force
+@lesson Turning effect of a force
+:card Moment of a force | diagram: phy-moment
+A force can turn a body about a fixed point called the **pivot** or fulcrum.
+The turning effect is the **moment of force**. It is bigger when the force is bigger or when it acts farther from the pivot.
+$ Moment = Force × perpendicular distance
+SI unit: **N m**. Anticlockwise moments are taken as positive, clockwise as negative.
+
+:card Principle of moments
+When a body is in rotational equilibrium:
+$ Sum of clockwise moments = Sum of anticlockwise moments
+A see-saw balances when a lighter child sits farther from the pivot. This is how a beam balance works.
+
+:mcq The SI unit of moment of force is
++ N m
+- N/m
+- J s
+- kg m
+= Moment = force (N) × distance (m), so the unit is newton metre.
+:tf A force whose line of action passes through the pivot produces no rotation. | T
+= Perpendicular distance from the pivot is zero, so the moment is zero.
+:fill Opening a door is easier when you push ___ from the hinges. | far | near, at, under
+= A larger distance gives a larger moment for the same force.
+:num A force of 20 N acts 0.5 m from the pivot. Find the moment in N m. | 10 | N m
+= Moment = 20 × 0.5 = 10 N m.
+:num On a balanced metre rule, 40 g hangs 20 cm left of the pivot. How far to the right (cm) must 20 g hang? | 40 | cm
+= 40 × 20 = 20 × d, so d = 40 cm.
+
+@lesson Couple, centre of gravity and circular motion
+:card Couple | diagram: phy-couple
+Two equal and opposite parallel forces acting on a body form a **couple**. A couple produces rotation only, never linear motion.
+$ Moment of couple = F × d (arm of couple)
+Examples: turning a steering wheel, a tap, or winding a clock key.
+
+:card Centre of gravity
+The **centre of gravity** is the point where the whole weight of the body appears to act. For a uniform rod it is at the middle; for a ring it lies at the centre, outside the material.
+
+:card Uniform circular motion | diagram: phy-circular
+In uniform circular motion **speed stays the same but velocity changes** because the direction keeps changing. So it is an accelerated motion.
+The force towards the centre is the **centripetal force**. Centrifugal force is not a real force; it is felt only in the rotating frame.
+
+:mcq A couple acting on a body produces
++ only rotational motion
+- only linear motion
+- both linear and rotational motion
+- no motion at all
+= The two forces cancel for translation but their moments add.
+:tf In uniform circular motion the velocity remains constant. | F
+= Direction changes every instant, so velocity changes.
+:mcq The centre of gravity of a ring lies
++ at its centre, outside the material
+- on the ring itself
+- at the top of the ring
+- it has no centre of gravity
+:match Match the example with the idea
+Steering wheel = Couple
+See-saw balanced = Principle of moments
+Stone whirled on a string = Centripetal force
+Uniform metre rule = Centre of gravity at 50 cm
+
+@unit work | Work, energy and power | bank: Work, energy and power
+@lesson Work and power
+:card Work | diagram: phy-work
+Work is done only when a force moves its point of application.
+$ W = F × s × cos θ
+If the force is perpendicular to the displacement (θ = 90°), **no work** is done. A coolie walking on level ground with a load on his head does no work against gravity.
+SI unit: **joule (J)**. 1 J = 1 N × 1 m. Other units: erg (1 J = 10⁷ erg).
+
+:card Power | diagram: phy-power
+Power is the **rate of doing work**.
+$ P = W / t
+SI unit: **watt (W)**. 1 horse power (HP) = 746 W.
+Energy is the capacity to do work; its commercial unit is the **kilowatt hour** (kWh). 1 kWh = 3.6 × 10⁶ J.
+
+:num A force of 10 N moves a box 5 m in its own direction. Work done in joules? | 50 | J
+= W = F × s = 10 × 5 = 50 J.
+:tf A satellite in a circular orbit does work against gravity. | F
+= Gravity is perpendicular to its motion, so work done is zero.
+:mcq Which is the commercial unit of energy?
++ kilowatt hour
+- kilowatt
+- joule per second
+- watt
+:num A 60 kg boy climbs 10 m stairs in 20 s. Power in watts? (g = 10 m/s²) | 300 | W
+= Work = mgh = 60 × 10 × 10 = 6000 J. P = 6000/20 = 300 W.
+:fill 1 horse power equals ___ watts. | 746 | 1000, 100, 476
+:num How many joules are there in 1 kWh? Give the answer in millions (× 10⁶). | 3.6 | × 10⁶ J
+
+@lesson Energy and its conservation
+:card Kinetic and potential energy | diagram: phy-energy
+**Potential energy** is energy due to position: U = mgh.
+**Kinetic energy** is energy due to motion: K = ½ m v².
+For a freely falling body, potential energy changes into kinetic energy but their **sum stays constant** (ignoring air resistance).
+
+:card Energy changes
+A loudspeaker turns electrical energy into sound. A microphone turns sound into electrical. A solar cell turns light into electrical. A dynamo turns mechanical into electrical. An electric motor turns electrical into mechanical.
+$ p = √(2mK)  (momentum from kinetic energy)
+
+:mcq If the speed of a body is doubled, its kinetic energy becomes
++ 4 times
+- 2 times
+- half
+- 8 times
+= K ∝ v², so 2² = 4.
+:match Match the device with its energy change
+Microphone = Sound to electrical
+Electric motor = Electrical to mechanical
+Solar cell = Light to electrical
+Dynamo = Mechanical to electrical
+:tf At the highest point of its path, a ball thrown upwards has maximum potential energy. | T
+:num A 2 kg ball moves at 3 m/s. Its kinetic energy in joules? | 9 | J
+= K = ½ × 2 × 3² = 9 J.
+
+@unit machines | Machines | bank: Machines
+@lesson Levers and pulleys
+:card Mechanical advantage and efficiency
+A machine lets us apply a small effort to move a big load or changes the direction of the force.
+$ MA = Load / Effort
+$ VR = distance moved by effort / distance moved by load
+$ Efficiency η = MA / VR
+For an ideal machine η = 100% so MA = VR. Real machines lose energy to friction.
+
+:card Three classes of levers | diagram: phy-lever
+**Class I**: fulcrum in between (scissors, see-saw). MA can be more, equal or less than 1.
+**Class II**: load in between (nut cracker, wheelbarrow). MA is always more than 1.
+**Class III**: effort in between (tongs, human forearm). MA is always less than 1, but it gains speed.
+
+:card Pulleys | diagram: phy-pulley
+A **single fixed pulley** only changes direction: ideal MA = 1.
+A **single movable pulley** has ideal MA = 2.
+In a block and tackle with n pulleys, ideal MA = VR = n.
+
+:mcq A wheelbarrow is a lever of
++ class II
+- class I
+- class III
+- none of these
+:mcq Our forearm acts as a lever of
++ class III
+- class II
+- class I
+- no class
+= Effort (biceps) acts between the elbow (fulcrum) and the load (hand).
+:tf A single fixed pulley gives a mechanical advantage of 2. | F
+= Ideal MA is 1; it only changes the direction of the effort.
+:num A machine has MA 4 and VR 5. Efficiency in percent? | 80 | %
+= η = 4/5 = 0.8 = 80%.
+:match Match the lever with its class
+Scissors = Class I
+Nut cracker = Class II
+Sugar tongs = Class III
+Bottle opener = Class II
+:fill In a block and tackle system with 4 pulleys, the velocity ratio is ___. | 4 | 2, 8, 1
+
+@section Light
+@unit refraction | Refraction at a plane surface | bank: Refraction of light; Light
+@lesson Bending of light
+:card Refraction | diagram: phy-refraction
+Light bends when it passes from one medium into another because its speed changes.
+Going from rarer to denser (air to glass) it bends **towards the normal**.
+$ μ = sin i / sin r = speed in vacuum / speed in medium
+Refractive index of glass ≈ 1.5, water ≈ 1.33.
+
+:card Critical angle and total internal reflection | diagram: phy-tir
+When light goes from denser to rarer and the angle of incidence exceeds the **critical angle**, all the light reflects back. This is **total internal reflection**.
+$ μ = 1 / sin C
+Examples: sparkling diamond, mirage, optical fibres, totally reflecting prisms.
+
+:mcq A ray of light going from air into glass bends
++ towards the normal
+- away from the normal
+- along the surface
+- does not bend at all
+:tf Refractive index of a medium does not depend on the colour of light. | F
+= It is more for violet and less for red.
+:mcq The critical angle for glass is 42° (sin 42° ≈ 0.67). Its refractive index is about
++ 1.5
+- 1.33
+- 2.4
+- 0.67
+= μ = 1 / sin C = 1 / 0.67 ≈ 1.5.
+:order Conditions for total internal reflection, from first to check to last
+Light travels from a denser to a rarer medium
+Angle of incidence is more than the critical angle
+All the light is reflected back into the denser medium
+:mcq A coin in a bucket of water appears raised because of
++ refraction
+- reflection
+- dispersion
+- total internal reflection
+
+@unit lenses | Refraction through a lens | bank: Lenses
+@lesson Convex and concave lenses
+:card Convex lens | diagram: phy-convex
+A convex lens is thicker at the middle. It **converges** parallel rays to its principal focus F.
+Object beyond 2F gives a real, inverted, smaller image (camera). Object between F and the lens gives a virtual, erect, magnified image (simple microscope or magnifying glass).
+
+:card Concave lens | diagram: phy-concave
+A concave lens is thinner at the middle and **diverges** light. Its image is always **virtual, erect and diminished**, between the lens and F.
+$ 1/v − 1/u = 1/f    m = v/u
+$ Power P = 1 / f (in metres), unit dioptre (D)
+Convex lens: + power. Concave lens: − power.
+
+:mcq A magnifying glass is a
++ convex lens with object within its focal length
+- concave lens with object at 2F
+- convex lens with object at infinity
+- concave lens with object at F
+:tf A concave lens can form a real image of a real object. | F
+:num A lens has focal length 25 cm. Its power in dioptres is | 4 | D
+= P = 1/0.25 m = +4 D (convex).
+:match Match the object position (convex lens) with the image
+At infinity = Point image at F
+Beyond 2F = Diminished, real, between F and 2F
+At 2F = Same size at 2F
+Between F and lens = Virtual, magnified, erect
+:fill A lens with negative power is a ___ lens. | concave | convex, plano, cylindrical
+
+@unit spectrum | Spectrum | bank: Spectrum
+@lesson Dispersion and the electromagnetic spectrum
+:card Dispersion through a prism | diagram: phy-spectrum
+White light splits into seven colours (VIBGYOR) through a prism. This is **dispersion**.
+It happens because the refractive index of glass is different for each colour: **violet bends most, red least**.
+
+:card Electromagnetic spectrum | diagram: phy-em-spectrum
+All electromagnetic waves travel at 3 × 10⁸ m/s in vacuum.
+Order by increasing wavelength: γ-rays, X-rays, ultraviolet, visible, infrared, microwaves, radio waves.
+**UV** kills germs and gives vitamin D. **Infrared** is heat radiation, used in remote controls and night vision. **X-rays** show bones.
+
+:order Arrange in order of increasing wavelength
+γ-rays
+X-rays
+Ultraviolet
+Visible light
+Infrared
+:mcq Which colour deviates the most in a prism?
++ violet
+- red
+- yellow
+- green
+:mcq Which radiation is used to sterilise surgical instruments?
++ ultraviolet
+- infrared
+- radio waves
+- microwaves
+:tf The speed of all electromagnetic waves in vacuum is the same. | T
+:match Match the radiation with its use
+Infrared = TV remote control
+X-rays = Detect fractures
+Ultraviolet = Kill germs
+Radio waves = Broadcasting
+
+@section Sound
+@unit sound | Sound | bank: Sound (wave equation); Sound (echo); Sound
+@lesson Echo and wave equation
+:card Wave equation | diagram: phy-wave
+Sound is a mechanical wave and needs a medium.
+$ v = f × λ
+Speed of sound in air ≈ 330–340 m/s. It is fastest in solids and slowest in gases.
+
+:card Echo | diagram: phy-echo
+An echo is sound reflected from a distant surface. To hear a distinct echo the reflecting surface must be at least **17 m** away (in air at 340 m/s), because the sensation of sound lasts 0.1 s.
+$ distance = (speed × time) / 2
+Uses: SONAR, finding depth of sea, ultrasound scans.
+
+:num A sound of frequency 500 Hz has wavelength 0.68 m. Its speed in m/s? | 340 | m/s
+= v = 500 × 0.68 = 340 m/s.
+:num A boy hears an echo 2 s after clapping. Speed 340 m/s. Distance of the wall in metres? | 340 | m
+= d = 340 × 2 / 2 = 340 m.
+:tf Sound can travel through a vacuum. | F
+:fill The minimum distance to hear an echo in air is about ___ m. | 17 | 10, 34, 50
+
+@lesson Vibrations, resonance and loudness
+:card Natural, damped and forced vibrations | diagram: phy-resonance
+**Natural**: a body vibrates at its own frequency with constant amplitude.
+**Damped**: amplitude decreases due to friction.
+**Forced**: vibration at the frequency of an external force.
+**Resonance** is a special forced vibration where the driving frequency equals the natural frequency; amplitude becomes very large. That is why soldiers break step on a bridge.
+
+:card Characteristics of sound
+**Loudness** depends on amplitude (measured in decibel, dB).
+**Pitch** depends on frequency: a shrill sound has high pitch.
+**Quality (timbre)** depends on the waveform, the overtones. It lets us tell a violin from a flute playing the same note.
+
+:match Match the characteristic with what it depends on
+Loudness = Amplitude
+Pitch = Frequency
+Quality = Waveform
+:mcq Soldiers are asked to break step while crossing a bridge to avoid
++ resonance
+- echo
+- damping
+- refraction
+:tf Women usually have a higher pitch voice than men. | T
+:mcq Loudness is measured in
++ decibel
+- hertz
+- metre
+- watt
+
+@section Electricity and magnetism
+@unit current | Current electricity | bank: Current electricity; Electricity
+@lesson Ohm's law and resistances
+:card Ohm's law | diagram: phy-ohm
+At constant temperature, the current through a conductor is proportional to the potential difference across it.
+$ V = I × R
+Resistance depends on length (R ∝ l), area (R ∝ 1/A), material and temperature.
+$ R = ρ l / A
+Ohmic conductors give a straight-line V–I graph; a diode or LED is non-ohmic.
+
+:card Series and parallel | diagram: phy-series
+In **series** the same current flows: R = R₁ + R₂ + R₃.
+In **parallel** the same voltage acts: 1/R = 1/R₁ + 1/R₂.
+Parallel resistance is always less than the smallest resistor.
+
+:card EMF and internal resistance | diagram: phy-parallel
+The **emf** ε is the energy given per unit charge by the cell. Some voltage is lost inside the cell.
+$ ε = V + I r    I = ε / (R + r)
+Terminal voltage V is less than emf when current flows.
+
+:num Two 6 Ω resistors are joined in parallel. Total resistance in ohms? | 3 | Ω
+= 1/R = 1/6 + 1/6 = 1/3, so R = 3 Ω.
+:num Three resistors 2 Ω, 3 Ω and 5 Ω are in series. Total resistance? | 10 | Ω
+:num A 12 V battery drives 2 A through a resistor. Resistance in ohms? | 6 | Ω
+:tf The resistance of a wire doubles if its length is doubled. | T
+:mcq The resistance of a metallic wire on heating
++ increases
+- decreases
+- stays the same
+- first increases then decreases
+:num A cell of emf 2 V and internal resistance 1 Ω is joined to a 3 Ω resistor. Current in amperes? | 0.5 | A
+= I = ε / (R + r) = 2 / 4 = 0.5 A.
+
+@unit household | Household circuits and electrical energy | bank: Household circuits (electrical energy); Household circuits
+@lesson Wiring a safe home
+:card Electrical power and energy
+$ P = V I = I² R = V² / R
+$ Energy = P × t, in kWh
+Appliance rated 1000 W, 220 V draws I = P/V ≈ 4.5 A.
+
+:card House wiring | diagram: phy-house
+Mains supply in India: 220 V, 50 Hz.
+**Live wire** (brown/red), **neutral** (light blue/black) and **earth** (green or green-yellow).
+The **switch and fuse are always in the live wire** so the appliance is dead when switched off.
+Appliances are joined in **parallel** so each gets 220 V and works independently.
+**Earthing** sends leakage current to the ground, protecting you from shocks.
+
+:card Fuse and MCB
+A **fuse** is a short wire of low melting point (tin and lead alloy) that melts when too much current flows. An **MCB** trips automatically and can be reset.
+The three-pin plug's earth pin is longer and thicker so it connects first.
+
+:num A 1500 W heater runs for 2 hours. Energy used in kWh? | 3 | kWh
+:num At ₹5 per kWh, how much does a 100 W bulb cost to run for 10 hours (₹)? | 5 | ₹
+= Energy = 0.1 kW × 10 h = 1 kWh, cost ₹5.
+:tf A fuse is always connected in the neutral wire. | F
+= It goes in the live wire.
+:mcq Household appliances are connected in
++ parallel
+- series
+- either, it does not matter
+- mixed series only
+:match Match the wire with its colour (new convention)
+Live = Brown
+Neutral = Light blue
+Earth = Green-yellow
+:fill The earth pin of a three-pin plug is made ___ and thicker. | longer | shorter, thinner, hollow
+:mcq The material of a fuse wire should have
++ low melting point and high resistance
+- high melting point and low resistance
+- high melting point and high resistance
+- low melting point and zero resistance
+
+@unit magnetism | Electromagnetism | bank: Electromagnetism
+@lesson Electricity makes magnets
+:card Solenoid and electromagnet | diagram: phy-solenoid
+A current-carrying coil (**solenoid**) behaves like a bar magnet. Looking at an end, **clockwise current makes a South pole**, anticlockwise makes a North pole (clock rule).
+With a soft iron core it becomes a strong temporary **electromagnet**. Soft iron is used because it magnetises and demagnetises quickly.
+
+:card Motor and generator | diagram: phy-motor
+**DC motor**: electrical to mechanical, uses Fleming's **left** hand rule and a split ring commutator.
+**AC generator**: mechanical to electrical, uses **electromagnetic induction** and Fleming's **right** hand rule, with slip rings.
+Faraday's law: emf is induced when the magnetic flux through a coil changes.
+**Transformer**: step-up increases voltage (more turns in secondary); works only with AC.
+
+:mcq The direction of force on a current-carrying conductor in a magnetic field is given by
++ Fleming's left hand rule
+- Fleming's right hand rule
+- Right hand thumb rule
+- Clock rule
+:tf A transformer works on direct current. | F
+:match Match the device with the principle
+Electric motor = Force on current in a magnetic field
+AC generator = Electromagnetic induction
+Electric bell = Electromagnet
+:fill A step-up transformer has ___ turns in its secondary coil than its primary. | more | fewer, equal, no
+:mcq Which metal is best for the core of an electromagnet?
++ soft iron
+- steel
+- copper
+- aluminium
+
+@section Heat and modern physics
+@unit calorimetry | Calorimetry | bank: Calorimetry
+@lesson Heat lost equals heat gained
+:card Specific heat capacity | diagram: phy-calorimetry
+$ Q = m × c × Δθ
+Specific heat capacity c is the heat needed to raise 1 kg by 1 °C. Water has a very high c (4200 J kg⁻¹ °C⁻¹), so it heats and cools slowly. That is why coastal areas have a moderate climate and water is used in hot water bottles.
+**Principle of calorimetry**: heat lost by the hot body = heat gained by the cold body.
+
+:card Latent heat | diagram: phy-heating
+During melting or boiling, temperature stays constant though heat is supplied. This heat changes the state and is called **latent heat**.
+$ Q = m × L
+Specific latent heat of fusion of ice = 336 J/g. Burns from steam are worse than from boiling water because steam gives out extra latent heat.
+
+:num Heat needed to warm 2 kg of water by 10 °C (c = 4200 J/kg °C), in kJ? | 84 | kJ
+= Q = 2 × 4200 × 10 = 84 000 J = 84 kJ.
+:num Heat needed to melt 10 g of ice at 0 °C (L = 336 J/g), in joules? | 3360 | J
+:tf Temperature of a substance rises while it is melting. | F
+:mcq Water is used as a coolant in car radiators because it has
++ high specific heat capacity
+- low specific heat capacity
+- high latent heat of fusion
+- low boiling point
+:mcq Burns from steam at 100 °C are more severe than from water at 100 °C because steam
++ releases its latent heat on condensing
+- is hotter than 100 °C
+- has more specific heat
+- moves faster
+
+@unit nucleus | Radioactivity | bank: Radioactivity
+@lesson Inside the nucleus
+:card Alpha, beta and gamma | diagram: phy-radioactive
+**α particle**: helium nucleus, charge +2, mass 4. Ionising power highest, penetration least.
+**β particle**: fast electron, charge −1. Medium penetration.
+**γ ray**: electromagnetic wave, no charge. Penetration highest.
+$ α decay: A → A − 4, Z → Z − 2
+$ β decay: A same, Z → Z + 1
+
+:card Nuclear energy and safety
+**Fission** splits a heavy nucleus (uranium-235) and releases huge energy (nuclear reactor). **Fusion** joins light nuclei (in the Sun).
+Safety: store radioactive material in thick lead containers, use tongs, wear lead aprons and film badges.
+Uses: radiotherapy, tracers, carbon dating.
+
+:mcq Which radiation has the highest penetrating power?
++ γ rays
+- α particles
+- β particles
+- all are equal
+:num A nucleus of mass number 238 emits one α particle. New mass number? | 234
+:tf In β decay the atomic number increases by 1. | T
+= A neutron turns into a proton and an electron is emitted.
+:match Match the radiation with its nature
+α = Helium nucleus
+β = Fast electron
+γ = Electromagnetic wave
+:fill Energy in the Sun is produced by nuclear ___. | fusion | fission, decay, combustion
