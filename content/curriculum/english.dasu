@@ -1,0 +1,194 @@
+@subject english
+name: English
+short: English
+paper: English Paper 1 (Language)
+code: 011
+color: #1CB0F6
+group: core
+order: 5
+blurb: Grammar, transformation, composition, letters, notices, emails and comprehension
+
+@section Grammar
+@unit tenses | Tenses and verb forms | bank: Grammar: tenses and verb forms; Tenses; Grammar
+@lesson Getting tenses right
+:card The twelve tenses
+Each of past, present and future has four forms: **simple, continuous, perfect, perfect continuous**.
+$ She writes / is writing / has written / has been writing
+Use the **present perfect** for past actions linked to now (I have finished). Use the **simple past** with a fixed past time (I finished yesterday).
+In a sentence with a past main verb, keep the reported or dependent verb in the past too.
+
+:mcq Choose the correct form: "I ___ him since Monday."
++ have not seen
+- did not see
+- do not see
+- had not see
+:mcq Choose the correct form: "By the time we reached, the train ___."
++ had left
+- has left
+- leaves
+- was leave
+:fill She ___ (live) in Pune for ten years now. | has been living | lived, is living, live
+:tf "He has gone to Delhi yesterday" is correct. | F
+= With "yesterday", use the simple past: He went to Delhi yesterday.
+
+@unit prepositions | Prepositions | bank: Grammar: prepositions; Prepositions
+@lesson Prepositions that examiners love
+:card Common pairs
+$ angry with a person, angry at a thing
+$ agree with a person, agree to a proposal
+$ divide among many, between two
+$ comply with, abide by, insist on, prefer to
+$ different from, superior to, senior to
+Time: **at** 6 pm, **on** Monday, **in** May; **since** a point of time, **for** a period.
+
+:fill I prefer tea ___ coffee. | to | than, over, from
+:fill The property was divided ___ the two brothers. | between | among, with, in
+:fill He has been ill ___ last Sunday. | since | for, from, by
+:mcq Choose the correct preposition: "She insisted ___ paying the bill."
++ on
+- in
+- at
+- for
+:match Match the word with its preposition
+Comply = with
+Abide = by
+Superior = to
+Different = from
+
+@unit transformation | Transformation of sentences | bank: Grammar: transformation; Transformation of sentences
+@lesson Rewriting without changing meaning
+:card Typical transformations
+**No sooner … than**: As soon as he came, it rained → No sooner had he come than it rained.
+**Too … to**: He is too weak to walk → He is so weak that he cannot walk.
+**Hardly … when**: Hardly had she sat down when the phone rang.
+**Unless** = if … not: If you do not work, you will fail → Unless you work, you will fail.
+**Degrees of comparison**: No other boy is as tall as Ravi → Ravi is the tallest boy.
+
+:mcq "As soon as the bell rang, the boys ran out." Begin with "No sooner".
++ No sooner had the bell rung than the boys ran out.
+- No sooner the bell rang when the boys ran out.
+- No sooner did the bell ring when the boys ran out.
+- No sooner had the bell rang than the boys ran out.
+:mcq "If you do not hurry, you will miss the bus." Begin with "Unless".
++ Unless you hurry, you will miss the bus.
+- Unless you do not hurry, you will miss the bus.
+- Unless you hurry, you will not miss the bus.
+- Unless you will hurry, you miss the bus.
+:tf "Unless" already carries a negative meaning, so you should not add "not" after it. | T
+:order Arrange the parts into the correct sentence
+Hardly had he arrived
+when
+it began to rain.
+
+@unit voice | Active and passive voice | bank: Grammar: voice
+@lesson Active and passive voice
+:card Switching voice | diagram: eng-voice
+The **object** of the active sentence becomes the **subject** of the passive.
+$ be (in the same tense) + past participle
+$ Ravi wrote a letter → A letter was written by Ravi.
+$ They are building a bridge → A bridge is being built.
+$ Close the door → Let the door be closed.
+
+:mcq Change to passive: "The cat killed the rat."
++ The rat was killed by the cat.
+- The rat is killed by the cat.
+- The rat has been killed by the cat.
+- The rat killed the cat.
+:mcq Change to passive: "They are painting the house."
++ The house is being painted by them.
+- The house was painted by them.
+- The house is painted by them.
+- The house has being painted.
+:fill The work ___ (finish) by tomorrow. (passive, future) | will be finished | will finish, is finished, finished
+
+@unit speech | Reported speech | bank: Grammar: reported speech
+@lesson Direct and indirect speech
+:card Rules of reported speech
+When the reporting verb is past, the tense moves one step back:
+$ is → was, has → had, will → would, can → could
+Change pronouns and time words: **now → then, today → that day, tomorrow → the next day, here → there**.
+Questions: **asked if/whether** (yes-no) or the wh-word; no question mark.
+Commands: **told / ordered + to**.
+
+:mcq He said, "I am tired." becomes
++ He said that he was tired.
+- He said that I am tired.
+- He said that he is tired.
+- He says that he was tired.
+:mcq She said to me, "Are you coming?" becomes
++ She asked me if I was coming.
+- She asked me are you coming.
+- She said me if I was coming.
+- She asked me if I am coming?
+:fill He said, "I will come tomorrow." → He said that he would come ___ . | the next day | tomorrow, today, yesterday
+
+@section Writing
+@unit composition | Composition | 
+@lesson Writing a winning composition
+:card Planning in five minutes
+Paper 1 composition carries **20 marks**; write about **400 to 450 words**. Choose from narrative, descriptive, argumentative or picture-based topics.
+1. Pick the topic you have the most ideas for.
+2. Note 4 to 5 points and an ending before writing.
+3. Open with a hook, keep one idea per paragraph, and end strongly.
+Stay on topic; vivid detail and correct grammar earn the marks.
+
+:mcq An argumentative composition should
++ take a clear stand and support it with reasons
+- only tell a story
+- avoid giving any opinion
+- be written as a letter
+:tf Planning for a few minutes before writing improves the composition. | T
+:num About how many words should the composition be at most? | 450 | words
+
+@unit letters | Letter writing | 
+@lesson Formal and informal letters
+:card Formats
+**Informal letter**: sender's address, date, Dear …, body, Yours lovingly, name.
+**Formal letter**: sender's address, date, receiver's designation and address, **Subject** line, Sir/Madam, body, **Yours faithfully**, name.
+Keep formal letters short, polite and to the point. The letter carries 10 marks.
+
+:mcq A formal letter to a newspaper editor should end with
++ Yours faithfully
+- Yours lovingly
+- Your dear friend
+- With love
+:tf An informal letter needs a subject line. | F
+:order Order the parts of a formal letter
+Sender's address
+Date
+Receiver's address
+Subject
+Salutation
+Body
+Subscription
+
+@unit notice | Notice and email | 
+@lesson Notice and email writing
+:card Notice
+Put **NOTICE** and the school name at the top, then date and a clear heading. Say **what, when, where** and whom to contact. Sign with name and designation. Keep it within about 50 words and draw a box around it.
+
+:card Email
+Fill **To**, **Subject**, then the body: greeting, purpose in the first line, details, polite close and your name. Keep it brief and formal for official emails.
+
+:mcq A notice must answer
++ what, when, where and whom to contact
+- only why
+- the writer's feelings
+- the history of the event
+:tf An email should have a clear subject line. | T
+
+@section Reading
+@unit comprehension | Comprehension | 
+@lesson Reading for marks
+:card How to tackle the passage
+Read the questions first, then the passage. Underline key lines.
+Vocabulary questions: give a word or phrase that fits the **same context**.
+Short answers: answer in your own words where asked.
+**Summary**: list the relevant points, then join them into one paragraph within the word limit.
+
+:mcq In a summary, you should
++ include only points relevant to the question
+- copy whole sentences from the passage
+- add your own opinions
+- exceed the word limit to be safe
+:tf Reading the questions before the passage helps you focus. | T

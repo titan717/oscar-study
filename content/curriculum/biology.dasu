@@ -1,0 +1,419 @@
+@subject biology
+name: Biology
+short: Biology
+paper: Science Paper 3
+code: 523
+color: #58CC02
+group: core
+order: 4
+blurb: Cells, genetics, plant physiology, human body systems, population and pollution
+
+@section Basic Biology
+@unit cell | Cell cycle and cell division | bank: Cell cycle and cell division; Cell division; Life processes
+@lesson The cell cycle and mitosis
+:card The cell cycle | diagram: bio-cellcycle
+The **cell cycle** is interphase followed by cell division.
+Interphase has three phases: **G₁** (growth), **S** (DNA replication) and **G₂** (preparation for division).
+**Chromosomes** are made of DNA and protein; each gene is a segment of DNA. Humans have **46 chromosomes** (23 pairs).
+
+:card Mitosis | diagram: bio-mitosis
+**Prophase**: chromosomes condense, nuclear membrane disappears.
+**Metaphase**: chromosomes line up at the **equator**, attached to spindle fibres.
+**Anaphase**: sister chromatids separate and move to opposite poles.
+**Telophase**: nuclear membranes re-form.
+**Cytokinesis**: by a **furrow** in animal cells and by a **cell plate** in plant cells.
+
+:mcq Chromosomes line up at the equator during
++ metaphase
+- prophase
+- anaphase
+- telophase
+:mcq DNA replication takes place in
++ the S phase of interphase
+- prophase
+- metaphase
+- cytokinesis
+:order Order the stages of mitosis
+Prophase
+Metaphase
+Anaphase
+Telophase
+:tf In plant cells, cytokinesis takes place by a cell plate. | T
+
+@lesson Mitosis versus meiosis
+:card Two kinds of division
+**Mitosis** gives **2 identical diploid** daughter cells. It is used for growth and repair.
+**Meiosis** gives **4 haploid** cells with half the chromosome number. It forms gametes and creates variation by crossing over.
+
+:num How many daughter cells are formed at the end of meiosis? | 4 | 
+:mcq Gametes are formed by
++ meiosis
+- mitosis
+- budding
+- binary fission
+:num A human sperm contains how many chromosomes? | 23 | 
+:match Match the division with its feature
+Mitosis = Two identical diploid cells
+Meiosis = Four haploid cells
+Crossing over = Variation
+Cell plate = Plant cytokinesis
+
+@unit genetics | Genetics | bank: Genetics; Heredity
+@lesson Mendel's laws
+:card Key terms | diagram: bio-cross
+A **gene** controls a trait; its forms are **alleles**. **Dominant** alleles (T) show in the heterozygote; **recessive** alleles (t) show only when homozygous (tt).
+**Genotype** is the genetic make-up; **phenotype** is the visible trait.
+
+:card Mendel's crosses
+Monohybrid cross Tt × Tt gives:
+$ Phenotype ratio 3 : 1, genotype ratio 1 : 2 : 1
+A dihybrid cross gives the phenotype ratio **9 : 3 : 3 : 1**.
+Mendel's laws: **dominance**, **segregation** and **independent assortment**.
+
+:mcq A cross between Tt and Tt gives a phenotypic ratio of
++ 3 : 1
+- 1 : 2 : 1
+- 9 : 3 : 3 : 1
+- 1 : 1
+:mcq In the genotype ratio 1 : 2 : 1, the "2" stands for
++ heterozygous Tt
+- homozygous TT
+- homozygous tt
+- recessive phenotype
+:num In a dihybrid cross, how many parts of the 16 show both recessive traits? | 1 | 
+:fill The visible characteristic of an organism is called its ___ . | phenotype | genotype, allele, gene
+
+@lesson Sex determination and linked traits
+:card Who decides the sex?
+Females are **XX**; males are **XY**. Every egg carries X; a sperm carries X or Y. So the **father's sperm** decides the sex of the child.
+**Haemophilia** and **colour blindness** are **sex-linked recessive** traits carried on the X chromosome. They are more common in males.
+
+:tf The sex of a child is determined by the mother. | F
+= The egg always carries X; the sperm carries X or Y.
+:mcq Haemophilia is
++ a sex-linked recessive disorder
+- caused by a virus
+- carried on the Y chromosome
+- a dominant disorder
+:num What is the percentage chance that a child is a boy? | 50 | %
+
+@section Plant Physiology
+@unit absorption | Absorption by roots | bank: Absorption by roots
+@lesson How roots take in water
+:card Osmosis and diffusion | diagram: bio-osmosis
+**Diffusion**: movement of particles from high to low concentration.
+**Osmosis**: movement of **water** from a dilute solution to a concentrated one through a **semi-permeable membrane**.
+**Active transport** moves minerals against the concentration gradient using energy (ATP).
+**Imbibition** is the absorption of water by dry seeds and wood.
+
+:card Turgor and plasmolysis
+A cell in water becomes **turgid**. In a strong salt solution it loses water and the cytoplasm shrinks away from the wall: **plasmolysis**. Put back in water, it recovers: **deplasmolysis**.
+**Root hairs** give a large surface area; **root pressure** pushes water up the xylem.
+
+:mcq Water enters root hairs mainly by
++ osmosis
+- active transport
+- transpiration
+- guttation
+:mcq A cell placed in a strong salt solution will undergo
++ plasmolysis
+- deplasmolysis
+- turgidity
+- imbibition
+:tf Active transport needs energy. | T
+:fill Swelling of dry seeds in water is called ___ . | imbibition | osmosis, plasmolysis, diffusion
+
+@unit transpiration | Transpiration | bank: Transpiration
+@lesson Water loss from leaves
+:card Transpiration | diagram: bio-stomata
+**Transpiration** is the loss of water vapour from aerial parts of a plant, mostly through **stomata**. It creates a pull that draws water up the xylem and cools the leaf.
+Rate **increases** with temperature, light and wind, and **decreases** with humidity.
+A **potometer** measures the rate of water uptake. **Cobalt chloride paper** turns from blue to pink with water.
+**Guttation** is loss of liquid water through **hydathodes**.
+
+:mcq Most transpiration happens through
++ stomata
+- lenticels
+- cuticle
+- hydathodes
+:mcq The rate of transpiration decreases when
++ humidity increases
+- temperature increases
+- wind speed increases
+- light intensity increases
+:tf Dry cobalt chloride paper turns pink in the presence of water. | T
+:match Match the term with its meaning
+Guttation = Water drops through hydathodes
+Potometer = Measures water uptake
+Stomata = Pores for gas exchange
+Wilting = Loss of turgor
+
+@unit photosynthesis | Photosynthesis | bank: Photosynthesis
+@lesson How plants make food
+:card The equation | diagram: bio-photosynthesis
+$ 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (light, chlorophyll)
+**Light reaction** (grana): photolysis of water releases **O₂**, and makes ATP and NADPH.
+**Dark reaction** (stroma, Calvin cycle): CO₂ is fixed into glucose.
+The oxygen released comes **from water**, not from CO₂.
+
+:card Starch test experiments
+**Destarch** the plant by keeping it in the dark for 24 to 48 hours. Boil a leaf, decolourise it in alcohol, then add **iodine**: starch turns it **blue-black**.
+Experiments show the need for light (black paper strip), CO₂ (KOH absorbs CO₂) and chlorophyll (variegated leaf).
+
+:mcq The oxygen released in photosynthesis comes from
++ water
+- carbon dioxide
+- glucose
+- chlorophyll
+:mcq The dark reaction takes place in the
++ stroma
+- grana
+- mitochondria
+- nucleus
+:tf A plant is destarched by keeping it in the dark. | T
+:fill Starch gives a ___ colour with iodine. | blue-black | red, yellow, green
+
+@unit coordination-plants | Chemical coordination in plants | bank: Chemical coordination in plants
+@lesson Plant hormones and tropisms
+:card Plant hormones | diagram: bio-tropism
+**Auxins**: cell elongation, phototropism, apical dominance.
+**Gibberellins**: stem elongation, bolting, seed germination.
+**Cytokinins**: cell division, delay ageing of leaves.
+**Abscisic acid**: stress hormone; causes dormancy and closes stomata.
+**Ethylene**: a gas that ripens fruits.
+
+:card Tropisms
+Growth movements towards or away from a stimulus: **phototropism** (light), **geotropism** (gravity), **hydrotropism** (water), **chemotropism** (chemicals, e.g. pollen tube), **thigmotropism** (touch, e.g. tendrils).
+Shoots are positively phototropic; roots are positively geotropic.
+
+:mcq The hormone that ripens fruits is
++ ethylene
+- auxin
+- cytokinin
+- gibberellin
+:mcq Growth of a pollen tube towards the ovule is
++ chemotropism
+- phototropism
+- geotropism
+- thigmotropism
+:match Match the hormone with its role
+Auxin = Apical dominance
+Gibberellin = Stem elongation
+Cytokinin = Cell division
+Abscisic acid = Closes stomata
+
+@section Human Anatomy and Physiology
+@unit circulatory | The circulatory system | bank: The circulatory system; Circulatory system
+@lesson Blood and the heart
+:card Blood
+**RBCs** carry oxygen using haemoglobin; mammalian RBCs have **no nucleus**. **WBCs** fight infection. **Platelets** help clotting. **Plasma** carries nutrients, hormones and waste.
+Blood groups: A, B, AB, O. **O** is the universal donor; **AB** is the universal recipient.
+
+:card The heart | diagram: bio-heart
+The heart has **4 chambers**. The **left ventricle** has the thickest wall because it pumps blood to the whole body.
+**Tricuspid** valve on the right, **bicuspid (mitral)** valve on the left.
+The **pulmonary artery** carries deoxygenated blood to the lungs; the **pulmonary vein** brings oxygenated blood back.
+Blood passes through the heart twice in one round: **double circulation**. The **SA node** is the pacemaker.
+
+:mcq Which chamber of the heart has the thickest wall?
++ left ventricle
+- right ventricle
+- left atrium
+- right atrium
+:mcq The pulmonary vein carries
++ oxygenated blood from the lungs to the heart
+- deoxygenated blood to the lungs
+- blood to the kidneys
+- lymph
+:tf Mammalian red blood cells have no nucleus. | T
+:fill The universal blood donor group is ___ . | O | A, B, AB
+:order Order the path of blood starting from the body
+Vena cava
+Right atrium
+Right ventricle
+Pulmonary artery
+
+@unit excretory | The excretory system | bank: The excretory system; Excretory system
+@lesson Kidneys and the nephron
+:card The urinary system | diagram: bio-nephron
+Kidneys → **ureters** → **urinary bladder** → **urethra**.
+Each kidney has about a million **nephrons**. **Urea** is made in the **liver** and removed by the kidneys.
+1. **Ultrafiltration** in the glomerulus and Bowman's capsule
+2. **Selective reabsorption** of glucose, salts and water in the tubules
+3. **Tubular secretion** of extra wastes
+**ADH** (vasopressin) controls water reabsorption: **osmoregulation**.
+
+:mcq Ultrafiltration takes place in the
++ glomerulus
+- loop of Henle
+- ureter
+- urinary bladder
+:mcq Urea is produced in the
++ liver
+- kidney
+- pancreas
+- bladder
+:tf Glucose is normally reabsorbed completely in the kidney tubules. | T
+:order Order the parts urine passes through
+Kidney
+Ureter
+Urinary bladder
+Urethra
+
+@unit nervous | The nervous system | bank: The nervous system; Nervous system
+@lesson Brain, spinal cord and reflexes
+:card The neuron and the brain | diagram: bio-neuron
+A **neuron** has dendrites, a cell body (cyton) and an axon. The gap between neurons is a **synapse**.
+**Cerebrum**: thinking, memory, voluntary actions.
+**Cerebellum**: balance and muscle coordination.
+**Medulla oblongata**: involuntary actions such as heartbeat and breathing.
+There are 12 pairs of cranial nerves and 31 pairs of spinal nerves.
+
+:card Reflex action
+A **reflex** is a quick, automatic response, such as pulling your hand off a hot plate.
+$ receptor → sensory neuron → spinal cord → motor neuron → effector
+This path is the **reflex arc**.
+
+:mcq Balance of the body is controlled by the
++ cerebellum
+- cerebrum
+- medulla oblongata
+- spinal cord
+:mcq Heartbeat and breathing are controlled by the
++ medulla oblongata
+- cerebrum
+- cerebellum
+- thalamus
+:order Order the reflex arc
+Receptor
+Sensory neuron
+Spinal cord
+Motor neuron
+Effector
+:num How many pairs of spinal nerves are there in humans? | 31 | 
+
+@unit sense | Sense organs | bank: Sense organs
+@lesson The eye
+:card Parts of the eye | diagram: bio-eye
+**Cornea** lets light in; the **iris** controls the size of the **pupil**; the **lens** focuses light on the **retina**.
+**Rods** work in dim light; **cones** detect colour. The **yellow spot** gives the sharpest vision; the **blind spot** has no receptors.
+
+:card Defects of vision
+**Myopia** (short sight): corrected by a **concave** lens.
+**Hypermetropia** (long sight): corrected by a **convex** lens.
+**Astigmatism**: cylindrical lens. **Presbyopia**: ageing lens, bifocals.
+
+:mcq Myopia is corrected using a
++ concave lens
+- convex lens
+- cylindrical lens
+- plane glass
+:mcq The part of the retina with no photoreceptors is the
++ blind spot
+- yellow spot
+- fovea
+- iris
+:tf Cones are responsible for colour vision. | T
+
+@lesson The ear
+:card Parts of the ear | diagram: bio-ear
+**Outer ear**: pinna and ear canal. **Middle ear**: three ossicles, **malleus, incus, stapes** (stapes is the smallest bone in the body). The **Eustachian tube** equalises pressure.
+**Inner ear**: the **cochlea** for hearing; **semicircular canals** for dynamic balance; utriculus and sacculus for static balance.
+
+:mcq The organ of hearing in the inner ear is the
++ cochlea
+- semicircular canal
+- Eustachian tube
+- pinna
+:order Order the ear ossicles from the eardrum inwards
+Malleus
+Incus
+Stapes
+:tf The Eustachian tube equalises air pressure on both sides of the eardrum. | T
+
+@unit endocrine | The endocrine system | bank: The endocrine system; Endocrine system
+@lesson Hormones of the body
+:card Glands and hormones | diagram: bio-endocrine
+**Pituitary**: the master gland; growth hormone, ADH and others.
+**Thyroid**: thyroxine (needs iodine); deficiency causes goitre and cretinism.
+**Adrenal**: adrenaline, the emergency hormone.
+**Pancreas** (islets of Langerhans): **insulin** lowers blood sugar; **glucagon** raises it. Low insulin causes **diabetes mellitus**.
+
+:mcq The master gland is the
++ pituitary
+- thyroid
+- adrenal
+- pancreas
+:mcq Lack of insulin causes
++ diabetes mellitus
+- goitre
+- dwarfism
+- diabetes insipidus
+:match Match the hormone with its gland
+Thyroxine = Thyroid
+Adrenaline = Adrenal
+Insulin = Pancreas
+Growth hormone = Pituitary
+:tf Iodine deficiency can cause goitre. | T
+
+@unit reproductive | The reproductive system | bank: The reproductive system; Reproductive system
+@lesson Human reproduction
+:card Organs and fertilisation | diagram: bio-reproduction
+**Testes** make sperm and testosterone; they lie in the scrotum, which is cooler than the body.
+**Ovaries** release an egg about every 28 days (ovulation around day 14).
+**Fertilisation** takes place in the **fallopian tube (oviduct)**. The embryo implants in the **uterus**, and the **placenta** exchanges food, oxygen and waste with the mother's blood.
+Gestation lasts about **280 days**.
+
+:mcq Fertilisation in humans normally takes place in the
++ fallopian tube
+- uterus
+- ovary
+- vagina
+:num The menstrual cycle lasts about how many days? | 28 | days
+:tf The placenta allows exchange of materials between mother and foetus. | T
+:mcq Identical twins develop from
++ one fertilised egg that splits
+- two eggs fertilised by two sperms
+- one egg fertilised by two sperms
+- two eggs and one sperm
+
+@section Health and Environment
+@unit population | Population | bank: Population
+@lesson Population and its control
+:card Population growth | diagram: bio-population
+**Population explosion** happens when the birth rate stays high while the death rate falls.
+$ growth rate = birth rate − death rate
+Effects: pressure on food, housing, water, jobs and the environment. Control by education, awareness and family planning methods.
+
+:mcq Population increases rapidly when
++ birth rate is much higher than death rate
+- death rate is higher than birth rate
+- both rates are equal
+- migration stops
+:num A town has a birth rate of 30 per 1000 and a death rate of 12 per 1000. What is the growth rate per 1000? | 18 | 
+
+@unit pollution | Pollution | bank: Pollution
+@lesson Air, water, soil and noise
+:card Kinds of pollution
+**Air**: CO from vehicles, SO₂ and NO₂ cause **acid rain**, **CFCs** deplete the ozone layer, CO₂ and methane cause global warming.
+**Water**: sewage and fertilisers cause **eutrophication** (algal bloom) and raise BOD.
+**Soil**: plastics, pesticides, industrial waste.
+**Noise**: measured in **decibels**; long exposure above about 80 dB harms hearing.
+Waste is **biodegradable** (broken down by microbes) or **non-biodegradable** (plastics).
+
+:mcq Acid rain is mainly caused by
++ sulphur dioxide and nitrogen oxides
+- carbon monoxide
+- CFCs
+- methane only
+:mcq The ozone layer is depleted mainly by
++ CFCs
+- carbon dioxide
+- water vapour
+- oxygen
+:tf Plastic is biodegradable. | F
+:match Match the pollutant with its effect
+CFCs = Ozone depletion
+SO₂ = Acid rain
+CO₂ = Global warming
+Fertiliser run-off = Eutrophication

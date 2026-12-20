@@ -1,0 +1,114 @@
+@subject literature
+name: Literature in English
+short: Literature
+paper: English Paper 2 (Literature)
+code: 012
+color: #CE82FF
+group: core
+order: 6
+blurb: Julius Caesar Acts III to V and Treasure Chest stories and poems
+
+@section Drama: Julius Caesar
+@unit caesar3 | Julius Caesar, Act III | 
+@lesson The assassination and the funeral speeches
+:card Act III at a glance | diagram: lit-caesar
+**Scene 1**: Caesar ignores the soothsayer and Artemidorus, and is stabbed in the Capitol. His last words: **"Et tu, Brute? Then fall, Caesar!"** Antony shakes hands with the conspirators and asks to speak at the funeral.
+**Scene 2**: Brutus speaks in **prose**, appealing to reason: he loved Rome more than Caesar. Antony speaks in **verse**: **"Friends, Romans, countrymen, lend me your ears."** He repeats "Brutus is an honourable man" with irony, shows the wounds, reads the will, and turns the crowd into a mob.
+**Scene 3**: The mob kills **Cinna the poet** just because he shares a conspirator's name.
+
+:mcq "Et tu, Brute?" means
++ You too, Brutus?
+- Brutus is noble
+- Kill him, Brutus
+- Farewell, Brutus
+:mcq Brutus's funeral speech is in
++ prose, appealing to reason
+- verse, appealing to emotion
+- song
+- a letter read by Antony
+:mcq Antony's repeated phrase "Brutus is an honourable man" is an example of
++ irony
+- simile
+- alliteration
+- onomatopoeia
+:tf The mob kills Cinna the poet by mistake. | T
+:match Match the speaker with the line
+Caesar = Et tu, Brute?
+Antony = Friends, Romans, countrymen
+Brutus = Not that I loved Caesar less, but that I loved Rome more
+
+@unit caesar45 | Julius Caesar, Acts IV and V | 
+@lesson Quarrel, ghost and Philippi
+:card Act IV
+In Brutus's tent near **Sardis**, Brutus and Cassius **quarrel** over bribes and money, then make up. Brutus reveals that **Portia** has died by swallowing fire.
+Brutus overrules Cassius and decides to march to **Philippi**. That night **Caesar's ghost** appears: "thou shalt see me at Philippi."
+
+:card Act V
+At Philippi, Cassius wrongly believes **Titinius** is captured and dies by **Pindarus's** hand, with the sword that killed Caesar.
+Brutus runs on his sword held by **Strato**. Antony honours him: **"This was the noblest Roman of them all."** Octavius gives him an honourable burial.
+
+:mcq Where does the quarrel between Brutus and Cassius take place?
++ in Brutus's tent near Sardis
+- in the Senate
+- at Philippi
+- in Brutus's orchard
+:mcq Who holds the sword on which Brutus dies?
++ Strato
+- Pindarus
+- Lucius
+- Titinius
+:fill Antony calls Brutus "the noblest ___ of them all." | Roman | soldier, friend, man
+:order Order these events
+Caesar is assassinated
+Antony speaks at the funeral
+Brutus and Cassius quarrel
+Caesar's ghost appears
+Brutus dies at Philippi
+
+@section Prose: Treasure Chest
+@unit stories | Short stories | 
+@lesson The prescribed stories
+:card Five stories
+**The Last Lesson** (Alphonse Daudet): M. Hamel's last French lesson in Alsace after the Prussian order; Franz regrets wasting time; "Vive la France!"
+**The Pedestrian** (Ray Bradbury): Leonard Mead walks alone at night in a future city of screens and is taken to a psychiatric centre.
+**The Girl Who Can** (Ama Ata Aidoo): Adjoa's thin legs win races and change her grandmother Nana's mind.
+**The Elevator** (William Sleator): Martin's fear of a strange fat lady in the lift.
+**With the Photographer** (Stephen Leacock): a humorous tale of a photographer who "improves" a man's face beyond recognition.
+
+:mcq In "The Last Lesson", the lesson is the last because
++ an order came to teach only German in Alsace and Lorraine
+- M. Hamel was retiring due to illness
+- the school was closing for holidays
+- Franz was leaving town
+:mcq Leonard Mead is the main character of
++ The Pedestrian
+- The Elevator
+- The Girl Who Can
+- With the Photographer
+:match Match the story with its author
+The Last Lesson = Alphonse Daudet
+The Pedestrian = Ray Bradbury
+The Girl Who Can = Ama Ata Aidoo
+With the Photographer = Stephen Leacock
+
+@section Poetry: Treasure Chest
+@unit poems | Poems | 
+@lesson The prescribed poems
+:card Five poems
+**Haunted Houses** (H. W. Longfellow): all houses where people have lived and died are haunted by memories; the past shapes the present.
+**The Glove and the Lions** (Leigh Hunt): a lady throws her glove among lions to test **De Lorge**; he fetches it and throws it in her face; King Francis praises him.
+**When Great Trees Fall** (Maya Angelou): the loss of a great person shakes us, but we slowly heal.
+**A Considerable Speck** (Robert Frost): a tiny mite on the page shows a will to live, so the poet spares it.
+**The Power of Music**: music lifts, soothes and unites listeners.
+
+:mcq In "The Glove and the Lions", De Lorge throws the glove
++ in the lady's face
+- back to the lions
+- to the king
+- into the river
+:mcq "A Considerable Speck" was written by
++ Robert Frost
+- Maya Angelou
+- Longfellow
+- Leigh Hunt
+:tf "When Great Trees Fall" is about the death of a great person. | T

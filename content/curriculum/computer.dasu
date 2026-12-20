@@ -1,0 +1,146 @@
+@subject computer
+name: Computer Applications
+short: Computer
+paper: Group III elective
+color: #1899D6
+group: elective
+optional: yes
+order: 10
+blurb: Java: OOP, operators, loops, methods, constructors, library classes, arrays and strings
+
+@section Java Basics
+@unit oop | Object-oriented concepts | bank: Object-oriented concepts; Encapsulation
+@lesson Classes and objects
+:card The OOP ideas | diagram: comp-class
+A **class** is a blueprint; an **object** is an instance of a class.
+**Encapsulation**: wrapping data and methods together, hiding data with **private**.
+**Abstraction**: showing only essential features.
+**Inheritance**: a class acquires features of another.
+**Polymorphism**: one name, many forms (method overloading).
+Access specifiers: **private** (same class), default (same package), **protected**, **public** (everywhere).
+
+:mcq Wrapping data and methods into a single unit is
++ encapsulation
+- inheritance
+- polymorphism
+- abstraction
+:mcq Function overloading is an example of
++ polymorphism
+- inheritance
+- encapsulation
+- abstraction
+:tf An object is an instance of a class. | T
+:match Match the access specifier with its scope
+private = Same class only
+public = Everywhere
+protected = Package and subclasses
+
+@unit operators | Operators in Java | bank: Operators in Java
+@lesson Operators and expressions
+:card Kinds of operators
+Arithmetic: + − * / %. Relational: == != < > <= >=. Logical: && || !.
+**Increment**: a++ uses then increases; ++a increases then uses.
+**Ternary**: condition ? value1 : value2.
+Integer division drops the fraction: 7 / 2 = 3, and 7 % 2 = 1.
+Precedence: unary, then * / %, then + −, then relational, then logical, then assignment.
+
+:num What is the value of 17 % 5 in Java? | 2 | 
+:num What is the value of 7 / 2 when both are int? | 3 | 
+:num int a = 5; int b = a++ + ++a; What is b? | 12 | 
+= a++ gives 5 (a becomes 6), then ++a makes a 7, so 5 + 7 = 12.
+:mcq Which is the ternary operator?
++ ?:
+- &&
+- ==
+- ++
+:tf The expression (5 > 3 && 2 > 4) is true. | F
+
+@section Control and Methods
+@unit loops | Iterative constructs in Java | bank: Iterative constructs in Java
+@lesson Loops
+:card for, while and do-while | diagram: comp-loop
+**for**: when the number of iterations is known. **while**: entry-controlled, may run zero times. **do-while**: exit-controlled, runs **at least once**.
+**break** leaves the loop; **continue** skips to the next iteration.
+$ for (int i = 1; i <= 5; i++) sum += i;   // sum = 15
+
+:mcq Which loop runs at least once?
++ do-while
+- while
+- for
+- none of these
+:num How many times does for (int i = 0; i < 10; i += 2) run? | 5 | 
+:num What is printed? int s = 0; for (int i = 1; i <= 4; i++) s += i; System.out.println(s); | 10 | 
+:tf A while loop is an exit-controlled loop. | F
+= while is entry-controlled; do-while is exit-controlled.
+
+@unit constructors | Constructors | bank: Constructors
+@lesson Constructors
+:card What a constructor is
+A **constructor** has the **same name as the class**, has **no return type**, and runs automatically when an object is created with **new**.
+**Default** constructor: no parameters. **Parameterised**: takes arguments. Constructors can be **overloaded**.
+If you write no constructor, Java supplies a default one.
+
+:mcq A constructor has
++ the same name as the class and no return type
+- a void return type
+- any name
+- a static keyword always
+:tf Constructors can be overloaded. | T
+:fill A constructor is invoked when an object is created using the keyword ___ . | new | this, class, static
+
+@section Data
+@unit library | Library classes | bank: Library classes
+@lesson Wrapper classes and Math
+:card Useful library methods
+**Wrapper classes**: Integer, Double, Character… convert between primitives and objects (autoboxing and unboxing).
+$ Integer.parseInt("25") → 25
+$ Character.isDigit('7') → true, Character.toUpperCase('a') → 'A'
+$ Math.sqrt(16) → 4.0, Math.pow(2, 3) → 8.0, Math.round(2.5) → 3, Math.ceil(4.1) → 5.0, Math.abs(-7) → 7
+
+:num What does Math.pow(2, 5) return? Give the number. | 32 | 
+:num What does Math.round(4.5) return? | 5 | 
+:mcq Integer.parseInt("42") returns
++ the int 42
+- the String "42"
+- a char
+- an error always
+:tf Converting a primitive into its wrapper object automatically is called autoboxing. | T
+
+@unit arrays | Arrays | bank: Arrays
+@lesson Arrays, searching and sorting
+:card Arrays | diagram: comp-array
+An **array** stores elements of the same type: int a[] = new int[5]; Indexes run from **0 to length − 1**; length is **a.length**.
+**Linear search**: check each element. **Binary search**: works on a **sorted** array by halving.
+**Bubble sort**: swap adjacent elements. **Selection sort**: pick the smallest and place it in front.
+
+:num What is the last index of an array of length 10? | 9 | 
+:mcq Binary search requires the array to be
++ sorted
+- unsorted
+- of strings only
+- of length 10
+:mcq Which sort repeatedly swaps adjacent elements?
++ bubble sort
+- selection sort
+- binary sort
+- linear sort
+
+@unit strings | String handling | bank: String handling
+@lesson String methods
+:card Common String methods
+$ "HELLO".length() → 5
+$ "HELLO".charAt(1) → 'E'
+$ "HELLO".indexOf('L') → 2
+$ "HELLO".substring(1, 3) → "EL"
+$ "Hello".toUpperCase() → "HELLO"
+$ "abc".compareTo("abd") → −1
+**equals** compares content; **equalsIgnoreCase** ignores case. Strings are **immutable**.
+
+:num What is "COMPUTER".length()? | 8 | 
+:fill "COMPUTER".substring(3, 6) returns "___". | PUT | OMP, MPU, UTE
+:mcq "Java".charAt(2) returns
++ 'v'
+- 'a'
+- 'J'
+- 'va'
+:tf Strings in Java are mutable. | F

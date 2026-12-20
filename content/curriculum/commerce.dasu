@@ -1,0 +1,71 @@
+@subject commerce
+name: Commercial Studies
+short: Commerce
+paper: Group II elective
+color: #78C800
+group: elective
+optional: yes
+order: 12
+blurb: Marketing, consumer protection, finance, accounts, banking and insurance
+
+@section Marketing
+@unit marketing | Marketing and sales promotion | 
+@lesson The marketing mix
+:card The 4 Ps
+**Product**, **Price**, **Place**, **Promotion**.
+**Advertising**: paid, non-personal promotion through media. **Sales promotion**: short-term offers like discounts and free samples. **Personal selling**: face-to-face.
+**Branding** gives a product an identity.
+
+:match Match the P with an example
+Product = Quality and features
+Price = Discounts and MRP
+Place = Distribution channel
+Promotion = Advertising
+:tf Advertising is a paid form of non-personal promotion. | T
+
+@unit consumer | Consumer protection | 
+@lesson Rights of consumers
+:card Consumer Protection Act, 2019
+Rights: **safety**, **information**, **choice**, **to be heard**, **redressal**, **consumer education**.
+Complaints go to the **District**, **State** or **National** Consumer Disputes Redressal Commission depending on the value of goods.
+
+:mcq A consumer who is cheated can seek
++ redressal at a consumer commission
+- nothing at all
+- only police help
+- a new product only
+:tf Consumers have the right to information about products. | T
+
+@section Finance and Accounts
+@unit accounts | Accounting basics | 
+@lesson Journal and ledger
+:card The accounting process
+Transactions are recorded in the **journal**, posted to the **ledger**, balanced, and checked with a **trial balance**.
+Golden rules:
+$ Personal: debit the receiver, credit the giver
+$ Real: debit what comes in, credit what goes out
+$ Nominal: debit expenses and losses, credit incomes and gains
+
+:mcq Salary paid is debited because it is
++ an expense (nominal account)
+- an asset
+- an income
+- a liability
+:order Order the accounting steps
+Journal
+Ledger
+Trial balance
+Final accounts
+
+@unit banking-com | Banking and insurance | 
+@lesson Banks and insurance
+:card Key ideas
+Bank deposits: **savings**, **current** (for businesses, no interest usually), **fixed** (higher interest, locked period).
+**Insurance** spreads risk. Principles: **utmost good faith**, **insurable interest**, **indemnity**, **contribution**, **subrogation**.
+
+:mcq A current account is mainly used by
++ businesses
+- students only
+- pensioners only
+- children
+:tf Utmost good faith is a principle of insurance. | T

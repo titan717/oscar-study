@@ -1,0 +1,79 @@
+@subject economics
+name: Economic Applications
+short: Economics
+paper: Group III elective
+color: #FFC800
+group: elective
+optional: yes
+order: 11
+blurb: Demand and supply, factors of production, markets, money, banking and inflation
+
+@section Theory of Demand and Supply
+@unit demand | Demand and supply | 
+@lesson The law of demand
+:card Demand | diagram: eco-demand
+**Demand** is the quantity a buyer is willing and able to buy at a given price.
+**Law of demand**: other things remaining constant, as price **falls**, quantity demanded **rises**. The demand curve slopes **downward**.
+Exceptions: Giffen goods, prestige (Veblen) goods, expectation of further price rise.
+**Supply** rises with price; the supply curve slopes **upward**. Where they meet is the **equilibrium price**.
+
+:mcq The demand curve normally slopes
++ downward from left to right
+- upward from left to right
+- vertically
+- horizontally
+:mcq An exception to the law of demand is
++ Giffen goods
+- normal goods
+- substitutes
+- complementary goods
+:tf Supply generally increases when price rises. | T
+
+@lesson Elasticity
+:card Price elasticity of demand
+$ Ed = % change in quantity demanded ÷ % change in price
+Ed > 1: elastic (luxuries). Ed < 1: inelastic (necessities like salt). Ed = 1: unitary.
+
+:num Price rises by 10% and quantity demanded falls by 20%. What is the elasticity (ignore sign)? | 2 | 
+:mcq Demand for salt is usually
++ inelastic
+- perfectly elastic
+- highly elastic
+- unitary
+:tf When Ed is greater than 1, demand is elastic. | T
+
+@section Factors of Production
+@unit factors | Factors of production | 
+@lesson Land, labour, capital and entrepreneur
+:card Four factors
+**Land**: all free gifts of nature; fixed in supply; reward **rent**.
+**Labour**: human effort; reward **wages**.
+**Capital**: man-made means of production; reward **interest**.
+**Entrepreneur**: organises and bears risk; reward **profit**.
+
+:match Match the factor with its reward
+Land = Rent
+Labour = Wages
+Capital = Interest
+Entrepreneur = Profit
+:tf The supply of land is fixed. | T
+
+@section Money and Banking
+@unit banking | Money, banking and inflation | 
+@lesson Banks and inflation
+:card Commercial and central banks
+**Commercial banks** accept deposits (savings, current, fixed) and give loans. They create credit.
+The **central bank** (RBI in India) issues currency, is the banker to the government and to banks, and controls credit using the **repo rate**, CRR and open market operations.
+**Inflation** is a sustained rise in the general price level. It hurts fixed-income groups.
+
+:mcq The central bank of India is
++ the Reserve Bank of India
+- the State Bank of India
+- NABARD
+- SEBI
+:mcq Inflation hurts most
++ people with fixed incomes
+- debtors
+- sellers of goods
+- producers
+:tf Commercial banks can create credit. | T

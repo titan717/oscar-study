@@ -1,0 +1,286 @@
+@subject history-civics
+name: History and Civics
+short: History & Civics
+paper: History, Civics and Geography Paper 1
+code: 501
+color: #FF9600
+icon: subj-history
+group: core
+order: 7
+blurb: Parliament, executive, judiciary, the freedom struggle, the world wars and the UN
+
+@section Civics
+@unit parliament | The Union Parliament | bank: The Union Parliament
+@lesson Lok Sabha and Rajya Sabha
+:card Two houses | diagram: civ-parliament
+**Lok Sabha** (House of the People): directly elected, normal term **5 years**, 543 elected seats. Presided over by the **Speaker**. Minimum age 25.
+**Rajya Sabha** (Council of States): a **permanent** house; members serve 6 years and **one-third retire every 2 years**. Up to 250 members, **12 nominated** by the President. Chaired by the **Vice-President**. Minimum age 30.
+**Quorum**: one-tenth of the total members.
+
+:card Powers and procedure
+A **money bill** can be introduced only in the Lok Sabha; the Rajya Sabha can delay it for at most **14 days**.
+A **no-confidence motion** can be moved only in the Lok Sabha.
+A deadlock on an ordinary bill is solved by a **joint sitting**, presided over by the Speaker.
+The first hour of a sitting is usually **Question Hour**.
+
+:mcq Who presides over a joint sitting of Parliament?
++ the Speaker of the Lok Sabha
+- the President
+- the Vice-President
+- the Prime Minister
+:num How many members can the President nominate to the Rajya Sabha? | 12 | 
+:num For how many days can the Rajya Sabha hold a money bill? | 14 | days
+:tf The Rajya Sabha can be dissolved by the President. | F
+= It is a permanent house; one-third of its members retire every two years.
+:match Match the house with its feature
+Lok Sabha = Money bills start here
+Rajya Sabha = Permanent house
+Speaker = Presides over Lok Sabha
+Vice-President = Chairs Rajya Sabha
+
+@unit executive | The Union Executive | bank: The Union Executive
+@lesson President, Prime Minister and Cabinet
+:card The President and Vice-President
+The **President** is elected by an **electoral college** of elected members of both houses of Parliament and the state legislative assemblies. Term 5 years; minimum age **35**. Can be removed by **impeachment**.
+The President is the nominal head; real power lies with the **Council of Ministers** headed by the **Prime Minister**.
+The **Vice-President** is elected by both houses of Parliament and is ex officio Chairman of the Rajya Sabha.
+
+:card Council of Ministers
+The PM is appointed by the President as the leader of the majority in the Lok Sabha. Ministers are **collectively responsible** to the Lok Sabha. The **Cabinet** is the inner group of senior ministers that takes major decisions.
+
+:mcq The minimum age to become President of India is
++ 35 years
+- 25 years
+- 30 years
+- 40 years
+:mcq The Council of Ministers is collectively responsible to
++ the Lok Sabha
+- the Rajya Sabha
+- the President
+- the Supreme Court
+:tf Nominated members of Parliament vote in the Presidential election. | F
+= Only elected MPs and elected MLAs form the electoral college.
+:fill The President can be removed by a process called ___ . | impeachment | dismissal, recall, resignation
+
+@unit judiciary | The Judiciary | bank: The Judiciary
+@lesson The courts of India
+:card Supreme Court | diagram: civ-courts
+The **Supreme Court** in New Delhi is the highest court. Judges retire at **65**; **High Court** judges at **62**.
+Jurisdiction: **original** (disputes between the Centre and states), **appellate** (appeals), **advisory** (opinion to the President). It issues **writs** to protect Fundamental Rights and is a **court of record**.
+Below High Courts are **subordinate courts**: district and sessions courts. **Lok Adalats** settle cases quickly and cheaply.
+
+:num At what age does a Supreme Court judge retire? | 65 | years
+:mcq A dispute between two state governments goes to the Supreme Court under its
++ original jurisdiction
+- appellate jurisdiction
+- advisory jurisdiction
+- writ jurisdiction
+:tf Lok Adalats help reduce the burden of cases on regular courts. | T
+:order Order the courts from highest to lowest
+Supreme Court
+High Court
+District Court
+
+@section The Indian National Movement
+@unit revolt1857 | The First War of Independence, 1857 | bank: The First War of Independence, 1857
+@lesson The revolt of 1857
+:card Causes and course | diagram: hist-timeline
+**Political**: Dalhousie's **Doctrine of Lapse** annexed states like Jhansi and Satara.
+**Economic**: ruin of Indian crafts, heavy land revenue.
+**Military**: low pay, foreign service, discrimination.
+**Immediate cause**: the **greased cartridges** of the new Enfield rifle, said to be greased with cow and pig fat.
+The revolt broke out at **Meerut on 10 May 1857**; sepoys marched to Delhi and proclaimed Bahadur Shah Zafar emperor. Leaders: Rani Lakshmibai, Nana Saheb, Tantia Tope, Kunwar Singh.
+
+:card Results
+The rule of the East India Company ended. The **Queen's Proclamation (1858)** put India under the British Crown, promised no further annexations, and respect for Indian religions.
+
+:mcq The immediate cause of the revolt of 1857 was
++ the greased cartridges
+- the partition of Bengal
+- the Rowlatt Act
+- the Simon Commission
+:mcq The revolt of 1857 broke out at
++ Meerut
+- Delhi
+- Kanpur
+- Lucknow
+:tf After 1857, the rule of the East India Company came to an end. | T
+:match Match the leader with the place
+Rani Lakshmibai = Jhansi
+Nana Saheb = Kanpur
+Bahadur Shah Zafar = Delhi
+Kunwar Singh = Bihar
+
+@unit nationalism | Growth of nationalism and the Congress | bank: Growth of nationalism; Early nationalists and assertive nationalists
+@lesson Early and assertive nationalists
+:card The Indian National Congress
+Founded in **1885** with the help of **A. O. Hume**; first session at **Bombay** under **W. C. Bonnerjee**.
+**Early nationalists** (moderates): Dadabhai Naoroji (the **drain of wealth** theory), Gopal Krishna Gokhale, Surendranath Banerjee. Methods: petitions, prayers, protest.
+**Assertive nationalists**: **Lal, Bal, Pal** (Lala Lajpat Rai, Bal Gangadhar Tilak, Bipin Chandra Pal). Methods: Swadeshi, boycott, national education. Tilak: **"Swaraj is my birthright and I shall have it."**
+
+:num In which year was the Indian National Congress founded? | 1885 | 
+:mcq The drain of wealth theory was given by
++ Dadabhai Naoroji
+- Bal Gangadhar Tilak
+- Gopal Krishna Gokhale
+- Lala Lajpat Rai
+:mcq Which of these was an assertive nationalist?
++ Bipin Chandra Pal
+- Surendranath Banerjee
+- W. C. Bonnerjee
+- Dadabhai Naoroji
+:tf Early nationalists believed in constitutional methods. | T
+
+@unit bengal | Partition of Bengal and the Muslim League | bank: Partition of Bengal and the Muslim League; Partition of Bengal; The Muslim League
+@lesson Partition of Bengal, 1905
+:card Divide and rule
+Lord **Curzon** partitioned Bengal in **1905**, claiming it was too big to govern; the real aim was to divide Hindus and Muslims and weaken nationalism.
+It sparked the **Swadeshi and Boycott movement**. The partition was **annulled in 1911**.
+The **Muslim League** was founded at **Dacca in 1906**. The **Lucknow Pact (1916)** brought the Congress and the League together.
+
+:mcq Bengal was partitioned by
++ Lord Curzon
+- Lord Dalhousie
+- Lord Mountbatten
+- Lord Ripon
+:num In which year was the partition of Bengal annulled? | 1911 | 
+:fill The Muslim League was founded at ___ in 1906. | Dacca | Lahore, Lucknow, Aligarh
+
+@unit gandhi | Mahatma Gandhi and the national movement | bank: Mahatma Gandhi and the national movement; Quit India Movement
+@lesson Gandhi's mass movements
+:card Three great movements
+**Non-Cooperation (1920)**: boycott of schools, courts, councils and foreign goods. Withdrawn after the violence at **Chauri Chaura (1922)**.
+**Civil Disobedience (1930)**: began with the **Dandi March** to break the salt law.
+**Quit India (1942)**: launched in August 1942 with the call **"Do or Die"**.
+Gandhi's methods: **satyagraha** and **non-violence**.
+
+:order Order Gandhi's movements in time
+Non-Cooperation Movement
+Civil Disobedience Movement
+Quit India Movement
+:mcq The Non-Cooperation Movement was withdrawn after
++ the Chauri Chaura incident
+- the Dandi March
+- the Jallianwala Bagh massacre
+- the Quit India resolution
+:fill Gandhi's call during the Quit India Movement was "Do or ___". | Die | Win, Fight, Go
+:num In which year did the Quit India Movement begin? | 1942 | 
+
+@unit ina | Forward Bloc and the INA | bank: Forward Bloc and the INA
+@lesson Subhas Chandra Bose
+:card Netaji
+Subhas Chandra Bose formed the **Forward Bloc in 1939** after leaving the Congress.
+The **Indian National Army (INA)**, first organised by Mohan Singh and Rash Behari Bose, was led by Netaji from **1943**. Slogans: **"Delhi Chalo"** and **"Give me blood, and I will give you freedom."**
+The INA trials at the Red Fort in 1945 stirred the whole nation.
+
+:num In which year was the Forward Bloc formed? | 1939 | 
+:mcq "Delhi Chalo" was the slogan of
++ the INA
+- the Muslim League
+- the Swaraj Party
+- the moderates
+:tf The INA trials were held at the Red Fort. | T
+
+@unit independence | Independence and Partition | bank: Independence and Partition; Independence and partition
+@lesson The road to 1947
+:card The final steps
+**Cabinet Mission (1946)** proposed a federal union and a Constituent Assembly.
+**Mountbatten Plan (3 June 1947)** proposed partition into India and Pakistan.
+The **Indian Independence Act, 1947** ended British rule on **15 August 1947**.
+
+:mcq The plan to partition India was announced on
++ 3 June 1947
+- 15 August 1947
+- 26 January 1950
+- 9 August 1942
+:order Order the events
+Cabinet Mission
+Mountbatten Plan
+Indian Independence Act
+
+@section The Contemporary World
+@unit ww1 | The First World War | bank: The First World War
+@lesson The First World War, 1914 to 1918
+:card Causes and results | diagram: hist-ww
+Causes: **militant nationalism**, **imperialism**, the **arms race**, and rival **alliances** (Triple Alliance against Triple Entente).
+Immediate cause: the assassination of **Archduke Franz Ferdinand** at **Sarajevo** on 28 June 1914.
+Results: the **Treaty of Versailles (1919)** humiliated Germany; the **League of Nations** was formed.
+
+:mcq The immediate cause of the First World War was
++ the assassination of Archduke Franz Ferdinand
+- the invasion of Poland
+- the attack on Pearl Harbor
+- the Treaty of Versailles
+:tf The Treaty of Versailles was harsh on Germany. | T
+:match Match the alliance with its members
+Triple Alliance = Germany, Austria-Hungary, Italy
+Triple Entente = Britain, France, Russia
+Central Powers = Germany and its allies in the war
+
+@unit dictatorships | Rise of dictatorships | bank: Rise of dictatorships
+@lesson Fascism and Nazism
+:card Two dictators
+**Mussolini** founded **Fascism** in Italy and came to power after the March on Rome (1922).
+**Hitler** led the **Nazi** party in Germany and became Chancellor in 1933.
+Causes: anger over the Treaty of Versailles, economic depression, fear of communism and weak democracies.
+
+:match Match the dictator with the ideology
+Mussolini = Fascism
+Hitler = Nazism
+March on Rome = Mussolini's rise, 1922
+:tf Economic depression helped dictators rise to power. | T
+
+@unit ww2 | The Second World War | bank: The Second World War
+@lesson The Second World War, 1939 to 1945
+:card Causes and course
+Causes: the Treaty of Versailles, the **policy of appeasement**, failure of the League, and aggression by Germany, Italy and Japan.
+Immediate cause: Germany's invasion of **Poland on 1 September 1939**.
+Japan attacked **Pearl Harbor** in 1941, bringing the USA in. Atomic bombs on **Hiroshima** and **Nagasaki** in 1945 ended the war. The **UN** was formed afterwards.
+
+:mcq The Second World War began with Germany's invasion of
++ Poland
+- France
+- Russia
+- Britain
+:mcq The USA entered the Second World War after
++ the attack on Pearl Harbor
+- the invasion of Poland
+- the fall of France
+- the Munich Pact
+
+@unit un | The United Nations | bank: The United Nations
+@lesson The UN and its organs
+:card The United Nations | diagram: hist-un
+Formed on **24 October 1945**; headquarters **New York**.
+Six principal organs: **General Assembly**, **Security Council**, Economic and Social Council, Trusteeship Council, **International Court of Justice** (The Hague) and the **Secretariat**.
+The Security Council has **15 members**; **5 permanent** members (USA, UK, France, Russia, China) hold the **veto**.
+Agencies: **UNICEF** (children), **WHO** (health), **UNESCO** (education, science, culture).
+
+:num How many members are there in the Security Council? | 15 | 
+:mcq The International Court of Justice is at
++ The Hague
+- New York
+- Geneva
+- Paris
+:match Match the agency with its work
+UNICEF = Children's welfare
+WHO = Health
+UNESCO = Education and culture
+:fill UN Day is celebrated on 24 ___ . | October | June, August, December
+
+@unit nam | Non-Aligned Movement | bank: Non-Aligned Movement
+@lesson Non-alignment
+:card NAM
+Non-alignment means not joining either power bloc of the Cold War (USA or USSR). The first summit was at **Belgrade in 1961**.
+Founders: **Nehru** (India), **Tito** (Yugoslavia), **Nasser** (Egypt), **Sukarno** (Indonesia), **Nkrumah** (Ghana). It was based on **Panchsheel**, the five principles of peaceful coexistence.
+
+:mcq The first NAM summit was held at
++ Belgrade
+- Bandung
+- New Delhi
+- Cairo
+:match Match the leader with the country
+Nehru = India
+Tito = Yugoslavia
+Nasser = Egypt
+Sukarno = Indonesia

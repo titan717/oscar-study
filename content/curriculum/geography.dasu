@@ -1,0 +1,218 @@
+@subject geography
+name: Geography
+short: Geography
+paper: History, Civics and Geography Paper 2
+code: 502
+color: #2B70C9
+group: core
+order: 8
+blurb: Topographical maps, climate, soils, vegetation, resources, agriculture, industries and transport of India
+
+@section Map Work
+@unit topo | Topographical maps | bank: Topographical maps; Map scale and distance
+@lesson Reading a toposheet
+:card Contours and symbols | diagram: geo-contours
+**Contours** join places of equal height and are drawn in **brown**. Close contours mean a **steep** slope; widely spaced contours mean a **gentle** slope.
+The **contour interval** is the height difference between two contours.
+A **spot height** shows the exact height of a point; a **triangulated height** (triangle) was fixed by survey.
+Colours: blue for water, green for vegetation, yellow for cultivated land, black for railways and settlements' names, red for roads and huts.
+
+:card Grid references and scale | diagram: geo-grid
+Give **eastings first**, then **northings**. A four-figure reference names a square; a six-figure reference names a point.
+On a **1 : 50,000** map, **2 cm = 1 km**.
+$ Distance on ground = map distance × scale
+
+:mcq Closely spaced contour lines show
++ a steep slope
+- a gentle slope
+- flat land
+- a river
+:num On a 1 : 50,000 map, how many km is 6 cm? | 3 | km
+:mcq In a grid reference, we read first the
++ eastings
+- northings
+- contour lines
+- spot heights
+:match Match the colour with what it shows
+Brown = Contours
+Blue = Water bodies
+Yellow = Cultivated land
+Green = Vegetation
+:num On a 1 : 50,000 map, what area in km² does one grid square of 2 cm × 2 cm show? | 1 | km²
+
+@section Physical Geography of India
+@unit climate | Climate of India | bank: Climate of India
+@lesson The monsoon
+:card Seasons and winds | diagram: geo-monsoon
+India has a **tropical monsoon** climate. The **south-west monsoon** (June to September) brings most of the rain. The retreating **north-east monsoon** (October to December) gives rain to the **Tamil Nadu coast**.
+**Mawsynram** gets very heavy rainfall. Rajasthan lies in a rain shadow and is dry.
+Local winds: **loo** (hot dry wind in north plains), **mango showers** (Kerala, Karnataka), **Kalbaisakhi** (thunderstorms in West Bengal). **Western disturbances** bring winter rain to Punjab.
+
+:mcq The Tamil Nadu coast receives most of its rain from
++ the north-east monsoon
+- the south-west monsoon
+- western disturbances
+- the loo
+:mcq Pre-monsoon showers that help mangoes ripen in Kerala are called
++ mango showers
+- Kalbaisakhi
+- loo
+- western disturbances
+:tf The loo is a cold wind of the northern plains. | F
+:match Match the local wind with the region
+Loo = Northern plains
+Kalbaisakhi = West Bengal
+Mango showers = Kerala
+Western disturbances = Punjab
+
+@unit soils | Soil resources | bank: Soil resources; Soils of India
+@lesson Soils of India
+:card Four main soils | diagram: geo-soil
+**Alluvial**: the most widespread; found in the northern plains; **khadar** (new) and **bhangar** (old). Very fertile.
+**Black (regur)**: formed from basalt lava in the Deccan; holds moisture; ideal for **cotton**.
+**Red**: red due to **iron oxide**; found on older crystalline rocks.
+**Laterite**: formed by **leaching** in areas of heavy rain; good for cashew, tea and coffee.
+
+:card Soil erosion and conservation
+Erosion is caused by running water, wind, deforestation and overgrazing.
+Conservation: **contour ploughing**, **terrace farming**, **afforestation**, **shelter belts**, check dams and controlled grazing.
+
+:mcq Black soil is best suited for growing
++ cotton
+- tea
+- rice
+- jute
+:mcq Laterite soil is formed by
++ leaching in heavy rainfall
+- deposition by rivers
+- weathering of basalt
+- wind action
+:fill New alluvium is called ___ . | khadar | bhangar, regur, laterite
+:tf Terrace farming helps reduce soil erosion on slopes. | T
+
+@unit vegetation | Natural vegetation | bank: Natural vegetation
+@lesson Forests of India
+:card Forest types
+**Tropical evergreen** (over 200 cm rain): Western Ghats, North-East; ebony, mahogany, rosewood.
+**Tropical deciduous** (monsoon): shed leaves in the dry season; **teak** and **sal**.
+**Tropical desert / thorn** (under 75 cm): Rajasthan; babul, kikar, cactus.
+**Tidal / mangrove**: Sundarbans; **sundari** trees.
+**Montane**: Himalayas; deodar, pine, fir.
+
+:mcq Teak and sal belong to
++ tropical deciduous forests
+- tropical evergreen forests
+- mangrove forests
+- thorn forests
+:mcq Sundari trees are found in
++ the Sundarbans
+- the Thar desert
+- the Western Ghats
+- the Himalayas
+:match Match the forest with a tree
+Tropical evergreen = Ebony
+Tropical deciduous = Teak
+Thorn = Babul
+Mangrove = Sundari
+
+@section Resources and Economy
+@unit water | Water resources | bank: Water resources; Waste management
+@lesson Irrigation and rainwater harvesting
+:card Irrigation and conservation | diagram: geo-rainwater
+India needs irrigation because rainfall is **seasonal, uneven and uncertain**.
+**Wells and tube wells**: northern plains. **Tanks**: peninsular India. **Canals**: perennial rivers of the north.
+**Rainwater harvesting** collects rooftop and surface runoff in tanks or recharge pits to raise the groundwater level.
+
+:card Waste management
+Segregate waste at source into wet and dry. Use the **3 Rs**: reduce, reuse, recycle. Wet waste becomes compost; dry waste is recycled; the rest goes to sanitary landfills or incineration.
+
+:mcq Tank irrigation is most common in
++ peninsular India
+- the Indo-Gangetic plains
+- Rajasthan
+- Ladakh
+:tf Rainwater harvesting helps recharge groundwater. | T
+:order Order the 3 Rs as usually listed
+Reduce
+Reuse
+Recycle
+
+@unit minerals | Mineral and energy resources | bank: Mineral and energy resources
+@lesson Minerals and power
+:card Minerals and fuels
+**Iron ore**: haematite and magnetite; Odisha, Jharkhand, Chhattisgarh, Karnataka.
+**Coal**: anthracite (best), bituminous, lignite (Neyveli). **Jharia** in the Damodar valley is a major coalfield.
+**Petroleum**: **Digboi** in Assam is the oldest oilfield; **Mumbai High** is offshore.
+**Non-conventional energy**: solar, wind (Tamil Nadu, Gujarat), tidal, geothermal, biogas.
+
+:mcq The oldest oilfield in India is
++ Digboi
+- Mumbai High
+- Ankleshwar
+- Neyveli
+:mcq Lignite is mined at
++ Neyveli
+- Jharia
+- Raniganj
+- Bokaro
+:tf Wind energy is a non-conventional source. | T
+
+@unit agriculture | Agriculture | bank: Agriculture
+@lesson Crops of India
+:card Seasons and crops
+**Kharif** (sown June, harvested October): rice, cotton, jute, maize.
+**Rabi** (sown October, harvested March): wheat, mustard, gram.
+**Rice**: high temperature (over 25 °C) and over 100 cm rain. **Wheat**: cool growing season, warm ripening.
+**Tea**: hill slopes with heavy rain, Assam. **Coffee**: Karnataka. **Jute**: the golden fibre, West Bengal. **Cotton**: black soil, Maharashtra and Gujarat.
+
+:mcq Wheat is a
++ rabi crop
+- kharif crop
+- zaid crop
+- plantation crop
+:mcq The golden fibre is
++ jute
+- cotton
+- silk
+- wool
+:match Match the crop with its state
+Tea = Assam
+Coffee = Karnataka
+Jute = West Bengal
+:tf Rice needs high temperature and heavy rainfall. | T
+
+@unit industries | Manufacturing industries | bank: Manufacturing industries
+@lesson Industries of India
+:card Types of industries
+**Agro-based**: cotton textiles (Mumbai, Ahmedabad), sugar (Uttar Pradesh, Maharashtra).
+**Mineral-based**: iron and steel. **TISCO, Jamshedpur (1907)** is the oldest large steel plant. Public plants: **Bhilai** (with the USSR), **Rourkela** (Germany), **Durgapur** (UK), Bokaro.
+**Electronics**: Bengaluru is the leading centre.
+
+:match Match the steel plant with its foreign collaborator
+Bhilai = Former USSR
+Rourkela = Germany
+Durgapur = United Kingdom
+:mcq Cotton textile industry is an example of
++ an agro-based industry
+- a mineral-based industry
+- a forest-based industry
+- a marine-based industry
+
+@unit transport | Transport | bank: Transport
+@lesson Roads, rails, water and air
+:card Modes of transport
+**Roads**: flexible, door to door; the **Golden Quadrilateral** links Delhi, Mumbai, Chennai and Kolkata.
+**Railways**: cheapest for heavy goods over long distances.
+**Waterways**: cheapest of all, but slow.
+**Airways**: fastest, but costly; useful for remote and hilly areas.
+
+:mcq The Golden Quadrilateral links Delhi, Mumbai, Chennai and
++ Kolkata
+- Bengaluru
+- Hyderabad
+- Pune
+:mcq The fastest mode of transport is
++ airways
+- railways
+- roadways
+- waterways

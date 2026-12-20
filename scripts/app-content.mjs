@@ -50,7 +50,7 @@ function parse(file) {
       const [id, title, ...rest] = line.slice(6).split('|').map((s) => s.trim());
       const u = { id: `${subject.id}.${id}`, title, bank: [], lessons: [], section: subject._section || null };
       for (const r of rest) {
-        const [k, v] = r.split(':').map((s) => s.trim());
+        const i = r.indexOf(':'); const k = r.slice(0, i).trim(), v = r.slice(i + 1).trim();
         if (k === 'bank') u.bank = v.split(';').map((s) => s.trim()).filter(Boolean);
         if (k === 'icon') u.icon = v;
         if (k === 'weight') u.weight = Number(v);
