@@ -110,12 +110,28 @@ export const poses = {
 // Head only, for the app icon, avatars and small badges.
 export const headOnly = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 4 140 134" width="140" height="134">${defs}${ears(0)}${head}${blush}${eyesOpen()}${nose}${mouthSmile}</svg>`;
 
+// Graduation cap with a gold tassel: Dasu is a study fox.
+const gradCap = `<g transform="rotate(-8 100 30)">
+<path d="M70 34 L130 34 L127 50 Q100 58 73 50 Z" fill="#1E293B"/>
+<path d="M73 47 Q100 55 127 47" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M100 10 L152 28 L100 46 L48 28 Z" fill="#273449" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+<path d="M100 13 L146 28 L100 31 L54 28 Z" fill="#3B4A63" opacity=".55"/>
+<circle cx="100" cy="28" r="3.6" fill="url(#gold)"/>
+<path d="M100 28 Q128 30 140 36 L141 58" stroke="url(#gold)" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M136 56 L146 56 L148 72 Q141 76 134 72 Z" fill="url(#gold)"/>
+<path d="M138 60 L139 72 M142 60 L142 73 M145 60 L145 72" stroke="#C98A00" stroke-width="1.2"/>
+</g>`;
+const spark = (x, y, s, c = "#FFE27A") => `<path transform="translate(${x} ${y}) scale(${s})" d="M0 -20 C3 -6 6 -3 20 0 C6 3 3 6 0 20 C-3 6 -6 3 -20 0 C-6 -3 -3 -6 0 -20 Z" fill="${c}"/>`;
+
 export function appIcon({ bg = true } = {}) {
-  const inner = `${ears(0)}${head}${blush}${eyesOpen()}${nose}${mouthSmile}`;
+  const inner = `${ears(0)}${head}${blush}${eyesOpen()}${nose}${mouthSmile}${gradCap}`;
+  // Foreground for adaptive icons must sit inside the central 66% safe zone.
+  const t = bg ? "translate(512 600) scale(4.75)" : "translate(512 560) scale(3.3)";
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">${defs}
-<defs><linearGradient id="bgI" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#0D9488"/></linearGradient></defs>
-${bg ? `<rect width="1024" height="1024" rx="230" fill="url(#bgI)"/><circle cx="512" cy="560" r="330" fill="#fff" opacity=".12"/>` : ""}
-<g transform="translate(512 548) scale(4.6) translate(-100 -84)">${inner}</g></svg>`;
+<defs><linearGradient id="bgI" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#3B2DB8"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".42" r=".55"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+${bg ? `<rect width="1024" height="1024" rx="230" fill="url(#bgI)"/><rect width="1024" height="1024" rx="230" fill="url(#glow)"/><circle cx="512" cy="580" r="340" fill="#fff" opacity=".10"/>${spark(210, 230, 2.2)}${spark(830, 300, 1.4, "#fff")}${spark(800, 820, 1.1)}` : ""}
+<g transform="${t} translate(-100 -84)">${inner}</g></svg>`;
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
