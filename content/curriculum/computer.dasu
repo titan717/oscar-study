@@ -35,6 +35,51 @@ private = Same class only
 public = Everywhere
 protected = Package and subclasses
 
+@unit datatypes | Values, data types and input | bank: Values and data types
+@lesson Primitive types and literals
+:card Eight primitive types
+Integer types: **byte** (1 byte), **short** (2), **int** (4), **long** (8). Real types: **float** (4), **double** (8). Also **char** (2 bytes, Unicode) and **boolean**.
+Default values: int 0, double 0.0, char '\u0000', boolean false.
+**Implicit** (widening) conversion happens automatically: int to double. **Explicit** casting narrows: (int) 7.9 gives **7**.
+Character arithmetic uses Unicode: 'A' is **65**, 'a' is **97**, '0' is **48**.
+
+:mcq Size of a char in Java is
++ 2 bytes
+- 1 byte
+- 4 bytes
+- 8 bytes
+:num What is the value of (int) 'A' + 2? | 67 | 
+:mcq (int) 9.99 evaluates to
++ 9
+- 10
+- 9.99
+- error
+:tf boolean is a primitive data type in Java. | T
+:match Match the type with its size
+int = 4 bytes
+double = 8 bytes
+char = 2 bytes
+byte = 1 byte
+
+@lesson Input with Scanner
+:card Reading input
+Import with **import java.util.Scanner;** then **Scanner sc = new Scanner(System.in);**
+Methods: **nextInt()**, **nextDouble()**, **next()** (one word), **nextLine()** (whole line), **next().charAt(0)** (a char).
+Errors: **syntax** (missing semicolon), **runtime** (division by zero), **logical** (wrong formula, program runs but answer is wrong).
+
+:mcq Which method reads a whole line of text?
++ nextLine()
+- next()
+- nextInt()
+- readLine()
+:mcq Dividing an int by zero causes a
++ runtime error
+- syntax error
+- logical error
+- no error
+:tf A logical error stops the program from compiling. | F
+= Logical errors compile and run but give wrong output.
+
 @unit operators | Operators in Java | bank: Operators in Java
 @lesson Operators and expressions
 :card Kinds of operators
@@ -56,6 +101,49 @@ Precedence: unary, then * / %, then + −, then relational, then logical, then a
 :tf The expression (5 > 3 && 2 > 4) is true. | F
 
 @section Control and Methods
+@unit conditionals | Conditional constructs | bank: Conditional constructs in Java
+@lesson if, else if and the ternary operator
+:card Making decisions
+**if (condition) { ... } else { ... }** runs one block. **else if** chains test conditions in order; the first true one runs.
+The **ternary** operator is a short if: **max = (a > b) ? a : b;**
+**Nested if** puts one if inside another. A **dangling else** pairs with the nearest unmatched if.
+
+:mcq What is printed? int a = 5; System.out.println(a > 3 ? "Yes" : "No");
++ Yes
+- No
+- true
+- 5
+:mcq In an else-if ladder, which block runs?
++ the first block whose condition is true
+- every true block
+- the last block
+- all blocks
+:num int x = 10, y = 20; int m = (x > y) ? x : y; What is m? | 20 | 
+
+@lesson switch case
+:card The switch statement
+**switch** compares a value with **case** labels (int, char or String). **break** exits the switch.
+Without break, execution **falls through** into the next case. **default** runs when no case matches.
+switch tests only **equality**, not ranges like x > 5.
+
+:mcq What happens if break is missing in a case?
++ control falls through to the next case
+- a syntax error occurs
+- the program stops
+- default runs only
+:mcq switch cannot work with
++ a range condition like marks > 90
+- a char value
+- an int value
+- a String value
+:tf default must be the last case in a switch. | F
+= default can be placed anywhere, though it is usually written last.
+:mcq What is printed? int n = 2; switch(n) { case 1: System.out.print("A"); case 2: System.out.print("B"); case 3: System.out.print("C"); }
++ BC
+- B
+- ABC
+- C
+
 @unit loops | Iterative constructs in Java | bank: Iterative constructs in Java
 @lesson Loops
 :card for, while and do-while | diagram: comp-loop
@@ -73,6 +161,30 @@ $ for (int i = 1; i <= 5; i++) sum += i;   // sum = 15
 :tf A while loop is an exit-controlled loop. | F
 = while is entry-controlled; do-while is exit-controlled.
 
+@lesson Nested loops and output tracing
+:card Tracing a loop
+Make a table of variable values each pass. **for (i = 1; i <= 3; i++)** runs **3** times; **for (i = 10; i > 0; i -= 3)** gives 10, 7, 4, 1.
+A **nested loop** runs the inner loop fully for each outer pass: 3 outer x 4 inner = **12** runs.
+**break** leaves the loop; **continue** skips to the next pass. A **do-while** runs at least **once**.
+
+:num How many times does this loop run? for (int i = 10; i > 0; i -= 3) | 4 | times
+:mcq What is printed? for (int i = 1; i <= 5; i++) { if (i == 3) continue; System.out.print(i); }
++ 1245
+- 12345
+- 12
+- 345
+:mcq A do-while loop with a false condition runs
++ once
+- never
+- infinitely
+- twice
+:num int s = 0; for (int i = 1; i <= 4; i++) for (int j = 1; j <= 3; j++) s++; What is s? | 12 | 
+:mcq Which loop is exit-controlled?
++ do-while
+- for
+- while
+- none
+
 @unit constructors | Constructors | bank: Constructors
 @lesson Constructors
 :card What a constructor is
@@ -87,6 +199,49 @@ If you write no constructor, Java supplies a default one.
 - a static keyword always
 :tf Constructors can be overloaded. | T
 :fill A constructor is invoked when an object is created using the keyword ___ . | new | this, class, static
+
+@unit methods | User-defined methods | bank: User-defined methods
+@lesson Writing and calling methods
+:card Anatomy of a method
+**public static int sum(int a, int b) { return a + b; }**: access specifier, modifier, **return type**, name, **parameters**, body.
+Values in the call are **actual parameters**; names in the header are **formal parameters**.
+**Pure** methods do not change object state; **impure** methods do.
+**Call by value**: primitives are copied, so changes inside the method do not affect the caller. Objects and arrays are passed by **reference**.
+
+:mcq A method that does not return a value has return type
++ void
+- null
+- int
+- empty
+:mcq Parameters in the method call are called
++ actual parameters
+- formal parameters
+- local variables
+- static variables
+:tf A method can have more than one return statement. | T
+:mcq Changing a primitive parameter inside a method
++ does not change the caller's variable
+- always changes the caller's variable
+- causes an error
+- deletes the variable
+
+@lesson Method overloading
+:card One name, many forms
+**Overloading**: several methods with the **same name** but a different **number, type or order** of parameters.
+Return type alone **cannot** overload a method.
+Board favourite: overload **volume()** for a sphere (double r), cylinder (double r, double h) and cuboid (double l, double b, double h).
+
+:mcq Which pair is a valid overload?
++ area(int s) and area(int l, int b)
+- int area(int s) and double area(int s)
+- area(int s) and area(int t)
+- none of these
+:mcq Method overloading is an example of
++ polymorphism
+- inheritance
+- encapsulation
+- data hiding
+:tf Two methods differing only in return type are overloaded. | F
 
 @section Data
 @unit library | Library classes | bank: Library classes
@@ -125,6 +280,30 @@ An **array** stores elements of the same type: int a[] = new int[5]; Indexes run
 - binary sort
 - linear sort
 
+@lesson Bubble sort and binary search step by step
+:card Sorting and searching
+**Bubble sort**: compare **adjacent** elements and swap; after pass 1 the largest is at the end. n elements need **n-1** passes.
+**Selection sort**: find the smallest in the unsorted part and swap it to the front.
+**Binary search** needs a **sorted** array: check the middle; go left or right. **Linear search** checks each element in turn.
+Array length: **arr.length** (no brackets). Index starts at **0**, last index is **length - 1**.
+
+:mcq Binary search can be applied only to
++ a sorted array
+- an unsorted array
+- a String
+- a char
+:mcq After the first pass of bubble sort (ascending), the largest element is
++ at the last position
+- at the first position
+- in the middle
+- removed
+:num int a[] = {4, 8, 15, 16, 23, 42}; What is a[a.length - 2]? | 23 | 
+:mcq Accessing a[5] in an array of length 5 causes
++ ArrayIndexOutOfBoundsException
+- a syntax error
+- 0
+- null
+
 @unit strings | String handling | bank: String handling
 @lesson String methods
 :card Common String methods
@@ -144,3 +323,24 @@ $ "abc".compareTo("abd") → −1
 - 'J'
 - 'va'
 :tf Strings in Java are mutable. | F
+
+@lesson String output questions
+:card Board-style string tracing
+**"COMPUTER".substring(3)** is **"PUTER"**; **substring(1, 4)** is **"OMP"** (end index excluded).
+**indexOf('P')** in "COMPUTER" is **3**; **lastIndexOf** searches from the end.
+**compareTo** returns the difference of the first unequal characters: "ABC".compareTo("ABE") is **-2**.
+**equals** is case-sensitive; **equalsIgnoreCase** is not. Strings are compared with equals, not ==.
+
+:mcq "COMPUTER".substring(1, 4) returns
++ OMP
+- OMPU
+- COMP
+- MPU
+:num What is "ABC".compareTo("ABE")? | -2 | 
+:mcq "hello".toUpperCase().charAt(1) gives
++ E
+- e
+- H
+- L
+:num What is "BOARD EXAM".indexOf('A')? | 2 | 
+:tf "Java".equals("java") is true. | F

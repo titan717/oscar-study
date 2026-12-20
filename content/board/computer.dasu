@@ -114,3 +114,53 @@
 - ==
 - =
 - compare
+
+@board datatypes
+:mcq Which of these is NOT a primitive data type?
++ String
+- int
+- char
+- boolean
+:num What is the output of System.out.println('a' + 1);? | 98 | 
+:mcq The type of the expression 5 / 2.0 is
++ double
+- int
+- float
+- long
+:mcq Which conversion needs an explicit cast?
++ double to int
+- int to double
+- char to int
+- int to long
+
+@board conditionals
+:mcq What is printed? int x = 7; if (x % 2 == 0) System.out.print("Even"); else System.out.print("Odd");
++ Odd
+- Even
+- OddEven
+- nothing
+:mcq Rewrite using the ternary operator: if (a > b) c = a; else c = b;
++ c = (a > b) ? a : b;
+- c = (a > b) : a ? b;
+- c = a > b ? b : a;
+- c = (a < b) ? a : b;
+:tf A switch statement can use a double value as its expression. | F
+= switch works with int, char, byte, short, String and enum, not double.
+
+@board methods
+:mcq In public static double area(double r), double before area is the
++ return type
+- parameter
+- access specifier
+- method name
+:mcq Which is the correct prototype of a method that takes two int values and returns nothing?
++ void show(int a, int b)
+- int show(void)
+- show(int a, b)
+- void show(int a; int b)
+:tf In Java, primitive arguments are passed by value. | T
+:mcq The keyword that sends a value back from a method is
++ return
+- break
+- void
+- exit

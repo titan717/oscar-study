@@ -123,3 +123,6 @@ economics.money: barter | medium of exchange | store of value | credit creation
 economics.public-finance: direct tax | indirect tax | public debt | progressive
 economics.inflation: inflation | demand.?pull | cost.?push | deflation
 economics.consumer-eco: consumer exploitation | adulteration | agmark | consumer awareness
+computer.datatypes: data type | primitive | type ?cast|casting | implicit | explicit
+computer.conditionals: switch | if ?\( | ternary | else
+computer.methods: overload | return type | prototype | actual parameter|formal parameter | call by value
