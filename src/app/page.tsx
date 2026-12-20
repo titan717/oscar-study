@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   icons: { icon: "/dasu/icon.svg" },
   openGraph: { title: "Dasu", description: "ICSE Class 10, one tiny lesson at a time.", siteName: "Dasu", type: "website" },
 };
-export const revalidate = 1800;
+export const revalidate = 600;
 
 const REPO = "titan717/oscar-study";
 const RELEASES = `https://github.com/${REPO}/releases/latest`;
@@ -29,7 +29,7 @@ async function release(): Promise<{ version: string | null; assets: Asset[] }> {
   ];
   let list: GhAsset[] = []; let version: string | null = null;
   try {
-    const r = await fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { Accept: "application/vnd.github+json" }, next: { revalidate: 1800 } });
+    const r = await fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { Accept: "application/vnd.github+json" }, next: { revalidate: 600 } });
     if (r.ok) { const j = await r.json(); list = j.assets || []; version = j.tag_name || null; }
   } catch {}
   return {
