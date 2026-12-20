@@ -22,7 +22,7 @@ const RELEASES = `https://github.com/${REPO}/releases/latest`;
 type GhAsset = { name: string; browser_download_url: string; size: number };
 async function release(): Promise<{ version: string | null; assets: Asset[] }> {
   const want: [Asset["os"], RegExp, string, string][] = [
-    ["android", /android\.apk$/, "Android", "APK · Android 7 and up"],
+    ["android", /android-arm64\.apk$/, "Android", "APK · Android 7 and up"],
     ["windows", /windows-setup\.exe$/, "Windows", "Installer · Windows 10 and 11"],
     ["macos", /macos\.dmg$/, "macOS", "DMG · Apple silicon and Intel"],
     ["linux", /\.AppImage$/, "Linux", "AppImage · x86_64"],
@@ -35,7 +35,8 @@ async function release(): Promise<{ version: string | null; assets: Asset[] }> {
   return {
     version,
     assets: want.map(([os, re, label, note]) => {
-      const a = list.find((x) => re.test(x.name));
+      // Android: prefer the small 64-bit APK, fall back to the universal one.
+      const a = list.find((x) => re.test(x.name)) || (os === "android" ? list.find((x) => /android\.apk$/.test(x.name)) : undefined);
       return { os, label, note, url: a?.browser_download_url || RELEASES, size: a ? `${Math.round(a.size / 1048576)} MB` : undefined };
     }),
   };

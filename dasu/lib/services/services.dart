@@ -188,7 +188,7 @@ class Updater extends ChangeNotifier {
   }
 
   String get _platformAsset {
-    if (Platform.isAndroid) return '.apk';
+    if (Platform.isAndroid) return '-android.apk'; // universal build, installs on every device
     if (Platform.isWindows) return '-windows-setup.exe';
     if (Platform.isMacOS) return '.dmg';
     if (Platform.isLinux) return '.AppImage';

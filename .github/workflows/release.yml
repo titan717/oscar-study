@@ -31,8 +31,11 @@ jobs:
           echo "$KS" | base64 -d > android/app/dasu.p12
           printf 'storeFile=dasu.p12\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' "$PW" "$AL" "$PW" > android/key.properties
       - run: flutter pub get
-      - run: flutter build apk --release --build-name "${TAG#v}" --build-number "${{ github.run_number }}"
+      - run: flutter build apk --release --obfuscate --split-debug-info=build/symbols --build-name "${TAG#v}" --build-number "${{ github.run_number }}"
       - run: mkdir -p ../dist && cp build/app/outputs/flutter-apk/app-release.apk "../dist/Dasu-${TAG#v}-android.apk"
+      # Smaller download for modern phones (64-bit ARM), same signing key.
+      - run: flutter build apk --release --split-per-abi --target-platform android-arm64 --obfuscate --split-debug-info=build/symbols --build-name "${TAG#v}" --build-number "${{ github.run_number }}"
+      - run: cp build/app/outputs/flutter-apk/app-arm64-v8a-release.apk "../dist/Dasu-${TAG#v}-android-arm64.apk"
       - uses: actions/upload-artifact@v4
         with: { name: android, path: dist/* }
 
