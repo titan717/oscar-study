@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const out = path.join(root, 'app/assets/sfx');
+const out = path.join(root, 'dasu/assets/sfx');
 fs.mkdirSync(out, { recursive: true });
 const SR = 44100;
 

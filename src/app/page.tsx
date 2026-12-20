@@ -1,131 +1,241 @@
-import Link from "next/link";
-import { Nav, Foot } from "@/components/Nav";
-import { AskBox } from "@/components/AskBox";
-import { ForYou } from "@/components/ForYou";
-import { Figure } from "@/components/Figure";
-import { SubjectIcon, IconArrow, IconClock, IconImage, IconPaper, IconTarget, IconCode } from "@/components/icons";
-import { LEVELS, meta, sources, boardOf, levelLabel } from "@/lib/data";
+import type { Metadata } from "next";
+import { Baloo_2, Nunito } from "next/font/google";
+import catalog from "../../dasu/assets/content/catalog.json";
+import { TryLesson } from "./landing/TryLesson";
+import { HeroDownload, OsIcon, type Asset } from "./landing/Download";
+import "./landing/landing.css";
 
-type SP = Promise<Record<string, string | undefined>>;
-const n = (x: number) => x.toLocaleString("en-IN");
-const SCHOOL = LEVELS.filter((l) => l.id !== "ug");
+const display = Baloo_2({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--d-display", display: "swap" });
+const body = Nunito({ subsets: ["latin"], weight: ["600", "700", "800", "900"], variable: "--d-body", display: "swap" });
 
-export default async function Home({ searchParams }: { searchParams: SP }) {
-  const sp = await searchParams; const m = meta(); const src = sources();
-  const cls = SCHOOL.some((l) => l.id === sp.class) ? sp.class! : "10";
-  const subjects = Object.entries(m.levels[cls]?.subjects || {}).sort((a, b) => b[1] - a[1]);
-  const official = src.filter((s) => /cisce/i.test(s.publisher)).slice(0, 6);
-  return (
-    <>
-      <Nav at="/" />
-      <main>
-        <section className="hero"><div className="wrap hero-grid">
-          <div>
-            <h1 className="display">Practise ICSE the way the paper is set.</h1>
-            <p className="lede">Timed specimen-style papers, worked solutions and a tutor that reads a photo of your question. Classes 1 to 12, ICSE and ISC. Free, with no account.</p>
-            <AskBox />
-            <div className="trust"><span><b>{n(m.total)}</b> questions</span><span><b>{Object.keys(m.subjects).length}</b> subjects</span><span>CISCE paper pattern</span><span>Updated daily</span></div>
-          </div>
-          <Figure />
-        </div></section>
+export const metadata: Metadata = {
+  title: { absolute: "Dasu · ICSE Class 10, one tiny lesson at a time" },
+  description: "Dasu is a free, gamified study app for ICSE Class 10. Bite-size lessons for every subject, streaks, leagues, official CISCE specimen papers and Oscar, an AI tutor. Native apps for Android, Windows, macOS and Linux.",
+  icons: { icon: "/dasu/icon.svg" },
+  openGraph: { title: "Dasu", description: "ICSE Class 10, one tiny lesson at a time.", siteName: "Dasu", type: "website" },
+};
+export const revalidate = 1800;
 
-        <ForYou />
+const REPO = "titan717/oscar-study";
+const RELEASES = `https://github.com/${REPO}/releases/latest`;
 
-        <section className="section" id="subjects"><div className="wrap">
-          <div className="section-head">
-            <div><h2 className="display">Pick a subject</h2><p className="sub">{boardOf(cls)} {levelLabel(cls)}. Every subject has easy, medium and hard questions with the working shown.</p></div>
-          </div>
-          <div className="class-row" role="list" aria-label="Class">
-            {SCHOOL.map((l) => <Link key={l.id} role="listitem" href={`/?class=${l.id}#subjects`} scroll={false} className="chip" aria-pressed={l.id === cls}>{l.label}</Link>)}
-          </div>
-          <div className="subjects" style={{ marginTop: 16 }}>
-            {subjects.map(([s, c]) => (
-              <Link key={s} href={`/practice?level=${cls}&subjects=${encodeURIComponent(s)}`} className="subj">
-                <span className="ic"><SubjectIcon subject={s} size={28} /></span>
-                <span className="stack" style={{ gap: 2 }}><b>{s}</b><small>{n(c)} questions</small></span>
-              </Link>
-            ))}
-          </div>
-        </div></section>
-
-        <section className="section"><div className="wrap grid two" style={{ alignItems: "center", gap: 48 }}>
-          <div>
-            <h2 className="display">Sit a paper before the paper.</h2>
-            <p className="lede">Paper mode builds a fresh paper in the CISCE specimen pattern: Section A short questions, Section B in parts, marks in the margin and a clock that keeps going.</p>
-            <ul className="stack" style={{ listStyle: "none", padding: 0, margin: "22px 0 26px", gap: 12 }}>
-              <li className="row" style={{ flexWrap: "nowrap", alignItems: "flex-start" }}><IconClock size={18} /><span><b>Real timing.</b> <span className="muted">Most ICSE papers are 80 marks in two hours, ISC theory papers 70 marks in three. Or take a 25 minute sprint.</span></span></li>
-              <li className="row" style={{ flexWrap: "nowrap", alignItems: "flex-start" }}><IconTarget size={18} /><span><b>Marked like the board.</b> <span className="muted">Multiple choice is marked for you; written answers show the solution so you can mark yourself honestly.</span></span></li>
-              <li className="row" style={{ flexWrap: "nowrap", alignItems: "flex-start" }}><IconPaper size={18} /><span><b>Know where marks went.</b> <span className="muted">A breakdown by section and topic, and the topics to revise next.</span></span></li>
-            </ul>
-            <div className="row"><Link href={`/paper?level=${cls}`} className="btn primary lg">Start a paper<IconArrow size={17} /></Link><Link href="/papers" className="btn lg">Official specimen papers</Link></div>
-          </div>
-          <PaperPreview />
-        </div></section>
-
-        <section className="section"><div className="wrap">
-          <div className="section-head"><div><h2 className="display">Three ways to study</h2></div></div>
-          <div className="grid three">
-            <Link href="/practice" className="card stack" style={{ gap: 12, padding: 22 }}><span className="mode-ic"><IconTarget size={20} /></span><span className="h3">Quick practice</span><span className="muted">Ten questions from your subjects. Each one shows the working, and your streak grows on every day you hit your goal.</span></Link>
-            <Link href={`/paper?level=${cls}`} className="card stack" style={{ gap: 12, padding: 22 }}><span className="mode-ic"><IconPaper size={20} /></span><span className="h3">Paper mode</span><span className="muted">A timed paper in the specimen pattern with section marks, a score breakdown and solutions at the end.</span></Link>
-            <Link href="/ask" className="card stack" style={{ gap: 12, padding: 22 }}><span className="mode-ic"><IconImage size={20} /></span><span className="h3">Ask with a photo</span><span className="muted">Snap a question from your textbook or attach a PDF. Chalk reads it and explains it the way an examiner expects.</span></Link>
-          </div>
-        </div></section>
-
-        <section className="section"><div className="wrap">
-          <div className="section-head">
-            <div><h2 className="display">From the council itself</h2><p className="sub">Specimen papers, syllabi and regulations, linked straight to CISCE. Chalk never rehosts them.</p></div>
-            <Link className="btn" href="/papers">All official links</Link>
-          </div>
-          <div className="list">
-            {official.map((s) => (
-              <a key={s.id} href={s.url} target="_blank" rel="noopener" className="qitem">
-                <span className="ic"><IconPaper size={20} /></span>
-                <span><p className="qt" style={{ marginBottom: 4 }}>{s.name}</p><span className="faint" style={{ fontSize: 13.5 }}>{s.publisher}</span></span>
-                <span className="go"><IconArrow size={16} /></span>
-              </a>
-            ))}
-          </div>
-        </div></section>
-
-        <section className="section"><div className="wrap">
-          <div className="card" style={{ padding: "28px clamp(20px, 4vw, 40px)", display: "grid", gap: 24, gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", alignItems: "center" }}>
-            <div>
-              <span className="mode-ic"><IconCode size={20} /></span>
-              <h2 className="h2" style={{ marginTop: 14 }}>Built for Oscar and other agents</h2>
-              <p className="muted" style={{ margin: "8px 0 0" }}>A free JSON API for questions, papers and sources, with generous limits and no key. Oscar searches Chalk when you ask it to quiz you.</p>
-              <div className="row" style={{ marginTop: 18 }}><Link className="btn" href="/developers">Read the API</Link><a className="btn quiet" href="https://oscar-dun.vercel.app" target="_blank" rel="noopener">Open Oscar</a></div>
-            </div>
-            <pre className="code" style={{ margin: 0 }}>{`GET /api/search?q=refraction&level=10
-GET /api/paper?level=10&subject=Physics
-GET /api/questions/{id}`}</pre>
-          </div>
-        </div></section>
-      </main>
-      <Foot at="/" />
-    </>
-  );
+type GhAsset = { name: string; browser_download_url: string; size: number };
+async function release(): Promise<{ version: string | null; assets: Asset[] }> {
+  const want: [Asset["os"], RegExp, string, string][] = [
+    ["android", /android\.apk$/, "Android", "APK · Android 7 and up"],
+    ["windows", /windows-setup\.exe$/, "Windows", "Installer · Windows 10 and 11"],
+    ["macos", /macos\.dmg$/, "macOS", "DMG · Apple silicon and Intel"],
+    ["linux", /\.AppImage$/, "Linux", "AppImage · x86_64"],
+  ];
+  let list: GhAsset[] = []; let version: string | null = null;
+  try {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { Accept: "application/vnd.github+json" }, next: { revalidate: 1800 } });
+    if (r.ok) { const j = await r.json(); list = j.assets || []; version = j.tag_name || null; }
+  } catch {}
+  return {
+    version,
+    assets: want.map(([os, re, label, note]) => {
+      const a = list.find((x) => re.test(x.name));
+      return { os, label, note, url: a?.browser_download_url || RELEASES, size: a ? `${Math.round(a.size / 1048576)} MB` : undefined };
+    }),
+  };
 }
 
-function PaperPreview() {
+type Subj = { id: string; name: string; short: string; icon: string; color: string; optional: boolean; blurb: string; units: unknown[]; stats?: { lessons?: number; authored?: number; bank?: number } };
+
+const FEATURES = [
+  { icon: "streak", title: "Streaks", text: "Learn a little every day and watch your flame grow. A streak freeze saves you on busy days." },
+  { icon: "heart", title: "Hearts", text: "Five hearts per lesson keep you careful. Run out? Practise old mistakes to earn them back." },
+  { icon: "league-gold", title: "Leagues", text: "Compete with 30 learners each week. Top 7 move up, from Bronze all the way to Diamond." },
+  { icon: "chest", title: "Quests and chests", text: "Daily quests reward you with gems. Open treasure chests on the path for surprise bonuses." },
+  { icon: "crown", title: "Mastery", text: "Every unit has levels. Spaced repetition brings back what you are about to forget." },
+  { icon: "target", title: "Made for you", text: "Pick your subjects, exam date and level. Dasu plans what to learn next and adapts to your mistakes." },
+];
+
+const FAQ = [
+  ["Is Dasu free?", "Yes. Every lesson, paper and practice session is free, with no ads and no account needed to start."],
+  ["Which syllabus does it follow?", "The current CISCE ICSE Class 10 syllabus for the 2027 board exams. Lessons are mapped to official units, and practice is in the style of specimen papers."],
+  ["Does it work offline?", "Lessons, practice and the bundled CISCE papers all work offline. Only Ask Oscar and leagues need the internet."],
+  ["Who is Oscar?", "Oscar is the AI tutor built into Dasu. Ask in words, snap a photo of a question or attach a PDF. Oscar answers step by step, the way ICSE examiners expect."],
+  ["Is it really a native app?", "Yes. Dasu is built with Flutter and compiled to native code on every platform. No web view, so it is fast and smooth even on budget phones."],
+  ["How do updates work?", "Dasu checks GitHub Releases for new versions and offers a one-tap update, so you always have the latest lessons."],
+];
+
+export default async function Landing() {
+  const { assets, version } = await release();
+  const subjects = (catalog.subjects as unknown as Subj[]);
+  const t = catalog.totals as { lessons: number; authored: number; bank: number };
+  const questions = t.authored + t.bank;
+  const n = (x: number) => x.toLocaleString("en-IN");
   return (
-    <div className="paper-preview" aria-hidden>
-      <div className="sheet">
-        <div className="sheet-head" style={{ paddingBottom: 12 }}>
-          <div style={{ fontFamily: "var(--serif)", fontSize: 20, fontWeight: 500 }}>ICSE Class 10 Physics</div>
-          <div className="sheet-meta" style={{ marginTop: 6, fontSize: 12.5 }}><span>Maximum marks: 80</span><span>Time allowed: two hours</span></div>
+    <div className={`dasu ${display.variable} ${body.variable}`}>
+      <header className="d-nav">
+        <div className="d-wrap d-nav-in">
+          <a className="d-logo" href="#top" aria-label="Dasu home"><img src="/dasu/icon.svg" alt="" width={40} height={40} /><span>dasu</span></a>
+          <nav aria-label="Sections"><a href="#how">How it works</a><a href="#oscar">Oscar AI</a><a href="#subjects">Subjects</a><a href="#faq">FAQ</a></nav>
+          <a className="btn3d green small" href="#download">Download</a>
         </div>
-        <div style={{ textAlign: "center", fontFamily: "var(--serif)", fontSize: 16, margin: "14px 0 6px" }}>Section A</div>
-        {[["(i)", "A ray of light passes from air into glass. Which quantity stays the same?", "[1]"], ["(ii)", "A machine has a velocity ratio of 4 and an efficiency of 80%. Find its mechanical advantage.", "[2]"], ["(iii)", "State the principle of moments.", "[2]"]].map(([a, b, c]) => (
-          <div key={a} style={{ display: "grid", gridTemplateColumns: "30px 1fr auto", gap: 6, padding: "7px 0", fontSize: 13.5, borderTop: "1px solid var(--paper-line)" }}><span style={{ color: "var(--paper-muted)" }}>{a}</span><span>{b}</span><span style={{ color: "var(--paper-muted)" }}>{c}</span></div>
-        ))}
-      </div>
-      <div className="sheet" />
-      <div className="score-card">
-        <div className="row between"><span className="muted" style={{ fontSize: 13 }}>Your paper</span><span className="pill accent">68 of 80</span></div>
-        <div className="stack" style={{ gap: 8, marginTop: 12, fontSize: 13 }}>
-          {[["Section A", 36, 40], ["Section B", 32, 40]].map(([s, a, b]) => <div key={s as string}><div className="row between"><span>{s}</span><span className="muted num">{a}/{b}</span></div><div className="meter" style={{ marginTop: 5 }}><i style={{ width: `${((a as number) / (b as number)) * 100}%` }} /></div></div>)}
+      </header>
+
+      <main id="top">
+        <section className="d-hero">
+          <div className="d-wrap d-hero-in">
+            <div className="d-hero-copy">
+              <p className="kicker">ICSE Class 10 · Boards 2027</p>
+              <h1>The fun, free way to <em>ace your boards.</em></h1>
+              <p className="lede">Bite-size lessons for every ICSE subject, with streaks, leagues and a fox called Dasu cheering you on. Stuck? Oscar, your AI tutor, explains it step by step.</p>
+              <HeroDownload assets={assets} releases={RELEASES} />
+              <ul className="d-trust">
+                <li><b>{n(questions)}+</b> questions</li>
+                <li><b>12</b> subjects</li>
+                <li><b>{t.lessons}</b> lessons</li>
+                <li>Official CISCE papers inside</li>
+              </ul>
+            </div>
+            <div className="d-hero-art">
+              <img className="hero-fox" src="/mascot/wave.svg" alt="Dasu the fox waving" width={180} height={180} />
+              <TryLesson />
+              <p className="try-hint">Try it. This is a real Dasu question.</p>
+            </div>
+          </div>
+        </section>
+
+        <div className="d-marquee" aria-hidden>
+          <div className="d-marquee-in">
+            {[...subjects, ...subjects].map((s, k) => (
+              <span key={k}><img src={`/icons/${s.icon}.svg`} alt="" width={28} height={28} />{s.short}</span>
+            ))}
+          </div>
         </div>
-      </div>
+
+        <section id="how" className="d-sec">
+          <div className="d-wrap">
+            <h2>Learn in five minutes a day. <em>Really.</em></h2>
+            <p className="sub">Dasu works like your favourite language app, built only for the ICSE Class 10 exam.</p>
+            <div className="steps">
+              {[
+                { img: "p_learn", n: "1", t: "Follow your path", d: "Every subject is one clear path of units, from Force to Organic chemistry. Tap the next circle and go." },
+                { img: "p_l1", n: "2", t: "See it, then try it", d: "Each idea starts with a clean diagram and a short card. Then one question at a time, never a wall of text." },
+                { img: "p_ok", n: "3", t: "Get instant feedback", d: "Right answers earn XP and a happy fox. Wrong ones show the method, and come back later until they stick." },
+              ].map((s) => (
+                <article className="step" key={s.n}>
+                  <div className="phone"><img src={`/dasu/shots/${s.img}.webp`} alt={s.t} width={412} height={880} loading="lazy" /></div>
+                  <div className="step-t"><span className="stepnum">{s.n}</span><div><h3>{s.t}</h3><p>{s.d}</p></div></div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="d-sec d-yellow">
+          <div className="d-wrap">
+            <div className="split">
+              <div>
+                <h2>Studying that feels like a <em>game.</em></h2>
+                <p className="sub left">The habits that keep millions coming back to learning apps, tuned for board exam prep.</p>
+                <div className="feats">
+                  {FEATURES.map((f) => (
+                    <div className="feat" key={f.title}><img src={`/icons/${f.icon}.svg`} alt="" width={48} height={48} /><div><h3>{f.title}</h3><p>{f.text}</p></div></div>
+                  ))}
+                </div>
+              </div>
+              <div className="phone tilt"><img src="/dasu/shots/p_league.webp" alt="Bronze League leaderboard in Dasu" width={412} height={880} loading="lazy" /></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="oscar" className="d-sec d-dark">
+          <div className="d-wrap split rev">
+            <div className="phone tilt-l"><img src="/dasu/shots/p_ask.webp" alt="Ask Oscar screen in Dasu" width={412} height={880} loading="lazy" /></div>
+            <div>
+              <p className="kicker light">Powered by Oscar</p>
+              <h2>An AI tutor that knows <em>your syllabus.</em></h2>
+              <p className="sub left light">Type a doubt, snap a photo of a sum or attach a PDF. Oscar answers in numbered steps with units and the final answer in bold, following the ICSE marking scheme.</p>
+              <ul className="ticks">
+                <li>Tap <b>Why?</b> after any question for a deeper explanation</li>
+                <li>Reads photos of handwritten and printed questions</li>
+                <li>Knows which unit you are on and what you got wrong</li>
+                <li>Shows its sources so you can check</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section className="d-sec">
+          <div className="d-wrap split">
+            <div>
+              <p className="kicker">Inside the app</p>
+              <h2>Official CISCE papers, <em>right inside.</em></h2>
+              <p className="sub left">The 2027 specimen question papers with marking schemes are bundled in the app. Open one, start the exam timer, and ask Oscar about any question. No downloads, no hunting through websites.</p>
+              <ul className="ticks dark">
+                <li>Specimen papers for every core subject</li>
+                <li>Exam mode with a real three-hour timer</li>
+                <li>Works fully offline</li>
+              </ul>
+            </div>
+            <div className="phone tilt"><img src="/dasu/shots/p_papers.webp" alt="Official papers list in Dasu" width={412} height={880} loading="lazy" /></div>
+          </div>
+        </section>
+
+        <section id="subjects" className="d-sec d-sky">
+          <div className="d-wrap">
+            <h2>Every ICSE Class 10 subject. <em>One app.</em></h2>
+            <p className="sub">Core subjects plus the common electives. Pick yours when you start.</p>
+            <div className="subjects">
+              {subjects.map((s) => (
+                <div className="subj" key={s.id} style={{ ["--c" as string]: s.color }}>
+                  <img src={`/icons/${s.icon}.svg`} alt="" width={56} height={56} />
+                  <div><h3>{s.name}</h3><p>{s.blurb}</p><small>{s.units.length} units{s.stats?.authored || s.stats?.bank ? ` · ${n((s.stats?.authored || 0) + (s.stats?.bank || 0))} questions` : ""}{s.optional ? " · elective" : ""}</small></div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="download" className="d-sec">
+          <div className="d-wrap">
+            <h2>Get Dasu. <em>It is free.</em></h2>
+            <p className="sub">Native apps for phone and computer. Your progress stays on your device.{version ? ` Latest version ${version.replace(/^v/, "")}.` : ""}</p>
+            <div className="dl">
+              {assets.map((a) => (
+                <a className="dl-card" href={a.url} key={a.os}>
+                  <OsIcon os={a.os} />
+                  <b>{a.label}</b>
+                  <span>{a.note}{a.size ? ` · ${a.size}` : ""}</span>
+                </a>
+              ))}
+            </div>
+            <p className="dl-note">On macOS, right-click the app and choose Open the first time. On Android, allow installs from your browser when asked. <a href={RELEASES}>All files and release notes</a></p>
+          </div>
+        </section>
+
+        <section id="faq" className="d-sec d-soft">
+          <div className="d-wrap narrow">
+            <h2>Questions, <em>answered.</em></h2>
+            <div className="faq">
+              {FAQ.map(([q, a]) => (
+                <details key={q}><summary>{q}</summary><p>{a}</p></details>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="d-close">
+          <div className="d-wrap">
+            <img src="/mascot/trophy.svg" alt="Dasu holding a trophy" width={200} height={200} />
+            <h2>Your boards start in February. <em>Start today.</em></h2>
+            <a className="btn3d green big" href="#download">Download Dasu</a>
+          </div>
+        </section>
+      </main>
+
+      <footer className="d-foot">
+        <div className="d-wrap d-foot-in">
+          <div className="d-logo light"><img src="/dasu/icon.svg" alt="" width={34} height={34} /><span>dasu</span></div>
+          <p>Made for ICSE Class 10 students. Not affiliated with CISCE. Specimen papers © CISCE, included for study.</p>
+          <nav aria-label="Footer"><a href={`https://github.com/${REPO}`}>GitHub</a><a href={RELEASES}>Releases</a><a href="/chalk">Chalk practice site</a></nav>
+        </div>
+      </footer>
     </div>
   );
 }

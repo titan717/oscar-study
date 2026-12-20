@@ -1,7 +1,7 @@
 # Dasu lesson format (`.dasu`)
 
 Lessons are written by hand in `content/curriculum/<subject>.dasu` and compiled with
-`node scripts/app-content.mjs` into `app/assets/content/*.json`. Diagrams referenced
+`node scripts/app-content.mjs` into `dasu/assets/content/*.json`. Diagrams referenced
 by cards live in `scripts/diagrams.mjs` (`node scripts/diagrams.mjs`).
 
 ```

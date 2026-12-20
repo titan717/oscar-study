@@ -2,15 +2,15 @@
 // Dasu content compiler.
 // Reads hand-authored lessons in content/curriculum/*.dasu (a tiny text DSL, see
 // content/README.md) plus the generated question bank in data/questions/10.json and
-// writes compact JSON the Flutter app bundles in app/assets/content/.
+// writes compact JSON the Flutter app bundles in dasu/assets/content/.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const srcDir = path.join(root, 'content/curriculum');
-const outDir = path.join(root, 'app/assets/content');
-const diagDir = path.join(root, 'app/assets/diagrams');
+const outDir = path.join(root, 'dasu/assets/content');
+const diagDir = path.join(root, 'dasu/assets/diagrams');
 fs.mkdirSync(outDir, { recursive: true });
 
 const bankRaw = JSON.parse(fs.readFileSync(path.join(root, 'data/questions/10.json'), 'utf8'));

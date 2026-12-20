@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
-const outDir = path.join(root, 'app/assets/diagrams');
+const outDir = path.join(root, 'dasu/assets/diagrams');
 fs.mkdirSync(outDir, { recursive: true });
 
 const C = {

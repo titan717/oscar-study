@@ -11,7 +11,7 @@ jobs:
       - name: Download official PDFs
         run: |
           set +e
-          cd app/assets/papers
+          cd dasu/assets/papers
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
           get() { [ -s "$1" ] && return; curl -sSL --retry 3 -A "$UA" -H "Referer: https://cisce.org/" -o "$1.tmp" "$2"; if head -c4 "$1.tmp" | grep -q '%PDF'; then mv "$1.tmp" "$1"; echo "ok $1"; else rm -f "$1.tmp"; echo "FAIL $1"; fi; }
           C=https://cisce.org/wp-content/uploads
@@ -37,5 +37,5 @@ jobs:
         run: |
           git config user.name "dasu-bot"
           git config user.email "dasu-bot@users.noreply.github.com"
-          git add app/assets/papers
+          git add dasu/assets/papers
           git diff --cached --quiet || (git commit -m "Papers: fetch official CISCE PDFs" && git pull --rebase && git push)

@@ -31,10 +31,10 @@ Floating: Ask Oscar chat (also inside every feedback banner: "Explain with Oscar
 
 ## 3. Data
 
-- `scripts/app-content.mjs` builds `app/assets/content/` from:
+- `scripts/app-content.mjs` builds `dasu/assets/content/` from:
   - `content/curriculum/*.json`: subjects, units (ICSE 2027 syllabus chapters), concept cards with diagrams, authored questions
   - `data/questions/10.json`: the existing generated and curated bank, mapped to units by topic
-  - `content/papers.json`: the official PDFs bundled under `app/assets/papers/`
+  - `content/papers.json`: the official PDFs bundled under `dasu/assets/papers/`
 - Content updates over the air: the app checks `content/manifest.json` on GitHub and downloads a newer content pack without an app update.
 
 ## 4. Personalisation

@@ -1,4 +1,4 @@
-// Draws Dasu the fox in every pose as SVG, for the app (app/assets/mascot) and the site (public/mascot).
+// Draws Dasu the fox in every pose as SVG, for the app (dasu/assets/mascot) and the site (public/mascot).
 // One parts kit, many poses, so every pose stays on model.
 import { mkdirSync, writeFileSync } from "node:fs";
 
@@ -119,14 +119,14 @@ ${bg ? `<rect width="1024" height="1024" rx="230" fill="url(#bgI)"/><circle cx="
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  for (const dir of ["app/assets/mascot", "public/mascot"]) {
+  for (const dir of ["dasu/assets/mascot", "public/mascot"]) {
     mkdirSync(dir, { recursive: true });
     for (const [k, v] of Object.entries(poses)) writeFileSync(`${dir}/${k}.svg`, v);
     writeFileSync(`${dir}/head.svg`, headOnly);
   }
-  mkdirSync("app/assets/brand", { recursive: true });
-  writeFileSync("app/assets/brand/icon.svg", appIcon());
-  writeFileSync("app/assets/brand/icon-fg.svg", appIcon({ bg: false }));
+  mkdirSync("dasu/assets/brand", { recursive: true });
+  writeFileSync("dasu/assets/brand/icon.svg", appIcon());
+  writeFileSync("dasu/assets/brand/icon-fg.svg", appIcon({ bg: false }));
   writeFileSync("public/icon.svg", appIcon());
   console.log("mascot:", Object.keys(poses).length, "poses");
 }

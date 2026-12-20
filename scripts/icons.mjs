@@ -120,7 +120,7 @@ icons["node-paper"] = nav(`<path d="M14 6 H40 L52 18 V58 H14 Z" fill="#fff"/><pa
 icons["node-flash"] = nav(`<rect x="10" y="14" width="34" height="42" rx="5" fill="#fff" opacity=".6" transform="rotate(-10 27 35)"/><rect x="20" y="8" width="34" height="42" rx="5" fill="#fff"/><path d="M30 22 H44 M30 30 H44 M30 38 H38" stroke="#AFAFAF" stroke-width="3.5" stroke-linecap="round"/>`);
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  for (const dir of ["app/assets/icons", "public/icons"]) {
+  for (const dir of ["dasu/assets/icons", "public/icons"]) {
     mkdirSync(dir, { recursive: true });
     for (const [k, v] of Object.entries(icons)) writeFileSync(`${dir}/${k}.svg`, v);
   }
