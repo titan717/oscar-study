@@ -140,3 +140,232 @@
 - nuclear fission
 - burning gases
 - radioactive decay of uranium
+
+@board force
+:mcq Give the reason: It is easier to open a door by pushing at the handle than near the hinges.
++ the perpendicular distance is larger, so a smaller force gives the same moment
+- the door is lighter at the handle
+- friction is less at the handle
+- the centre of gravity is at the handle
+:num A spanner 25 cm long is used with a force of 40 N at its end. Find the moment in N m. | 10 | N m
+:num A uniform metre rule of weight 100 gf is pivoted at the 40 cm mark. What weight in gf at the 10 cm mark balances it? | 33.3 | gf
+:mcq A body moving in a circle at constant speed has
++ an acceleration towards the centre
+- no acceleration
+- acceleration along the tangent
+- constant velocity
+:tf The C.G. of a hollow sphere lies at its centre, outside the material. | T
+@board work
+:mcq Give the reason: A coolie carrying a load on his head and walking on a level road does no work against gravity.
++ the force (upward) is perpendicular to the displacement
+- the load is light
+- he is moving
+- gravity is zero
+:num A pump lifts 500 kg of water to a height of 20 m in 50 s. Find the power in kW. (g = 10) | 2 | kW
+:num Two bodies of masses 1 kg and 4 kg have equal kinetic energy. Find the ratio of their momenta (heavier to lighter). | 2 | 
+:num Convert 2 kWh into MJ. | 7.2 | MJ
+:mcq Which energy change takes place in a solar cell?
++ light to electrical
+- electrical to light
+- chemical to electrical
+- heat to light
+:tf The total mechanical energy of a freely falling body remains constant if air resistance is ignored. | T
+@board machines
+:mcq Give the reason: A single fixed pulley is still used though its MA is 1.
++ it lets us apply effort in a convenient downward direction
+- it doubles the force
+- its efficiency is more than 100%
+- it has no friction
+:mcq Give the reason: The efficiency of a machine is always less than 100%.
++ some work is wasted against friction and in moving parts of the machine
+- the load is always more than the effort
+- the VR is always 1
+- energy is created in the machine
+:num A block and tackle with VR 5 lifts a load of 900 N with an effort of 250 N. Find the efficiency in %. | 72 | %
+:mcq In a class II lever, MA is always
++ greater than 1
+- less than 1
+- equal to 1
+- zero
+:mcq The human forearm is a class III lever. Its MA is
++ less than 1
+- greater than 1
+- equal to 1
+- infinite
+@board refraction
+:mcq Give the reason: A swimming pool looks shallower than it actually is.
++ light from the bottom bends away from the normal as it leaves water
+- light bends towards the normal on leaving water
+- water reflects light
+- the pool is lit from above
+:num The critical angle of glass is 42°. Use sin 42° = 0.67 to find µ (2 decimal places). | 1.49 | 
+:num Light has wavelength 600 nm in air. Find its wavelength in nm in glass of µ = 1.5. | 400 | nm
+:mcq A right-angled isosceles prism turns a ray through 90° by
++ total internal reflection at the hypotenuse
+- refraction at the hypotenuse
+- dispersion
+- partial reflection
+:mcq Total internal reflection needs
++ light going from a denser to a rarer medium with i greater than the critical angle
+- light going from rarer to denser medium
+- i less than the critical angle
+- a silvered surface
+:tf Total internal reflection from a prism gives a brighter image than a plane mirror. | T
+@board lenses
+:num An object 2 cm tall is 15 cm from a convex lens of focal length 10 cm. Find the image height in cm (magnitude). | 4 | cm
+:num A lens has power −2.5 D. Find its focal length in cm (magnitude). | 40 | cm
+:mcq An object between F and the optical centre of a convex lens gives an image that is
++ virtual, erect, magnified, on the same side
+- real, inverted, magnified
+- real, inverted, diminished
+- virtual, erect, diminished
+:mcq A convex lens behaves as a diverging lens when placed in a medium that has
++ higher refractive index than the lens
+- lower refractive index
+- the same refractive index
+- no refractive index
+:tf A concave lens can never form a real image of a real object. | T
+@board spectrum
+:mcq Give the reason: The sun looks red at sunrise.
++ light travels a long path through air and blue light is scattered away
+- the sun is cooler in the morning
+- red light is scattered most
+- the earth's surface is red
+:mcq Which radiation is used to detect forged currency notes?
++ ultraviolet
+- infrared
+- microwaves
+- radio waves
+:mcq Which property is NOT common to all electromagnetic waves?
++ same wavelength
+- transverse nature
+- same speed in vacuum
+- no medium needed
+:mcq Infrared radiation is detected by
++ a thermometer with a blackened bulb
+- silver chloride
+- fluorescent paint
+- a photographic plate only
+:tf The deviation produced by a prism is the same for all colours. | F
+@board sound
+:num A man stands between two cliffs. He hears the first echo after 1.5 s and the second after 2.5 s. v = 340 m/s. Find the distance between the cliffs in m. | 680 | m
+:mcq Give the reason: Stringed instruments have a hollow sound box.
++ the box vibrates in forced vibration and makes the sound louder
+- it reduces the pitch
+- it changes the quality to that of a flute
+- it absorbs sound
+:mcq Give the reason: A radio is tuned by changing the frequency of its circuit.
++ resonance occurs when the circuit frequency matches the station
+- echoes improve the signal
+- damping increases loudness
+- the pitch of the station changes
+:mcq The waveform of sound decides its
++ quality
+- pitch
+- loudness
+- speed
+:mcq Noise pollution starts above about
++ 80 dB
+- 10 dB
+- 30 dB
+- 0 dB
+@board current
+:num Three resistors of 2 Ω, 3 Ω and 6 Ω are connected in parallel. Find the equivalent resistance in Ω. | 1 | Ω
+:num A cell of emf 1.5 V and internal resistance 0.5 Ω is connected to a 2.5 Ω resistor. Find the current in A. | 0.5 | A
+:num Two 4 Ω resistors in parallel are joined in series with a 3 Ω resistor. Find the total resistance in Ω. | 5 | Ω
+:mcq The slope of a V-I graph for an ohmic conductor gives
++ resistance
+- current
+- conductance
+- emf
+:mcq The terminal voltage of a cell is less than its emf when
++ current is drawn from it
+- no current is drawn
+- it is fully charged
+- its internal resistance is zero
+:tf The resistance of a metal wire increases with temperature. | T
+@board household
+:mcq Give the reason: The switch is always connected in the live wire.
++ so that the appliance is not live when the switch is off
+- to save wire
+- because the neutral wire is at high voltage
+- because the earth wire carries current
+:mcq Give the reason: Metal bodies of appliances are earthed.
++ leaking current passes to earth so the user does not get a shock
+- to increase the current
+- to make the fuse melt slowly
+- to cool the appliance
+:mcq In a three-pin plug, the earth pin is
++ longer and thicker than the others
+- the shortest pin
+- the same size as the others
+- connected to the live wire
+:mcq The colour code of the live wire in the new international system is
++ brown
+- blue
+- green
+- yellow
+:num An electric kettle of 1500 W is used for 20 minutes daily. Find the energy used in kWh in 30 days. | 15 | kWh
+@board magnetism
+:mcq Give the reason: Soft iron is used for the core of an electromagnet.
++ it magnetises and demagnetises easily
+- it keeps its magnetism permanently
+- it is a poor conductor
+- it is non-magnetic
+:mcq The direction of induced current is given by
++ Fleming's right-hand rule
+- Fleming's left-hand rule
+- the right-hand thumb rule
+- the clock rule
+:mcq Electric power is transmitted at high voltage to
++ reduce energy loss in the wires
+- increase the current in the wires
+- make the current DC
+- increase the frequency
+:num A step-down transformer changes 220 V to 11 V. If the primary has 1000 turns, how many turns has the secondary? | 50 | 
+:mcq The magnetic field at the centre of a circular loop carrying current is
++ almost straight and perpendicular to the plane of the loop
+- zero
+- circular in the plane of the loop
+- parallel to the wire
+@board calorimetry
+:num 200 g of water at 80 °C is mixed with 300 g of water at 20 °C. Find the final temperature in °C. | 44 | °C
+:num How much ice in g at 0 °C is needed to cool 100 g of water from 42 °C to 0 °C? (L = 336 J/g, c = 4.2 J/g °C) | 52.5 | g
+:mcq Give the reason: Water is used in car radiators.
++ it has a high specific heat capacity and absorbs a lot of heat
+- it boils easily
+- it has low specific heat
+- it is a good conductor of electricity
+:mcq Give the reason: The climate near the sea is moderate.
++ the large mass of water heats and cools slowly due to high specific heat
+- the sea is always cold
+- sea breezes blow only at night
+- land has high specific heat
+:tf The SI unit of specific latent heat is J kg⁻¹. | T
+@board nucleus
+:mcq A nucleus emits one alpha and two beta particles. Its atomic number
++ stays the same
+- decreases by 2
+- increases by 2
+- decreases by 4
+:mcq A nucleus ₈₃Bi²¹⁰ emits a beta particle. The product is
++ ₈₄Po²¹⁰
+- ₈₂Pb²¹⁰
+- ₈₁Tl²⁰⁶
+- ₈₃Bi²⁰⁶
+:mcq Give the reason: Alpha particles are the most ionising.
++ they are heavy and carry a +2 charge, so they knock out electrons strongly
+- they have no charge
+- they move at the speed of light
+- they are electromagnetic waves
+:mcq Which is a source of background radiation?
++ cosmic rays
+- electric fans
+- radio broadcasts
+- LED bulbs
+:mcq Nuclear fusion needs
++ very high temperature
+- slow neutrons
+- heavy nuclei like uranium
+- low pressure
+:tf In nuclear fission, a small amount of mass is converted into energy. | T

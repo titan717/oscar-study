@@ -69,6 +69,60 @@ See-saw balanced = Principle of moments
 Stone whirled on a string = Centripetal force
 Uniform metre rule = Centre of gravity at 50 cm
 
+@lesson Equilibrium and the principle of moments in detail
+:card Moment of a force
+$ Moment = force × perpendicular distance from the pivot
+SI unit **N m**; cgs unit **dyne cm** (1 N m = 10⁷ dyne cm).
+**Anticlockwise** moments are taken **positive**, **clockwise negative**.
+Examples: a **door handle** is far from the hinges, so a small force opens it; a **steering wheel** has a large radius; a **spanner** with a long handle loosens a nut easily; a **bicycle pedal** turns the crank.
+
+:card Conditions of equilibrium
+**Static equilibrium**: body at rest. **Dynamic equilibrium**: body moving with uniform velocity or uniform rotation.
+**Conditions**: (1) the **resultant force** is zero (no translation); (2) the **sum of anticlockwise moments equals the sum of clockwise moments** about the pivot (no rotation). This is the **principle of moments**.
+**Verification**: a **metre rule** is suspended from two **spring balances**, and **slotted weights** are hung at different points. The sum of the spring balance readings equals the total weight, and moments balance about any point.
+
+:card Worked example
+**Q**: A uniform metre rule is pivoted at its 50 cm mark. A 20 gf weight hangs at 10 cm. Where must a 40 gf weight hang to balance it?
+Anticlockwise moment = 20 × (50 − 10) = 800 gf cm.
+Clockwise moment = 40 × d. So d = 20 cm → the weight hangs at **70 cm**.
+
+:card Centre of gravity and circular motion
+**Centre of gravity**: the point where the **whole weight of the body acts**. It may lie **outside** the body (a ring, a hollow sphere: at the centre).
+Regular bodies: rod at the **mid-point**; circular disc at the **centre**; triangular lamina at the **point of intersection of the medians**; rectangle at the intersection of diagonals.
+Irregular lamina: found by **suspending** it from two points and drawing **plumb lines**; where they cross is the C.G.
+**Uniform circular motion**: speed is constant but **direction changes** every moment, so velocity changes and it is **accelerated**.
+**Centripetal force** acts **towards the centre** and is real (tension of string, gravity for planets). **Centrifugal force** is an imaginary force **away from the centre**, felt in a rotating frame.
+
+:mcq The SI unit of moment of force is
++ N m
+- N
+- J s
+- dyne
+:mcq A door handle is placed far from the hinges to
++ get a larger moment with less force
+- make the door lighter
+- reduce the moment
+- move the centre of gravity
+:num A force of 5 N acts at 0.4 m from a pivot. Find the moment in N m. | 2 | N m
+:num A metre rule pivoted at 50 cm has 30 gf at the 20 cm mark. At what mark should 45 gf be hung to balance it? | 70 | cm
+:mcq Where is the centre of gravity of a triangular lamina?
++ at the point of intersection of its medians
+- at one vertex
+- at the mid-point of the base
+- outside the lamina
+:mcq In uniform circular motion, the quantity that stays constant is
++ speed
+- velocity
+- direction
+- acceleration vector
+:mcq The force towards the centre needed for circular motion is
++ centripetal force
+- centrifugal force
+- frictional force
+- moment of force
+:tf The centre of gravity of a ring lies outside its material. | T
+:tf Centrifugal force is a real force acting towards the centre. | F
+
 @unit work | Work, energy and power | bank: Work, energy and power
 @lesson Work and power
 :card Work | diagram: phy-work
@@ -121,6 +175,59 @@ Dynamo = Mechanical to electrical
 :tf At the highest point of its path, a ball thrown upwards has maximum potential energy. | T
 :num A 2 kg ball moves at 3 m/s. Its kinetic energy in joules? | 9 | J
 = K = ½ × 2 × 3² = 9 J.
+
+@lesson Work, energy units and derivations
+:card Work: special cases
+$ W = F S cos θ
+**θ = 0°**: W = F S (maximum). **θ = 90°**: W = 0, e.g. a **coolie walking** on a level road with a load on his head, or a satellite in circular orbit (gravity ⟂ motion). **θ = 180°**: W = −F S, e.g. work done by **friction**.
+Work against gravity: **W = m g h**.
+
+:card Units and conversions
+**1 joule** = 1 N × 1 m. **1 erg** = 1 dyne × 1 cm; **1 J = 10⁷ erg**.
+**1 calorie = 4.18 J**. **1 kWh = 3.6 × 10⁶ J**. **1 eV = 1.6 × 10⁻¹⁹ J**.
+**Power** P = W ÷ t; SI unit **watt** (J/s). **1 horse power (hp) = 746 W**. 1 kW = 10³ W; 1 MW = 10⁶ W; 1 GW = 10⁹ W.
+**kWh** is a unit of **energy**, not power.
+
+:card Derivations: PE and KE
+**Potential energy**: lifting mass m through height h needs force mg over distance h. Work = mgh, stored as **U = m g h**.
+**Kinetic energy**: a body starting from rest gets velocity v under force F over distance S. v² = 2aS, so S = v²/2a. W = F × S = m a × v²/2a = **½ m v²**.
+**Momentum and KE**: K = p² ÷ 2m. If the momentum doubles, KE becomes **four times**.
+
+:card Conservation in a falling body and a pendulum
+For a freely falling body from height h: at the top U = mgh, K = 0. At height x below top: K = mgx, U = mg(h − x), sum = mgh. At the ground: K = mgh, U = 0. So **U + K = constant**.
+**Simple pendulum**: at the **extreme** positions energy is **all potential** (bob momentarily at rest); at the **mean** position it is **all kinetic** (maximum speed). Its amplitude slowly reduces due to **air friction** (energy changes to heat).
+Energy conversions: **electric motor** (electrical → mechanical), **loudspeaker** (electrical → sound), **solar cell** (light → electrical), **microphone** (sound → electrical).
+
+:mcq Work done by the force of gravity on a satellite in a circular orbit is
++ zero
+- maximum
+- negative
+- infinite
+:mcq 1 kWh is equal to
++ 3.6 × 10⁶ J
+- 3.6 × 10³ J
+- 1000 J
+- 746 J
+:mcq 1 horse power is equal to
++ 746 W
+- 1000 W
+- 500 W
+- 3600 W
+:mcq If the velocity of a body is doubled, its kinetic energy becomes
++ four times
+- double
+- half
+- the same
+:mcq At the mean position of a simple pendulum, the energy is
++ entirely kinetic
+- entirely potential
+- half kinetic and half potential
+- zero
+:num A 2 kg body is lifted 5 m. Find the potential energy gained in J. (g = 10 m s⁻²) | 100 | J
+:num Find the kinetic energy in J of a 0.5 kg ball moving at 4 m/s. | 4 | J
+:num A man of mass 50 kg climbs 10 m in 20 s. Find his power in W. (g = 10) | 250 | W
+:num A 1 kg ball falls from 20 m. Find its speed in m/s just before hitting the ground. (g = 10) | 20 | m/s
+:tf Work done by friction is negative. | T
 
 @unit machines | Machines | bank: Machines
 @lesson Levers and pulleys
@@ -184,6 +291,89 @@ Levers: **Class I** (fulcrum in the middle, scissors), **Class II** (load in the
 - IV
 :tf In a class III lever, MA is always less than 1. | T
 
+@lesson Levers in daily life and the human body
+:card Three classes of levers
+**Class I**: **fulcrum between** effort and load. MA can be **more than, equal to, or less than 1**. Examples: **see-saw, scissors, pliers, crowbar, beam balance, claw hammer**.
+**Class II**: **load between** fulcrum and effort. Effort arm is always longer, so **MA > 1** (force multiplier). Examples: **nut cracker, wheelbarrow, bottle opener, lemon squeezer, door**.
+**Class III**: **effort between** fulcrum and load. **MA < 1**, but gives **gain in speed**. Examples: **fire tongs, sugar tongs, knife, fishing rod, forearm lifting a load, broom**.
+$ MA = effort arm ÷ load arm (ideal lever)
+
+:card Levers in the human body
+**Nodding the head**: Class I (fulcrum at the neck joint between the weight of the face and the effort of neck muscles).
+**Raising the body on toes**: Class II (fulcrum at the toes, load (body weight) in the middle, effort by calf muscles at the heel).
+**Raising a load with the forearm**: Class III (fulcrum at the elbow, effort by the **biceps** in between, load in the hand).
+
+:card Efficiency, MA and VR
+$ MA = L ÷ E;  VR = dE ÷ dL;  η = output ÷ input = MA ÷ VR
+**Derivation**: η = (L × dL) ÷ (E × dE) = (L/E) ÷ (dE/dL) = MA ÷ VR.
+For every practical machine **η < 1** and **MA < VR**, because of **friction** and the **weight of moving parts**.
+
+:mcq A wheelbarrow is a lever of the
++ second class
+- first class
+- third class
+- fourth class
+:mcq Fire tongs are a lever of the
++ third class
+- first class
+- second class
+- none of these
+:mcq The forearm lifting a load is a lever of class III with the effort applied by the
++ biceps
+- triceps
+- elbow
+- palm
+:mcq Standing on toes is a lever of
++ class II
+- class I
+- class III
+- no class
+:mcq For a practical machine
++ MA is less than VR
+- MA equals VR
+- MA is more than VR
+- efficiency is more than 1
+:num A lever has effort arm 60 cm and load arm 15 cm. Find its ideal MA. | 4 | 
+:num A machine has MA 3 and VR 4. Find its efficiency in %. | 75 | %
+:tf A class III lever always has MA less than 1. | T
+:match Match the lever with its class
+Scissors = Class I
+Nut cracker = Class II
+Fishing rod = Class III
+Beam balance = Class I
+
+@lesson Pulleys in detail: fixed, movable, block and tackle
+:card Single fixed pulley
+Ideal **MA = 1, VR = 1**. It does not multiply force but **changes the direction** of effort to a convenient one (pulling **downward**, using one's own weight). Used to draw water from a well, raise a flag.
+
+:card Single movable pulley
+**VR = 2** (effort moves twice the load distance). Ideal **MA = 2**. If the pulley's own weight w is counted: **E = (L + w) ÷ 2**. Used as a **force multiplier**, but effort acts upward (inconvenient), so it is combined with a fixed pulley.
+
+:card Block and tackle
+Two blocks with **n pulleys in total**: **VR = n** (= number of strands supporting the load).
+With friction and pulley weight, MA < n. If the lower block weighs w: **MA = (n × L) ÷ (L + w)** in the frictionless case.
+Efficiency **increases** when the load is heavier (since the weight of the lower block is a smaller fraction).
+Used in **cranes, lifts and in garages** to lift engines.
+
+:mcq The velocity ratio of a single movable pulley is
++ 2
+- 1
+- 0.5
+- 4
+:mcq A single fixed pulley is used because it
++ changes the direction of effort to a convenient one
+- multiplies force by 2
+- has efficiency more than 1
+- has VR of 2
+:mcq A block and tackle with 5 pulleys has VR
++ 5
+- 10
+- 2.5
+- 6
+:num A block and tackle has 4 pulleys and efficiency 75%. Find its MA. | 3 | 
+:num A load of 400 N is lifted by a single movable pulley of weight 20 N. Find the effort in N (no friction). | 210 | N
+:tf The efficiency of a block and tackle increases with the load. | T
+
 @section Light
 @unit refraction | Refraction at a plane surface | bank: Refraction of light; Light
 @lesson Bending of light
@@ -241,6 +431,50 @@ If i > C, **total internal reflection** (TIR) occurs. Uses: **optical fibres**, 
 - reflection from its surface only
 :tf Light bends away from the normal when it goes from glass to air. | T
 
+@lesson Refraction in depth: speed, wavelength and depth
+:card What changes in refraction
+When light goes from one medium to another, its **speed and wavelength change**, but its **frequency stays the same**.
+$ µ = c ÷ v = sin i ÷ sin r
+Speed of light: vacuum/air **3 × 10⁸ m/s**; water **2.25 × 10⁸ m/s**; glass **2 × 10⁸ m/s**; diamond about **1.24 × 10⁸ m/s**.
+µ: water **1.33**, glass **1.5**, diamond **2.42**.
+A ray passes **undeviated** if it falls **normally** (i = 0) or if the two media have the **same µ**.
+**Colour and µ**: µ of glass is greatest for **violet** and least for **red**, so violet travels slowest in glass.
+
+:card Lateral displacement and multiple images
+A ray through a **parallel-sided glass slab** comes out **parallel** to the incident ray but **shifted sideways**: **lateral displacement**. It increases with **thickness** of slab, **angle of incidence** and **µ**.
+**Multiple images in a thick plane mirror**: partial reflection and refraction at the front and silvered back surfaces give many images; the **second** image is the **brightest**.
+
+:card Real and apparent depth
+$ µ = real depth ÷ apparent depth
+An object under water appears **raised**, because refracted rays bend **away from the normal** on leaving water. A **stick in water looks bent** at the surface; a **pool looks shallower**.
+**Shift** = real depth × (1 − 1/µ).
+Example: a coin under 12 cm of water (µ = 4/3) appears at 12 ÷ 4/3 = **9 cm**; it is raised by 3 cm.
+
+:card Prism deviation
+In a prism, light bends **towards the base** twice. **Angle of deviation** δ depends on the **angle of incidence**, the **angle of the prism**, the **material (µ)** and the **colour (wavelength)** of light: **δ violet > δ red**.
+As i increases, δ first **decreases** to a **minimum** and then increases. At minimum deviation, the ray inside the prism is **parallel to the base**.
+
+:mcq When light goes from air to glass, the quantity that does not change is
++ frequency
+- speed
+- wavelength
+- direction (for oblique incidence)
+:mcq A ray falling normally on a glass slab
++ passes undeviated
+- bends towards the normal
+- bends away from the normal
+- is totally reflected
+:mcq In a glass prism, deviation is maximum for
++ violet light
+- red light
+- yellow light
+- green light
+:num Light travels at 2 × 10⁸ m/s in glass. Find the refractive index of glass. | 1.5 | 
+:num A coin is at a real depth of 8 cm in water (µ = 4/3). Find its apparent depth in cm. | 6 | cm
+:num A tank looks 3 m deep. Find its real depth in m if µ = 4/3. | 4 | m
+:tf Lateral displacement increases with thickness of the glass slab. | T
+:tf The brightest image in a thick mirror is the first image. | F
+
 @unit lenses | Refraction through a lens | bank: Lenses
 @lesson Convex and concave lenses
 :card Convex lens | diagram: phy-convex
@@ -290,6 +524,50 @@ $ 1/v - 1/u = 1/f
 - virtual and magnified
 :tf The power of a concave lens is negative. | T
 
+@lesson Images formed by lenses: the full table
+:card Convex lens images
+**Object at infinity**: image at **F**, real, inverted, **highly diminished** (point).
+**Beyond 2F**: image between F and 2F, real, inverted, **diminished** (camera, eye).
+**At 2F**: image **at 2F**, real, inverted, **same size** (photocopier).
+**Between F and 2F**: image **beyond 2F**, real, inverted, **magnified** (projector).
+**At F**: image at **infinity**, real, inverted, highly magnified (searchlight, with source at F).
+**Between F and lens**: image on the **same side**, **virtual, erect, magnified** (**magnifying glass / simple microscope**, reading glasses).
+
+:card Concave lens and sign convention
+A **concave lens** always forms a **virtual, erect, diminished** image between the optical centre and F, on the same side as the object.
+**Sign convention**: distances are measured from the optical centre; along the incident light **positive**, against it **negative**. **f is positive for convex** and **negative for concave**. Object distance u is negative.
+$ 1/v − 1/u = 1/f;  m = v/u = h₂/h₁
+**Power**: P = 1 ÷ f (f in metres); unit **dioptre (D)**. Convex: positive; concave: negative.
+
+:card Lens as prisms and uses
+A **convex** lens is like two prisms joined at their **bases** (it bends rays towards the centre: **converging**). A **concave** lens is two prisms joined at their **vertices** (diverging).
+Uses: convex in **cameras, projectors, microscopes, telescopes** and spectacles for **hypermetropia**; concave for **myopia**, in door peepholes and Galilean telescopes.
+
+:mcq A convex lens forms a real image of the same size when the object is at
++ 2F
+- F
+- infinity
+- between F and the lens
+:mcq A magnifying glass forms an image that is
++ virtual, erect and magnified
+- real, inverted and magnified
+- virtual, erect and diminished
+- real, erect and same size
+:mcq The image formed by a concave lens is always
++ virtual, erect and diminished
+- real and inverted
+- magnified
+- at infinity
+:num Find the power in dioptre of a convex lens of focal length 25 cm. | 4 | D
+:num An object is 30 cm from a convex lens of focal length 20 cm. Find the image distance in cm. | 60 | cm
+:num A concave lens has focal length 20 cm. An object is at 20 cm. Find the image distance in cm (give magnitude). | 10 | cm
+:mcq In a projector, the film is placed
++ between F and 2F
+- beyond 2F
+- at F
+- between F and the lens
+:tf The power of a concave lens is negative. | T
+
 @unit spectrum | Spectrum | bank: Spectrum
 @lesson Dispersion and the electromagnetic spectrum
 :card Dispersion through a prism | diagram: phy-spectrum
@@ -323,6 +601,64 @@ Infrared = TV remote control
 X-rays = Detect fractures
 Ultraviolet = Kill germs
 Radio waves = Broadcasting
+
+@lesson Electromagnetic waves: IR, UV and scattering
+:card The electromagnetic spectrum
+In order of **increasing wavelength**: **gamma rays → X-rays → ultraviolet → visible light (violet to red) → infrared → microwaves → radio waves**.
+**Common properties**: all are **transverse**, travel at **3 × 10⁸ m/s in vacuum**, need **no medium**, obey reflection and refraction, and are **not deflected** by electric or magnetic fields.
+Visible light: about **400 nm (violet) to 800 nm (red)**.
+
+:card Infrared
+**Properties**: produces **heat**; detected by a **thermometer with blackened bulb** or a thermopile; passes through **fog and haze** better than light; absorbed by glass less, reflected by rock salt.
+**Uses**: **remote controls**, **night vision** and thermal imaging, **heating** and drying, treatment of muscular pain, **weather forecasting** by satellites, cooking.
+
+:card Ultraviolet
+**Properties**: causes **chemical changes** (affects photographic film); causes **fluorescence**; **kills germs**; absorbed by **ordinary glass** but passes through **quartz**; detected by **silver chloride** turning violet or by fluorescent paint.
+**Uses**: **sterilising** water and surgical instruments, detecting **forged documents** and fingerprints, producing **vitamin D** in the skin, **fluorescent lamps**.
+**Harmful**: too much UV causes **sunburn, skin cancer and eye damage**; the **ozone layer** absorbs most of it.
+
+:card Scattering of light
+Tiny particles of air **scatter** light; the amount of scattering is ∝ 1 ÷ λ⁴, so **blue (short wavelength) is scattered most**: the **sky looks blue**.
+At **sunrise and sunset** light travels a longer path through air; blue is scattered away and **red** reaches us, so the sun looks **red**.
+**Danger signals are red** because red is scattered least and can be seen from far away. To an astronaut in space the sky looks **black** (no air to scatter).
+
+:mcq Arrange in increasing wavelength: which comes first?
++ gamma rays
+- X-rays
+- infrared
+- radio waves
+:mcq Radiation used in remote controls is
++ infrared
+- ultraviolet
+- X-rays
+- gamma rays
+:mcq Ultraviolet radiation passes through
++ quartz
+- ordinary glass
+- the ozone layer easily
+- thick clouds
+:mcq The sky appears blue because
++ blue light is scattered most by air particles
+- the sea reflects blue
+- blue light has the longest wavelength
+- air absorbs red light
+:mcq Danger signals are red because red light
++ is scattered the least
+- is scattered the most
+- has the shortest wavelength
+- travels faster in air
+:mcq The sky appears black to an astronaut on the moon because
++ there is no atmosphere to scatter light
+- the sun is far away
+- the moon is dark
+- light does not travel there
+:tf All electromagnetic waves travel at the same speed in vacuum. | T
+:tf Ultraviolet rays produce vitamin D in the skin. | T
+:match Match the radiation with a use
+Infrared = Night vision
+Ultraviolet = Sterilising water
+X-rays = Seeing bone fractures
+Microwaves = Radar and cooking
 
 @section Sound
 @unit sound | Sound | bank: Sound (wave equation); Sound (echo); Sound
@@ -371,6 +707,87 @@ Quality = Waveform
 - hertz
 - metre
 - watt
+
+@lesson Echoes, SONAR and numericals
+:card Conditions for an echo
+**Echo**: sound heard after **reflection** from a distant obstacle.
+Conditions: (1) the reflected sound must reach the ear **at least 0.1 s** after the original (**persistence of hearing**); so the obstacle must be at least **17 m** away (with v = 340 m/s); (2) the obstacle must be **large** compared to the wavelength; (3) the sound must be **loud** enough.
+$ 2d = v × t, so d = v t ÷ 2
+
+:card Uses of echoes
+**Bats** emit ultrasonic waves and use echoes to locate obstacles and prey (**echolocation**). **Dolphins** do the same.
+**SONAR** (Sound Navigation and Ranging): ships send **ultrasonic** waves to find the **depth of the sea**, locate **shoals of fish**, submarines and wrecks.
+**Medical**: **ultrasound scanning** (sonography) of organs and unborn babies.
+**Ultrasonic** waves (above 20 kHz) are used because they are **not easily absorbed**, travel in a **straight line**, and are not confused with audible sounds.
+
+:card Worked examples
+**Q**: A man claps near a cliff and hears the echo after 2 s. v = 340 m/s. Distance? 2d = 340 × 2 → d = **340 m**.
+**Q**: A man stands between two cliffs and hears the first echo after 1 s and the second after 2 s. Distance between cliffs? d₁ = 340 × 1/2 = 170 m; d₂ = 340 × 2/2 = 340 m; total = **510 m**.
+**Q**: A SONAR pulse returns after 4 s. v in water = 1500 m/s. Depth = 1500 × 4 ÷ 2 = **3000 m**.
+
+:num A boy hears his echo from a wall 1.5 s after shouting. If v = 340 m/s, find the distance of the wall in m. | 255 | m
+:num A ship sends ultrasound and receives the echo after 2 s. Speed in water is 1450 m/s. Find the depth in m. | 1450 | m
+:num What is the minimum distance in m for an echo if sound travels at 350 m/s? | 17.5 | m
+:mcq SONAR uses
++ ultrasonic waves
+- infrasonic waves
+- radio waves
+- infrared waves
+:mcq An echo is heard only if the reflected sound arrives at least
++ 0.1 s after the original sound
+- 1 s after the original sound
+- 0.01 s after the original sound
+- at the same time
+:tf Bats use echoes of ultrasound to find their way. | T
+
+@lesson Natural, damped and forced vibrations; resonance
+:card Types of vibration
+**Natural (free) vibrations**: a body vibrates at its **own natural frequency** with **constant amplitude** when there is no resistance (an ideal tuning fork, simple pendulum in vacuum). Natural frequency depends on the body's **shape, size, mass and tension**.
+**Damped vibrations**: amplitude **decreases** gradually due to **friction/air resistance**, though the frequency stays natural. E.g. a pendulum in air, a tuning fork after striking.
+**Forced vibrations**: a body is made to vibrate at the **frequency of an external periodic force**. E.g. the **sound board** of a guitar, a tuning fork stem pressed on a table (sound becomes louder).
+
+:card Resonance
+**Resonance** is a **special case of forced vibrations**: when the frequency of the external force **equals the natural frequency** of the body, it vibrates with **maximum amplitude**, producing a **loud** sound.
+Examples: **tuning a radio** (electrical resonance), soldiers are told to **break step** while crossing a **bridge** (to avoid resonance that could break it), the glass of a window **rattling** when a heavy truck passes, a **resonance tube** / air column, a singer shattering a glass.
+Demonstration: two identical tuning forks on **sound boxes**; striking one makes the other vibrate.
+
+:card Loudness, pitch and quality
+**Loudness** ∝ **square of amplitude**; it is **subjective** (depends on the listener). **Intensity** is **objective** (energy per second per unit area). Loudness measured in **decibels (dB)**; above **80 dB** is **noise pollution** and can damage hearing.
+**Pitch** depends on **frequency**: higher frequency gives a **shrill** sound (a woman's or child's voice has a higher pitch than a man's).
+**Quality (timbre)** depends on the **waveform** (number and loudness of **overtones**). It lets us tell a **violin from a flute** playing the same note.
+
+:mcq Soldiers break step while crossing a bridge to avoid
++ resonance
+- echo
+- damping
+- reverberation
+:mcq The amplitude of damped vibrations
++ decreases with time
+- stays constant
+- increases with time
+- becomes infinite at once
+:mcq Two instruments playing the same note sound different because of their different
++ quality (waveform)
+- frequency
+- pitch
+- loudness only
+:mcq Loudness of sound depends on
++ amplitude
+- frequency
+- waveform only
+- speed of sound
+:mcq Pitch of sound depends on
++ frequency
+- amplitude
+- loudness
+- quality
+:mcq Resonance occurs when the frequency of the external force
++ equals the natural frequency of the body
+- is double the natural frequency
+- is zero
+- is less than 20 Hz
+:tf Forced vibrations take place at the natural frequency of the body. | F
+:tf Loudness is a subjective quantity. | T
 
 @section Electricity and magnetism
 @unit current | Current electricity | bank: Current electricity; Electricity
@@ -423,6 +840,51 @@ $ I = E / (R + r)
 - power
 :num A 1000 W heater runs for 3 hours. Energy used in kWh? | 3 | kWh
 
+@lesson Resistance: factors, ohmic and non-ohmic
+:card Factors affecting resistance
+$ R = ρ l ÷ A
+R is directly proportional to **length (l)** and inversely proportional to **area of cross-section (A)**; it depends on the **material** (ρ: **specific resistance / resistivity**, unit **Ω m**) and **temperature** (for metals R increases with temperature).
+So a **thick, short** wire has **low** resistance. **Doubling the length doubles R**; **doubling the radius** makes the area 4 times and **R one-fourth**.
+**Nichrome** has high resistivity and high melting point, so it is used in **heaters**. **Copper** has low resistivity, so it is used for **connecting wires**.
+**Superconductors**: materials whose resistance becomes **zero** below a very low critical temperature (e.g. mercury below 4.2 K).
+
+:card Ohmic and non-ohmic conductors
+**Ohmic**: obey Ohm's law; **V-I graph is a straight line** through the origin; slope (V/I) = R. E.g. metallic wires at constant temperature (manganin, constantan).
+**Non-ohmic**: **V-I graph is curved**. E.g. **filament of a bulb** (R rises as it heats), **diode**, electrolytes, transistors.
+**Verification of Ohm's law**: battery, rheostat, ammeter in series, voltmeter in parallel with the resistor; vary current with the rheostat and note V and I; V/I stays constant.
+
+:card emf and internal resistance
+**emf (ε)**: the potential difference across the cell terminals when **no current** is drawn (open circuit). Unit volt.
+**Terminal voltage**: V = ε − I r, where r is the **internal resistance** (resistance of the electrolyte inside the cell).
+$ I = ε ÷ (R + r)
+Internal resistance increases with **distance between plates** and **concentration** of electrolyte; it decreases with **area of plates** and temperature.
+
+:mcq If the length of a wire is doubled, its resistance becomes
++ double
+- half
+- four times
+- the same
+:mcq If the radius of a wire is doubled, its resistance becomes
++ one-fourth
+- half
+- double
+- four times
+:mcq The V-I graph of a bulb filament is
++ curved, since its resistance increases with temperature
+- a straight line through the origin
+- a horizontal line
+- a vertical line
+:mcq The SI unit of resistivity is
++ ohm metre
+- ohm per metre
+- ohm
+- volt per ampere
+:num A cell of emf 2 V and internal resistance 1 Ω is connected to a 3 Ω resistor. Find the current in A. | 0.5 | A
+:num In the same circuit, find the terminal voltage in V. | 1.5 | V
+:num A wire of resistance 8 Ω is stretched to twice its length. Find its new resistance in Ω. | 32 | Ω
+:tf A superconductor has zero resistance below its critical temperature. | T
+:tf Nichrome is used for connecting wires because of its low resistivity. | F
+
 @unit household | Household circuits and electrical energy | bank: Household circuits (electrical energy); Household circuits
 @lesson Wiring a safe home
 :card Electrical power and energy
@@ -461,6 +923,44 @@ Earth = Green-yellow
 - high melting point and low resistance
 - high melting point and high resistance
 - low melting point and zero resistance
+
+@lesson Electrical energy numericals and appliance ratings
+:card Formulas
+$ W = Q V = V I t = I² R t = (V² ÷ R) t
+$ P = V I = I² R = V² ÷ R
+**Commercial unit**: **1 kWh (unit)** = energy used by a 1 kW appliance in 1 hour = 3.6 × 10⁶ J.
+**Power rating** "100 W, 220 V" means the bulb uses 100 J each second when connected to 220 V. Its resistance = V² ÷ P = 220² ÷ 100 = **484 Ω**; safe current = P ÷ V = **0.45 A**.
+
+:card Worked example: monthly bill
+**Q**: A house uses 4 bulbs of 60 W for 5 h a day and a 1 kW heater for 2 h a day. Cost per unit ₹ 5. Find the bill for 30 days.
+Bulbs: 4 × 60 × 5 = 1200 Wh = 1.2 kWh per day. Heater: 1 × 2 = 2 kWh per day. Total = 3.2 kWh × 30 = **96 units**. Bill = 96 × 5 = **₹ 480**.
+
+:card Fuse, MCB and two-way switch
+**Fuse**: a short wire of **low melting point** (tin-lead alloy) with **high resistance**, connected in the **live wire**. It melts when current exceeds the rating and breaks the circuit. Fuse rating should be slightly more than the normal current.
+**MCB** (miniature circuit breaker): trips automatically on overload and can be **reset**; no wire to replace.
+**Two-way switches** (staircase wiring): a lamp can be switched on or off from **two places** (top and bottom of stairs).
+**Ring system**: one live and one neutral ring around the house; each socket is tapped from it with its own fuse. Saves wire and each appliance gets full voltage.
+
+:num A heater of 2000 W is used for 3 h a day. Find the energy used in kWh in 10 days. | 60 | kWh
+:num Find the resistance in Ω of a bulb rated 60 W, 240 V. | 960 | Ω
+:num Find the current in A drawn by a 1100 W iron on 220 V. | 5 | A
+:num A 5 A fuse is in a 220 V circuit. Find the maximum power in W that can be drawn. | 1100 | W
+:mcq A fuse wire should have
++ low melting point and high resistance
+- high melting point and low resistance
+- high melting point and high resistance
+- low resistance only
+:mcq A fuse is always connected in the
++ live wire
+- neutral wire
+- earth wire
+- any of these
+:mcq Lights on a staircase are controlled from two places using
++ two-way switches
+- a fuse
+- an MCB
+- a three-pin plug
+:tf An MCB can be reset after it trips. | T
 
 @unit magnetism | Electromagnetism | bank: Electromagnetism
 @lesson Electricity makes magnets
@@ -516,6 +1016,71 @@ Electric bell = Electromagnet
 :tf A transformer can step up DC voltage. | F
 = A transformer needs a changing magnetic flux, so it works only on AC.
 
+@lesson Magnetic effect, motor, generator and AC in detail
+:card Oersted, thumb rule and electromagnets
+**Oersted's experiment**: a compass needle placed near a wire **deflects** when current flows, showing current produces a **magnetic field**. Reversing current reverses the deflection.
+**Right-hand thumb rule**: hold the wire with the **thumb along the current**; the **curled fingers** show the direction of the field lines (concentric circles).
+For a **loop**, field lines are circular near the wire and nearly **straight at the centre**. **Clock rule**: anticlockwise current face behaves as a **north pole**.
+**Electromagnet**: a **soft iron core** inside a **solenoid**. Strength increases with **number of turns**, **current**, and a soft iron core.
+**Electromagnet vs permanent magnet**: electromagnet is **temporary**, its strength can be **changed**, its **polarity can be reversed**, and it is stronger; made of **soft iron**. Permanent magnet is made of **steel**, strength fixed.
+Uses: **electric bell, cranes** to lift scrap iron, MRI, loudspeakers, relays.
+
+:card DC motor
+**Fleming's left-hand rule**: forefinger = **field**, middle finger = **current**, thumb = **force (motion)**.
+**Parts**: **coil (armature)**, **field magnet**, **split-ring commutator**, **carbon brushes**.
+The commutator **reverses the current** in the coil every half rotation so that the coil keeps turning in the same direction.
+**Energy**: **electrical → mechanical**. Uses: fans, mixers, pumps.
+
+:card AC generator and transformer
+**Electromagnetic induction**: a changing magnetic field through a coil **induces an emf**. Faraday.
+**Fleming's right-hand rule**: forefinger = field, thumb = motion, middle finger = **induced current**.
+**AC generator** parts: coil, magnet, **slip rings**, brushes. **Energy**: **mechanical → electrical**.
+Household AC in India: **50 Hz**, 220 V.
+**Advantages of AC over DC**: voltage can be **stepped up/down by transformers**; **less energy loss** in long-distance transmission; AC generators are cheaper and simpler.
+**Transformer** (works only on **AC**): a **soft iron laminated core** with primary and secondary coils.
+**Step-up**: more turns in the **secondary**; secondary wire **thinner** (low current); used at **power stations**.
+**Step-down**: fewer turns in the secondary; secondary wire **thicker** (high current); used in **chargers, doorbells** and at sub-stations.
+$ Vs ÷ Vp = Ns ÷ Np
+The core is **laminated** to reduce **eddy current** losses.
+
+:mcq In Fleming's left-hand rule, the thumb shows
++ the direction of force (motion)
+- the direction of current
+- the direction of field
+- the induced emf
+:mcq The part of a DC motor that reverses the current every half turn is the
++ split-ring commutator
+- slip rings
+- brushes
+- field magnet
+:mcq An AC generator converts
++ mechanical energy into electrical energy
+- electrical energy into mechanical energy
+- heat into electrical energy
+- light into electrical energy
+:mcq In a step-up transformer, the secondary coil has
++ more turns of thinner wire
+- fewer turns of thicker wire
+- the same number of turns
+- no turns
+:mcq The core of a transformer is laminated to
++ reduce eddy current losses
+- increase resistance of the coil
+- make it heavier
+- reverse the current
+:num A transformer has 100 primary turns and 2000 secondary turns. If the input is 11 V AC, find the output voltage in V. | 220 | V
+:mcq The frequency of household AC supply in India is
++ 50 Hz
+- 60 Hz
+- 100 Hz
+- 220 Hz
+:tf A transformer can work on DC. | F
+:match Match the device with its energy change
+DC motor = Electrical to mechanical
+AC generator = Mechanical to electrical
+Loudspeaker = Electrical to sound
+Microphone = Sound to electrical
+
 @section Heat and modern physics
 @unit calorimetry | Calorimetry | bank: Calorimetry
 @lesson Heat lost equals heat gained
@@ -561,6 +1126,50 @@ $ Q = m c ΔT
 - is heavier
 - has a higher specific heat
 
+@lesson Specific heat of water and latent heat in nature
+:card Heat capacity vs specific heat capacity
+**Heat capacity** C' = Q ÷ ΔT; unit **J/K**. It depends on the **mass and material**.
+**Specific heat capacity** c = Q ÷ (m ΔT); unit **J kg⁻¹ K⁻¹**. It depends only on the **material**.
+$ C' = m × c
+Values: **water 4200 J kg⁻¹ K⁻¹** (highest of common substances), **ice 2100**, **copper 400**.
+
+:card Consequences of high specific heat of water
+**Coastal areas** have a **moderate climate**: water heats and cools slowly, so land breezes and sea breezes keep temperatures mild.
+**Water is used as a coolant** in car radiators and power plants.
+**Hot water bottles** use water because it gives out a lot of heat while cooling.
+**Farmers flood their fields** on cold nights to protect crops from **frost**: water releases heat slowly.
+In winter, **lakes freeze slowly** from the top, saving aquatic life.
+
+:card Latent heat of fusion
+**Specific latent heat of fusion** L: heat needed to change **1 kg of solid to liquid** at its melting point **without change of temperature**. For ice **L = 336 J/g = 3.36 × 10⁵ J/kg**.
+**Heating curve of ice**: temperature rises (ice), **flat** at 0 °C (melting), rises (water), **flat** at 100 °C (boiling). On flat parts the heat is used to **break bonds**, not raise temperature.
+**Effects**: **ice at 0 °C cools better** than water at 0 °C (it absorbs an extra 336 J/g); drinks are cooled with ice; **snow melts slowly** on mountains, so rivers flow all summer; it is **colder after a hailstorm** or when snow melts than when it falls.
+
+:card Worked example
+**Q**: How much heat is needed to change 50 g of ice at 0 °C into water at 20 °C? (L = 336 J/g, c = 4.2 J/g °C)
+Melting: 50 × 336 = 16 800 J. Heating: 50 × 4.2 × 20 = 4200 J. Total = **21 000 J**.
+
+:num Find the heat in J needed to raise 2 kg of water by 10 °C. (c = 4200 J kg⁻¹ K⁻¹) | 84000 | J
+:num A copper block of mass 0.5 kg has c = 400 J kg⁻¹ K⁻¹. Find its heat capacity in J/K. | 200 | J/K
+:num Find the heat in J required to melt 10 g of ice at 0 °C. (L = 336 J/g) | 3360 | J
+:mcq Farmers flood their fields on frosty nights because water
++ has a high specific heat capacity and gives out heat slowly
+- has a low specific heat capacity
+- freezes quickly
+- has a low latent heat
+:mcq Ice at 0 °C is a better coolant than water at 0 °C because
++ it absorbs latent heat while melting
+- it is colder than water at 0 °C
+- it has higher specific heat
+- it is heavier
+:mcq During melting, the temperature of ice
++ stays constant
+- rises steadily
+- falls
+- first rises then falls
+:tf It feels colder when snow melts than when it falls. | T
+:tf Specific heat capacity depends on the mass of the body. | F
+
 @unit nucleus | Radioactivity | bank: Radioactivity
 @lesson Inside the nucleus
 :card Alpha, beta and gamma | diagram: phy-radioactive
@@ -588,3 +1197,73 @@ Uses: radiotherapy, tracers, carbon dating.
 β = Fast electron
 γ = Electromagnetic wave
 :fill Energy in the Sun is produced by nuclear ___. | fusion | fission, decay, combustion
+
+@lesson Alpha, beta and gamma in detail
+:card Nature and properties
+**Alpha (α)**: helium nucleus ₂He⁴, charge **+2e**; **least penetrating** (stopped by paper), **most ionising**; deflected slightly by fields; speed about 1/10 of c.
+**Beta (β)**: fast **electron** ₋₁e⁰ from the nucleus; charge −1e; medium penetration (stopped by a few mm of **aluminium**); medium ionising; deflected strongly (opposite to α).
+**Gamma (γ)**: **electromagnetic waves**, no charge, no mass; **most penetrating** (needs thick **lead**/concrete); **least ionising**; **not deflected**; speed c.
+
+:card Changes in the nucleus
+**α decay**: A decreases by **4**, Z decreases by **2**. e.g. ₉₂U²³⁸ → ₉₀Th²³⁴ + ₂He⁴.
+**β decay**: a **neutron changes into a proton** and an electron; A **unchanged**, Z increases by **1**. e.g. ₁₅P³² → ₁₆S³² + ₋₁e⁰.
+**γ emission**: **no change** in A or Z; the nucleus only loses **excess energy**.
+**Isotopes**: same Z, different A. **Isobars**: same A, different Z. **Isotones**: same number of neutrons.
+
+:card Uses, harmful effects and safety
+**Uses of radioisotopes**: **cobalt-60** for treating **cancer**; **iodine-131** for thyroid; **carbon-14** for **dating** old objects; **sodium-24** to detect **blood clots**; tracers in industry and agriculture; sterilising food and instruments.
+**Harmful effects**: damage to cells, **burns**, cancer, **genetic mutations**, leukaemia.
+**Safety**: handle with **long tongs**; store in **thick lead containers**; wear **lead aprons**; workers wear **dosimeters** (badges); keep away and limit exposure time.
+**Background radiation**: always present, from **cosmic rays**, radioactive **rocks and soil** (radon gas), building materials, our own bodies (K-40, C-14), and **fallout** from nuclear tests and accidents.
+**Nuclear waste** must be sealed in thick containers and buried deep underground.
+
+:card Fission and fusion
+**Fission**: a heavy nucleus (**U-235**) hit by a **slow neutron** splits into two lighter nuclei with release of energy and **2 to 3 neutrons**, which cause a **chain reaction**.
+$ ₉₂U²³⁵ + ₀n¹ → ₅₆Ba¹⁴¹ + ₃₆Kr⁹² + 3₀n¹ + energy
+Controlled fission in **nuclear reactors**; uncontrolled in the **atom bomb**.
+**Fusion**: light nuclei (isotopes of **hydrogen**) join to form a heavier nucleus at **very high temperature (about 10⁷ K)**, releasing huge energy. Source of energy of the **sun and stars**; used in the **hydrogen bomb**.
+$ ₁H² + ₁H² → ₂He⁴ + energy
+Energy in both comes from **mass defect**: E = m c².
+
+:mcq Which radiation is stopped by a sheet of paper?
++ alpha
+- beta
+- gamma
+- X-rays
+:mcq In beta decay, the atomic number
++ increases by 1
+- decreases by 2
+- stays the same
+- decreases by 1
+:mcq Gamma radiation is
++ electromagnetic waves with no charge
+- a stream of electrons
+- helium nuclei
+- a stream of protons
+:mcq A nucleus ₈₈Ra²²⁶ emits an alpha particle. The new nucleus has
++ Z = 86 and A = 222
+- Z = 89 and A = 226
+- Z = 88 and A = 222
+- Z = 86 and A = 226
+:mcq Radioisotopes are stored in
++ thick lead containers
+- glass bottles
+- aluminium foil
+- plastic boxes
+:mcq The source of energy of the sun is
++ nuclear fusion
+- nuclear fission
+- burning of hydrogen in oxygen
+- radioactive decay
+:mcq Carbon-14 is used for
++ dating old objects
+- treating cancer
+- detecting blood clots
+- making bombs
+:tf Gamma emission changes the mass number of the nucleus. | F
+:tf A chain reaction needs the neutrons released by fission. | T
+:order Arrange from least to most penetrating
+Alpha
+Beta
+Gamma
+
