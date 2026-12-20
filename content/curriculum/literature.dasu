@@ -37,6 +37,61 @@ Caesar = Et tu, Brute?
 Antony = Friends, Romans, countrymen
 Brutus = Not that I loved Caesar less, but that I loved Rome more
 
+@lesson Antony alone with the body
+:card Antony's soliloquy and his request
+Alone with the body, Antony begs pardon: **"O, pardon me, thou bleeding piece of earth, That I am meek and gentle with these butchers!"** He prophesies civil war: **"Cry 'Havoc!' and let slip the dogs of war."**
+Earlier, to the conspirators, he compares Caesar to a hunted deer: **"How like a deer, strucken by many princes, Dost thou here lie!"**
+Cassius warns Brutus not to let Antony speak, but Brutus agrees on conditions: Antony must not blame the conspirators and must speak **after** Brutus.
+
+:mcq Who warns Brutus against letting Antony speak at the funeral?
++ Cassius
+- Casca
+- Decius Brutus
+- Trebonius
+:mcq "Cry 'Havoc!' and let slip the dogs of war" predicts
++ a bloody civil war
+- peace in Rome
+- Caesar's return
+- Brutus's victory
+:mcq In "How like a deer, strucken by many princes", the princes are
++ the conspirators who stabbed Caesar
+- Caesar's soldiers
+- the plebeians
+- Octavius and Lepidus
+:tf Brutus allowed Antony to speak before him. | F
+= Brutus insisted on speaking first, so that his reasons would be heard before Antony spoke.
+
+@lesson How Antony wins the mob
+:card Antony's methods
+1. **Irony**: he praises the conspirators as "honourable men" until the word sounds like an insult.
+2. **Disproving ambition**: Caesar wept for the poor, filled the treasury with ransoms, and **thrice refused the crown** on the Lupercal.
+3. **Pause and tears**: "My heart is in the coffin there with Caesar."
+4. **The will**: he teases the crowd with it, then reveals **75 drachmas** to every citizen and Caesar's private gardens as public parks.
+5. **The mantle and wounds**: he shows the cloak Caesar wore when he defeated the **Nervii**, and calls Brutus's stab **"the most unkindest cut of all."**
+
+:mcq How many times did Caesar refuse the crown on the Lupercal?
++ three
+- once
+- twice
+- four
+:num How many drachmas does Caesar's will give to every Roman citizen? | 75 | drachmas
+:mcq "The most unkindest cut of all" refers to the wound given by
++ Brutus
+- Cassius
+- Casca
+- Cinna
+:mcq Antony shows the mantle Caesar wore on the day he defeated the
++ Nervii
+- Gauls
+- Pompey's sons
+- Parthians
+:order Order Antony's steps in the speech
+He says he comes to bury Caesar, not to praise him
+He shows Caesar was not ambitious
+He mentions the will but holds it back
+He shows the mantle and the wounds
+He reads the will
+
 @unit caesar45 | Julius Caesar, Acts IV and V | 
 @lesson Quarrel, ghost and Philippi
 :card Act IV
@@ -65,6 +120,59 @@ Brutus and Cassius quarrel
 Caesar's ghost appears
 Brutus dies at Philippi
 
+@lesson The triumvirs and the quarrel
+:card Act IV in detail
+**Scene 1**: Antony, **Octavius** and **Lepidus** (the triumvirs) prick names on a list of men to be killed. Antony scorns Lepidus as "a slight unmeritable man", fit only to be sent on errands.
+**Scene 3**: Brutus accuses Cassius of having **"an itching palm"** (taking bribes) and of refusing him gold to pay his legions. Cassius offers his dagger and bares his breast; they make up.
+Brutus argues for Philippi: **"There is a tide in the affairs of men, Which, taken at the flood, leads on to fortune."**
+
+:mcq The three triumvirs are
++ Antony, Octavius and Lepidus
+- Brutus, Cassius and Casca
+- Antony, Brutus and Octavius
+- Caesar, Antony and Lepidus
+:mcq "An itching palm" means
++ greed for money and bribes
+- a skin disease
+- eagerness to fight
+- nervousness
+:mcq "There is a tide in the affairs of men" is said by Brutus to argue
++ that they must march to Philippi now
+- that they should wait at Sardis
+- that Cassius should lead
+- that they should make peace with Antony
+:tf Antony values Lepidus as an equal partner. | F
+= Antony calls him unworthy and fit only for errands.
+
+@lesson Philippi and the deaths
+:card Act V in detail
+Before battle, the generals **exchange insults** at a parley. It is Cassius's **birthday**.
+Cassius sends **Titinius** to check troops; **Pindarus** wrongly reports Titinius captured. Cassius has Pindarus stab him with the sword that killed Caesar: **"Caesar, thou art revenged."**
+Titinius returns with a victory wreath, finds Cassius dead and kills himself: **"By your leave, gods; this is a Roman's part."**
+**Lucilius** pretends to be Brutus to protect him; Antony orders him kept safe and treated kindly.
+Brutus sees Caesar's ghost again and dies on his sword: **"Caesar, now be still: I kill'd not thee with half so good a will."**
+
+:mcq "By your leave, gods; this is a Roman's part" is spoken by
++ Titinius, before killing himself
+- Brutus, before dying
+- Cassius, at the parley
+- Pindarus, after stabbing Cassius
+:mcq Cassius dies believing that
++ Titinius has been captured
+- Brutus has died
+- Antony has surrendered
+- Octavius is his friend
+:mcq How does Antony treat Lucilius?
++ orders that he be kept safe and treated kindly
+- orders his execution
+- sends him to Rome in chains
+- makes him a general
+:match Match the death with the person who helped
+Cassius = Pindarus
+Brutus = Strato
+Titinius = his own hand
+:tf The battle at Philippi happens on Cassius's birthday. | T
+
 @section Prose: Treasure Chest
 @unit stories | Short stories | 
 @lesson The prescribed stories
@@ -72,11 +180,11 @@ Brutus dies at Philippi
 **The Last Lesson** (Alphonse Daudet): M. Hamel's last French lesson in Alsace after the Prussian order; Franz regrets wasting time; "Vive la France!"
 **The Pedestrian** (Ray Bradbury): Leonard Mead walks alone at night in a future city of screens and is taken to a psychiatric centre.
 **The Girl Who Can** (Ama Ata Aidoo): Adjoa's thin legs win races and change her grandmother Nana's mind.
-**The Elevator** (William Sleator): Martin's fear of a strange fat lady in the lift.
+**The Elevator** (William Sleator): Martin's fear of the lift and of a silent fat lady who keeps appearing in it.
 **With the Photographer** (Stephen Leacock): a humorous tale of a photographer who "improves" a man's face beyond recognition.
 
 :mcq In "The Last Lesson", the lesson is the last because
-+ an order came to teach only German in Alsace and Lorraine
++ an order came from Berlin to teach only German in Alsace and Lorraine
 - M. Hamel was retiring due to illness
 - the school was closing for holidays
 - Franz was leaving town
@@ -91,6 +199,132 @@ The Pedestrian = Ray Bradbury
 The Girl Who Can = Ama Ata Aidoo
 With the Photographer = Stephen Leacock
 
+@lesson The Last Lesson
+:card Franz's last French lesson
+Franz is late and fears a scolding about **participles**. The **bulletin board** at the town hall has brought bad news for two years: lost battles, the draft, orders of the commanding officer.
+School is strangely **quiet**, M. Hamel wears his fine Sunday clothes, and old villagers like **old Hauser** sit on the back benches.
+M. Hamel says French is **"the most beautiful language in the world"** and that a people who keep their language hold **"the key to their prison."**
+At the end he writes **"Vive La France!"** on the board.
+
+:mcq Why was Franz afraid of going to school that day?
++ he had not learnt his participles
+- he had broken a window
+- he had lost his books
+- he was ill
+:mcq What was unusual about the school that morning?
++ it was quiet like a Sunday, with villagers on the back benches
+- it was full of soldiers
+- there was no teacher
+- the children were singing
+:mcq M. Hamel says that a people who hold fast to their language
++ have the key to their prison
+- will win the war
+- will forget their past
+- must learn German
+:fill At the end M. Hamel writes "Vive La ___!" | France | Prusse, Alsace, Liberté
+:tf Franz regrets the times he skipped school to look for birds' eggs. | T
+
+@lesson The Pedestrian
+:card A walk in 2053
+Set in **AD 2053**, the city is silent as everyone watches television screens. **Leonard Mead** loves to walk at night; in ten years he has never met another walker.
+An automated **police car with no one inside** stops him. Suspicious answers: his profession is **writer** (no one reads), he is **not married**, and he walks **"for air, and to see."**
+He is taken to the **Psychiatric Center for Research on Regressive Tendencies**. His own house is the only one lit up.
+Bradbury warns against **technology replacing human contact** and against **loss of freedom and individuality**.
+
+:mcq In which year is "The Pedestrian" set?
++ AD 2053
+- AD 2020
+- AD 1984
+- AD 2100
+:mcq Where is Leonard Mead taken at the end?
++ the Psychiatric Center for Research on Regressive Tendencies
+- the police station
+- his home
+- a hospital for the blind
+:mcq Why does the police car find Mead suspicious?
++ he is a writer, unmarried, and walks just to see
+- he is carrying a weapon
+- he is drunk
+- he is running away
+:tf The police car that stops Mead has a driver inside. | F
+= The car is automated; there is no one in it, which adds to the eerie mood.
+:mcq A theme of "The Pedestrian" is
++ technology isolating people and crushing individuality
+- the joy of sports
+- love between siblings
+- the horror of war
+
+@lesson The Girl Who Can
+:card Adjoa and Nana
+The narrator **Adjoa** is seven. Her grandmother **Nana** says her legs are too thin: a woman's legs must be strong **"to carry children."** Her mother is called **Maami**.
+At school Adjoa is picked for **races** and wins. She brings home a **cup**.
+Nana's attitude changes: she carries the cup on her back like a baby and **polishes it**, saying "thin legs can do something".
+The story challenges **traditional views of women** and shows that girls can achieve.
+
+:mcq Why does Nana dislike Adjoa's thin legs at first?
++ she believes a woman's legs must be strong enough to bear children
+- they are too short to walk
+- they are always hurt
+- they make her slow
+:mcq What changes Nana's mind?
++ Adjoa wins races and brings home a cup
+- the doctor's advice
+- Maami's anger
+- a dream
+:mcq "The Girl Who Can" is written by
++ Ama Ata Aidoo
+- Maya Angelou
+- Norah Burke
+- Alphonse Daudet
+:tf Nana carries Adjoa's cup on her back and polishes it. | T
+
+@lesson The Elevator
+:card Martin and the fat lady
+**Martin**, a timid twelve-year-old, moves with his father into an old building and must take a small, dim, shaky **elevator** to the **seventeenth floor**.
+A silent **fat lady in a green coat** keeps appearing and staring at him. His **father** thinks Martin is a coward and dismisses his fear.
+Fleeing her, Martin runs down the dark **stairs** and **breaks his leg**. On **crutches** he must use the elevator.
+His father gets off at the **ninth floor**; at the tenth the lady steps in, pushes **Stop** and says **"Hello, Martin."** The open ending is a **cliff-hanger**.
+
+:mcq Why does Martin break his leg?
++ he runs down the dark stairs to escape the lady
+- he falls in the elevator
+- he slips at school
+- he is pushed by his father
+:mcq Martin's father sees him as
++ a coward who must face his fears
+- a brave boy
+- a sick child who needs care
+- a brilliant student
+:mcq The ending of "The Elevator" is
++ an open cliff-hanger as the lady says "Hello, Martin"
+- a happy ending with Martin safe
+- a twist where the lady is his mother
+- a dream from which Martin wakes
+:order Order the events
+The fat lady first appears in the elevator
+Martin tells his father, who dismisses him
+Martin runs down the stairs and breaks his leg
+His father gets off at the ninth floor
+The lady pushes Stop and says "Hello, Martin"
+
+@lesson With the Photographer
+:card Leacock's humour
+The narrator wants a simple photograph. The **photographer** criticises his face: he turns his head, complains about the ears, the eyebrows and the mouth, and calls the face **"quite wrong."**
+When the proofs arrive, the face has been **retouched** beyond recognition, and the narrator asks **"Is it me?"**
+He bursts out that he wanted a picture that **looked like him**, so friends could remember him. Leacock mocks **vanity** and the urge to "improve" reality.
+
+:mcq Why does the narrator ask "Is it me?"
++ the photograph has been retouched until it does not look like him
+- he cannot see well
+- the photo is of another man
+- he has forgotten his face
+:mcq The tone of "With the Photographer" is
++ humorous and satirical
+- tragic
+- horror
+- patriotic
+:tf The photographer is fully satisfied with the narrator's face. | F
+
 @section Poetry: Treasure Chest
 @unit poems | Poems | 
 @lesson The prescribed poems
@@ -99,7 +333,7 @@ With the Photographer = Stephen Leacock
 **The Glove and the Lions** (Leigh Hunt): a lady throws her glove among lions to test **De Lorge**; he fetches it and throws it in her face; King Francis praises him.
 **When Great Trees Fall** (Maya Angelou): the loss of a great person shakes us, but we slowly heal.
 **A Considerable Speck** (Robert Frost): a tiny mite on the page shows a will to live, so the poet spares it.
-**The Power of Music**: music lifts, soothes and unites listeners.
+**The Power of Music** (Sukumar Ray): a comic poem about **Bhisma Lochan Sharma**, whose terrible singing causes chaos until a billy goat silences him.
 
 :mcq In "The Glove and the Lions", De Lorge throws the glove
 + in the lady's face
@@ -112,3 +346,73 @@ With the Photographer = Stephen Leacock
 - Longfellow
 - Leigh Hunt
 :tf "When Great Trees Fall" is about the death of a great person. | T
+
+@lesson The Glove and the Lions
+:card King Francis's lion fight
+**King Francis** and his court watch lions fight in a pit: "Valour and love, and a king above, and the royal beasts below."
+A **beauteous lively dame** drops her glove into the pit to test **Count de Lorge's** love, so that her lover's daring would bring her glory.
+De Lorge leaps in, picks up the glove, returns and **throws it in her face**.
+King Francis: **"Well done!"** and **"No love, but vanity, sets love a task like that."**
+
+:mcq Why does the lady drop her glove among the lions?
++ to test De Lorge's love and win glory for herself
+- by accident
+- to feed the lions
+- to insult the king
+:mcq King Francis approves because the lady acted out of
++ vanity, not love
+- courage
+- modesty
+- fear
+:fill "No love, but ___, sets love a task like that." | vanity | pride, folly, courage
+
+@lesson The Power of Music
+:card Bhisma Lochan Sharma
+In summer, **Bhisma Lochan Sharma** sings so loudly that "you catch his strain on hill and plain from Delhi down to Burma."
+People beg him to stop, crowds stampede, animals flee, and birds "turn turtle while they're winging": comic **exaggeration (hyperbole)**.
+At last a **billy goat**, "a most sagacious fellow", charges at him with "bellow answ'ring bellow", and the world receives **"the golden gift of silence."**
+The title is **ironic**: his "music" has power only to destroy peace.
+
+:mcq Who silences Bhisma Lochan Sharma?
++ a billy goat
+- the king
+- the villagers
+- a policeman
+:mcq "The Power of Music" can best be classified as
++ a humorous poem using exaggeration
+- an elegy
+- a war poem
+- a love sonnet
+:mcq The title "The Power of Music" is
++ ironic, since his singing only causes chaos
+- literal praise of great music
+- about a famous musician
+- about birdsong
+:tf "The Power of Music" was written by Sukumar Ray. | T
+
+@lesson Haunted Houses, Great Trees and the Speck
+:card Three reflective poems
+**Haunted Houses** (Longfellow): "All houses wherein men have lived and died Are haunted houses." The **phantoms** are harmless guests at the fireside; the spirit world surrounds our world of sense.
+**When Great Trees Fall** (Maya Angelou): rocks shudder, lions hunker down, elephants lumber after safety. Our memory and minds are shaken, but slowly peace blooms: **"We can be. Be and be better. For they existed."** The mood moves from **grief to hope**.
+**A Considerable Speck** (Frost): writing, the poet sees a speck **racing** across his wet ink; it hesitates, runs, and cowers. He recognises **"Mind when I meet with it in any guise"** and lets it live.
+
+:mcq In "A Considerable Speck", what is the poet doing when he notices the mite?
++ writing with pen and ink
+- reading a newspaper
+- painting a picture
+- eating dinner
+:mcq The mood of "When Great Trees Fall" moves from
++ grief to hope and healing
+- joy to anger
+- fear to horror
+- boredom to excitement
+:mcq According to Longfellow, houses are haunted because
++ people have lived and died in them, and their memories remain
+- ghosts are dangerous
+- they are old and dark
+- they are built on graves
+:match Match the poem with its poet
+Haunted Houses = Longfellow
+When Great Trees Fall = Maya Angelou
+A Considerable Speck = Robert Frost
+The Power of Music = Sukumar Ray
