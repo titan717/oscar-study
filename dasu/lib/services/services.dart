@@ -84,7 +84,7 @@ class OscarEvent {
 
 /// Streams an answer from Oscar via the oscar-study API (server-sent events).
 class Oscar {
-  static Stream<OscarEvent> ask(String query, {List<Map<String, String>> history = const [], String? context, List<Map<String, String>> files = const []}) async* {
+  static Stream<OscarEvent> ask(String query, {List<Map<String, String>> history = const [], String? context, String? profile, List<String> memory = const [], List<Map<String, String>> files = const []}) async* {
     final client = http.Client();
     try {
       final req = http.Request('POST', Uri.parse('$apiBase/api/ask'));
@@ -94,6 +94,8 @@ class Oscar {
         'level': '10',
         'persona': 'dasu',
         if (context != null) 'context': context,
+        if (profile != null) 'profile': profile,
+        if (memory.isNotEmpty) 'memory': memory,
         'history': history,
         'files': files,
       });

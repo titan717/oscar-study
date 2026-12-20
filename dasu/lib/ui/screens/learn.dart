@@ -309,14 +309,29 @@ class _LearnScreenState extends State<LearnScreen> {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(n.title, style: DasuText.h3(fg)),
             const SizedBox(height: 4),
-            Text(locked ? 'Complete the levels above to unlock this.' : sub, style: DasuText.body2(fg.withValues(alpha: .9))),
+            Text(locked ? (n.kind == NodeKind.chest ? 'Complete the levels above to open this.' : '$sub. Not reached yet, but you can read the notes or start it anyway.') : sub, style: DasuText.body2(fg.withValues(alpha: .9))),
             const SizedBox(height: 14),
-            if (!locked && n.kind != NodeKind.chest)
+            // Nothing is locked away: notes are always readable and any lesson can be started.
+            if (n.kind != NodeKind.chest)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: ChunkyButton(
+                  label: 'Read notes',
+                  color: locked ? pal.card : Colors.white.withValues(alpha: .18),
+                  lip: locked ? pal.line : DasuColors.darken(meta.color, .2),
+                  textColor: locked ? pal.ink : Colors.white,
+                  onTap: () {
+                    setState(() => openNode = null);
+                    Navigator.of(context).push(MaterialPageRoute(builder: (_) => GuideScreen(unit: up.unit, color: meta.color, number: up.number, focus: n.lesson?.title)));
+                  },
+                ),
+              ),
+            if (n.kind != NodeKind.chest)
               ChunkyButton(
-                label: done ? 'Practise +5 XP' : 'Start +$xp XP',
-                color: Colors.white,
-                lip: DasuColors.darken(meta.color, .12),
-                textColor: meta.color,
+                label: done ? 'Practise +5 XP' : (locked ? 'Start anyway +$xp XP' : 'Start +$xp XP'),
+                color: locked ? meta.color : Colors.white,
+                lip: DasuColors.darken(meta.color, locked ? .2 : .12),
+                textColor: locked ? Colors.white : meta.color,
                 onTap: () {
                   setState(() => openNode = null);
                   final s = switch (n.kind) {
@@ -506,7 +521,8 @@ class GuideScreen extends StatelessWidget {
   final Unit unit;
   final Color color;
   final int number;
-  const GuideScreen({super.key, required this.unit, required this.color, required this.number});
+  final String? focus; // lesson title to highlight
+  const GuideScreen({super.key, required this.unit, required this.color, required this.number, this.focus});
   @override
   Widget build(BuildContext context) {
     final pal = Dasu.of(context);
@@ -533,7 +549,7 @@ class GuideScreen extends StatelessWidget {
                 ]),
               ),
               for (final l in unit.lessons) ...[
-                SectionTitle(l.title),
+                SectionTitle(l.title == focus ? '${l.title}  ·  this lesson' : l.title),
                 for (final c in l.cards)
                   Padding(
                     padding: const EdgeInsets.only(bottom: 14),

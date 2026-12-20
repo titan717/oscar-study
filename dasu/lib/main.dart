@@ -5,6 +5,7 @@ import 'package:pdfrx/pdfrx.dart';
 
 import 'data/content.dart';
 import 'data/progress.dart';
+import 'services/notify.dart';
 import 'services/services.dart';
 import 'theme.dart';
 import 'ui/screens/home.dart';
@@ -19,6 +20,7 @@ Future<void> main() async {
     Updater.instance.init(),
   ]);
   unawaited(pdfrxFlutterInitialize().catchError((_) {}));
+  unawaited(Notifier.instance.schedulePlan().catchError((_) {}));
   runApp(const DasuApp());
 }
 

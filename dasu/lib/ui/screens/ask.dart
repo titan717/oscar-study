@@ -7,6 +7,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../data/content.dart';
 import '../../data/progress.dart';
+import '../../engine/planner.dart';
 import '../../services/services.dart';
 import '../../theme.dart';
 import '../widgets/widgets.dart';
@@ -55,6 +56,7 @@ class _AskScreenState extends State<AskScreen> {
   bool busy = false;
 
   static const starters = [
+    ('nav-plan', 'Look at my progress and tell me what to study this week for the boards'),
     ('subj-physics', 'Explain the lens formula with a solved example'),
     ('subj-mathematics', 'How do I find the maturity value of a recurring deposit?'),
     ('subj-chemistry', 'Why does ammonia turn moist red litmus blue?'),
@@ -66,6 +68,14 @@ class _AskScreenState extends State<AskScreen> {
   @override
   void initState() {
     super.initState();
+    if (!widget.pushed) {
+      for (final t in Progress.instance.currentChat) {
+        turns.add(_Turn(t['q'] ?? '', const [])
+          ..a = t['a'] ?? ''
+          ..done = true);
+      }
+      if (turns.isNotEmpty) _toEnd();
+    }
     if (widget.prefill != null) {
       ctl.text = widget.prefill!;
       if (widget.context != null) WidgetsBinding.instance.addPostFrameCallback((_) => _send());
@@ -122,7 +132,8 @@ class _AskScreenState extends State<AskScreen> {
     Progress.instance.askCount++;
     Progress.instance.save();
     _toEnd();
-    await for (final e in Oscar.ask(t.q, history: history, context: widget.context, files: sendFiles)) {
+    final p = Progress.instance;
+    await for (final e in Oscar.ask(t.q, history: history, context: widget.context, profile: studentProfile(p, ContentRepo.instance), memory: p.oscarMemory, files: sendFiles)) {
       if (!mounted) return;
       setState(() {
         switch (e.type) {
@@ -143,6 +154,7 @@ class _AskScreenState extends State<AskScreen> {
       if (e.type == 'token') _toEnd();
       if (e.type == 'done' || e.type == 'error') break;
     }
+    if (t.error == null && t.a.isNotEmpty) p.rememberChat(t.q, t.a);
     if (mounted) setState(() => busy = false);
   }
 
@@ -156,6 +168,7 @@ class _AskScreenState extends State<AskScreen> {
   Widget build(BuildContext context) {
     final pal = Dasu.of(context);
     final body = Column(children: [
+      if (!widget.pushed) _header(pal),
       Expanded(
         child: turns.isEmpty ? _empty(pal) : ListView.builder(
           controller: scroll,
@@ -175,6 +188,94 @@ class _AskScreenState extends State<AskScreen> {
         title: Row(children: [const DIcon('oscar', size: 28), const SizedBox(width: 10), Text('Ask Oscar', style: DasuText.h3(pal.ink))]),
       ),
       body: body,
+    );
+  }
+
+  Widget _header(Dasu pal) {
+    final p = Progress.instance;
+    return Container(
+      padding: const EdgeInsets.fromLTRB(16, 10, 8, 10),
+      decoration: BoxDecoration(border: Border(bottom: BorderSide(color: pal.line, width: 2))),
+      child: Row(children: [
+        const DIcon('oscar', size: 30),
+        const SizedBox(width: 10),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text('Ask Oscar', style: DasuText.h3(pal.ink).copyWith(fontSize: 17)),
+            Text('Knows your progress and remembers ${p.oscarMemory.length} things about you', style: DasuText.small(pal.soft), maxLines: 1, overflow: TextOverflow.ellipsis),
+          ]),
+        ),
+        IconButton(tooltip: 'What Oscar remembers', onPressed: _memorySheet, icon: const DIcon('memory', size: 30)),
+        IconButton(
+          tooltip: 'New chat',
+          onPressed: busy || turns.isEmpty
+              ? null
+              : () {
+                  p.newChat();
+                  setState(turns.clear);
+                },
+          icon: Icon(Icons.add_comment_rounded, color: busy || turns.isEmpty ? pal.line : DasuColors.sky, size: 28),
+        ),
+      ]),
+    );
+  }
+
+  void _memorySheet() {
+    final p = Progress.instance;
+    showModalBottomSheet(
+      context: context,
+      showDragHandle: true,
+      isScrollControlled: true,
+      builder: (ctx) => StatefulBuilder(builder: (ctx, set) {
+        final pal = Dasu.of(ctx);
+        return SafeArea(
+          child: ConstrainedBox(
+            constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(ctx).height * .75),
+            child: ListView(shrinkWrap: true, padding: const EdgeInsets.fromLTRB(20, 0, 20, 24), children: [
+              Row(children: [
+                const DIcon('memory', size: 44),
+                const SizedBox(width: 12),
+                Expanded(child: Text('What Oscar remembers', style: DasuText.h2(pal.ink))),
+              ]),
+              const SizedBox(height: 8),
+              Text('Oscar also sees your progress: syllabus done, weak topics, days left and today\'s plan. Tell Oscar about yourself, for example "I find circles hard" or "my target is 95%", and it will remember. Everything stays on this device and is sent only with your questions.', style: DasuText.small(pal.soft)),
+              const SizedBox(height: 12),
+              if (p.oscarMemory.isEmpty) Padding(padding: const EdgeInsets.all(12), child: Text('Nothing yet.', style: DasuText.body2(pal.soft))),
+              for (final m in [...p.oscarMemory].reversed)
+                Container(
+                  margin: const EdgeInsets.only(bottom: 8),
+                  padding: const EdgeInsets.fromLTRB(14, 6, 4, 6),
+                  decoration: BoxDecoration(color: pal.card, borderRadius: BorderRadius.circular(12), border: Border.all(color: pal.line, width: 2)),
+                  child: Row(children: [
+                    Expanded(child: Text(m, style: DasuText.body2(pal.ink))),
+                    IconButton(
+                      tooltip: 'Forget',
+                      icon: const Icon(Icons.close_rounded, color: DasuColors.mute),
+                      onPressed: () {
+                        p.oscarMemory.remove(m);
+                        p.save();
+                        set(() {});
+                        setState(() {});
+                      },
+                    ),
+                  ]),
+                ),
+              if (p.oscarMemory.isNotEmpty || p.oscarTurns.isNotEmpty)
+                TextButton(
+                  onPressed: () {
+                    p.oscarMemory.clear();
+                    p.oscarTurns.clear();
+                    p.newChat();
+                    turns.clear();
+                    set(() {});
+                    setState(() {});
+                  },
+                  child: const Text('FORGET EVERYTHING', style: TextStyle(color: DasuColors.red, fontWeight: FontWeight.w900)),
+                ),
+            ]),
+          ),
+        );
+      }),
     );
   }
 

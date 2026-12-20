@@ -3,9 +3,12 @@ import 'package:material_ui/material_ui.dart';
 import '../../data/content.dart';
 import '../../data/progress.dart';
 import '../../engine/engine.dart';
+import '../../engine/planner.dart';
 import '../../theme.dart';
 import '../widgets/widgets.dart';
 import 'lesson.dart';
+import 'plan.dart';
+import 'revise.dart';
 
 class PracticeScreen extends StatefulWidget {
   final VoidCallback onAsk;
@@ -55,6 +58,26 @@ class _PracticeScreenState extends State<PracticeScreen> {
             const Mascot(pose: 'determined', size: 100),
           ]),
           const SizedBox(height: 16),
+          Row(children: [
+            Expanded(
+              child: _smallCard(
+                icon: 'nav-plan',
+                title: 'Board plan',
+                sub: '${daysToFirstPaper(p, repo)} days left',
+                onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => Scaffold(appBar: AppBar(), body: const PlanScreen()))),
+              ),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: _smallCard(
+                icon: 'revise',
+                title: 'Last-minute',
+                sub: 'Key facts sheet',
+                onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => ReviseScreen(subjectId: subject))),
+              ),
+            ),
+          ]),
+          const SizedBox(height: 12),
           _bigCard(
             color: DasuColors.sky,
             icon: 'bulb',

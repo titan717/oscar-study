@@ -160,7 +160,7 @@ class _LessonScreenState extends State<LessonScreen> {
     final ok = _isCorrect(q);
     final firstTry = !step.review;
     if (firstTry) answered++;
-    p.recordAnswer(q.id, q.unit, ok);
+    p.recordAnswer(q.id, q.unit, ok, board: q.board);
     if (ok) {
       if (firstTry) correct++;
       combo++;

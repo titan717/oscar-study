@@ -112,6 +112,23 @@ class Progress extends ChangeNotifier {
   int minutesStudied = 0;
   int askCount = 0;
 
+  // Per-unit answer record for honest predictions: [answered, correct, boardAnswered, boardCorrect]
+  Map<String, List<int>> unitStats = {};
+  // Units whose notes were read in full (guide opened) and lessons started anyway
+  Set<String> notesRead = {};
+
+  // Board study planner
+  String examDate = ''; // yyyy-mm-dd of the first paper; empty = use examMonth
+  double hoursPerDay = 2;
+  bool remindersOn = true;
+  int reminderMinute = 18 * 60; // minutes after midnight
+  Set<int> restDays = {}; // DateTime.weekday values with no study
+
+  // Oscar memory: recent chat turns and facts the student shared
+  List<Map<String, String>> oscarTurns = [];
+  List<String> oscarMemory = [];
+  int oscarSession = 0;
+
   // Daily counters (reset when the day changes)
   int counterDay = 0;
   int dayLessons = 0;
@@ -194,6 +211,16 @@ class Progress extends ChangeNotifier {
     leagueTier = j['leagueTier'] ?? 0;
     weekXp = j['weekXp'] ?? 0;
     lastLeagueResult = j['lastLeagueResult'];
+    unitStats = {for (final e in Map<String, dynamic>.from(j['unitStats'] ?? {}).entries) e.key: List<int>.from(e.value)};
+    notesRead = Set<String>.from(j['notesRead'] ?? []);
+    examDate = j['examDate'] ?? '';
+    hoursPerDay = ((j['hoursPerDay'] ?? 2) as num).toDouble();
+    remindersOn = j['remindersOn'] ?? true;
+    reminderMinute = j['reminderMinute'] ?? 18 * 60;
+    restDays = Set<int>.from(j['restDays'] ?? []);
+    oscarTurns = [for (final t in (j['oscarTurns'] ?? []) as List) Map<String, String>.from(t)];
+    oscarMemory = List<String>.from(j['oscarMemory'] ?? []);
+    oscarSession = j['oscarSession'] ?? 0;
   }
 
   Map<String, dynamic> toJson() => {
@@ -247,6 +274,16 @@ class Progress extends ChangeNotifier {
         'leagueTier': leagueTier,
         'weekXp': weekXp,
         'lastLeagueResult': lastLeagueResult,
+        'unitStats': unitStats,
+        'notesRead': notesRead.toList(),
+        'examDate': examDate,
+        'hoursPerDay': hoursPerDay,
+        'remindersOn': remindersOn,
+        'reminderMinute': reminderMinute,
+        'restDays': restDays.toList(),
+        'oscarTurns': oscarTurns,
+        'oscarMemory': oscarMemory,
+        'oscarSession': oscarSession,
       };
 
   void save({bool now = false}) {
@@ -377,8 +414,15 @@ class Progress extends ChangeNotifier {
   // ---------------- Learning events ----------------
   int get accuracy => questionsAnswered == 0 ? 0 : (questionsCorrect * 100 ~/ questionsAnswered);
 
-  void recordAnswer(String qid, String unit, bool correct) {
+  void recordAnswer(String qid, String unit, bool correct, {bool board = false}) {
     _rollDay();
+    final st = unitStats.putIfAbsent(unit, () => [0, 0, 0, 0]);
+    st[0]++;
+    if (correct) st[1]++;
+    if (board) {
+      st[2]++;
+      if (correct) st[3]++;
+    }
     questionsAnswered++;
     if (correct) {
       questionsCorrect++;
@@ -447,6 +491,43 @@ class Progress extends ChangeNotifier {
   }
 
   double unitMastery(String unit) => mastery[unit] ?? 0;
+
+  /// The first board paper. CISCE usually starts ICSE in the third week of February.
+  DateTime get examStart {
+    final d = DateTime.tryParse(examDate);
+    if (d != null) return d;
+    final m = RegExp(r'^(\d{4})-(\d{2})').firstMatch(examMonth);
+    return m == null ? DateTime(2027, 2, 15) : DateTime(int.parse(m[1]!), int.parse(m[2]!), 15);
+  }
+
+  int get daysToExam {
+    final now = DateTime.now();
+    return max(0, examStart.difference(DateTime(now.year, now.month, now.day)).inDays);
+  }
+
+  // ---------------- Oscar memory ----------------
+  static final _selfFact = RegExp(r"\b(i am|i'm|im|i find|i struggle|i can't|i cannot|i don't understand|i always|i never|i want|i need|i like|i love|i hate|i prefer|i get confused|my (teacher|school|target|goal|weak|favourite|favorite|exam|marks|score|problem))\b", caseSensitive: false);
+
+  /// Keeps what the student says about themselves so Oscar can personalise later answers.
+  void rememberChat(String q, String a) {
+    oscarTurns.add({'q': q, 'a': a.length > 4000 ? a.substring(0, 4000) : a, 's': '$oscarSession'});
+    if (oscarTurns.length > 80) oscarTurns = oscarTurns.sublist(oscarTurns.length - 80);
+    for (final sentence in q.split(RegExp(r'(?<=[.!?])\s+|\n'))) {
+      final x = sentence.trim();
+      if (x.length < 8 || x.length > 220 || !_selfFact.hasMatch(x)) continue;
+      oscarMemory.removeWhere((m) => m.toLowerCase() == x.toLowerCase());
+      oscarMemory.add(x);
+    }
+    if (oscarMemory.length > 40) oscarMemory = oscarMemory.sublist(oscarMemory.length - 40);
+    save();
+  }
+
+  List<Map<String, String>> get currentChat => [for (final t in oscarTurns) if (t['s'] == '$oscarSession') t];
+
+  void newChat() {
+    oscarSession++;
+    save();
+  }
 
   int openChest(String id) {
     if (chests.contains(id)) return 0;
@@ -547,12 +628,4 @@ class Progress extends ChangeNotifier {
 
   bool questClaimed(Quest q) => questsClaimed.contains('${dayNumber()}:${q.id}');
 
-  // ---------------- Exam countdown ----------------
-  int get daysToExam {
-    final parts = examMonth.split('-');
-    final y = int.tryParse(parts[0]) ?? 2027;
-    final m = int.tryParse(parts.length > 1 ? parts[1] : '2') ?? 2;
-    final exam = DateTime(y, m, m == 2 ? 17 : 1);
-    return max(0, exam.difference(DateTime.now()).inDays);
-  }
 }

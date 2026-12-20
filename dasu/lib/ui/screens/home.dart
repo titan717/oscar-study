@@ -10,6 +10,8 @@ import 'ask.dart';
 import 'league.dart';
 import 'learn.dart';
 import 'papers.dart';
+import 'plan.dart';
+import '../../engine/planner.dart';
 import 'practice.dart';
 import 'profile.dart';
 import 'shop.dart';
@@ -29,6 +31,7 @@ const _tabs = [
   _Tab('learn', 'Learn', 'nav-learn'),
   _Tab('practice', 'Practice', 'nav-practice'),
   _Tab('papers', 'Papers', 'nav-papers'),
+  _Tab('plan', 'Board plan', 'nav-plan'),
   _Tab('ask', 'Ask Oscar', 'nav-ask'),
   _Tab('league', 'Leagues', 'nav-league'),
   _Tab('quests', 'Quests', 'chest'),
@@ -172,6 +175,7 @@ class _HomeShellState extends State<HomeShell> {
         'learn' => LearnScreen(key: const ValueKey('learn'), subjectId: p.focus, onPickSubject: pickSubject),
         'practice' => PracticeScreen(onAsk: () => go('ask')),
         'papers' => const PapersScreen(),
+        'plan' => const PlanScreen(),
         'ask' => const AskScreen(),
         'league' => const LeagueScreen(),
         'quests' => const QuestsScreen(),
@@ -278,6 +282,7 @@ class _HomeShellState extends State<HomeShell> {
             child: Padding(padding: const EdgeInsets.all(4), child: DIcon(s?.icon ?? 'subj-physics', size: 34)),
           ),
           const Spacer(),
+          StatChip('nav-plan', '${daysToFirstPaper(p, ContentRepo.instance)}d', DasuColors.red, onTap: () => go('plan')),
           StatChip(p.streak > 0 ? 'streak' : 'streak-off', '${p.streak}', p.streak > 0 ? DasuColors.streak : DasuColors.mute, onTap: () => go('quests')),
           StatChip('gem', fmtNum(p.gems), DasuColors.purpleDark, onTap: () => go('shop')),
           StatChip(p.unlimitedHearts ? 'heart-infinite' : 'heart', p.unlimitedHearts ? '' : '${p.hearts}', DasuColors.red, onTap: () => go('shop')),
