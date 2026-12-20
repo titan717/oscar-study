@@ -187,3 +187,277 @@ Duralumin = Aluminium, copper, magnesium, manganese
 - −OH
 - −COOH
 - −CO−
+
+@board periodic
+:mcq Give the reason: Atomic size of sodium is larger than that of chlorine.
++ chlorine has a greater nuclear charge pulling the same shells closer
+- sodium has more shells than chlorine
+- chlorine is a gas
+- sodium has more electrons
+:mcq Give the reason: Ionisation potential decreases down a group.
++ atomic size increases, so the outer electron is held less firmly
+- nuclear charge decreases
+- the number of shells decreases
+- electron affinity increases
+:mcq An element X has atomic number 12. Its oxide will be
++ basic
+- acidic
+- amphoteric
+- neutral
+:mcq Which element of period 3 has the highest electron affinity?
++ chlorine
+- argon
+- sodium
+- sulphur
+:tf Elements in the same group show similar chemical properties because they have the same number of valence electrons. | T
+@board bonding
+:mcq Give the reason: Ionic compounds have high melting points.
++ strong electrostatic forces hold the ions together
+- they are made of molecules
+- they share electrons
+- they are soluble in organic solvents
+:mcq Give the reason: Covalent compounds do not conduct electricity.
++ they have no free ions
+- they have free electrons
+- they are always solids
+- they are soluble in water
+:mcq In the hydronium ion, the number of coordinate bonds is
++ 1
+- 2
+- 3
+- 0
+:mcq Which pair has a polar covalent bond?
++ HCl and H₂O
+- H₂ and Cl₂
+- CH₄ and CCl₄
+- NaCl and MgCl₂
+:tf A carbon tetrachloride molecule has a lone pair on carbon. | F
+@board acids
+:mcq Which method is used to prepare sodium sulphate?
++ neutralisation by titration
+- precipitation
+- direct combination
+- action of acid on an insoluble base
+:mcq Which method is used to prepare lead chloride?
++ precipitation
+- titration
+- direct combination
+- action of acid on a metal
+:mcq Give the reason: Anhydrous iron(III) chloride is prepared by direct combination.
++ it is deliquescent and hydrolyses in water
+- it is insoluble in water
+- iron does not react with chlorine
+- it is a gas
+:mcq A solution turns phenolphthalein pink. Its pH is likely to be
++ 11
+- 7
+- 3
+- 1
+:mcq NaHSO₄ is an example of
++ an acid salt
+- a normal salt
+- a basic salt
+- a double salt
+:tf A dilute solution of a strong acid can have a lower pH than a concentrated solution of a weak acid. | T
+@board analytical
+:mcq A salt solution gives a white precipitate with NaOH that is insoluble in excess, and no precipitate with NH₄OH. The cation is
++ Ca²⁺
+- Zn²⁺
+- Pb²⁺
+- Fe³⁺
+:mcq A salt solution gives a white precipitate that dissolves in excess of both NaOH and NH₄OH. The cation is
++ Zn²⁺
+- Pb²⁺
+- Ca²⁺
+- Cu²⁺
+:mcq A white precipitate soluble in excess NaOH but insoluble in excess NH₄OH shows
++ Pb²⁺
+- Zn²⁺
+- Ca²⁺
+- Fe²⁺
+:mcq A reddish brown precipitate with NaOH shows
++ Fe³⁺
+- Fe²⁺
+- Cu²⁺
+- Zn²⁺
+:mcq Zinc reacts with hot concentrated NaOH to give
++ sodium zincate and hydrogen
+- zinc hydroxide and oxygen
+- zinc oxide and water
+- no reaction
+:tf Calcium hydroxide precipitate is insoluble in excess NaOH. | T
+@board mole
+:num What volume in litres of hydrogen at STP is obtained when 6.5 g of zinc reacts with excess HCl? (Zn 65) | 2.24 | L
+:num Find the mass in g of 11.2 L of ammonia at STP. (N 14, H 1) | 8.5 | g
+:num A hydrocarbon has empirical formula CH₂ and vapour density 28. How many carbon atoms are in one molecule? | 4 | 
+:num What volume in cm³ of CO₂ is formed when 300 cm³ of propane burns? C₃H₈ + 5O₂ → 3CO₂ + 4H₂O | 900 | cm³
+:num What is the percentage of water of crystallisation in CuSO₄·5H₂O? (Cu 64, S 32, O 16, H 1; answer to nearest whole number) | 36 | %
+:mcq 2 g of hydrogen gas contains
++ 6.022 × 10²³ molecules
+- 3.011 × 10²³ molecules
+- 12.044 × 10²³ molecules
+- 1 molecule
+@board electrolysis
+:mcq Give the reason: Electrolysis of acidified water is an example of catalysis by acid.
++ the acid only makes water conduct; it is not used up
+- the acid forms hydrogen
+- the acid is consumed
+- pure water is a good conductor
+:mcq In the electroplating of an article with nickel, the electrolyte is
++ nickel sulphate solution
+- sodium argentocyanide
+- copper sulphate
+- dilute sulphuric acid
+:mcq Give the reason: Sodium argentocyanide is used rather than silver nitrate in silver plating.
++ it releases Ag⁺ ions slowly, giving a smooth, even coating
+- silver nitrate does not conduct
+- it is cheaper
+- it makes the article the anode
+:mcq Write the anode reaction for electro-refining of copper.
++ Cu → Cu²⁺ + 2e⁻
+- Cu²⁺ + 2e⁻ → Cu
+- 4OH⁻ → 2H₂O + O₂ + 4e⁻
+- 2H⁺ + 2e⁻ → H₂
+:mcq During electrolysis of acidified water, the volume ratio of hydrogen to oxygen is
++ 2 : 1
+- 1 : 2
+- 1 : 1
+- 3 : 1
+:tf The article to be electroplated is made the cathode. | T
+@board metallurgy
+:mcq Give the reason: Aluminium is extracted by electrolysis and not by reduction with carbon.
++ it is highly reactive and has a strong affinity for oxygen
+- carbon is too expensive
+- alumina melts easily
+- aluminium is a non-metal
+:mcq Give the reason: Powdered coke is spread over the electrolyte in the Hall-Heroult process.
++ it reduces heat loss and prevents burning of the anode in air
+- it is the cathode
+- it lowers the melting point
+- it is the source of aluminium
+:mcq The sulphide ore of zinc is converted to the oxide by
++ roasting
+- calcination
+- electrolysis
+- froth flotation only
+:mcq Name the alloy of copper used for making statues and medals.
++ bronze
+- brass
+- solder
+- duralumin
+:mcq The cathode reaction in the Hall-Heroult process is
++ Al³⁺ + 3e⁻ → Al
+- 2O²⁻ → O₂ + 4e⁻
+- Al → Al³⁺ + 3e⁻
+- C + O₂ → CO₂
+:tf Gold is found in the native state because it is very unreactive. | T
+@board hcl
+:mcq Give the reason: HCl gas is not collected over water.
++ it is highly soluble in water
+- it is lighter than air
+- it reacts with glass
+- it is a basic gas
+:mcq A solution of HCl gives a white precipitate with silver nitrate. The precipitate is
++ silver chloride, soluble in ammonium hydroxide
+- silver nitrate
+- silver oxide
+- silver chloride, insoluble in ammonium hydroxide
+:mcq HCl acts on sodium sulphite to release
++ sulphur dioxide
+- hydrogen
+- carbon dioxide
+- chlorine
+:tf Dry HCl gas does not turn dry blue litmus red. | T
+@board ammonia
+:mcq Give the reason: Ammonia is not dried over P₂O₅.
++ ammonia is basic and reacts with acidic P₂O₅
+- P₂O₅ is a liquid
+- ammonia is acidic
+- P₂O₅ is a base
+:mcq When ammonia is passed over heated copper(II) oxide, the colour change is
++ black to reddish brown
+- blue to white
+- white to yellow
+- reddish brown to black
+:mcq The gas that forms an explosive product with excess chlorine is
++ ammonia
+- hydrogen chloride
+- nitrogen
+- oxygen
+:mcq In the Haber process, the gases are mixed in the volume ratio N₂ : H₂ of
++ 1 : 3
+- 3 : 1
+- 1 : 1
+- 2 : 3
+:tf Liquid ammonia is used as a refrigerant. | T
+@board nitric
+:mcq Give the reason: Pure nitric acid is colourless but commercial nitric acid is yellow.
++ it decomposes to give NO₂, which dissolves in it
+- it contains iron impurities
+- it absorbs moisture
+- it contains chlorine
+:mcq Dilute nitric acid with copper gives
++ nitric oxide, which turns brown in air
+- nitrogen dioxide directly
+- hydrogen
+- ammonia
+:mcq Conc. nitric acid oxidises carbon to
++ carbon dioxide
+- carbon monoxide
+- methane
+- carbonic acid only
+:tf Aluminium containers can be used to carry concentrated nitric acid. | T
+@board sulphuric
+:mcq Give the reason: Concentrated sulphuric acid is used to prepare HCl and HNO₃.
++ it is non-volatile
+- it is a dehydrating agent
+- it is a weak acid
+- it is an oxidising agent only
+:mcq Copper reacts with hot conc. sulphuric acid to give
++ copper sulphate, sulphur dioxide and water
+- copper sulphate and hydrogen
+- copper oxide and SO₃
+- no reaction
+:mcq Blue copper sulphate crystals turn white with conc. H₂SO₄ because the acid is
++ a dehydrating agent
+- an oxidising agent
+- non-volatile
+- a reducing agent
+:mcq Dilute sulphuric acid with barium chloride gives
++ a white precipitate of barium sulphate
+- a yellow precipitate
+- hydrogen gas
+- no change
+:tf Sulphur trioxide is absorbed in concentrated sulphuric acid to form oleum. | T
+@board organic
+:mcq Give the reason: Ethene decolourises bromine water but ethane does not.
++ ethene is unsaturated and undergoes addition
+- ethane is unsaturated
+- ethene is a saturated compound
+- bromine reacts only with alkanes
+:mcq The IUPAC name of CH₃CHO is
++ ethanal
+- ethanol
+- methanal
+- ethanoic acid
+:mcq The product of heating sodium propanoate with soda lime is
++ ethane
+- methane
+- propane
+- ethene
+:mcq Name the reaction: C₂H₅OH + CH₃COOH → CH₃COOC₂H₅ + H₂O
++ esterification
+- hydrogenation
+- dehydration
+- substitution
+:mcq The functional group of ethanal is
++ aldehyde (−CHO)
+- alcohol (−OH)
+- carboxylic acid (−COOH)
+- ketone
+:mcq Give the reason: Ethyne is used for welding.
++ it burns in oxygen with a very hot flame of about 3000 °C
+- it is non-flammable
+- it is a saturated compound
+- it is heavier than air
+:tf 1,2-dibromoethane is formed when ethene reacts with bromine. | T

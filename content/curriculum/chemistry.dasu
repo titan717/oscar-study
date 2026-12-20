@@ -66,6 +66,59 @@ Elements in the same **group** have the same number of **valence electrons**; th
 - doubles
 :tf Elements of the same group have the same number of valence electrons. | T
 
+@lesson Periodic properties: definitions and exceptions
+:card Definitions you must write exactly
+**Atomic radius**: distance from the centre of the nucleus to the outermost shell.
+**Ionisation potential (energy)**: energy needed to **remove an electron** from the outermost shell of an **isolated gaseous atom**.
+**Electron affinity**: energy **released** when an **isolated gaseous atom accepts an electron** to form an anion.
+**Electronegativity**: the tendency of an atom **in a molecule** to **attract the shared pair** of electrons towards itself.
+**Metallic character**: tendency to **lose electrons**; **non-metallic**: tendency to **gain** electrons.
+
+:card Trends at a glance
+**Across period 3 (Na to Cl)**: size ↓, IP ↑, EA ↑, electronegativity ↑, metallic character ↓, oxides change from **basic (Na₂O)** to **amphoteric (Al₂O₃)** to **acidic (Cl₂O₇)**.
+**Down group 1 (Li to Cs)**: size ↑, IP ↓, reactivity ↑ (lose electrons more easily).
+**Down group 17 (F to I)**: size ↑, electronegativity ↓, reactivity ↓ (gain electrons less easily).
+**Noble gases** (group 18) have stable octets (He duplet) so they have **very high IP** and **zero EA**.
+**Fluorine** is the most electronegative element; **caesium** among the most electropositive.
+
+:card Groups and periods
+**Period number** = number of **shells**. **Group number** (1, 2) = valence electrons; for groups 13 to 18 = valence electrons + 10.
+Group 1: **alkali metals**; group 2: **alkaline earth metals**; group 17: **halogens**; group 18: **noble gases**; groups 3 to 12: **transition elements**.
+Elements in the same group have **similar chemical properties** because they have the **same number of valence electrons**.
+
+:mcq The energy released when a gaseous atom gains an electron is
++ electron affinity
+- ionisation potential
+- electronegativity
+- atomic radius
+:mcq Across a period, ionisation potential
++ increases
+- decreases
+- stays the same
+- first decreases then increases
+:mcq Which is the most electronegative element?
++ fluorine
+- chlorine
+- oxygen
+- caesium
+:mcq Down group 17, reactivity of halogens
++ decreases
+- increases
+- stays the same
+- becomes zero
+:mcq An element with electronic configuration 2, 8, 3 is in
++ period 3, group 13
+- period 2, group 3
+- period 3, group 3
+- period 13, group 3
+:mcq The oxide of an element on the far left of period 3 is
++ basic
+- acidic
+- neutral
+- amphoteric
+:tf Noble gases have high ionisation potential. | T
+:tf Atomic size decreases down a group. | F
+
 @unit bonding | Chemical bonding | bank: Chemical bonding
 @lesson Ionic, covalent and coordinate bonds
 :card Ionic bond | diagram: chem-ionic
@@ -114,6 +167,55 @@ NH₃ has **1 lone pair**; H₂O has **2 lone pairs**.
 - polar covalent compound
 - ionic compound
 - coordinate compound
+
+@lesson Electron dot structures you must draw
+:card Ionic compounds
+**NaCl**: Na (2,8,1) loses 1 e⁻ → Na⁺; Cl (2,8,7) gains it → Cl⁻.
+**MgCl₂**: Mg (2,8,2) gives one electron to each of two Cl atoms → Mg²⁺ 2Cl⁻.
+**CaO**: Ca gives 2 e⁻ to O → Ca²⁺ O²⁻.
+Conditions for ionic bonding: one atom has **low ionisation potential** (metal), the other **high electron affinity** (non-metal), and a large **difference in electronegativity**.
+
+:card Covalent molecules
+**H₂**: one shared pair (single bond). **Cl₂**: one shared pair; each Cl has **3 lone pairs**.
+**O₂**: two shared pairs (**double bond**). **N₂**: three shared pairs (**triple bond**).
+**CH₄**: 4 single bonds, **no lone pair**; tetrahedral; non-polar.
+**NH₃**: 3 bond pairs and **1 lone pair** on N; pyramidal.
+**H₂O**: 2 bond pairs and **2 lone pairs** on O; bent; polar.
+**CCl₄**: 4 bond pairs; non-polar.
+
+:card Coordinate bond and its examples
+**Hydronium ion**: H₂O + H⁺ → H₃O⁺. Oxygen **donates a lone pair** to H⁺.
+**Ammonium ion**: NH₃ + H⁺ → NH₄⁺. Nitrogen donates its lone pair. All four N–H bonds then become identical.
+The atom that gives the pair is the **donor**; the one that accepts is the **acceptor**.
+Water molecules have 2 lone pairs, ammonia 1, and methane 0. So **methane cannot form a coordinate bond**.
+
+:mcq The number of lone pairs on the oxygen atom in water is
++ 2
+- 1
+- 0
+- 3
+:mcq In the formation of the ammonium ion, the lone pair is donated by
++ nitrogen
+- hydrogen
+- the proton
+- chlorine
+:mcq Which molecule has a triple bond?
++ N₂
+- O₂
+- Cl₂
+- CH₄
+:mcq Which compound cannot form a coordinate bond with H⁺?
++ CH₄
+- NH₃
+- H₂O
+- none of these
+:mcq Ionic compounds conduct electricity
++ in the molten state or in aqueous solution
+- in the solid state
+- never
+- only as gases
+:tf A polar covalent bond is formed when electrons are shared unequally. | T
+:fill The bond in which both shared electrons come from one atom is a ___ bond. | coordinate | ionic, metallic, hydrogen
 
 @unit acids | Acids, bases and salts | bank: Acids, bases and salts
 @lesson Acids, bases and the salts they make
@@ -170,6 +272,51 @@ Salts: **normal**, **acid salt** (NaHSO₄, NaHCO₃), **basic salt**. Water of 
 - a basic salt
 - a double salt
 :tf Lead chloride can be prepared by precipitation. | T
+
+@lesson Indicators, strength and properties of salts
+:card Strong, weak and indicators
+**Strong acids** ionise almost completely (HCl, H₂SO₄, HNO₃); **weak acids** partly (acetic, carbonic). **Strong alkalis**: NaOH, KOH; **weak**: NH₄OH.
+**Concentrated** vs **dilute** refers to the amount of water, not strength.
+**Indicators**: litmus (red in acid, blue in base), **methyl orange** (pink/red in acid, yellow in base), **phenolphthalein** (colourless in acid, **pink** in base).
+**pH**: below 7 acidic, 7 neutral, above 7 basic. Universal indicator shows the exact pH.
+
+:card Salt properties: hydrated and anhydrous
+**Water of crystallisation**: water present in crystals, e.g. **CuSO₄·5H₂O** (blue), **Na₂CO₃·10H₂O** (washing soda), FeSO₄·7H₂O.
+**Efflorescence**: losing water of crystallisation to the air, e.g. **washing soda** becomes powdery.
+**Deliquescence**: absorbing so much moisture from air that it **dissolves**, e.g. **NaOH, CaCl₂, MgCl₂, FeCl₃**.
+**Hygroscopic**: absorbs moisture but does not dissolve, e.g. **conc. H₂SO₄, quicklime, P₂O₅**; used as **drying agents**.
+
+:mcq Phenolphthalein in a basic solution is
++ pink
+- colourless
+- yellow
+- red
+:mcq Washing soda losing water to the air is
++ efflorescence
+- deliquescence
+- hygroscopy
+- neutralisation
+:mcq Which substance is deliquescent?
++ calcium chloride
+- quicklime
+- copper sulphate crystals
+- sodium chloride crystals
+:mcq Methyl orange in acid turns
++ pink
+- yellow
+- blue
+- colourless
+:mcq Ammonium hydroxide is a
++ weak alkali
+- strong alkali
+- strong acid
+- neutral salt
+:tf Concentrated sulphuric acid is hygroscopic. | T
+:match Match the term with an example
+Deliquescent = Sodium hydroxide
+Efflorescent = Washing soda
+Hygroscopic = Quicklime
+Hydrated = CuSO₄·5H₂O
 
 @unit analytical | Analytical chemistry | bank: Analytical chemistry
 @lesson Identifying cations
@@ -273,6 +420,47 @@ In CO₂, carbon = 12/44 × 100 = 27.27%.
 - CHO
 - C₂H₄O₂
 
+@lesson Solving mole numericals step by step
+:card Key formulas
+$ moles = mass ÷ molar mass
+$ moles = volume at STP ÷ 22.4 L
+$ number of particles = moles × 6.022 × 10²³
+$ molecular mass = 2 × vapour density
+**STP**: 273 K and 1 atm (760 mm Hg).
+
+:card Worked example: volume of gas from mass
+**Q**: What volume of CO₂ at STP is formed when 25 g of CaCO₃ is heated? (Ca 40, C 12, O 16)
+$ CaCO₃ → CaO + CO₂
+Molar mass of CaCO₃ = 40 + 12 + 48 = 100 g. 100 g gives 22.4 L.
+So 25 g gives 22.4 × 25 ÷ 100 = **5.6 L** of CO₂.
+
+:card Worked example: empirical formula
+**Q**: A compound has C 40%, H 6.67%, O 53.33%. VD = 30. Find the molecular formula.
+Divide by atomic mass: C 40 ÷ 12 = 3.33; H 6.67 ÷ 1 = 6.67; O 53.33 ÷ 16 = 3.33.
+Divide by the smallest (3.33): C 1, H 2, O 1 → empirical formula **CH₂O** (mass 30).
+Molecular mass = 2 × 30 = 60. n = 60 ÷ 30 = 2 → **C₂H₄O₂**.
+
+:card Worked example: Gay-Lussac
+**Q**: What volume of oxygen is needed to burn 200 cm³ of ethane? 2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O.
+2 volumes of ethane need 7 volumes of O₂. So 200 cm³ needs 200 × 7 ÷ 2 = **700 cm³** of O₂, and gives **400 cm³** of CO₂.
+
+:num How many moles are there in 88 g of CO₂? (C 12, O 16) | 2 | mol
+:num What is the volume in litres of 0.5 mol of a gas at STP? | 11.2 | L
+:num A gas has vapour density 32. What is its molecular mass? | 64 | 
+:num What volume of oxygen in cm³ is needed to burn 100 cm³ of methane? CH₄ + 2O₂ → CO₂ + 2H₂O | 200 | cm³
+:num What is the percentage of nitrogen in NH₄NO₃? (N 14, H 1, O 16) | 35 | %
+:mcq The empirical formula of a compound with molecular formula C₆H₁₂O₆ is
++ CH₂O
+- C₆H₁₂O₆
+- C₂H₄O₂
+- CHO
+:mcq The volume occupied by 6.022 × 10²³ molecules of any gas at STP is
++ 22.4 L
+- 11.2 L
+- 1 L
+- 2.24 L
+:tf Equal volumes of gases at the same temperature and pressure contain equal numbers of molecules. | T
+
 @unit electrolysis | Electrolysis | bank: Electrolysis
 @lesson Electrolysis and its uses
 :card How electrolysis works | diagram: chem-electrolysis
@@ -333,6 +521,59 @@ Na⁺
 - 1 : 2
 - 1 : 1
 - 8 : 1
+
+@lesson Electrolytes and selective discharge
+:card Electrolytes and non-electrolytes
+**Strong electrolytes** ionise completely: NaCl, NaOH, HCl, H₂SO₄ solutions. **Weak electrolytes** ionise partly: acetic acid, NH₄OH, carbonic acid. **Non-electrolytes**: sugar, alcohol, kerosene, distilled water.
+Electrolytes conduct because they have **free ions**. Metals conduct by **free electrons**.
+
+:card Selective (preferential) discharge
+At the **cathode**, the ion **lower in the activity series** is discharged first: K⁺ Na⁺ Ca²⁺ Mg²⁺ Al³⁺ Zn²⁺ Fe²⁺ Pb²⁺ **H⁺** Cu²⁺ Ag⁺ (Ag⁺ is discharged most easily).
+At the **anode**: SO₄²⁻ NO₃⁻ Cl⁻ Br⁻ I⁻ **OH⁻** (OH⁻ is discharged most easily).
+**Concentration** also matters: concentrated Cl⁻ can be discharged instead of OH⁻.
+The **nature of electrode** matters: an **active anode** (copper) itself dissolves instead of any anion being discharged.
+
+:card Electrolysis of molten lead bromide
+Silica crucible, **inert graphite** electrodes. PbBr₂ conducts only when **molten**.
+**Cathode**: Pb²⁺ + 2e⁻ → Pb (silvery grey metal). **Anode**: 2Br⁻ → Br₂ + 2e⁻ (reddish brown vapour).
+Graphite is used because it is **inert** and is not attacked by bromine.
+
+:card Copper sulphate: inert vs active electrodes
+**Platinum (inert) electrodes**: Cu deposits at the cathode; **O₂** is released at the anode (OH⁻ discharged). The **blue colour fades** and the solution becomes **acidic** (H₂SO₄ remains).
+**Copper (active) electrodes**: Cu deposits at the cathode, the **anode dissolves**: Cu → Cu²⁺ + 2e⁻. The **blue colour stays** the same. Used in **refining** copper.
+
+:mcq In the electrolysis of molten lead bromide, the product at the anode is
++ bromine vapour
+- lead
+- oxygen
+- hydrogen
+:mcq Which ion is discharged most easily at the anode?
++ OH⁻
+- SO₄²⁻
+- NO₃⁻
+- Cl⁻ (dilute)
+:mcq When copper sulphate is electrolysed using platinum electrodes, the blue colour
++ fades
+- stays the same
+- becomes darker
+- turns green
+:mcq Which is a weak electrolyte?
++ acetic acid
+- sodium chloride solution
+- dilute sulphuric acid
+- sodium hydroxide solution
+:mcq Graphite electrodes are used for lead bromide because graphite is
++ inert and not attacked by bromine
+- a metal
+- cheaper than lead
+- an electrolyte
+:mcq In electrolysis, reduction occurs at the
++ cathode
+- anode
+- both electrodes
+- neither electrode
+:tf Solid lead bromide conducts electricity. | F
+:tf With copper electrodes, the copper anode dissolves during the electrolysis of CuSO₄. | T
 
 @section Inorganic Chemistry
 @unit metallurgy | Metallurgy | bank: Metallurgy
@@ -396,6 +637,76 @@ Stainless steel = cutlery and surgical instruments
 - zinc blende
 - galena
 
+@lesson Ores, concentration and reduction
+:card Minerals, ores and the activity series
+**Mineral**: a naturally occurring compound of a metal. **Ore**: a mineral from which a metal can be extracted **profitably**. **Gangue (matrix)**: earthy impurities in the ore.
+Activity series: **K Na Ca Mg Al** Zn Fe Pb [H] Cu Hg Ag Au.
+**Highly reactive** (K to Al): extracted by **electrolysis** of their molten compounds. **Medium** (Zn, Fe, Pb): **reduction by carbon (coke) or CO**. **Low** (Cu, Hg): heating in air. Least (Ag, Au) found **native** (free).
+Ores: **bauxite** Al₂O₃·2H₂O, **cryolite** Na₃AlF₆ (Al); **haematite** Fe₂O₃, **magnetite** Fe₃O₄ (Fe); **zinc blende** ZnS, **calamine** ZnCO₃ (Zn).
+
+:card Steps in extraction
+**Concentration (dressing)**: removing gangue: **hydraulic washing** (gravity), **magnetic separation**, **froth flotation** (sulphide ores), and **chemical method** (**Baeyer's process** for bauxite).
+**Calcination**: heating **carbonate** ores in the **absence of air**: ZnCO₃ → ZnO + CO₂.
+**Roasting**: heating **sulphide** ores in **excess air**: 2ZnS + 3O₂ → 2ZnO + 2SO₂.
+**Reduction**: ZnO + C → Zn + CO; Fe₂O₃ + 3CO → 2Fe + 3CO₂.
+**Refining**: electro-refining, distillation, etc.
+
+:card Baeyer's process and Hall-Heroult details
+**Baeyer's**: powdered bauxite + conc. **NaOH** (150 °C, pressure) → soluble **sodium aluminate** (NaAlO₂); impurities filtered off. Diluting and seeding gives Al(OH)₃, which is heated at 1000 °C to give pure **alumina**.
+**Hall-Heroult**: alumina dissolved in **molten cryolite** with **fluorspar** in an iron tank lined with **carbon (cathode)**; **thick graphite rods** are the anode.
+Cryolite **lowers the melting point** (from 2050 °C to about 950 °C) and **increases conductivity**; fluorspar increases fluidity.
+**Cathode**: Al³⁺ + 3e⁻ → Al. **Anode**: O²⁻ ions give O₂, which **burns the graphite anodes** (to CO₂), so anodes are **replaced** from time to time.
+A layer of **powdered coke** on top prevents heat loss and burning of the anode.
+
+:card Alloys and their uses
+**Brass**: Cu + Zn; utensils, decorative items. **Bronze**: Cu + Sn (+ Zn); statues, medals, coins.
+**Duralumin**: Al + Cu + Mg + Mn; aircraft bodies (light and strong). **Magnalium**: Al + Mg; balances, light instruments.
+**Stainless steel**: Fe + Cr + Ni + C; cutlery, surgical tools (does not rust).
+**Solder**: Pb + Sn; joining wires (low melting point).
+**Why alloy?** Increases hardness and strength, resists corrosion, lowers melting point, changes colour.
+
+:mcq Heating a carbonate ore in the absence of air is called
++ calcination
+- roasting
+- smelting
+- refining
+:mcq Bauxite is concentrated by
++ Baeyer's process with NaOH
+- froth flotation
+- magnetic separation
+- roasting
+:mcq Cryolite is added in the electrolysis of alumina to
++ lower the melting point and increase conductivity
+- raise the melting point
+- act as the anode
+- purify the aluminium
+:mcq The anodes in the Hall-Heroult process must be replaced because
++ oxygen formed burns them away
+- aluminium sticks to them
+- they dissolve in cryolite
+- they melt
+:mcq Duralumin is used for
++ aircraft bodies
+- cutlery
+- soldering
+- statues
+:mcq Which metal is extracted by electrolysis?
++ sodium
+- iron
+- zinc
+- copper
+:mcq Solder is an alloy of
++ lead and tin
+- copper and zinc
+- copper and tin
+- iron and chromium
+:tf Roasting is done in excess air. | T
+:match Match the ore with the metal
+Bauxite = Aluminium
+Haematite = Iron
+Zinc blende = Zinc
+Calamine = Zinc
+
 @unit hcl | Study of compounds: hydrogen chloride | bank: Study of compounds: hydrogen chloride
 @lesson Hydrogen chloride and hydrochloric acid
 :card Preparation and properties
@@ -415,6 +726,54 @@ With ammonia it forms dense **white fumes** of NH₄Cl.
 - a brown gas
 - a yellow precipitate
 - no reaction
+
+@lesson Hydrogen chloride: lab preparation in detail
+:card Reaction and conditions
+$ NaCl + H₂SO₄ → NaHSO₄ + HCl (below 200 °C)
+The temperature is kept **below 200 °C**. Above it, more fuel is used, the glass may crack, and a hard crust of **Na₂SO₄** forms that is hard to remove.
+**Drying**: pass the gas through **concentrated H₂SO₄**. P₂O₅ and quicklime are not used because they react with HCl (quicklime is basic).
+**Collection**: by **upward displacement of air**, since HCl is **heavier** than air (vapour density 18.25). It is **not collected over water** because it is very soluble.
+Test: a rod dipped in **ammonia** gives dense **white fumes** of NH₄Cl.
+
+:card Fountain experiment
+A dry flask filled with HCl is fitted with a jet dipping into **blue litmus solution**. A few drops of water injected inside dissolve so much HCl that the **pressure inside falls**. Litmus rushes up as a **fountain** and turns **red**.
+This shows HCl is **highly soluble** and its solution is **acidic**.
+
+:card Hydrochloric acid: properties
+Made by dissolving HCl in water using an **inverted funnel** arrangement, which prevents **back suction** and increases the surface for absorption.
+**Acidic**: with active metals gives H₂: Zn + 2HCl → ZnCl₂ + H₂. With carbonates and sulphites gives CO₂ / SO₂. With bases gives salt and water.
+**Precipitation**: with **silver nitrate** gives a **white ppt of AgCl**, soluble in ammonia: AgNO₃ + HCl → AgCl + HNO₃. With **lead nitrate** gives a white ppt of PbCl₂, soluble in hot water.
+**Aqua regia**: 3 parts conc. HCl + 1 part conc. HNO₃; dissolves **gold and platinum**.
+**Uses**: cleaning metal surfaces (pickling), making chlorides, in dyes and medicines.
+
+:mcq The temperature in the lab preparation of HCl is kept below 200 °C because above it
++ a hard crust of Na₂SO₄ forms and more fuel is needed
+- HCl decomposes
+- the reaction stops
+- NaHSO₄ cannot form
+:mcq Quicklime is not used to dry HCl because
++ it is basic and reacts with HCl
+- it is a liquid
+- it is acidic
+- it makes HCl poisonous
+:mcq In the fountain experiment, blue litmus turns red because
++ the HCl solution is acidic
+- HCl is a base
+- water is acidic
+- litmus reacts with air
+:mcq The funnel arrangement for dissolving HCl in water prevents
++ back suction
+- evaporation
+- oxidation
+- precipitation
+:mcq Aqua regia is a mixture of
++ 3 parts conc. HCl and 1 part conc. HNO₃
+- 1 part conc. HCl and 3 parts conc. HNO₃
+- conc. H₂SO₄ and conc. HCl
+- HCl and water
+:tf HCl gas is collected by upward displacement of air. | T
+:tf The white precipitate of silver chloride dissolves in ammonium hydroxide. | T
+:fill The white fumes formed when HCl meets ammonia are of ___ . | ammonium chloride | sodium chloride, silver chloride, ammonium nitrate
 
 @unit ammonia | Study of compounds: ammonia | bank: Study of compounds: ammonia
 @lesson Ammonia
@@ -441,6 +800,72 @@ It cannot be dried with conc. H₂SO₄, P₂O₅ or CaCl₂ because it reacts w
 :tf Ammonia turns moist red litmus paper blue. | T
 :fill Ammonia is collected by ___ displacement of air. | downward | upward, side, water
 
+@lesson Ammonia: laboratory method and properties in detail
+:card Lab preparation
+$ 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃
+The flask is kept **slanting (mouth downwards)** so that water formed does not run back onto the hot glass and crack it.
+**Drying**: over **quicklime (CaO)**. Not with conc. H₂SO₄, P₂O₅ or anhydrous CaCl₂, which all react with ammonia.
+**Collection**: **downward displacement of air** (lighter than air, VD 8.5); not over water (very soluble).
+Ammonia can also be made from **metal nitrides**: Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃.
+
+:card Reactions of ammonia
+**Basic nature**: NH₃ + H₂O ⇌ NH₄OH (weak alkali); turns moist red litmus **blue**.
+**With acids**: forms ammonium salts: NH₃ + HCl → NH₄Cl (white fumes).
+**Reducing agent**: 3CuO + 2NH₃ → 3Cu + 3H₂O + N₂ (black CuO turns **reddish brown**).
+**With chlorine**: excess NH₃ gives N₂ and NH₄Cl (white fumes); excess Cl₂ gives the explosive **NCl₃**.
+**Burning**: in oxygen with a **yellowish-green flame**: 4NH₃ + 3O₂ → 2N₂ + 6H₂O.
+**Catalytic oxidation** (with Pt at 800 °C): 4NH₃ + 5O₂ → 4NO + 6H₂O; the Pt glows red as the reaction is **exothermic**.
+
+:card NH₄OH with metal salt solutions
+**FeSO₄** → **dirty green** ppt of Fe(OH)₂. **FeCl₃** → **reddish brown** Fe(OH)₃.
+**Pb(NO₃)₂** → **chalky white** Pb(OH)₂, insoluble in excess.
+**ZnSO₄** → **gelatinous white** Zn(OH)₂, **soluble in excess** NH₄OH.
+**CuSO₄** → **pale blue** ppt, which dissolves in excess to give a **deep blue (inky blue)** solution of tetraamminecopper(II) sulphate.
+
+:card Haber process details
+$ N₂ + 3H₂ ⇌ 2NH₃ + heat
+**Ratio** 1 : 3; **catalyst** finely divided **iron**, **promoter molybdenum**; **450 to 500 °C**; **200 to 900 atm**.
+Ammonia is separated by **liquefying** it on cooling; unreacted gases are recycled.
+**Uses**: making **fertilisers** (urea, ammonium sulphate), **nitric acid** (Ostwald), as a **refrigerant** (liquid ammonia) and in cleaning (removes grease).
+
+:mcq The flask in the lab preparation of ammonia is kept slanting so that
++ water formed does not trickle back and crack the hot flask
+- ammonia escapes faster
+- the gas is dried
+- air is removed
+:mcq Ammonia reduces hot copper(II) oxide to
++ copper, water and nitrogen
+- copper nitrate
+- copper hydroxide
+- copper sulphate
+:mcq Excess NH₄OH added to copper sulphate solution gives
++ a deep blue solution
+- a white precipitate
+- a reddish brown precipitate
+- a dirty green precipitate
+:mcq The precipitate that dissolves in excess ammonium hydroxide is
++ zinc hydroxide
+- lead hydroxide
+- iron(II) hydroxide
+- iron(III) hydroxide
+:mcq The promoter used in the Haber process is
++ molybdenum
+- platinum
+- vanadium pentoxide
+- nickel
+:mcq Ammonia burns in oxygen with a
++ yellowish-green flame
+- blue flame
+- lilac flame
+- golden yellow flame
+:tf Anhydrous calcium chloride can be used to dry ammonia. | F
+:tf In the catalytic oxidation of ammonia, the platinum keeps glowing because the reaction is exothermic. | T
+:match Match the salt solution with the precipitate given by NH₄OH
+FeSO₄ = Dirty green
+FeCl₃ = Reddish brown
+Pb(NO₃)₂ = Chalky white, insoluble in excess
+ZnSO₄ = White, soluble in excess
+
 @unit nitric | Study of compounds: nitric acid | bank: Study of compounds: nitric acid
 @lesson Nitric acid
 :card Preparation and properties
@@ -459,6 +884,59 @@ Concentrated nitric acid turns **yellow** on standing because of dissolved NO₂
 - vanadium pentoxide
 - nickel
 :tf Concentrated nitric acid looks yellow because of dissolved nitrogen dioxide. | T
+
+@lesson Nitric acid: properties in detail
+:card Lab preparation details
+$ KNO₃ + H₂SO₄ → KHSO₄ + HNO₃ (below 200 °C)
+**All-glass apparatus** (retort) because hot HNO₃ vapour attacks **rubber and cork**. Temperature below 200 °C to avoid decomposition of HNO₃ and damage to glass.
+Nitric acid is collected in a receiver cooled by **running water**.
+
+:card Ostwald process
+**Step 1**: 4NH₃ + 5O₂ → 4NO + 6H₂O (Pt gauze, **800 °C**)
+**Step 2**: 2NO + O₂ → 2NO₂
+**Step 3**: 4NO₂ + 2H₂O + O₂ → 4HNO₃
+The acid formed is about 50 to 70% and is concentrated by distillation.
+
+:card Oxidising properties
+Conc. HNO₃ **decomposes** on heating or in light: 4HNO₃ → 2H₂O + 4NO₂ + O₂ (so it looks **yellow**; stored in **dark bottles**).
+**With non-metals** (conc.): oxidises **carbon** to CO₂ and **sulphur** to H₂SO₄, giving brown NO₂.
+**With copper**: **conc.** gives **NO₂** (brown): Cu + 4HNO₃ → Cu(NO₃)₂ + 2NO₂ + 2H₂O. **Dilute** gives **NO** (colourless, turns brown in air): 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O.
+Most metals do **not** give hydrogen with nitric acid because it **oxidises H₂ to water**. Only **very dilute (1%)** HNO₃ gives H₂ with **Mg and Mn**.
+**Passivity**: iron, aluminium and chromium become **passive** in conc. HNO₃ due to a thin oxide layer.
+**Uses**: fertilisers (ammonium nitrate), explosives (TNT), dyes, aqua regia, purifying gold.
+
+:mcq Concentrated nitric acid is stored in dark bottles because it
++ decomposes in light
+- reacts with glass
+- absorbs moisture
+- freezes easily
+:mcq Copper reacts with concentrated nitric acid to give
++ nitrogen dioxide
+- nitric oxide
+- hydrogen
+- nitrous oxide
+:mcq Hydrogen is generally not obtained when metals react with nitric acid because
++ nitric acid oxidises hydrogen to water
+- metals do not react with it
+- it is a weak acid
+- hydrogen is soluble in it
+:mcq Iron does not react with concentrated nitric acid because it
++ becomes passive due to an oxide layer
+- is below hydrogen
+- is a non-metal
+- forms a soluble salt
+:mcq In the Ostwald process, ammonia is first oxidised to
++ nitric oxide
+- nitrogen dioxide
+- nitrogen
+- nitrous acid
+:tf Very dilute nitric acid gives hydrogen with magnesium. | T
+:tf Conc. nitric acid oxidises sulphur to sulphuric acid. | T
+:order Order the steps of the Ostwald process
+Ammonia is oxidised to NO over platinum
+NO combines with oxygen to form NO₂
+NO₂ is absorbed in water with oxygen
+Nitric acid is concentrated
 
 @unit sulphuric | Study of compounds: sulphuric acid | bank: Study of compounds: sulphuric acid
 @lesson Sulphuric acid
@@ -557,3 +1035,149 @@ Ethanol = −OH
 Ethanal = −CHO
 Ethanoic acid = −COOH
 :tf Vinegar is a dilute solution of acetic acid. | T
+
+@lesson Alkanes: methane and ethane in detail
+:card Preparation
+**Methane** from sodium acetate (sodium ethanoate) and **soda lime** (NaOH + CaO): CH₃COONa + NaOH → CH₄ + Na₂CO₃ (heat). This removes a CO₂ group: **decarboxylation**.
+**Ethane** from sodium propanoate: C₂H₅COONa + NaOH → C₂H₆ + Na₂CO₃.
+**Kolbe's electrolysis** and the **Wurtz reaction** (2CH₃I + 2Na → C₂H₆ + 2NaI, in dry ether) also give alkanes.
+Methane is collected by **downward displacement of water** (insoluble).
+
+:card Properties of alkanes
+**Combustion**: CH₄ + 2O₂ → CO₂ + 2H₂O + heat (blue flame); used as fuel (**CNG, biogas, marsh gas**).
+**Substitution with chlorine** (in **diffused sunlight**): H atoms are replaced one by one: CH₄ → CH₃Cl → CH₂Cl₂ → CHCl₃ (chloroform) → CCl₄ (carbon tetrachloride). In direct sunlight the mixture explodes.
+Alkanes are **saturated** and fairly **unreactive** (called **paraffins**: "little affinity").
+
+:card Naming and isomers
+Prefixes: meth 1, eth 2, prop 3, but 4, pent 5, hex 6. Suffix: -ane, -ene, -yne, -ol, -al, -oic acid.
+**Butane**: n-butane CH₃CH₂CH₂CH₃ and **2-methylpropane** (isobutane). **Pentane** has three isomers: n-pentane, 2-methylbutane and 2,2-dimethylpropane.
+Rule: choose the **longest chain**, number from the end **nearest the branch** or functional group.
+
+:mcq Methane is prepared in the lab by heating sodium acetate with
++ soda lime
+- quicklime only
+- conc. sulphuric acid
+- sodium metal
+:mcq The reaction of methane with chlorine in diffused sunlight is a
++ substitution reaction
+- addition reaction
+- polymerisation
+- dehydration
+:mcq The IUPAC name of isobutane is
++ 2-methylpropane
+- 1-methylpropane
+- butane
+- 2-methylbutane
+:mcq The number of structural isomers of pentane is
++ 3
+- 2
+- 4
+- 5
+:mcq Chloroform has the formula
++ CHCl₃
+- CH₃Cl
+- CCl₄
+- CH₂Cl₂
+:tf Alkanes are called paraffins because they are not very reactive. | T
+:order Arrange the products of chlorination of methane in order of formation
+CH₃Cl
+CH₂Cl₂
+CHCl₃
+CCl₄
+
+@lesson Alkenes and alkynes: ethene and ethyne in detail
+:card Ethene
+**Preparation**: **dehydration of ethanol** with **conc. H₂SO₄ at 170 °C**: C₂H₅OH → C₂H₄ + H₂O. Also **dehydrohalogenation** of bromoethane with **alcoholic KOH**: C₂H₅Br + KOH → C₂H₄ + KBr + H₂O.
+**Addition reactions**: with **hydrogen** (Ni catalyst, 300 °C) gives ethane (**hydrogenation**: used to make vanaspati ghee from oils). With **bromine water** (red-brown) gives colourless **1,2-dibromoethane**. With HCl gives chloroethane.
+**Polymerisation**: many ethene molecules join to form **polythene** (polyethene).
+
+:card Ethyne (acetylene)
+**Preparation**: **calcium carbide and water**: CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂. Gas is purified by passing through acidified **copper sulphate** to remove impurities like H₂S and PH₃.
+**Addition**: adds **two molecules** of H₂ or Br₂ across the **triple bond**: C₂H₂ + 2Br₂ → C₂H₂Br₄ (1,1,2,2-tetrabromoethane).
+**Combustion** in oxygen gives the **oxy-acetylene flame** (about 3000 °C) used for **welding and cutting** metals.
+
+:card Telling them apart
+All three: alkane (single bond), alkene (double), alkyne (triple).
+**Bromine water test**: alkenes and alkynes **decolourise** it; alkanes do not.
+**Baeyer's test**: alkenes decolourise cold, alkaline **KMnO₄** (pink/purple).
+Alkenes and alkynes are **unsaturated**, so they give **addition** reactions; alkanes give **substitution**.
+
+:mcq Ethene is prepared by heating ethanol with conc. sulphuric acid at
++ 170 °C
+- 100 °C
+- 300 °C
+- 25 °C
+:mcq Conversion of vegetable oil into vanaspati ghee is
++ hydrogenation using nickel
+- dehydration
+- substitution
+- esterification
+:mcq Ethyne is made in the lab from water and
++ calcium carbide
+- calcium carbonate
+- sodium acetate
+- ethanol
+:mcq The flame used for welding is
++ oxy-acetylene flame
+- methane flame
+- hydrogen flame
+- ethene flame
+:mcq How many molecules of bromine add to one molecule of ethyne?
++ 2
+- 1
+- 3
+- 4
+:mcq Ethene with bromine forms
++ 1,2-dibromoethane
+- bromoethane
+- 1,1,2,2-tetrabromoethane
+- bromomethane
+:tf Ethane decolourises bromine water. | F
+:tf Polythene is made by polymerising ethene. | T
+:match Match the reagent with its use
+Soda lime = Preparing methane
+Alcoholic KOH = Preparing ethene from bromoethane
+Calcium carbide = Preparing ethyne
+Nickel catalyst = Hydrogenation
+
+@lesson Ethanol and ethanoic acid in detail
+:card Ethanol
+**Preparation**: **hydrolysis of bromoethane** with **aqueous KOH**: C₂H₅Br + KOH(aq) → C₂H₅OH + KBr. Industrially by **hydration of ethene** and by **fermentation of sugar** (yeast).
+**Properties**: with **sodium** gives **hydrogen** and sodium ethoxide: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂. With **conc. H₂SO₄ at 170 °C**: dehydrates to ethene. Burns with a **blue flame**.
+**Denatured alcohol (methylated spirit)**: ethanol mixed with poisonous **methanol** and pyridine so it cannot be drunk.
+**Uses**: solvent, fuel (gasohol), antiseptic, in medicines and perfumes.
+
+:card Ethanoic acid
+**Glacial acetic acid**: pure acid freezes at **16.6 °C** into ice-like crystals. **Vinegar**: 5 to 8% solution.
+**Acidic**: with NaOH gives sodium ethanoate and water; with **Na₂CO₃/NaHCO₃** gives **CO₂** (brisk effervescence). With active metals gives H₂.
+**Esterification**: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O (conc. H₂SO₄). **Ethyl ethanoate** has a **fruity smell**.
+**Test**: alcohols do not give CO₂ with sodium bicarbonate; acids do.
+
+:mcq Aqueous KOH converts bromoethane into
++ ethanol
+- ethene
+- ethane
+- ethyne
+:mcq Alcoholic KOH converts bromoethane into
++ ethene
+- ethanol
+- ethane
+- ethanoic acid
+:mcq Ethanol reacts with sodium to give
++ hydrogen
+- carbon dioxide
+- oxygen
+- ethene
+:mcq Ethanoic acid can be told apart from ethanol using
++ sodium bicarbonate, which gives CO₂ with the acid
+- sodium metal
+- water
+- bromine water
+:mcq Methylated spirit contains ethanol mixed with
++ methanol
+- ethanoic acid
+- water only
+- ethene
+:fill Pure ethanoic acid is called ___ acetic acid. | glacial | dilute, fuming, denatured
+:tf Esters have a fruity smell. | T
+
