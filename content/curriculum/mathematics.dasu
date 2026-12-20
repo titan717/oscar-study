@@ -936,6 +936,50 @@ Bisect OP to find its mid-point M
 Draw a circle with centre M and radius MO
 Join P to the points where the two circles meet
 
+@lesson Construction steps the examiner checks
+:card Tangent at a point on a circle
+1. Draw the circle with centre O and mark point P on it.
+2. Join **OP** (the radius).
+3. At P, construct a **90° angle** to OP using compass arcs.
+4. The line through P perpendicular to OP is the **tangent**, because a tangent is perpendicular to the radius at the point of contact.
+
+:card Pair of tangents at a given angle
+To draw two tangents that meet at an angle of **60°**:
+1. The angle between the two radii to the points of contact is **180° − 60° = 120°**.
+2. Draw radius OA, then draw OB with **∠AOB = 120°**.
+3. Draw tangents at A and B (perpendicular to OA and OB). They meet at P with **∠APB = 60°**.
+Reason: in quadrilateral OAPB, ∠A = ∠B = 90°, so ∠O + ∠P = 180°.
+
+:card Circumcircle and incircle in full
+**Circumcircle**: draw the triangle; draw the **perpendicular bisectors** of any two sides; they meet at the **circumcentre** O. With centre O and radius OA, draw the circle through all three vertices.
+For an **obtuse** triangle the circumcentre lies **outside**, for a **right** triangle at the **mid-point of the hypotenuse**.
+**Incircle**: draw the **bisectors of two angles**; they meet at the **incentre** I. From I drop a **perpendicular** to one side; its length is the **inradius**. Draw the circle touching all three sides.
+The incentre always lies **inside** the triangle.
+
+:card Hexagon, and writing the answer
+**Regular hexagon inscribed in a circle**: with the same radius, cut **6 arcs** around the circle; join them. Each side equals the radius; each interior angle is **120°**.
+**Circle about a regular hexagon**: bisect two adjacent sides perpendicularly; they meet at the centre.
+**Scoring**: write **steps of construction** briefly, keep all arcs, use a sharp pencil, measure and **state** the required length (for example, "radius = 3.4 cm").
+
+:mcq For a right-angled triangle, the circumcentre lies
++ at the mid-point of the hypotenuse
+- at the right-angled vertex
+- outside the triangle
+- at the incentre
+:mcq To draw two tangents meeting at 60°, the angle between the two radii must be
++ 120°
+- 60°
+- 90°
+- 30°
+:mcq The incentre of a triangle is found by drawing
++ the bisectors of two angles
+- the perpendicular bisectors of two sides
+- two medians
+- two altitudes
+:num Find the interior angle of a regular hexagon in degrees. | 120 | °
+:tf The incentre of a triangle always lies inside the triangle. | T
+:fill The circumcentre of an obtuse triangle lies ___ the triangle. | outside | inside, on, at the centre of
+
 @section Mensuration
 @unit mensuration | Cylinder, cone and sphere | bank: Mensuration (cylinder, cone, sphere)
 @lesson Surface area and volume of solids

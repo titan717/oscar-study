@@ -79,6 +79,44 @@ Complaints go to the **District**, **State** or **National** Consumer Disputes R
 - a new product only
 :tf Consumers have the right to information about products. | T
 
+@lesson Consumer rights, duties and redressal in detail
+:card The six rights (Consumer Protection Act, 2019)
+1. **Right to safety** against goods and services that are dangerous to life and property.
+2. **Right to be informed** about quality, quantity, purity, standard and price.
+3. **Right to choose** from a variety of goods at competitive prices.
+4. **Right to be heard** in the right forums.
+5. **Right to seek redressal** against unfair trade practices.
+6. **Right to consumer education**.
+
+:card Consumer commissions (2019 Act)
+**District Commission**: claims up to **₹50 lakh**.
+**State Commission**: above ₹50 lakh up to **₹2 crore**.
+**National Commission**: above **₹2 crore**.
+(Limits revised in 2021.) A complaint can be filed **online (e-Daakhil)** and from where the consumer lives. The Act also set up the **Central Consumer Protection Authority (CCPA)** and covers **e-commerce** and **misleading advertisements** and **product liability**.
+
+:card Duties of a consumer and marks
+**Duties**: ask for a **bill or cash memo**, check standard marks, read labels and expiry dates, file genuine complaints, do not buy from black markets.
+**Standard marks**: **ISI** (industrial goods), **AGMARK** (agricultural produce), **Hallmark** (gold jewellery), **FPO** (processed fruit products), **BEE star label** (energy efficiency), **FSSAI** (food safety).
+**Unfair trade practices**: adulteration, short weights, false claims, hoarding, black marketing, misleading ads.
+
+:mcq Under the Consumer Protection Act, 2019, a claim of ₹1.5 crore goes to the
++ State Commission
+- District Commission
+- National Commission
+- Supreme Court
+:mcq The standard mark for gold jewellery is
++ Hallmark
+- AGMARK
+- ISI
+- FPO
+:mcq AGMARK is given to
++ agricultural produce
+- electrical goods
+- gold
+- medicines
+:tf A consumer should always ask for a bill when buying goods. | T
+:fill The authority set up under the 2019 Act to act against misleading ads is the ___ . | CCPA | RBI, SEBI, BIS
+
 @section Finance and Accounts
 @unit accounts | Accounting basics | 
 @lesson Journal and ledger
@@ -99,6 +137,54 @@ Journal
 Ledger
 Trial balance
 Final accounts
+
+@lesson Rules of debit and credit, trial balance and capital
+:card Types of accounts and their rules
+**Personal account** (people, firms, banks): **debit the receiver, credit the giver**.
+**Real account** (assets such as cash, furniture, machinery): **debit what comes in, credit what goes out**.
+**Nominal account** (expenses, losses, incomes, gains): **debit all expenses and losses, credit all incomes and gains**.
+**Modern rule**: an increase in **assets or expenses** is a debit; an increase in **liabilities, capital or income** is a credit.
+
+:card Worked journal entries
+$ Started business with cash ₹50,000: Cash A/c Dr 50,000 | To Capital A/c 50,000
+$ Bought furniture for cash ₹8,000: Furniture A/c Dr 8,000 | To Cash A/c 8,000
+$ Sold goods to Ravi on credit ₹6,000: Ravi A/c Dr 6,000 | To Sales A/c 6,000
+$ Paid rent ₹2,000: Rent A/c Dr 2,000 | To Cash A/c 2,000
+Every entry has a **narration** below it in brackets, for example "(Being rent paid for April)".
+
+:card Ledger, balancing and the trial balance
+**Posting**: each journal entry is copied to the two ledger accounts it affects.
+**Balancing**: total both sides; the difference is written on the smaller side as "**By/To balance c/d**".
+A **trial balance** lists all ledger balances: debit balances (assets, expenses, drawings) and credit balances (capital, liabilities, incomes). Its totals **agree** if the double entry is arithmetically correct.
+It does **not** catch errors of **omission, principle or compensating** errors.
+
+:card Capital and revenue items
+**Capital expenditure** gives a benefit for **many years**: buying machinery, building, furniture. It goes to the **Balance Sheet**.
+**Revenue expenditure** gives a benefit **within the year**: wages, rent, repairs, salaries. It goes to the **Trading and Profit and Loss Account**.
+**Capital receipts**: capital introduced, loans, sale of fixed assets. **Revenue receipts**: sales, commission, interest received.
+
+:mcq Rent paid is recorded by
++ debiting Rent Account
+- crediting Rent Account
+- debiting Cash Account
+- debiting Capital Account
+:mcq Under the rule for real accounts we
++ debit what comes in and credit what goes out
+- debit the giver and credit the receiver
+- debit all incomes
+- credit all expenses
+:mcq Which error is NOT shown by a trial balance?
++ an error of complete omission
+- posting an amount to the wrong side
+- a wrong total in the ledger
+- posting one side only
+:tf Purchase of machinery is capital expenditure. | T
+:fill Wages paid for the year are ___ expenditure. | revenue | capital, deferred, fixed
+:match Match the account with its type
+Ravi = Personal
+Furniture = Real
+Salaries = Nominal
+Bank = Personal
 
 @unit banking-com | Banking and insurance | 
 @lesson Banks and insurance
