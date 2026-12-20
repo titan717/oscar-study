@@ -40,6 +40,80 @@ Yellow = Cultivated land
 Green = Vegetation
 :num On a 1 : 50,000 map, what area in km² does one grid square of 2 cm × 2 cm show? | 1 | km²
 
+@lesson Relief features from contours
+:card Reading slopes and landforms | diagram: geo-contours
+**Steep slope**: contours **close** together. **Gentle slope**: contours **far** apart. **Flat land or plain**: almost no contours, only spot heights.
+**Conical hill**: roughly circular contours with the **highest value in the centre**.
+**Ridge**: long, narrow, high land; contours elongated and closed at the top.
+**Plateau**: closely packed contours at the sides and a **wide flat top** with few contours.
+**Escarpment** (cliff): contours **crowded** on one side, wide apart on the other.
+**Saddle or col**: a low dip between two hills.
+
+:card Valleys and spurs
+In a **V-shaped valley** the contours form a **V that points uphill**, towards higher values; a stream usually runs along it.
+In a **spur** the contours form a **V that points downhill**, towards lower values.
+**Gorge**: a deep, narrow valley with very close contours on both sides.
+**Broken ground**: rough, uneven land shown by **brown hatching**, common on the Rajasthan and Gujarat toposheets.
+
+:card Drainage patterns | diagram: geo-drainage
+**Dendritic**: streams join like the **branches of a tree**; the most common pattern.
+**Radial**: streams flow **outward** in all directions from a central hill.
+**Trellis**: tributaries join the main stream at **right angles**.
+**Perennial stream**: drawn as a **solid blue** line; it flows all year.
+**Seasonal (non-perennial) stream**: drawn with a **broken blue** line or as a dry sandy bed in **brown dots** with blue edges; it dries up after the rains.
+Dry tanks, **wells (blue dots)**, **lined and unlined wells**, and **dams** show water supply. Many **dry tanks** and seasonal streams mean the region gets **scanty rain**.
+
+:card Settlements and land use
+**Nucleated (compact)**: houses close together, usually near water or fertile land.
+**Dispersed (scattered)**: huts spread out over farm land.
+**Linear**: houses along a **road, railway or river**.
+**Land use**: yellow wash shows **cultivated land**, green shows **open scrub or forest**, white shows **uncultivated land**.
+**Occupation**: farming where yellow dominates; cattle rearing where pasture and scrub dominate; trade in larger towns on roads and railways.
+**Means of transport**: metalled roads (red, double line), unmetalled roads (red, broken), cart tracks (black broken), pack tracks, footpaths, railway (black).
+
+:card Map work you must practise
+**Straight-line distance**: measure in cm, then km = cm × 0.5 on a 1 : 50,000 sheet.
+**Area**: count full grid squares; each square is **1 km²**. Area = length × breadth in km.
+**Direction**: north is at the top. Learn the 8 cardinal and intercardinal directions; give the direction **from** the first place **to** the second.
+**Contour interval** on Indian 1 : 50,000 sheets is usually **20 m**.
+**Six-figure reference**: eastings (3 digits) then northings (3 digits), estimating tenths inside the square.
+**Typical questions**: name the drainage pattern; why are there many wells (scanty rain, seasonal streams); what is the main occupation; what is the settlement pattern; identify the landform at a given reference.
+
+:mcq In a V-shaped valley, the V of the contours points
++ towards higher ground
+- towards lower ground
+- towards the sea
+- in no fixed direction
+:mcq A pattern of streams flowing outward from a central hill is
++ radial
+- dendritic
+- trellis
+- rectangular
+:mcq Houses built along a road form a
++ linear settlement
+- nucleated settlement
+- dispersed settlement
+- radial settlement
+:mcq Many dry tanks and seasonal streams on a toposheet suggest the area has
++ scanty, seasonal rainfall
+- heavy rainfall all year
+- snowfall
+- many perennial rivers
+:mcq Brown hatching on a toposheet shows
++ broken ground
+- a perennial river
+- dense forest
+- a metalled road
+:num On a 1 : 50,000 map a road measures 7 cm. Find its length in km. | 3.5 | km
+:num The usual contour interval on Indian 1 : 50,000 toposheets is how many metres? | 20 | m
+:tf In a spur, the V of the contours points towards lower ground. | T
+:fill A stream drawn with a solid blue line is ___ . | perennial | seasonal, dry, artificial
+:match Match the symbol to the feature
+Solid blue line = Perennial stream
+Brown dots in a stream bed = Dry sandy bed
+Blue dot = Well
+Red double line = Metalled road
+
 @unit mapindia | Map of India | bank: Map of India
 @lesson Marking the outline map
 :card What the board asks you to mark
@@ -69,6 +143,59 @@ Chota Nagpur = Plateau of Jharkhand
 Garo, Khasi, Jaintia = Hills of Meghalaya
 Chilka = Lake in Odisha
 :tf The Tropic of Cancer passes through India. | T
+
+@lesson More map work: soils, rain, minerals and places
+:card Physical features to locate
+**Coasts**: **Konkan** and **Malabar** (west), **Coromandel** (east, Tamil Nadu), **Northern Circars** (Andhra and Odisha).
+**Plains**: **Ganga plain**, **Thar desert** in Rajasthan, the **Rann of Kutch**.
+**Rivers**: Sutlej, Yamuna, Son, Chambal, Damodar, Ghaghra, Gandak, Kosi.
+**Lakes and islands**: **Wular** and **Dal** (Kashmir), **Sambhar** (salt, Rajasthan), **Pulicat** (Andhra and Tamil Nadu), **Lakshadweep** and **Andaman and Nicobar Islands**.
+**Passes**: **Shipki La** (Himachal), **Zoji La** (Ladakh), **Bomdi La** (Arunachal).
+
+:card Climate and soil regions
+**Heavy rain** (over 200 cm): Western Ghats coast, north-east India (**Mawsynram, Cherrapunji**).
+**Scanty rain** (under 50 cm): western Rajasthan, Ladakh, the rain-shadow Deccan.
+**Winds**: **south-west monsoon** branches from the Arabian Sea and Bay of Bengal; **north-east monsoon** brings winter rain to the Coromandel coast.
+**Soils**: **alluvial** in the Ganga plain and deltas; **black (regur)** in the Deccan lava region (Maharashtra, Gujarat, MP); **red** in Tamil Nadu, Karnataka and eastern Deccan; **laterite** on hill tops of the Western Ghats and Eastern Ghats.
+
+:card Minerals, industry and cities
+**Coal**: **Jharia** and **Raniganj** (Damodar valley). **Petroleum**: **Mumbai High** (offshore), **Digboi** (Assam), **Ankleshwar** (Gujarat).
+**Iron ore**: **Singhbhum** (Jharkhand), **Mayurbhanj** (Odisha), **Bailadila** (Chhattisgarh). **Bauxite**: Odisha and Jharkhand. **Manganese**: Odisha and Madhya Pradesh.
+**Iron and steel**: Jamshedpur, Bhilai, Rourkela, Durgapur, Bokaro.
+**Cities often asked**: Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Kochi, Visakhapatnam, Kanpur, Srinagar, Allahabad (Prayagraj).
+**Densely populated**: the Ganga plain and the coastal plains. **Sparsely populated**: the Thar desert and the high Himalayas.
+
+:mcq The Coromandel Coast lies in
++ Tamil Nadu
+- Kerala
+- Gujarat
+- Maharashtra
+:mcq Jharia is famous for
++ coal
+- petroleum
+- iron ore
+- bauxite
+:mcq Black soil is found mainly in
++ the Deccan lava region of Maharashtra
+- the Ganga plain
+- the Thar desert
+- the Brahmaputra valley
+:mcq Mumbai High is an offshore field of
++ petroleum
+- coal
+- manganese
+- copper
+:mcq The north-east monsoon brings winter rain to
++ the Coromandel coast of Tamil Nadu
+- the Malabar coast
+- the Thar desert
+- Punjab
+:tf Sambhar is a salt lake in Rajasthan. | T
+:match Match the place to its state
+Bailadila = Chhattisgarh
+Digboi = Assam
+Singhbhum = Jharkhand
+Pulicat = Andhra Pradesh and Tamil Nadu
 
 @section Physical Geography of India
 @unit climate | Climate of India | bank: Climate of India

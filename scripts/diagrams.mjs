@@ -130,6 +130,15 @@ D['phy-induction'] = () => svg(
   chip(200, 32, 'Changing flux induces a current', C.purpleL, C.purpleD, 13) +
   tx(200, 230, 'Lenz: the near face becomes N and repels the magnet', { size: 12, c: C.soft })
 );
+D['geo-drainage'] = () => {
+  const b = C.sky;
+  const dend = ln(70, 200, 70, 70, b, 4) + ln(70, 150, 40, 110, b, 3) + ln(70, 120, 100, 80, b, 3) + ln(70, 175, 105, 140, b, 3) + ln(40, 110, 30, 80, b, 2) + ln(100, 80, 112, 60, b, 2);
+  const rad = ci(200, 130, 16, C.goldL, C.ink, 2) + [0, 60, 120, 180, 240, 300].map((a) => { const r = a * Math.PI / 180; return ar(200 + Math.cos(r) * 20, 130 + Math.sin(r) * 20, 200 + Math.cos(r) * 62, 130 + Math.sin(r) * 62, b, 3, 7); }).join('');
+  const trel = ln(330, 200, 330, 60, b, 4) + [80, 110, 140, 170].map((y) => ln(290, y, 330, y, b, 3) + ln(330, y + 12, 370, y + 12, b, 3)).join('');
+  return svg(dend + rad + trel +
+    tx(70, 226, 'Dendritic', { size: 14 }) + tx(200, 226, 'Radial', { size: 14 }) + tx(330, 226, 'Trellis', { size: 14 }) +
+    chip(200, 28, 'Drainage patterns on toposheets', C.skyL, C.skyD, 13));
+};
 D['phy-couple'] = () => svg(
   ci(200, 120, 70, C.skyL, C.sky, 3) + ci(200, 120, 6, C.ink) + ln(130, 120, 270, 120, C.ink, 3, '3 7') +
   ar(270, 120, 270, 40, C.red, 4) + ar(130, 120, 130, 200, C.red, 4) + tx(286, 50, 'F', { a: 'start' }) + tx(112, 200, 'F', { a: 'end' }) +
