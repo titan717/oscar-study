@@ -49,7 +49,7 @@ D['phy-moment'] = () => {
     ci(px, py, 7, C.ink) +
     ar(320, 50, 320, py - 12, C.red, 4) + tx(320, 40, 'F') +
     ln(px, py + 30, 320, py + 30, C.sky, 3, '2 7') + ln(px, py + 22, px, py + 38, C.sky) + ln(320, py + 22, 320, py + 38, C.sky) +
-    tx(260, py + 52, 'd (⊥ distance)', { c: C.skyD, size: 14 }) +
+    tx(285, py + 56, 'd (⊥ distance)', { c: C.skyD, size: 14 }) +
     pa('M 150 95 A 60 60 0 0 1 250 95', 'none', C.green, 4) + pg([[250, 95], [238, 84], [254, 82]], C.green) +
     chip(110, 50, 'Moment = F × d', C.greenL, C.greenD, 16)
   );

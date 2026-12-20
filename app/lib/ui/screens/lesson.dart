@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter/services.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:material_ui/material_ui.dart' hide Step;
 
 import '../../data/content.dart';
 import '../../data/progress.dart';
@@ -64,6 +64,7 @@ class _LessonScreenState extends State<LessonScreen> {
   final List<String> picked = [];
   List<String> bank = [];
   final numCtl = TextEditingController();
+  final numFocus = FocusNode();
   // match
   List<String> left = [], right = [];
   String? selLeft, selRight;
@@ -96,6 +97,7 @@ class _LessonScreenState extends State<LessonScreen> {
     _timer?.cancel();
     _focus.dispose();
     numCtl.dispose();
+    numFocus.dispose();
     super.dispose();
   }
 
@@ -116,6 +118,10 @@ class _LessonScreenState extends State<LessonScreen> {
       if (q.type == 'order' && bank.join('|') == q.options.join('|') && bank.length > 1) bank = bank.reversed.toList();
     }
     if (q.type == 'mcq') bank = [...q.options]..shuffle(r);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      q.type == 'num' ? numFocus.requestFocus() : _focus.requestFocus();
+    });
     if (q.type == 'match') {
       left = q.pairs.map((e) => e[0]).toList()..shuffle(r);
       right = q.pairs.map((e) => e[1]).toList()..shuffle(r);
@@ -146,7 +152,10 @@ class _LessonScreenState extends State<LessonScreen> {
 
   void _check() {
     final q = step.question;
-    if (q == null) return _next();
+    if (q == null) {
+      _next();
+      return;
+    }
     if (!canCheck) return;
     final ok = _isCorrect(q);
     final firstTry = !step.review;
@@ -172,6 +181,7 @@ class _LessonScreenState extends State<LessonScreen> {
       }
     }
     setState(() => phase = ok ? _Phase.correct : _Phase.wrong);
+    _focus.requestFocus();
   }
 
   Future<void> _next() async {
@@ -279,6 +289,7 @@ class _LessonScreenState extends State<LessonScreen> {
   KeyEventResult _onKey(FocusNode n, KeyEvent e) {
     if (e is! KeyDownEvent) return KeyEventResult.ignored;
     final k = e.logicalKey;
+    if (step.question?.type == 'num' && phase == _Phase.answering && k != LogicalKeyboardKey.escape) return KeyEventResult.ignored;
     if (k == LogicalKeyboardKey.enter || k == LogicalKeyboardKey.numpadEnter) {
       if (phase != _Phase.answering || step.isCard) {
         _next();
@@ -313,7 +324,7 @@ class _LessonScreenState extends State<LessonScreen> {
     return Focus(
       focusNode: _focus,
       autofocus: true,
-      onKeyEvent: step.question?.type == 'num' ? null : _onKey,
+      onKeyEvent: _onKey,
       child: Scaffold(
         backgroundColor: pal.bg,
         body: SafeArea(
@@ -556,8 +567,8 @@ class _LessonScreenState extends State<LessonScreen> {
       Expanded(
         child: TextField(
           controller: numCtl,
+          focusNode: numFocus,
           enabled: !locked,
-          autofocus: true,
           keyboardType: const TextInputType.numberWithOptions(decimal: true, signed: true),
           inputFormatters: [FilteringTextInputFormatter.allow(RegExp(r'[0-9.\-/,]'))],
           onChanged: (_) => setState(() {}),

@@ -405,12 +405,19 @@ class Diagram extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final p = Dasu.of(context);
+    final maxH = height ?? (MediaQuery.sizeOf(context).height * .36).clamp(160.0, 340.0);
     return Container(
+      width: double.infinity,
       decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(16), border: Border.all(color: p.line, width: 2)),
       padding: const EdgeInsets.all(8),
-      child: AspectRatio(
-        aspectRatio: 400 / 240,
-        child: SvgPicture.asset('assets/diagrams/$id.svg', fit: BoxFit.contain),
+      child: Center(
+        child: ConstrainedBox(
+          constraints: BoxConstraints(maxHeight: maxH),
+          child: AspectRatio(
+            aspectRatio: 400 / 240,
+            child: SvgPicture.asset('assets/diagrams/$id.svg', fit: BoxFit.contain),
+          ),
+        ),
       ),
     );
   }
@@ -472,7 +479,7 @@ class _ConfettiPainter extends CustomPainter {
       final x = (p.x + p.vx * time * .55) * s.width;
       final y = (p.y + p.vy * time + .55 * time * time) * s.height;
       if (y > s.height + 20) continue;
-      final paint = Paint()..color = p.color.withValues(alpha: (1 - max(0, t - .75) * 4).clamp(0, 1));
+      final paint = Paint()..color = p.color.withValues(alpha: (1 - max(0.0, t - .75) * 4).clamp(0.0, 1.0));
       canvas.save();
       canvas.translate(x, y);
       canvas.rotate(p.rot + p.vr * time);
@@ -592,3 +599,6 @@ String fmtNum(int n) {
   final s = n.toString();
   return s.length > 3 ? '${s.substring(0, s.length - 3)},${s.substring(s.length - 3)}' : s;
 }
+
+/// Root navigator, used to open screens after the tree above them changes.
+final appNavigator = GlobalKey<NavigatorState>();

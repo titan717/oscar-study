@@ -525,7 +525,7 @@ class Progress extends ChangeNotifier {
     final xpGoal = [dailyGoal, dailyGoal + 10, dailyGoal * 2][r.nextInt(3)];
     final pool = <Quest>[
       Quest('xp', 'Earn $xpGoal XP', 'xp', xpGoal, todayXp, 10),
-      Quest('lessons', 'Complete ${2 + r.nextInt(2)} lessons', 'node-book', 2 + Random(dayNumber() + 1).nextInt(2), dayLessons, 10),
+      Quest('lessons', 'Complete ${2 + r.nextInt(2)} lessons', 'nav-learn', 2 + Random(dayNumber() + 1).nextInt(2), dayLessons, 10),
       Quest('combo', 'Get ${5 + r.nextInt(2) * 5} in a row', 'streak', 5 + Random(dayNumber() + 2).nextInt(2) * 5, dayCombo, 15),
       Quest('correct', 'Answer ${15 + r.nextInt(3) * 5} questions right', 'check', 15 + Random(dayNumber() + 3).nextInt(3) * 5, dayCorrect, 10),
       Quest('perfect', 'Finish a lesson with no mistakes', 'star', 1, dayPerfect, 15),

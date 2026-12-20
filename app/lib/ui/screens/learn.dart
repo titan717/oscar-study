@@ -184,12 +184,13 @@ class _LearnScreenState extends State<LearnScreen> {
         padding: const EdgeInsets.symmetric(vertical: 8),
         child: SizedBox(
           height: isActive ? 132 : 96,
+          width: 440,
           child: Stack(alignment: Alignment.bottomCenter, clipBehavior: Clip.none, children: [
             if (i == mascotAt)
               Positioned(
                 bottom: -10,
-                left: side < 0 ? 0 : null,
-                right: side > 0 ? 0 : null,
+                left: side < 0 ? 10 : null,
+                right: side > 0 ? 10 : null,
                 child: Mascot(pose: up.done ? 'trophy' : (isActive ? 'wave' : (locked ? 'sleep' : 'read')), size: 128),
               ),
             Transform.translate(offset: Offset(dx, 0), child: node),

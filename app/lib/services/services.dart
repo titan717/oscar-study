@@ -24,6 +24,7 @@ class Sfx {
 
   static Future<void> play(String name) async {
     if (!Progress.instance.sound || _broken) return;
+    if (Platform.isLinux) return _playLinux(name);
     try {
       final p = _players.putIfAbsent(name, () => AudioPlayer()..setReleaseMode(ReleaseMode.stop));
       await p.stop();
@@ -31,6 +32,39 @@ class Sfx {
     } catch (e) {
       _broken = true; // no audio backend (for example a headless Linux box)
       debugPrint('sound off: $e');
+    }
+  }
+
+  // audioplayers' GStreamer backend aborts the whole process when plugins are
+  // missing, so on Linux the clips are played by the desktop's own player.
+  static final _files = <String, String>{};
+  static String? _linuxPlayer;
+  static Future<void> _playLinux(String name) async {
+    try {
+      var path = _files[name];
+      if (path == null) {
+        final data = await rootBundle.load('assets/sfx/$name.wav');
+        final dir = await getTemporaryDirectory();
+        final f = File('${dir.path}/dasu-sfx-$name.wav');
+        await f.writeAsBytes(data.buffer.asUint8List());
+        path = _files[name] = f.path;
+      }
+      if (_linuxPlayer == null) {
+        for (final c in const ['pw-play', 'paplay', 'aplay']) {
+          final r = await Process.run('which', [c]);
+          if (r.exitCode == 0) {
+            _linuxPlayer = c;
+            break;
+          }
+        }
+        if (_linuxPlayer == null) {
+          _broken = true;
+          return;
+        }
+      }
+      await Process.start(_linuxPlayer!, [if (_linuxPlayer == 'aplay') '-q', path], mode: ProcessStartMode.detached);
+    } catch (e) {
+      _broken = true;
     }
   }
 
