@@ -58,6 +58,69 @@ Meiosis = Four haploid cells
 Crossing over = Variation
 Cell plate = Plant cytokinesis
 
+@lesson Chromosomes, interphase and stages of mitosis in detail
+:card Structure of a chromosome
+A **chromosome** is a thread-like structure in the nucleus made of **DNA and histone proteins**. After DNA replication it has two **sister chromatids** joined at the **centromere**.
+**Genes** are segments of DNA on chromosomes that carry hereditary information.
+**Chromatin**: uncoiled, thread-like form seen in a non-dividing nucleus; it **condenses** into chromosomes during division.
+Humans have **46 chromosomes (23 pairs)** in body cells (**diploid, 2n**) and **23 (haploid, n)** in gametes. **Homologous chromosomes**: a pair, one from each parent, carrying genes for the same traits.
+
+:card Cell cycle: interphase
+**Interphase** is the longest phase (cell is not "resting": it is preparing).
+**G₁**: cell grows, makes proteins and organelles.
+**S (synthesis)**: **DNA replicates**; each chromosome gets two chromatids.
+**G₂**: more growth; proteins for spindle formed; centrioles replicate (animal cells).
+Then comes the **M phase** (mitosis + **cytokinesis**).
+
+:card Stages of mitosis
+**Prophase**: chromatin **condenses** into chromosomes; **nuclear membrane and nucleolus disappear**; centrioles move to poles; **spindle fibres** begin to form.
+**Metaphase**: chromosomes line up at the **equator** (metaphase plate); spindle fibres attach to **centromeres**. Best stage to **count** chromosomes.
+**Anaphase**: centromeres **split**; sister chromatids are **pulled to opposite poles**.
+**Telophase**: chromosomes reach the poles and **uncoil**; nuclear membrane and nucleolus **reappear**; two nuclei form.
+**Cytokinesis**: in **animal cells** by a **furrow (constriction)** from outside; in **plant cells** by a **cell plate** from the centre (plants have **no centrioles**).
+
+:card Significance and meiosis
+**Mitosis**: growth, **repair** of tissues, **asexual reproduction**, keeps the **chromosome number constant** (daughter cells identical).
+**Meiosis**: in **reproductive organs** to form gametes; two divisions give **four haploid** cells; **crossing over** creates **variation**; keeps the chromosome number constant from generation to generation (after fertilisation).
+
+:mcq DNA replication occurs during
++ the S phase of interphase
+- prophase
+- metaphase
+- G₁ phase
+:mcq Chromosomes are best counted at
++ metaphase
+- prophase
+- anaphase
+- telophase
+:mcq Sister chromatids separate during
++ anaphase
+- metaphase
+- telophase
+- prophase
+:mcq The nuclear membrane reappears in
++ telophase
+- prophase
+- metaphase
+- anaphase
+:mcq In plant cells cytokinesis takes place by
++ formation of a cell plate
+- furrowing
+- centriole division
+- budding
+:mcq A human gamete has
++ 23 chromosomes
+- 46 chromosomes
+- 22 chromosomes
+- 92 chromosomes
+:tf Crossing over during meiosis produces variation. | T
+:tf Plant cells have centrioles to form the spindle. | F
+:order Arrange the stages of mitosis
+Prophase
+Metaphase
+Anaphase
+Telophase
+
 @unit genetics | Genetics | bank: Genetics; Heredity
 @lesson Mendel's laws
 :card Key terms | diagram: bio-cross
@@ -96,6 +159,67 @@ Females are **XX**; males are **XY**. Every egg carries X; a sperm carries X or 
 - carried on the Y chromosome
 - a dominant disorder
 :num What is the percentage chance that a child is a boy? | 50 | %
+
+@lesson Genetic terms and crosses solved
+:card Terms you must define
+**Gene**: unit of heredity on a chromosome. **Allele**: alternative forms of a gene (T and t). **Dominant**: expresses itself even in the presence of the other allele. **Recessive**: expresses only when both alleles are the same.
+**Homozygous**: same alleles (TT, tt). **Heterozygous**: different alleles (Tt).
+**Genotype**: genetic make-up (Tt). **Phenotype**: visible character (tall).
+**Monohybrid cross**: one pair of contrasting characters. **Dihybrid**: two pairs.
+**Test cross**: crossing with a **homozygous recessive** to find the genotype of a dominant-looking plant.
+
+:card Monohybrid cross
+Pure tall TT × pure dwarf tt → F₁ all **Tt (tall)**.
+F₁ self-crossed: Tt × Tt → **TT : Tt : tt = 1 : 2 : 1** (genotype); **tall : dwarf = 3 : 1** (phenotype).
+Mendel's **law of dominance** and **law of segregation** (alleles separate during gamete formation; gametes are "pure").
+
+:card Dihybrid cross
+Round yellow RRYY × wrinkled green rryy → F₁ all **RrYy (round yellow)**.
+F₁ gametes: RY, Ry, rY, ry. F₂ phenotypes: **9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green**.
+**Law of independent assortment**: alleles of different characters segregate independently.
+
+:card Sex-linked inheritance
+**Sex determination**: female XX, male XY. The father's sperm decides the sex of the child (X or Y). Chance of a boy or girl = **50%**.
+**Haemophilia** (blood does not clot) and **colour blindness** (red-green) are **X-linked recessive**. Males (XᶜY) are affected with one copy; females need two copies, so females are usually **carriers** (XXᶜ).
+Carrier mother × normal father → **50% of sons affected**, 50% of daughters carriers.
+
+:mcq The phenotypic ratio of a monohybrid F₂ is
++ 3 : 1
+- 1 : 2 : 1
+- 9 : 3 : 3 : 1
+- 1 : 1
+:mcq The genotypic ratio of a monohybrid F₂ is
++ 1 : 2 : 1
+- 3 : 1
+- 9 : 3 : 3 : 1
+- 1 : 1 : 1 : 1
+:mcq A cross between Tt and tt gives tall and dwarf plants in the ratio
++ 1 : 1
+- 3 : 1
+- 1 : 2 : 1
+- all tall
+:mcq The law of independent assortment is shown by a
++ dihybrid cross
+- monohybrid cross
+- test cross with one character
+- self-pollination only
+:mcq Haemophilia is more common in men because
++ the gene is X-linked recessive and men have only one X
+- it is carried on the Y chromosome
+- women have no X chromosome
+- it is dominant
+:mcq The sex of a child is decided by
++ the chromosome in the father's sperm
+- the mother's egg
+- the mother's diet
+- both equally
+:tf A heterozygous plant has two identical alleles. | F
+:tf In a dihybrid cross, 1 out of 16 F₂ plants is double recessive. | T
+:match Match the term with an example
+Homozygous dominant = TT
+Heterozygous = Tt
+Homozygous recessive = tt
+Phenotype = Tall
 
 @section Plant Physiology
 @unit absorption | Absorption by roots | bank: Absorption by roots
@@ -147,6 +271,67 @@ A cell in water becomes **turgid**. In a strong salt solution it loses water and
 - stays the same
 - disappears
 
+@lesson Diffusion, osmosis and root pressure in detail
+:card Processes of absorption
+**Imbibition**: absorption of water by **solid particles** (colloids) that **swell**, e.g. dry seeds soaking, wooden doors swelling in the rains.
+**Diffusion**: movement of molecules from **higher to lower concentration** until even.
+**Osmosis**: movement of **water** through a **semi-permeable membrane** from a **dilute** solution (more water) to a **concentrated** one.
+**Active transport**: movement of **mineral ions** against the concentration gradient using **energy (ATP)**.
+**Root hairs**: thin-walled, long, numerous, have a large **vacuole** with concentrated cell sap; give a **large surface area**.
+
+:card Endosmosis, exosmosis and plasmolysis
+**Hypotonic** solution (more dilute than cell sap): water enters the cell (**endosmosis**); cell becomes **turgid**.
+**Hypertonic** (more concentrated): water leaves (**exosmosis**); cytoplasm shrinks away from the cell wall: **plasmolysis**. **Deplasmolysis** when put back in water.
+**Isotonic**: no net movement.
+Uses of plasmolysis: salting **pickles** and **jams** kills bacteria; excess fertiliser "burns" plants; **weeds** die when salt is sprinkled.
+**Turgidity** keeps plants upright, opens stomata, helps young stems stay erect.
+
+:card Root pressure and the pathway
+Water moves from root hair → **cortex** (cell to cell by osmosis) → **endodermis** → **pericycle** → **xylem**.
+**Root pressure**: pressure built in the xylem of roots that pushes water **upward** a little way. Seen when a stem is cut: sap oozes (**bleeding**). It is shown by a **manometer** attached to a cut stump.
+Water rises mainly by the **transpiration pull** (cohesion and adhesion of water in xylem).
+
+:card Potato osmoscope experiment
+A peeled potato cup is filled with **sugar solution** and placed in a dish of **water**. After some hours, the **level in the cup rises** and the water in the dish falls. A **boiled potato** (control) shows no rise because boiling **kills the cells** (membrane no longer semi-permeable).
+
+:mcq Movement of water from a dilute to a concentrated solution through a semi-permeable membrane is
++ osmosis
+- diffusion
+- imbibition
+- active transport
+:mcq Swelling of dry seeds in water is due to
++ imbibition
+- plasmolysis
+- active transport
+- transpiration
+:mcq A cell placed in a hypertonic solution
++ loses water and becomes plasmolysed
+- gains water and becomes turgid
+- bursts
+- shows no change
+:mcq Mineral ions enter root hairs against the gradient by
++ active transport
+- osmosis
+- imbibition
+- simple diffusion only
+:mcq In the potato osmoscope, the boiled potato is used as
++ a control
+- a source of sugar
+- a semi-permeable membrane
+- an energy source
+:mcq Salting pickles prevents spoilage because
++ bacteria lose water by plasmolysis
+- salt adds nutrients
+- bacteria gain water and burst
+- salt is a fertiliser
+:tf Root pressure can be demonstrated with a manometer on a cut stem. | T
+:order Arrange the path of water from soil to xylem
+Root hair
+Cortex
+Endodermis
+Pericycle
+Xylem
+
 @unit transpiration | Transpiration | bank: Transpiration
 @lesson Water loss from leaves
 :card Transpiration | diagram: bio-stomata
@@ -171,6 +356,67 @@ Guttation = Water drops through hydathodes
 Potometer = Measures water uptake
 Stomata = Pores for gas exchange
 Wilting = Loss of turgor
+
+@lesson Transpiration: types, factors and experiments
+:card Types and stomata
+**Transpiration**: loss of water as **vapour** from the aerial parts of a plant.
+**Stomatal** (about 90%): through **stomata**. **Cuticular**: through the **cuticle**. **Lenticular**: through **lenticels** on woody stems.
+**Stomata** are bordered by two **kidney-shaped guard cells** that have **chloroplasts**. In light, guard cells make sugar, take in water by osmosis (and K⁺ ions), become **turgid** and **bend outward**: the pore **opens**. At night they lose water, become **flaccid** and the pore **closes**.
+
+:card Factors affecting transpiration
+**Increase**: **high temperature**, **bright light** (stomata open), **wind** (removes humid air), **low humidity**, more stomata, large leaf area.
+**Decrease**: **high humidity**, still air, darkness, **low soil water**, thick cuticle, sunken stomata.
+
+:card Experiments
+**Bell jar / polythene bag**: a potted plant with the pot covered in plastic (so water does not evaporate from soil) under a bell jar: water droplets collect inside.
+**Cobalt chloride paper**: dry blue paper turns **pink** with moisture. Placed on both leaf surfaces, the **lower surface** turns pink faster (more stomata in dicots).
+**Four-leaf experiment** with vaseline: leaf with both surfaces coated wilts least; uncoated wilts most.
+**Ganong's potometer**: measures the **rate of water uptake** (nearly equal to transpiration) by the movement of an **air bubble** in a capillary tube.
+
+:card Significance, guttation and adaptations
+**Advantages**: creates **transpiration pull** for the ascent of sap; **cools** the leaf; helps distribute **minerals**.
+**Disadvantage**: much water is lost, causing **wilting**. So it is called a **necessary evil**.
+**Guttation**: loss of **liquid water drops** from **hydathodes** at leaf margins (grass, tomato) in early morning when root pressure is high and transpiration low.
+**Bleeding**: oozing of sap from a cut or injured stem.
+**Desert adaptations**: leaves reduced to **spines** (cactus), **sunken stomata**, thick **waxy cuticle**, **rolled leaves**, fewer stomata.
+
+:mcq Most transpiration takes place through
++ stomata
+- cuticle
+- lenticels
+- root hairs
+:mcq Dry cobalt chloride paper turns pink because it
++ absorbs moisture
+- detects oxygen
+- detects starch
+- absorbs carbon dioxide
+:mcq Ganong's potometer measures
++ the rate of water uptake
+- the rate of photosynthesis
+- the amount of oxygen released
+- root pressure
+:mcq Transpiration increases when
++ wind speed increases
+- humidity increases
+- it is dark
+- soil is dry
+:mcq Guttation occurs through
++ hydathodes
+- stomata
+- lenticels
+- cuticle
+:mcq Stomata open when guard cells
++ become turgid
+- become flaccid
+- lose chloroplasts
+- lose potassium ions
+:tf Transpiration is called a necessary evil. | T
+:tf The upper surface of a dicot leaf usually has more stomata. | F
+:match Match the term with its meaning
+Guttation = Liquid drops from leaf margins
+Bleeding = Sap oozing from a cut stem
+Transpiration = Water lost as vapour
+Wilting = Drooping due to water loss
 
 @unit photosynthesis | Photosynthesis | bank: Photosynthesis
 @lesson How plants make food
@@ -220,6 +466,72 @@ Experiments: **destarch** the plant by keeping it in the dark for 24-48 hours fi
 - kills the leaf
 :tf The dark reaction takes place in the stroma. | T
 
+@lesson Photosynthesis: phases, experiments and adaptations in depth
+:card Equation and the two phases
+$ 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (light, chlorophyll)
+**Light-dependent (photochemical) phase** in the **grana**: chlorophyll absorbs light; **photolysis of water** (2H₂O → 4H⁺ + 4e⁻ + O₂) releases **oxygen**; energy is stored as **ATP** and **NADPH**.
+**Light-independent (dark / Calvin cycle) phase** in the **stroma**: CO₂ is **fixed** using ATP and NADPH to form **glucose**. It does not need light directly.
+The oxygen released comes from **water**, not CO₂.
+
+:card Experiments you must know
+**Destarching**: keep the plant in **darkness for 24 to 48 h** so leaves use up stored starch.
+**Starch test**: boil leaf in water (kill cells), boil in **alcohol** over a water bath (remove chlorophyll), wash, add **iodine**: **blue-black** means starch.
+**Chlorophyll is necessary**: a **variegated leaf** (croton): only the green parts turn blue-black.
+**Light is necessary**: cover part of a leaf with **black paper** (Ganong's light screen): the covered part shows no starch.
+**CO₂ is necessary (Moll's half-leaf)**: half the leaf in a bottle with **KOH** (absorbs CO₂): that half shows no starch.
+**Oxygen is released**: **Hydrilla** under an inverted funnel and test tube in water: bubbles collect; gas **relights a glowing splint**.
+
+:card Adaptations of the leaf
+**Broad, flat** lamina for a large surface; **thin** for quick diffusion of gases; **palisade cells** packed with **chloroplasts** near the upper surface; **spongy mesophyll** with air spaces; **stomata** for gas exchange; **veins** (xylem brings water, phloem takes away food); leaves arranged to avoid shading (**leaf mosaic**).
+
+:card Significance and factors
+**Significance**: source of all **food** (directly or indirectly); releases **oxygen**; keeps **CO₂ and O₂ balance**; source of fossil fuels.
+**Factors**: **light intensity**, **CO₂ concentration**, **temperature** (enzymes; best 25 to 35 °C), water, chlorophyll. The factor in shortest supply limits the rate: **law of limiting factors**.
+**Carbon cycle**: CO₂ is taken in by photosynthesis and returned by **respiration, combustion and decomposition**.
+
+:mcq Oxygen released in photosynthesis comes from
++ water
+- carbon dioxide
+- glucose
+- chlorophyll
+:mcq Photolysis of water occurs in the
++ grana during the light phase
+- stroma during the dark phase
+- mitochondria
+- cytoplasm
+:mcq A plant is destarched by
++ keeping it in darkness for 24 to 48 hours
+- giving it more light
+- boiling its leaves
+- adding iodine
+:mcq In the starch test, the leaf is boiled in alcohol to
++ remove chlorophyll
+- kill the cells only
+- add starch
+- soften the cuticle
+:mcq KOH is used in Moll's half-leaf experiment because it
++ absorbs carbon dioxide
+- gives oxygen
+- absorbs water
+- stains starch
+:mcq Carbon dioxide is fixed into glucose in the
++ stroma
+- grana
+- stomata
+- nucleus
+:mcq The gas collected from Hydrilla in light
++ relights a glowing splint
+- turns lime water milky
+- puts out a burning splint
+- smells of rotten eggs
+:tf The dark reaction can take place in light. | T
+:tf In a variegated leaf, the white parts turn blue-black with iodine. | F
+:order Arrange the steps of the starch test
+Boil the leaf in water
+Boil it in alcohol on a water bath
+Wash it in warm water
+Add iodine solution
+
 @unit coordination-plants | Chemical coordination in plants | bank: Chemical coordination in plants
 @lesson Plant hormones and tropisms
 :card Plant hormones | diagram: bio-tropism
@@ -248,6 +560,65 @@ Auxin = Apical dominance
 Gibberellin = Stem elongation
 Cytokinin = Cell division
 Abscisic acid = Closes stomata
+
+@lesson Plant hormones and tropism experiments in detail
+:card Plant hormones (phytohormones)
+**Auxins** (IAA): **cell elongation**, **apical dominance**, root formation in cuttings, **phototropism and geotropism**, prevent premature **fruit drop**, **parthenocarpy** (seedless fruits); 2,4-D is a **weedicide**.
+**Gibberellins**: **stem elongation** (bolting), **break seed dormancy**, increase fruit size (grapes), make dwarf plants tall.
+**Cytokinins**: **cell division**, **delay ageing (senescence)** of leaves, break dormancy of buds.
+**Abscisic acid (ABA)**: growth **inhibitor**; causes **dormancy**, **closing of stomata** in drought ("stress hormone"), leaf fall.
+**Ethylene**: a gas; **ripening of fruits**, leaf and flower fall.
+
+:card Tropisms
+**Phototropism**: response to **light**; shoots are **positively** phototropic (auxin collects on the **shaded side**, which grows more and bends the shoot towards light).
+**Geotropism**: response to **gravity**; roots **positive**, shoots negative. Shown by a **clinostat**: on rotation, gravity acts equally on all sides and the seedling grows **straight**.
+**Hydrotropism**: roots grow towards **water** (seeds in a sieve with moist sawdust: roots bend back towards it).
+**Thigmotropism**: response to **touch** (tendrils coil around support).
+**Chemotropism**: pollen tube grows towards the **ovule**.
+**Nastic movements** (not directional): **Mimosa** (touch-me-not) folds its leaves on touch (thigmonasty); flowers open in light (photonasty).
+
+:mcq The hormone that breaks seed dormancy and causes stem elongation is
++ gibberellin
+- abscisic acid
+- ethylene
+- cytokinin
+:mcq The hormone that closes stomata during water shortage is
++ abscisic acid
+- auxin
+- gibberellin
+- cytokinin
+:mcq Ripening of fruits is caused by
++ ethylene
+- auxin
+- abscisic acid
+- cytokinin
+:mcq Delay of ageing of leaves is caused by
++ cytokinin
+- ethylene
+- abscisic acid
+- gibberellin
+:mcq A shoot bends towards light because auxin
++ collects on the shaded side and causes more growth there
+- collects on the lit side
+- is destroyed by darkness
+- stops all growth
+:mcq A clinostat is used to study
++ geotropism
+- phototropism
+- hydrotropism
+- chemotropism
+:mcq Growth of the pollen tube towards the ovule is
++ chemotropism
+- thigmotropism
+- phototropism
+- geotropism
+:tf Roots are positively geotropic. | T
+:tf Folding of Mimosa leaves on touch is a tropic movement. | F
+:match Match the hormone with its effect
+Auxin = Apical dominance
+Gibberellin = Bolting
+Cytokinin = Cell division
+Ethylene = Fruit ripening
 
 @section Human Anatomy and Physiology
 @unit circulatory | The circulatory system | bank: The circulatory system; Circulatory system
@@ -310,6 +681,137 @@ Valves: **tricuspid** (right), **bicuspid/mitral** (left), **semilunar** valves 
 - right atrium
 :tf The hepatic portal vein carries blood from the intestine to the liver. | T
 
+@lesson Blood, clotting and lymph in detail
+:card Components of blood
+**Plasma** (about 55%): water with proteins (**albumin, globulin, fibrinogen, prothrombin**), glucose, salts, hormones, urea. Carries food, wastes, hormones and heat.
+**RBCs (erythrocytes)**: **biconcave, no nucleus** (more room for haemoglobin, larger surface), contain **haemoglobin** to carry **oxygen**; made in **red bone marrow**; live about **120 days**; destroyed in the **spleen and liver**.
+**WBCs (leucocytes)**: have a nucleus, larger, fewer. **Granulocytes** (neutrophils, eosinophils, basophils) and **agranulocytes** (**lymphocytes** make **antibodies**, **monocytes** engulf germs). Neutrophils and monocytes perform **phagocytosis**.
+**Platelets (thrombocytes)**: cell fragments that help in **clotting**.
+
+:card Clotting of blood
+Injured tissue and platelets release **thromboplastin (thrombokinase)**.
+**Prothrombin → thrombin** (needs **calcium ions** and thromboplastin).
+**Fibrinogen → fibrin** (by thrombin). Fibrin threads trap blood cells to form a **clot**.
+**Vitamin K** is needed to make prothrombin. **Heparin** prevents clotting inside vessels. Serum = plasma minus clotting proteins.
+
+:card Lymph and the spleen
+**Tissue fluid** leaks out of capillaries; it bathes cells. Some drains into **lymph vessels** as **lymph** (like plasma, with **lymphocytes**, few proteins, no RBCs).
+Lymph passes through **lymph nodes** that **filter germs** and make lymphocytes; it returns to blood through the **thoracic duct**. **Lacteals** in the villi absorb **fats**.
+**Spleen**: largest lymphoid organ; destroys old RBCs, stores blood, makes lymphocytes.
+
+:card Blood groups and Rh
+**ABO groups**: A (antigen A, antibody b), B (antigen B, antibody a), **AB** (both antigens, **no antibodies**: **universal recipient**), **O** (no antigens, both antibodies: **universal donor**).
+**Rh factor**: Rh⁺ has the antigen, Rh⁻ does not. An **Rh⁻ mother** carrying an **Rh⁺ baby** may make antibodies that harm the next Rh⁺ baby (**erythroblastosis foetalis**).
+
+:mcq RBCs of mammals have no nucleus so that
++ they have more room for haemoglobin
+- they live longer
+- they can divide faster
+- they can make antibodies
+:mcq The vitamin needed for clotting is
++ vitamin K
+- vitamin C
+- vitamin D
+- vitamin A
+:mcq Thrombin converts
++ fibrinogen into fibrin
+- prothrombin into thrombin
+- plasma into serum
+- haemoglobin into oxyhaemoglobin
+:mcq The universal donor blood group is
++ O
+- AB
+- A
+- B
+:mcq Antibodies are made by
++ lymphocytes
+- RBCs
+- platelets
+- neutrophils only
+:mcq Fat is absorbed in the villi by
++ lacteals
+- blood capillaries
+- lymph nodes
+- arteries
+:mcq Old RBCs are destroyed mainly in the
++ spleen and liver
+- kidneys
+- heart
+- lungs
+:tf Calcium ions are required for blood clotting. | T
+:order Arrange the steps of clotting
+Platelets release thromboplastin
+Prothrombin changes to thrombin
+Fibrinogen changes to fibrin
+Fibrin threads trap blood cells
+
+@lesson Double circulation and the cardiac cycle
+:card Double circulation
+Blood passes **twice** through the heart in one complete round.
+**Pulmonary circulation**: right ventricle → **pulmonary artery** (deoxygenated) → lungs → **pulmonary veins** (oxygenated) → left atrium.
+**Systemic circulation**: left ventricle → **aorta** → body → **vena cavae** (deoxygenated) → right atrium.
+The **pulmonary artery** is the only artery with deoxygenated blood; the **pulmonary vein** the only vein with oxygenated blood.
+**Hepatic portal system**: the **hepatic portal vein** carries digested food from the intestine to the **liver** (starts and ends in capillaries).
+**Coronary arteries** supply the heart muscle itself; blockage causes a **heart attack**.
+
+:card Valves and heart sounds
+**Tricuspid** valve: between right atrium and ventricle. **Bicuspid (mitral)**: left side. **Semilunar** valves: at the bases of the aorta and pulmonary artery. **Chordae tendineae** keep the cusps from turning inside out.
+**Lubb**: long, low sound when the **atrioventricular valves close** (start of ventricular systole).
+**Dupp**: short, sharp sound when the **semilunar valves close** (start of diastole).
+**Cardiac cycle** (about 0.8 s): atrial systole → ventricular systole → joint diastole.
+The **left ventricle has the thickest wall** because it pumps blood to the whole body.
+**Pacemaker**: the **SA node** in the right atrium starts each heartbeat.
+
+:card Arteries, veins and capillaries
+**Arteries**: carry blood **away** from the heart; **thick, muscular, elastic** walls; **narrow** lumen; **no valves**; blood under **high pressure**, flows in **spurts**; mostly deep.
+**Veins**: carry blood **to** the heart; **thin** walls; **wide** lumen; **valves** prevent backflow; low pressure, smooth flow.
+**Capillaries**: walls **one cell thick**; exchange of materials with tissues.
+**Blood pressure**: normal **120/80 mm Hg** (systolic/diastolic), measured with a **sphygmomanometer**. **Pulse** is the expansion of an artery with each beat (about 72 per minute).
+
+:mcq The vessel that carries deoxygenated blood from the heart to the lungs is the
++ pulmonary artery
+- pulmonary vein
+- aorta
+- vena cava
+:mcq The "lubb" sound is caused by the closing of the
++ atrioventricular (tricuspid and bicuspid) valves
+- semilunar valves
+- aorta
+- SA node
+:mcq The wall of the left ventricle is thickest because it
++ pumps blood to the whole body
+- receives blood from the lungs
+- has the SA node
+- pumps blood only to the lungs
+:mcq The vein that carries blood from the intestine to the liver is the
++ hepatic portal vein
+- hepatic vein
+- renal vein
+- pulmonary vein
+:mcq Valves are present in
++ veins
+- arteries
+- capillaries
+- the aorta wall
+:mcq The pacemaker of the heart is the
++ SA node
+- AV valve
+- aorta
+- left ventricle
+:mcq Normal blood pressure of an adult is
++ 120/80 mm Hg
+- 80/120 mm Hg
+- 140/100 mm Hg
+- 100/60 mm Hg
+:tf The pulmonary vein carries oxygenated blood. | T
+:tf Arteries have thin walls and valves. | F
+:order Arrange the path of blood from the body
+Vena cava
+Right atrium
+Right ventricle
+Pulmonary artery
+Lungs
+
 @unit excretory | The excretory system | bank: The excretory system; Excretory system
 @lesson Kidneys and the nephron
 :card The urinary system | diagram: bio-nephron
@@ -360,6 +862,67 @@ ureter
 urinary bladder
 urethra
 :tf The afferent arteriole is wider than the efferent arteriole. | T
+
+@lesson Urine formation and the kidney in detail
+:card Excretory organs and the kidney
+**Excretion**: removal of **nitrogenous wastes** (urea, uric acid), excess water and salts. Organs: **kidneys** (urine), **skin** (sweat), **lungs** (CO₂, water vapour), **liver** (makes urea from excess amino acids: **deamination**, bile pigments).
+**Kidney**: bean-shaped; outer **cortex** (dark, has Bowman's capsules and glomeruli), inner **medulla** (pale, with **renal pyramids**), **pelvis** leading to the **ureter**.
+**Nephron**: functional unit (about **1 million** per kidney): **Bowman's capsule** with **glomerulus**, **proximal convoluted tubule**, **loop of Henle**, **distal convoluted tubule**, **collecting duct**.
+
+:card Three steps of urine formation
+**Ultrafiltration** in the **glomerulus**: blood comes by the **afferent arteriole (wider)** and leaves by the **efferent arteriole (narrower)**, so pressure is **high** and water, glucose, salts, urea and amino acids are filtered into the Bowman's capsule. Blood cells and **proteins stay** (too large). The filtrate is the **glomerular filtrate**.
+**Selective reabsorption** in the tubules: **all glucose**, amino acids, most water and needed salts are absorbed back into the capillaries.
+**Tubular secretion**: extra **K⁺, H⁺**, creatinine and drugs are **secreted** from blood into the tubule.
+Urine: about 95% water, 2% urea, salts; **yellow** due to **urochrome**.
+
+:card Osmoregulation and ADH
+**ADH (vasopressin)** from the **posterior pituitary** makes the distal tubule and collecting duct **absorb more water** → less, concentrated urine (on a hot day or after sweating).
+Lack of ADH → **diabetes insipidus** (lots of dilute urine).
+In cold weather or after drinking much water, less ADH → **more, dilute urine**.
+**Kidney failure**: treated by **dialysis** (artificial kidney) or **transplant**.
+
+:mcq The functional unit of the kidney is the
++ nephron
+- neuron
+- glomerulus only
+- ureter
+:mcq Ultrafiltration takes place in the
++ glomerulus
+- loop of Henle
+- collecting duct
+- ureter
+:mcq Pressure in the glomerulus is high because the
++ efferent arteriole is narrower than the afferent arteriole
+- afferent arteriole is narrower
+- capsule is wide
+- heart is near the kidney
+:mcq Glucose is normally absent in urine because it is
++ completely reabsorbed in the tubules
+- not filtered at all
+- destroyed by the liver
+- used by the kidney
+:mcq Urea is made in the
++ liver
+- kidney
+- bladder
+- pancreas
+:mcq On a hot day, urine is less and concentrated because
++ more ADH is released
+- less ADH is released
+- the glomerulus stops working
+- insulin is released
+:mcq The colour of urine is due to
++ urochrome
+- bilirubin only
+- haemoglobin
+- urea
+:tf Proteins are normally not filtered into the Bowman's capsule. | T
+:order Arrange the path of urine
+Collecting duct
+Pelvis of kidney
+Ureter
+Urinary bladder
+Urethra
 
 @unit nervous | The nervous system | bank: The nervous system; Nervous system
 @lesson Brain, spinal cord and reflexes
@@ -418,6 +981,69 @@ effector
 - thalamus
 :tf Salivating at the sight of food is a conditioned reflex. | T
 
+@lesson Neuron, brain parts and the reflex arc in detail
+:card The neuron
+**Cyton (cell body)** with nucleus and **Nissl's granules**; **dendrites** carry impulses **towards** the cyton; the **axon** carries them **away**, covered by a **myelin sheath** (insulates and speeds up impulses), with gaps called **nodes of Ranvier**; ends in **axon terminals**.
+**Synapse**: gap between two neurons; impulse crosses by a **chemical (neurotransmitter, acetylcholine)**. Impulses travel in **one direction** only.
+**Sensory (afferent)** neurons: from receptors to the CNS. **Motor (efferent)**: from CNS to effectors (muscles, glands). **Relay (interneuron)**: within the CNS.
+
+:card Parts of the brain
+**Cerebrum**: largest; two hemispheres joined by **corpus callosum**; centre of **intelligence, memory, thinking, voluntary actions** and senses. Outer grey matter (**cortex**) is folded (**convolutions**) to increase area.
+**Cerebellum**: below the cerebrum at the back; **balance (equilibrium)** and **coordination of muscular movements**.
+**Medulla oblongata**: controls **involuntary actions**: heartbeat, breathing, blood pressure, swallowing, coughing, sneezing, vomiting.
+**Thalamus**: relay centre for sensory impulses. **Hypothalamus**: controls **hunger, thirst, body temperature, sleep**; controls the **pituitary**.
+**Meninges** (three membranes: **dura, arachnoid, pia mater**) and **cerebrospinal fluid** protect the brain.
+
+:card Spinal cord and reflexes
+**Spinal cord**: grey matter **inside** (butterfly shape), white matter **outside** (opposite of the brain). Carries impulses to and from the brain; centre of **spinal reflexes**.
+**Reflex action**: a quick, **automatic, involuntary** response to a stimulus, without thinking. e.g. pulling the hand from a hot object, knee jerk, blinking.
+**Reflex arc**: **receptor → sensory neuron → relay neuron in spinal cord → motor neuron → effector (muscle)**.
+**Conditioned reflexes** are learnt by practice (cycling, typing, mouth watering at the sight of food: **Pavlov**). **Natural reflexes** are inborn (sneezing, swallowing).
+**Voluntary actions** are controlled by the cerebrum; **involuntary** by the medulla.
+
+:mcq Impulses are carried towards the cell body by
++ dendrites
+- the axon
+- the myelin sheath
+- axon terminals
+:mcq The part of the brain that keeps balance is the
++ cerebellum
+- cerebrum
+- medulla oblongata
+- thalamus
+:mcq Heartbeat and breathing are controlled by the
++ medulla oblongata
+- cerebrum
+- cerebellum
+- corpus callosum
+:mcq Body temperature and thirst are controlled by the
++ hypothalamus
+- thalamus
+- cerebellum
+- spinal cord
+:mcq In the spinal cord, grey matter is
++ inside and white matter outside
+- outside and white matter inside
+- absent
+- only in the nerves
+:mcq Riding a bicycle without thinking is a
++ conditioned reflex
+- natural reflex
+- voluntary action only
+- tropism
+:mcq The myelin sheath
++ insulates the axon and speeds up impulses
+- produces neurotransmitters
+- carries blood
+- is found on dendrites only
+:tf A reflex action is controlled by the spinal cord. | T
+:order Arrange the parts of a reflex arc
+Receptor
+Sensory neuron
+Relay neuron
+Motor neuron
+Effector
+
 @unit sense | Sense organs | bank: Sense organs
 @lesson The eye
 :card Parts of the eye | diagram: bio-eye
@@ -456,6 +1082,83 @@ Malleus
 Incus
 Stapes
 :tf The Eustachian tube equalises air pressure on both sides of the eardrum. | T
+
+@lesson Eye defects, accommodation and the ear in detail
+:card Parts of the eye and their functions
+**Sclera**: tough white outer coat; in front it becomes the transparent **cornea** (most refraction).
+**Choroid**: black, with blood vessels; **prevents internal reflection**.
+**Iris**: coloured; controls the size of the **pupil** (small in bright light, large in dim).
+**Lens**: transparent, biconvex; held by **suspensory ligaments** and **ciliary muscles**.
+**Retina**: light-sensitive; **rods** (dim light, **rhodopsin**, need vitamin A) and **cones** (bright light and **colour**, iodopsin). **Yellow spot (fovea)**: sharpest vision (most cones). **Blind spot**: where the **optic nerve** leaves; no rods or cones.
+**Aqueous humour** (front) and **vitreous humour** (behind the lens) keep the shape of the eye.
+
+:card Accommodation and stereoscopic vision
+**Accommodation**: the ability of the lens to change its **focal length** to see near and far objects.
+**Near object**: ciliary muscles **contract**, ligaments **slacken**, lens becomes **thicker (more convex)**.
+**Far object**: ciliary muscles **relax**, ligaments become **tight**, lens becomes **thinner**.
+**Binocular (stereoscopic) vision** in humans: both eyes see slightly different images; the brain combines them to judge **depth and distance**.
+
+:card Defects of the eye
+**Myopia (short sight)**: can see near objects, not far. Image forms **in front of the retina** (eyeball too long or lens too curved). Corrected by a **concave lens**.
+**Hypermetropia (long sight)**: cannot see near. Image **behind the retina** (eyeball too short). Corrected by a **convex lens**.
+**Presbyopia**: old age; lens loses **elasticity**; near vision poor; **convex** or bifocal lenses.
+**Astigmatism**: uneven curvature of **cornea**; **cylindrical** lenses.
+**Cataract**: lens becomes **opaque**; surgery to replace the lens.
+**Night blindness**: lack of **vitamin A** (rhodopsin).
+
+:card The ear: hearing and balance
+**Outer ear**: **pinna** collects sound; **ear canal** with wax glands; **tympanum (ear drum)** vibrates.
+**Middle ear**: three ossicles **malleus, incus, stapes** (stapes smallest bone) amplify vibrations; **Eustachian tube** joins the throat and **equalises air pressure** on both sides of the ear drum.
+**Inner ear**: **cochlea** (spiral; has the **organ of Corti** for **hearing**); **semicircular canals** (three, at right angles, with **ampullae**) for **dynamic balance** (movement); **utriculus and sacculus** (vestibule) for **static balance** (position).
+Path of sound: pinna → canal → ear drum → malleus → incus → stapes → **oval window** → cochlea → **auditory nerve** → brain.
+
+:mcq When we look at a near object, the ciliary muscles
++ contract and the lens becomes thicker
+- relax and the lens becomes thinner
+- relax and the lens becomes thicker
+- contract and the lens becomes thinner
+:mcq Myopia is corrected by a
++ concave lens
+- convex lens
+- cylindrical lens
+- bifocal lens only
+:mcq In hypermetropia, the image forms
++ behind the retina
+- in front of the retina
+- on the blind spot
+- on the yellow spot
+:mcq Colour vision is due to
++ cones
+- rods
+- the choroid
+- the iris
+:mcq The Eustachian tube
++ equalises air pressure on both sides of the ear drum
+- carries sound to the brain
+- helps in balance
+- produces wax
+:mcq Dynamic balance (during movement) is the job of the
++ semicircular canals
+- cochlea
+- ear drum
+- pinna
+:mcq The organ of Corti is in the
++ cochlea
+- semicircular canals
+- middle ear
+- pinna
+:mcq The choroid is black to
++ prevent internal reflection of light
+- form images
+- focus light
+- produce tears
+:tf The blind spot has no rods or cones. | T
+:order Arrange the path of sound in the ear
+Pinna
+Ear drum
+Ear ossicles
+Cochlea
+Auditory nerve
 
 @unit endocrine | The endocrine system | bank: The endocrine system; Endocrine system
 @lesson Hormones of the body
@@ -505,6 +1208,64 @@ Gigantism = excess growth hormone in childhood
 Diabetes insipidus = lack of ADH
 :tf The pituitary is called the master gland. | T
 
+@lesson Glands, hormones and disorders in detail
+:card Pituitary and thyroid
+**Pituitary** ("**master gland**"; controlled by the **hypothalamus**): **growth hormone (GH)**: too little in childhood → **dwarfism**; too much → **gigantism**; excess in adults → **acromegaly**. Also **TSH** (thyroid), **ACTH** (adrenal cortex), **FSH and LH** (gonads), **prolactin** (milk), **ADH** (water reabsorption), **oxytocin** (contraction of uterus at birth, milk ejection).
+**Thyroid** (in the neck): **thyroxine** (contains **iodine**) controls **metabolism** (basal metabolic rate). Deficiency in children → **cretinism** (stunted, mentally retarded); in adults → **myxoedema**. Lack of iodine → **simple goitre** (swelling of the thyroid). Excess → **exophthalmic goitre** (Graves' disease; bulging eyes, high BMR).
+
+:card Pancreas and adrenals
+**Pancreas** (**islets of Langerhans**): a **mixed gland**. **β cells** → **insulin** (lowers blood sugar: glucose → **glycogen** in liver and muscles). **α cells** → **glucagon** (raises blood sugar: glycogen → glucose).
+Lack of insulin → **diabetes mellitus**: high blood sugar, sugar in urine, frequent urination, thirst. Treated with insulin injections.
+**Adrenal glands** (on top of the kidneys): **cortex** → **cortisone** (corticoids) and **aldosterone** (salt balance). **Medulla** → **adrenaline**: the "**emergency hormone**" for **fight or flight**: faster heartbeat and breathing, more blood sugar, pupils dilate, blood goes to muscles.
+
+:card Gonads and feedback
+**Testes** → **testosterone**: male secondary sexual characters (beard, deep voice). **Ovaries** → **oestrogen** (female characters, repair of uterus wall) and **progesterone** (maintains **pregnancy**).
+**Endocrine glands** are **ductless**; hormones go straight into the **blood**. **Exocrine** glands have ducts (salivary, sweat).
+**Feedback control**: e.g. high thyroxine reduces TSH from the pituitary, so the level stays balanced.
+
+:mcq Which hormone is called the emergency hormone?
++ adrenaline
+- insulin
+- thyroxine
+- growth hormone
+:mcq Cretinism is caused by deficiency of
++ thyroxine in childhood
+- growth hormone in adults
+- insulin
+- adrenaline
+:mcq Excess growth hormone in adults causes
++ acromegaly
+- gigantism
+- dwarfism
+- myxoedema
+:mcq Insulin is secreted by the
++ β cells of the islets of Langerhans
+- α cells of the islets of Langerhans
+- adrenal cortex
+- thyroid
+:mcq Glucagon
++ raises blood sugar
+- lowers blood sugar
+- controls metabolism
+- controls water balance
+:mcq Simple goitre is caused by lack of
++ iodine in the diet
+- vitamin C
+- insulin
+- calcium
+:mcq Contraction of the uterus during childbirth is caused by
++ oxytocin
+- ADH
+- prolactin
+- thyroxine
+:tf The pancreas is both an endocrine and an exocrine gland. | T
+:tf Endocrine glands pour their hormones through ducts. | F
+:match Match the disorder with the hormone
+Diabetes mellitus = Insulin
+Diabetes insipidus = ADH
+Goitre = Thyroxine
+Dwarfism = Growth hormone
+
 @unit reproductive | The reproductive system | bank: The reproductive system; Reproductive system
 @lesson Human reproduction
 :card Organs and fertilisation | diagram: bio-reproduction
@@ -546,6 +1307,79 @@ Male: **testes** make sperms and **testosterone**; the **scrotum** keeps testes 
 - digest food
 :tf The scrotum keeps the testes at a temperature lower than the body. | T
 
+@lesson Reproductive organs, menstrual cycle and pregnancy in detail
+:card Male reproductive system
+**Testes** in the **scrotum** (kept about **2 to 3 °C below body temperature** for sperm formation). **Seminiferous tubules** make **sperms**; **interstitial (Leydig) cells** make **testosterone**.
+**Epididymis**: stores sperms and they mature there. **Vas deferens**: carries sperms to the **urethra**.
+**Seminal vesicles, prostate gland and Cowper's glands** add fluids that **nourish** and help sperms swim (**semen**).
+**Sperm**: **head** (nucleus + **acrosome** with enzymes to penetrate the egg), **middle piece** (**mitochondria** for energy), **tail** for swimming.
+
+:card Female reproductive system
+**Ovaries**: make **ova** (eggs) in **Graafian follicles**, and hormones. **Ovulation**: release of an egg about the **14th day** of the cycle.
+**Fallopian tube (oviduct)**: **fertilisation** takes place here; the funnel (**infundibulum**) with **fimbriae** catches the egg.
+**Uterus**: muscular; the embryo grows here; inner lining **endometrium**. **Cervix** and **vagina** (birth canal).
+
+:card Menstrual cycle (about 28 days)
+**Days 1 to 5: menstrual phase**: the thick endometrium breaks down and flows out with blood (**menstruation**) because **no fertilisation** took place.
+**Days 6 to 13: follicular (proliferative) phase**: **FSH** makes a follicle grow; **oestrogen** repairs and thickens the endometrium.
+**Day 14: ovulation**: a surge of **LH** releases the egg.
+**Days 15 to 28: luteal (secretory) phase**: the empty follicle becomes the **corpus luteum**, which makes **progesterone** to keep the uterus ready. If no pregnancy, it degenerates and the cycle repeats.
+**Menarche**: the first menstruation (about 10 to 13 years). **Menopause**: when it stops (about 45 to 50 years).
+
+:card Fertilisation, implantation and placenta
+**Fertilisation**: the sperm nucleus fuses with the egg nucleus in the oviduct to form the **zygote** (2n).
+The zygote divides (**cleavage**) into a **blastocyst** that sinks into the endometrium: **implantation** (about 7 days).
+**Placenta**: a disc of tissue joining the embryo to the uterus wall through the **umbilical cord**. **Functions**: passes **food and oxygen** to the foetus, removes **CO₂ and wastes**, makes hormones (progesterone), and acts as a **barrier** to many germs. **Blood of mother and foetus does not mix**.
+**Amnion** with **amniotic fluid** protects the foetus from shocks.
+**Gestation** in humans is about **280 days (40 weeks)**. **Identical twins**: one zygote splits; **fraternal twins**: two eggs fertilised.
+
+:mcq Testes lie outside the body in the scrotum because
++ sperms need a temperature slightly lower than body temperature
+- there is no space inside
+- they make testosterone only outside
+- it protects them from shocks
+:mcq Fertilisation in humans takes place in the
++ fallopian tube
+- uterus
+- ovary
+- vagina
+:mcq The hormone that maintains pregnancy is
++ progesterone
+- oestrogen
+- FSH
+- LH
+:mcq Ovulation is triggered by a surge of
++ LH
+- FSH
+- progesterone
+- oxytocin
+:mcq The acrosome of the sperm contains
++ enzymes to penetrate the egg
+- mitochondria
+- the tail
+- food for the embryo
+:mcq Which is NOT a function of the placenta?
++ mixing the blood of mother and foetus
+- supplying oxygen to the foetus
+- removing wastes from the foetus
+- producing hormones
+:mcq Identical twins develop from
++ one zygote that splits into two
+- two eggs fertilised by two sperms
+- one egg fertilised by two sperms
+- two eggs fertilised by one sperm
+:mcq The corpus luteum secretes
++ progesterone
+- testosterone
+- FSH
+- insulin
+:tf Menstruation occurs when the egg is not fertilised. | T
+:order Arrange the path of sperms
+Seminiferous tubules
+Epididymis
+Vas deferens
+Urethra
+
 @section Health and Environment
 @unit population | Population | bank: Population
 @lesson Population and its control
@@ -560,6 +1394,56 @@ Effects: pressure on food, housing, water, jobs and the environment. Control by 
 - both rates are equal
 - migration stops
 :num A town has a birth rate of 30 per 1000 and a death rate of 12 per 1000. What is the growth rate per 1000? | 18 | 
+
+@lesson Population growth: causes, effects and control
+:card Terms
+**Population**: number of people living in an area at a time. **Birth rate**: births per 1000 people per year. **Death rate**: deaths per 1000 per year. **Growth rate** = birth rate − death rate.
+**Demography**: the study of population. **Population explosion**: very rapid growth of population.
+India has about **18% of the world's population** on **2.4%** of its land area.
+
+:card Causes and effects
+**Causes**: **fall in death rate** (better medicine, vaccines, hygiene) while birth rate stays high; **illiteracy**; **early marriage**; desire for a **male child**; poverty (children seen as earning hands); lack of awareness of family planning.
+**Effects**: shortage of **food, water, housing**; **unemployment**; **pollution**; pressure on **forests** and resources; overcrowding, slums; poor health and education facilities.
+
+:card Methods of control
+**Natural methods**: **safe period (rhythm method)**, abstinence.
+**Barrier methods**: **condoms** (men; also protect from **STDs/AIDS**), **diaphragm/cervical cap** (women).
+**Chemical**: **oral contraceptive pills** (stop ovulation); spermicides.
+**IUDs (intrauterine devices)**: **Copper-T**, loop: placed in the uterus to prevent **implantation**.
+**Surgical (permanent)**: **vasectomy** (cutting and tying the **vas deferens** in men), **tubectomy** (cutting and tying the **fallopian tubes** in women).
+**Social measures**: raising the **marriage age** (21 for men, 18 for women by law), education of women, awareness campaigns.
+
+:mcq Population increases rapidly when
++ the death rate falls while the birth rate stays high
+- the birth rate falls
+- both rates are equal
+- the death rate rises
+:mcq Vasectomy is the cutting and tying of the
++ vas deferens
+- fallopian tubes
+- urethra
+- ureters
+:mcq Copper-T prevents
++ implantation
+- ovulation
+- sperm formation
+- menstruation
+:mcq Which method also protects from sexually transmitted diseases?
++ condoms
+- oral pills
+- tubectomy
+- Copper-T
+:mcq Oral contraceptive pills work by
++ preventing ovulation
+- killing sperms in the testes
+- blocking the vas deferens
+- removing the uterus
+:tf Tubectomy is a permanent method of birth control in women. | T
+:match Match the method with its type
+Condom = Barrier
+Copper-T = Intrauterine device
+Vasectomy = Surgical
+Oral pill = Chemical
 
 @unit pollution | Pollution | bank: Pollution
 @lesson Air, water, soil and noise
@@ -586,3 +1470,59 @@ CFCs = Ozone depletion
 SO₂ = Acid rain
 CO₂ = Global warming
 Fertiliser run-off = Eutrophication
+
+@lesson Air, water, soil, noise and radiation pollution in detail
+:card Air pollution
+**Pollutants**: **carbon monoxide** (vehicles; combines with haemoglobin and reduces oxygen supply), **sulphur dioxide and nitrogen oxides** (factories, vehicles: **acid rain**, breathing problems), **suspended particulate matter** (dust, smoke: lung disease), **CFCs** (refrigerators, aerosols: **ozone depletion**), **CO₂** (burning fuels: **greenhouse effect / global warming**).
+**Control**: **CNG** vehicles, **catalytic converters**, **electrostatic precipitators** and tall chimneys in factories, planting trees, using public transport, solar energy.
+
+:card Water and soil pollution
+**Water**: **sewage** (germs: cholera, typhoid, jaundice), industrial **effluents** (mercury: **Minamata disease**; lead), **fertilisers** (eutrophication), **pesticides** (DDT: biomagnification), oil spills, hot water (**thermal pollution**). **Control**: **sewage treatment plants**, treating industrial wastes before release, organic farming, not bathing animals or washing clothes in rivers.
+**Soil**: pesticides, fertilisers, **plastics**, industrial and **e-waste**, **deforestation** (erosion). **Control**: **bio-fertilisers**, **biodegradable** materials, segregation, recycling.
+
+:card Noise and radiation pollution
+**Noise**: unwanted sound above **80 dB** from traffic, loudspeakers, factories, fireworks, aircraft. **Effects**: **hearing loss**, stress, **high blood pressure**, sleeplessness, lack of concentration. **Control**: silencers on vehicles, soundproofing, **trees as noise barriers**, banning loudspeakers at night.
+**Radiation**: from **nuclear accidents** (Chernobyl), X-rays, nuclear tests. **Effects**: cancer, **genetic mutations**, burns. **Control**: safe disposal of nuclear waste, protective clothing.
+
+:card Biodegradable vs non-biodegradable
+**Biodegradable**: broken down by **microbes** (kitchen waste, paper, cotton, wood).
+**Non-biodegradable**: not broken down (plastics, glass, metal cans, DDT). They **stay for long** and harm animals (cows eating plastic bags), block drains.
+**Swachh Bharat Abhiyan** and **Ganga Action Plan** are government programmes against pollution.
+
+:mcq Carbon monoxide is harmful because it
++ combines with haemoglobin and reduces oxygen transport
+- causes acid rain
+- depletes ozone
+- causes eutrophication
+:mcq Ozone depletion is caused mainly by
++ CFCs
+- carbon dioxide
+- sulphur dioxide
+- methane
+:mcq Minamata disease is caused by
++ mercury
+- lead
+- arsenic
+- fluoride
+:mcq Electrostatic precipitators remove
++ particulate matter from factory smoke
+- noise
+- sewage germs
+- pesticides
+:mcq Which is non-biodegradable?
++ plastic bag
+- vegetable peel
+- paper
+- cotton cloth
+:mcq An effect of noise pollution is
++ high blood pressure and hearing loss
+- acid rain
+- eutrophication
+- ozone depletion
+:tf Catalytic converters reduce pollution from vehicles. | T
+:match Match the pollutant with its effect
+Sulphur dioxide = Acid rain
+CFCs = Ozone depletion
+Carbon dioxide = Global warming
+Fertilisers = Eutrophication
+

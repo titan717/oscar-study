@@ -199,3 +199,322 @@ Medulla oblongata = Breathing and heartbeat
 - hertz
 - watts
 - joules
+
+@board cell
+:mcq Give the reason: Mitosis is called equational division.
++ daughter cells have the same number of chromosomes as the parent
+- the chromosome number is halved
+- it occurs only in gametes
+- it produces variation
+:mcq A cell with 8 chromosomes undergoes meiosis. Each daughter cell will have
++ 4 chromosomes
+- 8 chromosomes
+- 16 chromosomes
+- 2 chromosomes
+:mcq Which event occurs only in meiosis?
++ crossing over
+- spindle formation
+- DNA replication
+- disappearance of nuclear membrane
+:mcq Spindle fibres attach to chromosomes at the
++ centromere
+- chromatid tip
+- nucleolus
+- cell plate
+:tf Interphase is the resting phase in which nothing happens. | F
+@board genetics
+:mcq A tall pea plant crossed with a dwarf gives half tall and half dwarf. The tall parent was
++ heterozygous (Tt)
+- homozygous (TT)
+- recessive (tt)
+- a pure line
+:mcq In a dihybrid cross, how many F₂ plants out of 16 show both dominant traits?
++ 9
+- 3
+- 1
+- 6
+:mcq A colour-blind man marries a normal (non-carrier) woman. Their daughters will be
++ carriers
+- colour blind
+- normal non-carriers
+- half colour blind
+:mcq Give the reason: Mendel chose the pea plant.
++ it has clear contrasting characters, a short life cycle and can self-pollinate
+- it has only one character
+- it cannot be cross-pollinated
+- it grows only in winter
+:tf A test cross is made with a homozygous recessive parent. | T
+@board absorption
+:mcq Give the reason: Root hairs are suited for absorption.
++ they are thin-walled and long, giving a large surface area
+- they have thick cuticles
+- they are dead cells
+- they contain chlorophyll
+:mcq Give the reason: Excess fertiliser around a plant makes it wilt.
++ the soil solution becomes hypertonic, so root cells lose water
+- fertiliser blocks sunlight
+- roots absorb too much water
+- it causes guttation
+:mcq A plasmolysed cell placed in water shows
++ deplasmolysis
+- more plasmolysis
+- bursting of the wall
+- no change
+:mcq Wooden doors swell in the rainy season due to
++ imbibition
+- osmosis
+- diffusion
+- transpiration
+:tf Active transport requires energy. | T
+@board transpiration
+:mcq Give the reason: Potted plants are covered with polythene before the bell jar experiment on transpiration.
++ to stop evaporation of water from the soil
+- to keep the plant warm
+- to keep light out
+- to stop photosynthesis
+:mcq Give the reason: Transpiration is high on a dry, windy, sunny day.
++ stomata are open and humid air around leaves is quickly removed
+- stomata are closed
+- humidity is high
+- the soil is wet
+:mcq Give the reason: A potometer does not measure transpiration exactly.
++ some water absorbed is used by the plant, e.g. in photosynthesis
+- it measures oxygen
+- it measures starch
+- air bubbles do not move
+:mcq Sunken stomata in desert plants help to
++ reduce transpiration
+- increase transpiration
+- absorb water
+- make food faster
+:tf Guttation occurs when root pressure is high and transpiration is low. | T
+@board photosynthesis
+:mcq Give the reason: A plant is destarched before a photosynthesis experiment.
++ to make sure any starch found was made during the experiment
+- to kill the leaf
+- to remove chlorophyll
+- to add carbon dioxide
+:mcq Give the reason: The leaf is boiled in alcohol on a water bath, not directly over a flame.
++ alcohol is inflammable
+- alcohol boils at a very high temperature
+- the water bath adds starch
+- the leaf burns in water
+:mcq In Moll's experiment, the part of the leaf inside the bottle with KOH
++ shows no starch because it gets no CO₂
+- turns blue-black
+- gets more CO₂
+- loses chlorophyll
+:mcq The end product of the light phase that is used in the dark phase is
++ ATP and NADPH
+- oxygen
+- glucose
+- carbon dioxide
+:mcq Give the reason: Palisade cells lie near the upper surface of a leaf.
++ to get maximum light for photosynthesis
+- to exchange gases
+- to store water
+- to transport food
+:tf Photosynthesis stores light energy as chemical energy. | T
+@board coordination-plants
+:mcq Give the reason: A plant on a window sill bends towards the window.
++ auxins collect on the shaded side and make it grow faster
+- auxins are destroyed on the dark side
+- gibberellins cause bending
+- roots pull the shoot
+:mcq The hormone used to make seedless fruits is
++ auxin
+- abscisic acid
+- ethylene
+- cytokinin
+:mcq The "stress hormone" of plants is
++ abscisic acid
+- gibberellin
+- cytokinin
+- auxin
+:mcq Tendrils coiling around a support show
++ thigmotropism
+- geotropism
+- phototropism
+- hydrotropism
+:tf Gibberellins can make genetically dwarf plants grow tall. | T
+@board circulatory
+:mcq Give the reason: Blood does not clot inside the blood vessels.
++ heparin is present and there is no injury to release thromboplastin
+- blood has no fibrinogen
+- calcium is absent in blood
+- platelets are absent
+:mcq Give the reason: Blood flows only in one direction in the heart.
++ valves prevent backflow
+- the heart has no chambers
+- arteries pull the blood
+- the lungs push blood
+:mcq A person of blood group AB can receive blood from
++ all groups
+- only AB
+- only O
+- only A and B
+:mcq Give the reason: The walls of arteries are thick and elastic.
++ they carry blood under high pressure
+- they carry blood to the heart
+- they have valves
+- they exchange materials with cells
+:mcq The pulse is felt in
++ arteries
+- veins
+- capillaries
+- lymph vessels
+:tf Lymph has no red blood cells. | T
+@board excretory
+:mcq Give the reason: The glomerulus is described as a filter under pressure.
++ the efferent arteriole is narrower than the afferent arteriole
+- it has thick walls
+- it has many valves
+- it is in the medulla
+:mcq A person excretes large amounts of dilute urine and feels thirsty. The hormone lacking is
++ ADH
+- insulin
+- adrenaline
+- thyroxine
+:mcq Sugar in the urine is a sign of
++ diabetes mellitus
+- diabetes insipidus
+- kidney stones
+- goitre
+:mcq The tube that carries urine from the kidney to the bladder is the
++ ureter
+- urethra
+- renal artery
+- collecting duct
+:tf Tubular secretion removes extra potassium and hydrogen ions from the blood. | T
+@board nervous
+:mcq Give the reason: A person who has drunk a lot of alcohol cannot walk straight.
++ alcohol affects the cerebellum, which controls balance
+- alcohol affects the medulla only
+- alcohol affects the kidneys
+- alcohol affects the eye
+:mcq Give the reason: Reflex actions are faster than voluntary actions.
++ the impulse goes only to the spinal cord, not the brain
+- they are controlled by the cerebrum
+- they use hormones
+- they need thinking
+:mcq Damage to the medulla oblongata is often fatal because it controls
++ heartbeat and breathing
+- memory
+- vision
+- balance
+:mcq The impulse crosses a synapse by
++ a chemical neurotransmitter
+- direct contact of cells
+- blood flow
+- an electric wire
+:tf The cerebrum is the seat of intelligence and memory. | T
+@board sense
+:mcq Give the reason: We cannot see clearly when we enter a dark room from bright light.
++ the pupil takes time to widen and rhodopsin takes time to re-form
+- the lens becomes opaque
+- the blind spot moves
+- cones start working
+:mcq Give the reason: We hear our own voice differently on a recording.
++ we normally also hear it through the bones of the skull
+- the ear drum is closed while speaking
+- the cochlea stops working
+- the Eustachian tube is blocked
+:mcq Give the reason: Ears pop in an aeroplane.
++ the Eustachian tube equalises the pressure on both sides of the ear drum
+- the cochlea fills with air
+- the semicircular canals stop working
+- the pinna closes
+:mcq An old person who cannot read small print has
++ presbyopia
+- myopia
+- astigmatism
+- night blindness
+:mcq The image formed on the retina is
++ real, inverted and diminished
+- virtual and erect
+- real and erect
+- magnified and erect
+:tf Rods help us see in dim light. | T
+@board endocrine
+:mcq Give the reason: The pituitary is called the master gland.
++ it controls the working of many other endocrine glands
+- it is the largest gland
+- it makes insulin
+- it lies in the abdomen
+:mcq Give the reason: Iodised salt is recommended.
++ iodine is needed to make thyroxine and prevents goitre
+- it lowers blood sugar
+- it raises blood pressure
+- it prevents night blindness
+:mcq During fear, which change is caused by adrenaline?
++ heartbeat increases
+- pupils constrict
+- blood sugar falls
+- breathing slows
+:mcq A child with stunted growth and mental retardation may have deficiency of
++ thyroxine
+- insulin
+- adrenaline
+- glucagon
+:tf Hormones are carried by blood to their target organs. | T
+@board reproductive
+:mcq Give the reason: The endometrium thickens after menstruation.
++ oestrogen repairs it to prepare for a possible pregnancy
+- progesterone breaks it down
+- FSH destroys it
+- the egg is fertilised every month
+:mcq Give the reason: Menstruation stops during pregnancy.
++ progesterone from the corpus luteum and placenta keeps the endometrium intact
+- the ovaries stop working permanently
+- oestrogen is absent
+- FSH increases
+:mcq The function of the amniotic fluid is to
++ protect the foetus from shocks
+- supply food
+- remove wastes
+- produce hormones
+:mcq The part of the sperm that provides energy is the
++ middle piece
+- head
+- acrosome
+- tail
+:tf The blood of the mother and foetus mixes in the placenta. | F
+@board population
+:mcq Give the reason: The death rate in India has fallen.
++ better medical facilities, vaccination and hygiene
+- more wars
+- fewer hospitals
+- higher birth rate
+:mcq One effect of population explosion is
++ unemployment and shortage of housing
+- more forests
+- less pollution
+- more food per person
+:mcq The legal age of marriage for girls in India (as per the syllabus) is
++ 18 years
+- 16 years
+- 21 years
+- 25 years
+:tf Raising awareness and educating women help in controlling population. | T
+@board pollution
+:mcq Give the reason: CNG is preferred over petrol and diesel in cities.
++ it burns more cleanly and gives less harmful gases
+- it is a solid fuel
+- it gives more smoke
+- it is a non-renewable fuel only
+:mcq Give the reason: Plastic bags are harmful to cattle.
++ they are non-biodegradable and block the digestive tract
+- they are nutritious
+- they decompose in the stomach
+- they make milk sweeter
+:mcq The disease caused by drinking water polluted with sewage is
++ cholera
+- goitre
+- diabetes
+- night blindness
+:mcq The gas that combines with haemoglobin more readily than oxygen is
++ carbon monoxide
+- carbon dioxide
+- nitrogen
+- ozone
+:tf Trees along roads can reduce noise pollution. | T
