@@ -208,11 +208,22 @@ Future<Session> unitPractice(Progress p, Unit u) async {
 /// Normalises an answer for comparison: lower case, trimmed, no spaces or trailing dot.
 String norm(String s) => s.toLowerCase().replaceAll(RegExp(r'\s+'), ' ').replaceAll(RegExp(r'[.]$'), '').trim();
 
+double? _num(String s) {
+  final t = s.replaceAll(',', '').replaceAll(' ', '').trim();
+  final f = RegExp(r'^(-?\d+(?:\.\d+)?)/(\d+(?:\.\d+)?)$').firstMatch(t);
+  if (f != null) {
+    final d = double.parse(f.group(2)!);
+    return d == 0 ? null : double.parse(f.group(1)!) / d;
+  }
+  return double.tryParse(t);
+}
+
 bool checkNumeric(String given, String answer) {
-  final g = double.tryParse(given.replaceAll(',', '').trim());
-  final a = double.tryParse(answer.replaceAll(',', '').trim());
+  final g = _num(given);
+  final a = _num(answer);
   if (g == null || a == null) return norm(given) == norm(answer);
-  final tol = max(1e-6, a.abs() * 0.01);
+  // 1% tolerance, at least 0.005, so 0.33 counts for 1/3.
+  final tol = max(0.005, a.abs() * 0.01);
   return (g - a).abs() <= tol;
 }
 

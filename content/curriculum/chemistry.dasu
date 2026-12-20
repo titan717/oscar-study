@@ -1,0 +1,376 @@
+@subject chemistry
+name: Chemistry
+short: Chemistry
+paper: Science Paper 2
+code: 522
+color: #10B981
+group: core
+order: 3
+blurb: Periodic table, bonding, mole concept, electrolysis, metallurgy and organic chemistry
+
+@section Physical Chemistry
+@unit periodic | Periodic properties and variations | bank: Periodic table and periodicity; Periodic properties
+@lesson Trends across the periodic table
+:card The modern periodic table | diagram: chem-periodic
+Elements are arranged by **atomic number**. There are 7 horizontal **periods** and 18 vertical **groups**.
+The period number = the number of electron shells. For groups 1 and 2, the group number = valence electrons; for groups 13 to 18, it is valence electrons + 10.
+
+:card Periodic trends
+Across a period (left to right), nuclear charge rises, so:
+$ atomic size ↓, ionisation potential ↑, electron affinity ↑, electronegativity ↑
+Down a group, a new shell is added, so atomic size ↑ and ionisation potential ↓.
+Metallic character **decreases** across a period and **increases** down a group. Fluorine is the most electronegative element.
+
+:mcq Across a period from left to right, atomic size
++ decreases
+- increases
+- stays the same
+- first increases then decreases
+= The nuclear charge increases while electrons enter the same shell, pulling them closer.
+:mcq The most electronegative element is
++ fluorine
+- chlorine
+- oxygen
+- caesium
+:tf Ionisation potential decreases down a group. | T
+= The outer electron is farther from the nucleus and better shielded.
+:fill The element with electronic configuration 2, 8, 1 is in period ___ . | 3 | 1, 2, 8
+= Three shells, so period 3. It is sodium in group 1.
+:match Match the trend across a period
+Atomic radius = Decreases
+Ionisation potential = Increases
+Metallic character = Decreases
+Electron affinity = Increases
+
+@unit bonding | Chemical bonding | bank: Chemical bonding
+@lesson Ionic, covalent and coordinate bonds
+:card Ionic bond | diagram: chem-ionic
+An **ionic (electrovalent) bond** forms by **transfer of electrons** from a metal to a non-metal. Example: Na (2, 8, 1) gives one electron to Cl (2, 8, 7) to form Na⁺ and Cl⁻.
+Ionic compounds are hard crystalline solids, have high melting points, and conduct electricity when molten or in solution.
+
+:card Covalent and coordinate bonds | diagram: chem-covalent
+A **covalent bond** forms by **sharing** electron pairs, as in H₂, Cl₂, CH₄, NH₃ and H₂O. Covalent compounds usually have low melting points and do not conduct.
+A **coordinate bond** forms when **both shared electrons come from one atom** (a lone pair). Examples: H₃O⁺ (from H₂O + H⁺) and NH₄⁺ (from NH₃ + H⁺).
+
+:mcq Which compound has an ionic bond?
++ MgCl₂
+- CH₄
+- NH₃
+- HCl gas
+:mcq The ammonium ion NH₄⁺ contains
++ three covalent bonds and one coordinate bond
+- four ionic bonds
+- four coordinate bonds
+- two covalent and two coordinate bonds
+:num How many lone pairs of electrons are present on the oxygen atom in a water molecule? | 2 | 
+:tf Ionic compounds conduct electricity in the solid state. | F
+= The ions are fixed in the crystal; they move only when molten or dissolved.
+
+@unit acids | Acids, bases and salts | bank: Acids, bases and salts
+@lesson Acids, bases and the salts they make
+:card Acids, bases and pH | diagram: chem-ph
+An **acid** gives H⁺ (as H₃O⁺) ions in water; an **alkali** is a soluble base that gives OH⁻ ions.
+$ pH < 7 acidic, pH = 7 neutral, pH > 7 alkaline
+**Basicity** of an acid = number of replaceable H⁺ ions: HCl is monobasic, H₂SO₄ dibasic, H₃PO₄ tribasic.
+
+:card Types of salts and how to make them
+**Normal** salt: NaCl. **Acid** salt: NaHSO₄, NaHCO₃. **Basic** salt: Pb(OH)Cl. **Double** salt: potash alum. 
+Soluble salts: by **neutralisation** (titration), **action of acid on a metal** (Zn + dilute H₂SO₄) or on a carbonate. 
+Insoluble salts such as BaSO₄, PbCl₂ and CaCO₃: by **precipitation** (double decomposition).
+
+:mcq Which method is used to prepare barium sulphate?
++ precipitation
+- direct combination
+- action of acid on metal
+- titration
+= BaSO₄ is insoluble, so mix BaCl₂ solution with dilute H₂SO₄ and filter.
+:mcq Sodium hydrogen sulphate is an example of
++ an acid salt
+- a normal salt
+- a basic salt
+- a double salt
+:num What is the basicity of sulphuric acid? | 2 | 
+:tf A solution of pH 3 is more acidic than one of pH 5. | T
+:match Match the salt with its type
+Na₂SO₄ = Normal salt
+NaHCO₃ = Acid salt
+Pb(OH)Cl = Basic salt
+Potash alum = Double salt
+
+@unit analytical | Analytical chemistry | bank: Analytical chemistry
+@lesson Identifying cations
+:card Tests with NaOH and NH₄OH
+Add a few drops, then excess, of the alkali to the salt solution.
+$ Fe²⁺: dirty green ppt
+$ Fe³⁺: reddish brown ppt
+$ Cu²⁺: pale blue ppt; with excess NH₄OH, a deep (inky) blue solution
+$ Zn²⁺: white gelatinous ppt, soluble in excess of both alkalis
+$ Pb²⁺: white chalky ppt, soluble in excess NaOH but not in NH₄OH
+$ Ca²⁺: white ppt with NaOH, none with NH₄OH
+
+:card Amphoteric oxides and hydroxides
+Oxides and hydroxides of **zinc, aluminium and lead** react with both acids and bases.
+With hot NaOH they form **sodium zincate** (Na₂ZnO₂), **sodium aluminate** (NaAlO₂) and **sodium plumbite** (Na₂PbO₂).
+
+:mcq A salt solution gives a reddish brown precipitate with NaOH. The cation is
++ Fe³⁺
+- Fe²⁺
+- Cu²⁺
+- Zn²⁺
+:mcq Which hydroxide dissolves in excess NH₄OH to give a deep blue solution?
++ copper hydroxide
+- lead hydroxide
+- iron(II) hydroxide
+- calcium hydroxide
+:tf Lead hydroxide dissolves in excess ammonium hydroxide. | F
+= It dissolves in excess NaOH only.
+:match Match the ion with the colour of its precipitate with NaOH
+Fe²⁺ = Dirty green
+Fe³⁺ = Reddish brown
+Cu²⁺ = Pale blue
+Zn²⁺ = White gelatinous
+
+@unit mole | Mole concept and stoichiometry | bank: Mole concept and stoichiometry; Mole concept (vapour density); Mole concept (molar volume); Mole concept (percentage composition); Mole concept; Chemical formulae
+@lesson Moles, gas volumes and vapour density
+:card The mole | diagram: chem-mole
+1 **mole** of any substance has **6.022 × 10²³** particles (Avogadro's number).
+$ Moles = mass ÷ molar mass = volume at STP ÷ 22.4 L
+**Avogadro's law**: equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules.
+**Gay-Lussac's law**: gases react in volumes that bear a simple whole-number ratio.
+
+:card Vapour density
+$ Molecular mass = 2 × vapour density
+VD compares the mass of a gas with the mass of the same volume of hydrogen. NH₃ (M = 17) has VD 8.5.
+
+:num Find the molar mass of CO₂ in g (C = 12, O = 16). | 44 | g
+:num What volume (in litres) do 2 moles of a gas occupy at STP? | 44.8 | L
+:num The molecular mass of a gas is 64. What is its vapour density? | 32 | 
+:num How many moles are there in 9 g of water (H = 1, O = 16)? | 0.5 | mol
+= 9 ÷ 18 = 0.5 mol.
+:tf 1 mole of oxygen gas and 1 mole of hydrogen gas occupy the same volume at STP. | T
+
+@lesson Formulae and stoichiometry
+:card Empirical and molecular formula
+The **empirical formula** is the simplest whole-number ratio of atoms. The **molecular formula** = n × empirical formula, where n = molecular mass ÷ empirical formula mass.
+Steps: % → divide by atomic mass → divide by the smallest → round to whole numbers.
+
+:card Percentage composition
+$ % of element = (mass of element in 1 mole ÷ molar mass) × 100
+In CO₂, carbon = 12/44 × 100 = 27.27%.
+
+:num Find the percentage of carbon in CO₂, to one decimal place. | 27.3 | %
+:num The empirical formula of a compound is CH₂ and its molecular mass is 42. Find n. | 3 | 
+= CH₂ = 14, so n = 42/14 = 3. Molecular formula C₃H₆.
+:num In N₂ + 3H₂ → 2NH₃, how many litres of ammonia form from 3 L of hydrogen? | 2 | L
+= Volume ratio H₂ : NH₃ = 3 : 2 (Gay-Lussac's law).
+:mcq The empirical formula of glucose (C₆H₁₂O₆) is
++ CH₂O
+- C₆H₁₂O₆
+- CHO
+- C₂H₄O₂
+
+@unit electrolysis | Electrolysis | bank: Electrolysis
+@lesson Electrolysis and its uses
+:card How electrolysis works | diagram: chem-electrolysis
+An **electrolyte** conducts electricity when molten or dissolved, and is decomposed by it.
+Cations move to the **cathode** (−) and gain electrons: **reduction**. Anions move to the **anode** (+) and lose electrons: **oxidation**.
+$ Molten PbBr₂: Pb at cathode, Br₂ at anode
+Ions lower in the electrochemical series are discharged first.
+
+:card Electroplating and refining
+**Electroplating**: the article is the cathode, the plating metal is the anode, and the electrolyte is a salt of the plating metal. Silver plating uses sodium argentocyanide; nickel plating uses nickel sulphate.
+**Electro-refining** of copper: impure copper is the anode, pure copper the cathode, CuSO₄ the electrolyte.
+
+:mcq During electrolysis, reduction takes place at the
++ cathode
+- anode
+- both electrodes
+- salt bridge
+:mcq In silver plating of a spoon, the spoon is made the
++ cathode
+- anode
+- electrolyte
+- it is not used
+:num In electrolysis of acidified water, what is the ratio of hydrogen to oxygen by volume? Give hydrogen ÷ oxygen. | 2 | 
+:tf Sugar solution is a good electrolyte. | F
+= Sugar does not form ions, so the solution does not conduct.
+:order Order these cations by ease of discharge, easiest first
+Ag⁺
+Cu²⁺
+H⁺
+Na⁺
+
+@section Inorganic Chemistry
+@unit metallurgy | Metallurgy | bank: Metallurgy
+@lesson Extraction of aluminium and alloys
+:card Extracting aluminium | diagram: chem-hall
+1. **Baeyer's process** concentrates bauxite to pure alumina (Al₂O₃).
+2. **Hall–Héroult process**: alumina is dissolved in molten **cryolite** with **fluorspar** and electrolysed. Cryolite lowers the fusion temperature and increases conductivity.
+$ At cathode: Al³⁺ + 3e⁻ → Al
+Oxygen at the anode burns the carbon anodes to CO₂, so they must be replaced often.
+
+:card Common alloys
+$ Brass = Cu + Zn
+$ Bronze = Cu + Sn
+$ Duralumin = Al + Cu + Mg + Mn
+$ Solder = Pb + Sn
+$ Stainless steel = Fe + Cr + Ni + C
+
+:mcq The ore of aluminium is
++ bauxite
+- haematite
+- zinc blende
+- galena
+:mcq Cryolite is added to alumina during electrolysis to
++ lower the fusion temperature and increase conductivity
+- reduce alumina chemically
+- act as the cathode
+- remove silica
+:tf The anodes in the Hall–Héroult process must be replaced periodically. | T
+= They are oxidised by oxygen to carbon dioxide.
+:match Match the alloy with its components
+Brass = Copper and zinc
+Bronze = Copper and tin
+Solder = Lead and tin
+Duralumin = Aluminium, copper, magnesium, manganese
+
+@unit hcl | Study of compounds: hydrogen chloride | bank: Study of compounds: hydrogen chloride
+@lesson Hydrogen chloride and hydrochloric acid
+:card Preparation and properties
+$ NaCl + H₂SO₄ (conc) → NaHSO₄ + HCl (below 200 °C)
+The gas is dried by passing through **concentrated H₂SO₄** and collected by **upward displacement of air** (it is heavier than air).
+The **fountain experiment** shows that HCl is extremely soluble in water.
+With ammonia it forms dense **white fumes** of NH₄Cl.
+
+:mcq Hydrogen chloride gas is dried using
++ concentrated sulphuric acid
+- quicklime
+- phosphorus pentoxide only
+- anhydrous calcium chloride only
+:tf The fountain experiment shows that HCl is highly soluble in water. | T
+:mcq HCl gas and NH₃ gas form
++ dense white fumes of ammonium chloride
+- a brown gas
+- a yellow precipitate
+- no reaction
+
+@unit ammonia | Study of compounds: ammonia | bank: Study of compounds: ammonia
+@lesson Ammonia
+:card Making ammonia | diagram: chem-ammonia
+**Laboratory**: heat NH₄Cl with slaked lime Ca(OH)₂. Dry over **quicklime (CaO)**; collect by **downward displacement of air** (lighter than air).
+**Haber process**:
+$ N₂ + 3H₂ ⇌ 2NH₃ + heat
+Conditions: **iron** catalyst with **molybdenum** promoter, 450–500 °C, about 200 atm.
+
+:card Properties of ammonia
+Ammonia is the only common alkaline gas: it turns moist red litmus blue. It burns in oxygen with a yellowish-green flame, and **reduces hot copper(II) oxide** to copper.
+It cannot be dried with conc. H₂SO₄, P₂O₅ or CaCl₂ because it reacts with them.
+
+:mcq Ammonia is dried using
++ quicklime
+- concentrated sulphuric acid
+- phosphorus pentoxide
+- anhydrous calcium chloride
+:mcq The catalyst in the Haber process is
++ finely divided iron
+- platinum
+- vanadium pentoxide
+- nickel
+:tf Ammonia turns moist red litmus paper blue. | T
+:fill Ammonia is collected by ___ displacement of air. | downward | upward, side, water
+
+@unit nitric | Study of compounds: nitric acid | bank: Study of compounds: nitric acid
+@lesson Nitric acid
+:card Preparation and properties
+**Laboratory**: heat KNO₃ (or NaNO₃) with conc. H₂SO₄ in an **all-glass apparatus**, because nitric acid vapour attacks rubber and cork.
+**Ostwald process**: ammonia is oxidised over **platinum** gauze at about 800 °C to NO, which forms NO₂ and then HNO₃.
+Concentrated nitric acid turns **yellow** on standing because of dissolved NO₂. It is a strong **oxidising agent**.
+
+:mcq Nitric acid is prepared in an all-glass apparatus because
++ its vapour attacks rubber and cork
+- glass is a catalyst
+- it is a gas
+- glass absorbs heat
+:mcq The catalyst used in the Ostwald process is
++ platinum
+- iron
+- vanadium pentoxide
+- nickel
+:tf Concentrated nitric acid looks yellow because of dissolved nitrogen dioxide. | T
+
+@unit sulphuric | Study of compounds: sulphuric acid | bank: Study of compounds: sulphuric acid
+@lesson Sulphuric acid
+:card Contact process | diagram: chem-contact
+$ 2SO₂ + O₂ ⇌ 2SO₃ (V₂O₅ catalyst, 450 °C)
+SO₃ is absorbed in conc. H₂SO₄ to form **oleum** (H₂S₂O₇), which is then diluted. SO₃ is not dissolved directly in water because it forms a dense mist.
+
+:card Properties
+Concentrated H₂SO₄ is a **dehydrating agent** (it chars sugar), a **drying agent** for many gases (not NH₃), and a non-volatile acid used to make volatile acids like HCl and HNO₃.
+Always add acid to water slowly, never water to acid.
+
+:mcq The catalyst in the contact process is
++ vanadium pentoxide
+- iron
+- platinum
+- manganese dioxide
+:mcq When concentrated H₂SO₄ is added to sugar, it acts as a
++ dehydrating agent
+- reducing agent
+- catalyst
+- base
+:tf SO₃ is dissolved directly in water in the contact process. | F
+= It forms a mist; it is absorbed in conc. H₂SO₄ to give oleum.
+:order Order the steps of the contact process
+Burn sulphur to make SO₂
+Oxidise SO₂ to SO₃ over V₂O₅
+Absorb SO₃ in conc. H₂SO₄ to form oleum
+Dilute oleum to get sulphuric acid
+
+@section Organic Chemistry
+@unit organic | Organic chemistry | bank: Organic chemistry; Chemical reactions
+@lesson Hydrocarbons
+:card Homologous series | diagram: chem-organic
+Members of a **homologous series** share the same functional group and general formula, and differ by **CH₂**.
+$ Alkanes CₙH₂ₙ₊₂ (single bonds)
+$ Alkenes CₙH₂ₙ (one double bond)
+$ Alkynes CₙH₂ₙ₋₂ (one triple bond)
+Alkanes are saturated and give **substitution** reactions. Alkenes and alkynes are unsaturated and give **addition** reactions; they **decolourise bromine water**.
+
+:card Isomers and naming
+**Isomers** have the same molecular formula but different structures. Butane C₄H₁₀ has two: n-butane and isobutane (2-methylpropane).
+IUPAC prefixes: meth 1, eth 2, prop 3, but 4, pent 5.
+
+:mcq The general formula of alkenes is
++ CₙH₂ₙ
+- CₙH₂ₙ₊₂
+- CₙH₂ₙ₋₂
+- CₙHₙ
+:mcq Which compound decolourises bromine water?
++ ethene
+- methane
+- ethane
+- propane
+:num How many hydrogen atoms are there in a molecule of the alkane with 5 carbon atoms? | 12 | 
+= C₅H₁₂ from CₙH₂ₙ₊₂.
+:tf Successive members of a homologous series differ by CH₂. | T
+
+@lesson Alcohols and carboxylic acids
+:card Functional groups
+$ Alcohol: −OH (ethanol C₂H₅OH)
+$ Aldehyde: −CHO
+$ Carboxylic acid: −COOH (ethanoic acid CH₃COOH)
+**Ethanoic acid** (acetic acid) is a weak acid; vinegar is about 5% acetic acid. Pure acetic acid freezes at 16.6 °C as **glacial acetic acid**.
+$ Ethanol + ethanoic acid → ethyl ethanoate (ester) + water
+This is **esterification**, catalysed by conc. H₂SO₄. Esters have a fruity smell.
+
+:mcq The functional group of a carboxylic acid is
++ −COOH
+- −OH
+- −CHO
+- −CO−
+:fill The reaction of an alcohol with a carboxylic acid is called ___ . | esterification | hydrogenation, cracking, substitution
+:match Match the compound with its functional group
+Ethanol = −OH
+Ethanal = −CHO
+Ethanoic acid = −COOH
+:tf Vinegar is a dilute solution of acetic acid. | T

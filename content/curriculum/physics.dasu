@@ -5,6 +5,7 @@ paper: Science Paper 1
 code: 521
 color: #A560E8
 group: core
+order: 2
 blurb: Forces, light, sound, electricity and the nucleus
 
 @section Mechanics

@@ -116,7 +116,7 @@ function finishQ(file, q, items) {
     if (!q.q.includes('___')) err(file, ln, 'fill needs ___');
     if (q.o.length < 3) err(file, ln, 'fill needs 2+ distractors');
   } else if (q.t === 'num') {
-    if (q.a == null || isNaN(Number(q.a))) err(file, ln, 'num answer must be numeric');
+    if (q.a == null || (isNaN(Number(q.a)) && !/^-?\d+(\.\d+)?\/\d+(\.\d+)?$/.test(q.a))) err(file, ln, 'num answer must be numeric');
   } else if (q.t !== 'tf') {
     err(file, ln, `unknown block :${q.t}`);
     return null;
@@ -146,7 +146,9 @@ function bankFor(subjectName, units) {
   return out;
 }
 
-const files = fs.existsSync(srcDir) ? fs.readdirSync(srcDir).filter((f) => f.endsWith('.dasu')).sort() : [];
+const files = (fs.existsSync(srcDir) ? fs.readdirSync(srcDir).filter((f) => f.endsWith('.dasu')) : [])
+  .map((f) => ({ f, o: Number((fs.readFileSync(path.join(srcDir, f), 'utf8').match(/^order:\s*(\d+)/m) || [0, 99])[1]) }))
+  .sort((a, b) => a.o - b.o || a.f.localeCompare(b.f)).map((x) => x.f);
 const catalog = { version: 0, generated: new Date().toISOString().slice(0, 10), subjects: [] };
 let totals = { lessons: 0, cards: 0, authored: 0, bank: 0 };
 for (const f of files) {
