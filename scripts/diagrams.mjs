@@ -121,6 +121,15 @@ D['phy-moment'] = () => {
     chip(110, 50, 'Moment = F × d', C.greenL, C.greenD, 16)
   );
 };
+D['phy-induction'] = () => svg(
+  [160, 176, 192, 208, 224, 240].map((x) => pa(`M ${x} 68 A 9 24 0 1 1 ${x} 116 A 9 24 0 1 1 ${x} 68`, 'none', C.orange, 4)).join('') +
+  rc(30, 76, 50, 28, C.sky, 6) + rc(80, 76, 50, 28, C.red, 6) + tx(55, 95, 'S', { c: '#fff', size: 14 }) + tx(105, 95, 'N', { c: '#fff', size: 14 }) +
+  ar(60, 130, 120, 130, C.ink, 3) + tx(90, 150, 'move in', { size: 12, c: C.soft }) +
+  ln(240, 116, 280, 116, C.ink, 3) + ln(280, 116, 280, 90, C.ink, 3) + ln(280, 90, 320, 90, C.ink, 3) + ln(160, 116, 150, 116, C.ink, 3) + ln(150, 116, 150, 190, C.ink, 3) + ln(150, 190, 320, 190, C.ink, 3) + ln(320, 90, 320, 150, C.ink, 3) + ln(320, 190, 320, 170, C.ink, 3) +
+  ci(320, 160, 22, C.goldL, C.ink, 3) + ln(320, 160, 332, 146, C.red, 3) + tx(352, 166, 'G', { size: 13 }) +
+  chip(200, 32, 'Changing flux induces a current', C.purpleL, C.purpleD, 13) +
+  tx(200, 230, 'Lenz: the near face becomes N and repels the magnet', { size: 12, c: C.soft })
+);
 D['phy-couple'] = () => svg(
   ci(200, 120, 70, C.skyL, C.sky, 3) + ci(200, 120, 6, C.ink) + ln(130, 120, 270, 120, C.ink, 3, '3 7') +
   ar(270, 120, 270, 40, C.red, 4) + ar(130, 120, 130, 200, C.red, 4) + tx(286, 50, 'F', { a: 'start' }) + tx(112, 200, 'F', { a: 'end' }) +

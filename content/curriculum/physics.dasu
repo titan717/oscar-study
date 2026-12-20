@@ -234,7 +234,7 @@ Energy conversions: **electric motor** (electrical → mechanical), **loudspeake
 Energy can **neither be created nor destroyed**; it only changes from one form to another. The **total energy** of an isolated system stays constant.
 For a body moving under gravity alone (no friction), **mechanical energy** = PE + KE stays the same.
 
-:card A freely falling body
+:card A freely falling body | diagram: phy-energy
 Take a ball of mass m dropped from height h.
 **At the top**: PE = mgh, KE = 0, total = mgh.
 **Halfway down**: PE = mgh/2, KE = mgh/2, total = mgh.
@@ -1137,7 +1137,7 @@ Loudspeaker = Electrical to sound
 Microphone = Sound to electrical
 
 @lesson Electromagnetic induction: Faraday and Lenz
-:card Faraday's experiment
+:card Faraday's experiment | diagram: phy-induction
 Move a **magnet into a coil** joined to a galvanometer: the needle **deflects**. Hold it still: **no deflection**. Pull it out: the needle deflects the **other way**.
 A current is **induced** whenever the **magnetic flux** linked with a coil **changes**. This is **electromagnetic induction**.
 
