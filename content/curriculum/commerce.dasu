@@ -23,6 +23,49 @@ Place = Distribution channel
 Promotion = Advertising
 :tf Advertising is a paid form of non-personal promotion. | T
 
+@lesson Marketing vs sales, pricing and sales promotion
+:card Marketing vs selling
+**Marketing** begins **before production** (finding customer needs) and continues **after the sale** (service, feedback); focus on **customer satisfaction**; long-term.
+**Selling** begins **after production**; focus on converting the product into **cash**; short-term.
+**Objectives of marketing**: **satisfy customers**, increase **sales and market share**, earn **profit**, build **goodwill** and brand image, create demand for new products.
+
+:card Products, services and pricing
+A **product** is tangible; a **service** is **intangible**, inseparable from the provider, **perishable** and variable.
+**Factors affecting price**: **cost** of production, **demand**, **competition**, government **regulations**, marketing **objectives**, customers' paying capacity.
+**Pricing methods**: **cost-plus** (cost + margin), **competitive** pricing, **penetration** pricing (low price to enter a market), **skimming** (high introductory price for new products), **psychological** pricing (₹99).
+
+:card Advertising, publicity and sales promotion
+**Advertising**: **paid**, non-personal communication by an identified sponsor.
+**Publicity**: **unpaid** news coverage about a firm or product; not controlled by the firm.
+**Sales promotion**: short-term **incentives** to boost sales: **free samples**, **discounts**, **buy one get one**, **coupons**, **contests**, **exchange offers**, **premiums** (free gift with product).
+
+:mcq Marketing begins
++ before production
+- after production
+- only after the sale
+- with packaging
+:mcq A low introductory price to capture the market is
++ penetration pricing
+- skimming pricing
+- cost-plus pricing
+- psychological pricing
+:mcq Pricing a product at ₹499 instead of ₹500 is
++ psychological pricing
+- penetration pricing
+- skimming
+- cost-plus pricing
+:mcq Unpaid news coverage of a product is
++ publicity
+- advertising
+- sales promotion
+- personal selling
+:mcq "Buy one get one free" is a technique of
++ sales promotion
+- publicity
+- logistics
+- recruitment
+:tf Services are intangible. | T
+
 @unit consumer | Consumer protection | 
 @lesson Rights of consumers
 :card Consumer Protection Act, 2019
@@ -133,6 +176,88 @@ Contribution = Insurers share the loss
 Causa proxima = Nearest cause decides
 :tf Marine insurance is a type of general insurance. | T
 
+@lesson Central bank, online banking and financial frauds
+:card Central bank vs commercial bank
+**Central bank** (RBI): **apex** bank; **issues currency**; banker to the **government** and to **banks**; **controls credit**; **not profit-oriented**; does not deal with the public directly.
+**Commercial bank**: accepts **deposits** and gives **loans** to the public; aims at **profit**; works under RBI control.
+
+:card Online banking
+**NEFT** (National Electronic Funds Transfer): transfers are settled in **half-hourly batches**; available **24×7**; no minimum amount.
+**RTGS** (Real Time Gross Settlement): **real-time**, one by one; for large sums (minimum **₹2 lakh**); 24×7.
+**IMPS** (Immediate Payment Service): **instant** transfer 24×7 through mobile or net banking, including holidays.
+**Mobile wallets**: apps that store money for quick payments (Paytm, PhonePe). **ATMs** give cash anytime; **debit cards** draw from your own account; **credit cards** let you **buy now, pay later** within a limit.
+
+:card Card precautions and financial frauds
+**Precautions**: never share **PIN, CVV or OTP**; cover the keypad; check ATMs for **skimmers**; use only secure (https) sites; **block a lost card** at once; check SMS alerts and statements.
+**Frauds**: **credit card fraud** (unauthorised use of card details); **false accounting** (manipulating records to hide losses or steal); **insurance fraud** (false or exaggerated claims); **intellectual property fraud** (piracy, counterfeits, using patents or trademarks without permission); **internet and cyber fraud** (phishing emails, fake websites, hacking).
+
+:mcq Transfers settled in half-hourly batches use
++ NEFT
+- RTGS
+- IMPS
+- cheques
+:mcq RTGS is mainly used for
++ large-value real-time transfers
+- transfers under ₹1,000 only
+- cash withdrawals
+- buying shares
+:mcq A card that lets you buy now and pay later is a
++ credit card
+- debit card
+- ATM card only
+- passbook
+:mcq Fake emails asking for bank passwords are an example of
++ phishing, a cyber fraud
+- false accounting
+- insurance fraud
+- trade credit
+:mcq Selling pirated software is
++ intellectual property fraud
+- credit card fraud
+- false accounting
+- insurance fraud
+:tf A central bank aims mainly at earning profit. | F
+
+@lesson Principles and types of insurance
+:card Principles
+**Utmost good faith**: both parties must disclose all **material facts** honestly.
+**Insurable interest**: the insured must suffer a **financial loss** if the subject matter is damaged.
+**Indemnity**: compensation only up to the **actual loss**; no profit from insurance (does **not apply to life insurance**).
+**Contribution**: if insured with several insurers, they **share** the loss.
+**Subrogation**: after paying the claim, the insurer gets the **rights** of the insured over the damaged property.
+**Causa proxima**: loss is paid only if the **nearest cause** is an insured risk.
+**Mitigation of loss**: the insured must try to **reduce** the loss.
+
+:card Life and general insurance
+**Life insurance**: a contract to pay a sum on **death** or at **maturity**; it is a contract of assurance, not indemnity. Types: whole life, endowment, term.
+**General insurance**: **fire** insurance (loss by fire), **marine** insurance (**hull, cargo, freight**), **health** insurance (medical costs), **motor** insurance (third-party cover is compulsory).
+
+:mcq The principle under which the insurer takes over the insured's rights after paying a claim is
++ subrogation
+- contribution
+- indemnity
+- utmost good faith
+:mcq Indemnity does not apply to
++ life insurance
+- fire insurance
+- marine insurance
+- motor insurance
+:mcq Hiding a heart disease when buying a policy violates
++ utmost good faith
+- subrogation
+- causa proxima
+- contribution
+:mcq Marine insurance covering the ship itself is
++ hull insurance
+- cargo insurance
+- freight insurance
+- fire insurance
+:match Match the principle with its meaning
+Insurable interest = Financial loss if damaged
+Contribution = Insurers share the loss
+Causa proxima = Nearest cause of loss
+Mitigation = Insured must reduce loss
+
 @section Business Organisation
 @unit stakeholders | Commercial organisations and stakeholders | 
 @lesson Stakeholders and their interests
@@ -200,6 +325,57 @@ Methods: **on-the-job** (apprenticeship, job rotation, coaching) and **off-the-j
 - demotion
 - vestibule training
 
+@lesson Sources of recruitment, selection steps and training methods
+:card Internal vs external recruitment
+**Internal sources**: **promotion**, **transfer**, re-employing ex-employees. **Merits**: motivates staff, cheaper and quicker, the candidate is already known, little training needed. **Demerits**: limited choice, **no fresh talent**, jealousy among staff.
+**External sources**: **advertisement**, **employment exchanges**, **campus recruitment**, **placement agencies**, **walk-ins**, recommendations, online job portals. **Merits**: wide choice, **fresh talent** and ideas. **Demerits**: costly, time-consuming, may demotivate existing staff, risk of a wrong choice.
+
+:card Steps in selection
+1. **Receiving applications** and screening.
+2. **Selection tests**: **intelligence**, **aptitude**, **trade/skill**, **personality** and **interest** tests.
+3. **Interview**.
+4. **Checking references** and background.
+5. **Medical examination**.
+6. **Final selection** and **appointment letter**.
+7. **Placement** and **induction** (introducing the employee to the job and the organisation).
+
+:card Methods of training
+**On-the-job**: **job rotation**, **coaching**, **apprenticeship**, **internship**: learning while working on real tasks.
+**Off-the-job**: **vestibule training** (a model workplace set up away from the actual floor), **lectures and conferences**, **case studies**, **role play**, **computer-based / e-learning**.
+**Importance**: higher **productivity**, fewer **accidents**, less wastage, better **morale**, prepares staff for **promotion**.
+
+:mcq Promotion is a source of
++ internal recruitment
+- external recruitment
+- selection test
+- off-the-job training
+:mcq Campus recruitment is a source of
++ external recruitment
+- internal recruitment
+- induction
+- job rotation
+:mcq A test of a candidate's potential to learn a skill is
++ an aptitude test
+- a trade test
+- a medical test
+- an interest test
+:mcq Training in a model workplace set up separately is
++ vestibule training
+- apprenticeship
+- job rotation
+- coaching
+:mcq Introducing a new employee to the organisation is
++ induction
+- recruitment
+- selection
+- promotion
+:order Arrange the selection steps
+Screening applications
+Selection tests
+Interview
+Medical examination
+Appointment letter
+
 @section Capital and Accounting
 @unit capital | Sources of finance | 
 @lesson Owned and borrowed funds
@@ -255,6 +431,38 @@ Cash from sales = Revenue receipt
 Loan from bank = Capital receipt
 :tf Revenue expenditure is shown in the Profit and Loss Account. | T
 
+@lesson Receipts and deferred revenue expenditure
+:card Capital and revenue receipts
+**Capital receipts**: non-recurring; from **sale of fixed assets**, **capital introduced** by the owner, **loans** raised, issue of shares. They change the capital structure.
+**Revenue receipts**: recurring; from normal business: **sales**, **commission received**, **interest and rent received**, discount received. They go to the **Profit and Loss** side.
+
+:card Capital vs revenue expenditure
+**Capital expenditure**: buys or improves **fixed assets**; benefit lasts **several years**; shown in the **balance sheet**. Examples: buying machinery, **installation** charges, building extension.
+**Revenue expenditure**: for the **day-to-day** running; benefit within the **year**; charged to the **Trading or P&L account**. Examples: wages, salaries, rent, repairs.
+**Deferred revenue expenditure**: a **large revenue expense** whose benefit lasts **several years**, so it is **written off over 3 to 5 years**. Example: a **heavy advertising campaign** to launch a new product.
+
+:mcq Money received from selling an old machine is a
++ capital receipt
+- revenue receipt
+- revenue expenditure
+- deferred expenditure
+:mcq Installation charges of new machinery are
++ capital expenditure
+- revenue expenditure
+- deferred revenue expenditure
+- a revenue receipt
+:mcq A heavy advertising campaign to launch a new product is
++ deferred revenue expenditure
+- capital receipt
+- revenue receipt
+- fixed cost only
+:mcq Commission received is a
++ revenue receipt
+- capital receipt
+- capital expenditure
+- liability
+:tf Revenue expenditure is shown in the balance sheet. | F
+
 @unit final-accounts | Trial balance and final accounts | 
 @lesson From ledger to final accounts
 :card Trial balance
@@ -297,6 +505,41 @@ A **cash book** is both a journal and a ledger for cash.
 - not allowed to keep records
 - given unlimited cash
 :tf The cash book always shows a debit balance or nil for cash. | T
+
+@lesson Worked example: final accounts with closing stock
+:card The trial balance
+Opening stock ₹10,000; Purchases ₹50,000; Wages ₹5,000; Carriage inwards ₹1,000; Sales ₹90,000; Salaries ₹8,000; Rent ₹4,000; Advertisement ₹2,000; Commission received ₹1,000. **Adjustment**: closing stock ₹12,000.
+
+:card Trading Account
+**Debit**: opening stock, purchases, wages, carriage inwards = 10,000 + 50,000 + 5,000 + 1,000 = **₹66,000**.
+**Credit**: sales + closing stock = 90,000 + 12,000 = **₹1,02,000**.
+**Gross profit** = 1,02,000 − 66,000 = **₹36,000**.
+Direct expenses (wages, carriage inwards) go to the Trading Account.
+
+:card Profit and Loss Account and Balance Sheet
+**P&L Credit**: gross profit 36,000 + commission received 1,000 = 37,000.
+**P&L Debit**: salaries 8,000 + rent 4,000 + advertisement 2,000 = 14,000.
+**Net profit** = 37,000 − 14,000 = **₹23,000**.
+**Balance Sheet**: net profit is **added to capital** on the liabilities side; **closing stock** is shown as a **current asset**.
+Remember: closing stock appears **twice**: credit of the Trading Account and assets side of the Balance Sheet.
+
+:num Opening stock ₹8,000, purchases ₹40,000, wages ₹2,000, sales ₹65,000, closing stock ₹10,000. Find gross profit. | 25000 | ₹
+:num Gross profit ₹30,000, rent ₹5,000, salaries ₹9,000, interest received ₹1,000. Find net profit. | 17000 | ₹
+:mcq Carriage inwards is shown in the
++ Trading Account
+- Profit and Loss Account
+- Balance Sheet only
+- Cash book only
+:mcq Closing stock given as an adjustment appears in the
++ Trading Account and Balance Sheet
+- P&L Account only
+- Trial balance only
+- Cash book
+:mcq Net profit is added to
++ capital
+- creditors
+- closing stock
+- sales
 
 @section Advertising and Selling
 @unit advertising | Advertising and sales promotion | 
@@ -347,6 +590,241 @@ Contest = Win a car by answering
 - fix the salaries of salesmen
 - prepare the balance sheet
 - pay taxes
+
+@section Logistics, E-commerce and Environment
+@unit logistics | Logistics, transport and warehousing | 
+@lesson Logistics and modes of transport
+:card Logistics
+**Logistics** is the planning and control of the **flow of goods** (and information) from the point of origin to the point of **consumption**, at the right time, place and cost.
+**Classification**: **inbound** logistics (raw materials coming in from suppliers), **outbound** logistics (finished goods going out to customers), **reverse** logistics (returns, repairs, recycling), and **third-party** logistics (outsourced to specialists).
+Its parts are **transportation, warehousing, inventory, packaging** and **insurance**.
+
+:card Road and rail
+**Road**: **merits**: **door-to-door** service, **flexible** routes and timing, cheap for **short distances**, good for **perishables**, reaches **remote** areas. **Demerits**: slow and costly over long distances; **accidents**; affected by weather; unsuitable for **bulky** goods.
+**Rail**: **merits**: cheap for **bulky goods** over **long distances**, safe, large capacity, less affected by weather. **Demerits**: **rigid** routes and timings, no door-to-door service, needs huge investment, unsuitable for short distances.
+
+:card Air and water
+**Air**: **merits**: **fastest**, useful for **urgent, light and costly** goods, reaches inaccessible places, no need for roads. **Demerits**: **most expensive**, small capacity, affected by weather, risk of accidents.
+**Water**: **merits**: **cheapest** for heavy and bulky goods, huge capacity, main mode for **international trade**. **Demerits**: **slow**, limited to routes with water, risk of **sea perils**, seasonal for rivers.
+
+:mcq Returning defective goods to the seller is part of
++ reverse logistics
+- inbound logistics
+- outbound logistics
+- third-party logistics
+:mcq The fastest mode of transport is
++ air
+- rail
+- road
+- water
+:mcq Door-to-door service is a merit of
++ road transport
+- rail transport
+- air transport
+- ocean transport
+:mcq The cheapest mode for bulky goods in international trade is
++ water transport
+- air transport
+- road transport
+- pipeline
+:tf Rail transport has rigid routes and timings. | T
+
+@lesson Warehousing: importance and types
+:card Importance
+**Warehousing** is the **storage** of goods from the time of production until they are needed.
+1. **Storage** of goods produced in advance or seasonally.
+2. **Price stabilisation**: releasing goods when supply is short.
+3. **Risk bearing**: goods are protected against theft, fire and damage.
+4. **Financing**: a **warehouse receipt** can be pledged with banks for a loan.
+5. **Processing**: grading, **packing** and labelling.
+6. Bridges the **time gap** between production and consumption (time utility).
+
+:card Types
+**Private** warehouses: owned by a business for its own goods.
+**Public** warehouses: open to anyone for a rent; licensed by the government.
+**Government** warehouses: run by the state (Central Warehousing Corporation, FCI).
+**Bonded** warehouses: store **imported goods** until **customs duty** is paid; goods can be sold or re-exported from there.
+**Cooperative** warehouses: run by cooperative societies for members.
+**Cold storage**: for **perishables** like fruit, vegetables and medicines.
+
+:mcq Imported goods are kept until customs duty is paid in a
++ bonded warehouse
+- private warehouse
+- cold storage
+- cooperative warehouse
+:mcq A warehouse receipt helps the trader to
++ get a loan from a bank
+- avoid tax
+- advertise
+- transport goods
+:mcq Warehousing creates
++ time utility
+- place utility
+- form utility
+- possession utility only
+:tf A public warehouse can be used by anyone on payment of rent. | T
+
+@unit ecommerce | E-commerce and ERP | 
+@lesson E-tailing, e-marketing, e-security and ERP
+:card E-commerce terms
+**E-commerce**: buying and selling goods and services over the **internet**.
+**E-tailing**: **online retail** to consumers through websites and apps (Amazon, Flipkart). **Merits**: shop 24×7, wide choice, home delivery, price comparison. **Demerits**: cannot touch the product, delivery delays, fraud risk.
+**E-advertising**: ads on websites, search engines, social media and email; can be **targeted** and measured.
+**E-marketing**: using digital channels (email, social media, SEO) to market products.
+
+:card E-security
+Protecting online transactions and data from **hacking, fraud and theft**. Methods: **strong passwords**, **encryption**, **SSL/https** websites, **firewalls**, **antivirus**, **digital signatures**, **two-factor authentication (OTP)**.
+
+:card ERP
+**Enterprise Resource Planning** is **integrated software** that links all departments (finance, HR, production, purchase, sales and inventory) through **one common database**.
+**Benefits**: real-time information, better **coordination**, less duplication of work, faster decisions, lower costs. Examples: SAP, Oracle.
+
+:mcq Selling to consumers through a website is
++ e-tailing
+- e-security
+- ERP
+- outbound logistics
+:mcq Software that integrates all departments using one database is
++ ERP
+- NEFT
+- SSL
+- a firewall
+:mcq Which is an e-security measure?
++ two-factor authentication
+- sharing OTPs
+- using simple passwords
+- disabling antivirus
+:tf A demerit of e-tailing is that the buyer cannot touch the product before buying. | T
+
+@unit industrial | Industrial relations and social security | 
+@lesson Trade unions and social security
+:card Industrial relations and trade unions
+**Industrial relations** are the relations between **management and workers**. Good relations bring industrial **peace**, higher **productivity**, fewer **strikes and lockouts**, and higher morale.
+A **trade union** is a voluntary association of workers formed to **protect their interests**.
+**Functions**: **collective bargaining** for wages and benefits; improving **working conditions**; protecting jobs; **welfare** (education, medical help, recreation); **legal aid**; worker **participation** in management; promoting industrial peace.
+
+:card Social security
+**Provident Fund (PF)**: the employee and the employer each contribute a share (**12%** of basic pay and DA) every month; the worker gets a **lump sum** with interest on retirement, and can take **advances** for needs like housing or marriage.
+**Gratuity** (Payment of Gratuity Act, **1972**): a lump sum paid on leaving after at least **5 years** of continuous service, at **15 days' wages for each completed year**.
+**National Pension System (NPS)**: a **contributory pension** scheme regulated by **PFRDA**; contributions are invested; at **60**, at least **40%** must buy an **annuity** (monthly pension) and the rest can be withdrawn.
+
+:mcq Negotiation between union and management on wages is called
++ collective bargaining
+- lockout
+- recruitment
+- induction
+:mcq Gratuity is generally paid after at least
++ 5 years of continuous service
+- 1 year
+- 10 years
+- 20 years
+:mcq The NPS is regulated by
++ PFRDA
+- SEBI
+- RBI
+- IRDAI
+:mcq In the Provident Fund
++ both employee and employer contribute
+- only the government contributes
+- only the employer contributes
+- no interest is paid
+:tf Good industrial relations reduce strikes and lockouts. | T
+
+@unit costs | Costs, budgeting and capital market | 
+@lesson Costs and budgeting
+:card Classification of costs
+**Fixed costs** stay the **same** whatever the output (rent, salaries, insurance).
+**Variable costs** change in **direct proportion** to output (raw materials, packing, power used in production).
+**Semi-variable costs** have a **fixed part** and a **variable part** (electricity, telephone bills).
+**Direct costs** can be **traced** to a product (raw material, direct wages). **Indirect costs** (overheads) cannot (office rent, advertising).
+
+:card Budgeting
+A **budget** is a **financial plan** expressed in figures for a future period.
+**Objectives**: **planning**, **coordination** of departments, **control** of costs by comparing actual with budget, fixing **responsibility**, motivating staff.
+**Types**: sales budget, production budget, **cash budget**, purchase budget, **capital expenditure budget**, master budget.
+
+:mcq Rent of the factory is a
++ fixed cost
+- variable cost
+- semi-variable cost
+- direct cost
+:mcq A telephone bill with a fixed rental and a call charge is a
++ semi-variable cost
+- fixed cost
+- variable cost
+- direct cost
+:mcq Raw material used in a product is a
++ direct and variable cost
+- fixed and indirect cost
+- semi-variable cost
+- overhead
+:mcq Comparing actual results with the budget helps in
++ control
+- recruitment
+- logistics
+- advertising
+:tf Variable costs change in proportion to output. | T
+
+@lesson Capital market, shares, debentures and short-term finance
+:card Capital market
+The **capital market** is the market for **long-term funds**. The **primary market** deals in **new issues** (IPO); the **secondary market** (stock exchanges like **BSE and NSE**) deals in **existing** securities. **SEBI** regulates it.
+
+:card Shares and debentures
+**Equity shares**: owners' capital; **voting rights**; dividend **not fixed** and paid **after** preference shareholders; bear the **highest risk**.
+**Preference shares**: **fixed** rate of dividend; **priority** in dividend and in return of capital; usually **no voting** rights.
+**Debentures**: **borrowed** capital; holders are **creditors**; get **fixed interest** whether or not there is profit; usually **secured** on assets; repaid after a fixed period.
+
+:card Short-term sources of finance
+**Trade credit** (buying on credit from suppliers), **bank overdraft**, **cash credit**, **discounting bills of exchange**, **public deposits**, **commercial paper**, **customer advances** and **factoring** (selling receivables).
+
+:mcq Debenture holders are
++ creditors of the company
+- owners of the company
+- managers
+- preference shareholders
+:mcq Preference shareholders get
++ a fixed rate of dividend with priority
+- unlimited voting rights
+- interest whether or not there is profit
+- the last claim on profits
+:mcq New issues of shares are traded in the
++ primary market
+- secondary market
+- money market
+- commodity market
+:mcq Which is a short-term source of finance?
++ trade credit
+- equity shares
+- debentures for 10 years
+- retained earnings over decades
+:tf SEBI regulates the capital market in India. | T
+
+@unit environment-com | Government initiatives in environment protection | 
+@lesson Environment (Protection) Act and the CPCB
+:card Environment (Protection) Act, 1986
+Passed after the **Bhopal gas tragedy** (1984); an **umbrella law** to protect and improve the environment.
+**Features**: empowers the **Central Government** to take all measures to protect the environment; lay down **standards** for **emission and discharge** of pollutants; **restrict** industries in certain areas; lay down procedures for **handling hazardous substances**; **inspect** premises and take **samples**; order **closure** or stop **power and water** supply to polluting units; **penalties** for violations; citizens can also complain.
+
+:card Central Pollution Control Board (CPCB)
+Set up in **1974** under the **Water Act**; also works under the Air Act.
+**Functions**: **advise** the Central Government on pollution; plan **nationwide programmes** to prevent and control pollution; **coordinate** the State Pollution Control Boards; lay down **standards** for air and water quality; collect and **publish data**; **research** and **training**; **mass awareness** campaigns.
+
+:mcq The Environment (Protection) Act was passed in
++ 1986
+- 1974
+- 1972
+- 2019
+:mcq The Act was passed after the
++ Bhopal gas tragedy
+- Chernobyl disaster
+- Kerala floods
+- Delhi smog
+:mcq The CPCB coordinates the work of
++ State Pollution Control Boards
+- commercial banks
+- trade unions
+- stock exchanges
+:tf The CPCB sets standards for air and water quality. | T
 
 @section Board Booster
 @unit booster-com | Most likely board questions | 
