@@ -179,3 +179,300 @@ Durgapur = United Kingdom
 - burning waste
 - sorting waste
 - dumping in the sea
+
+@board topo
+:mcq A dry stream bed on a toposheet is shown by
++ broken blue or brown lines with dots of sand
+- continuous blue lines
+- black dotted lines
+- red lines
+:mcq An area with a dendritic drainage pattern and scattered settlements most likely has
++ an uneven, rugged surface
+- a flat plain with canals
+- a desert with sand dunes only
+- a coastal plain
+:num On a 1 : 50,000 map, two places are 6.5 cm apart. The actual distance in km is | 3.25 | km
+:mcq The contour interval on a 1 : 50,000 Survey of India toposheet is usually
++ 20 m
+- 5 m
+- 100 m
+- 50 m
+:mcq A "tank" with a "bund" on a toposheet indicates
++ water stored for irrigation in a rocky, rain-deficient area
+- a river delta
+- an oil reservoir
+- a canal from a perennial river
+:tf A triangulated height is marked with a small triangle and a number in black. | T
+@board climate
+:mcq Give the reason: Mumbai receives more rain than Pune in the monsoon.
++ Mumbai lies on the windward side and Pune on the leeward side of the Western Ghats
+- Pune is closer to the sea
+- Pune lies at a lower altitude
+- Mumbai is in the rain shadow
+:mcq Give the reason: Rainfall decreases from east to west in the northern plains.
++ the Bay of Bengal branch loses moisture as it moves westward
+- the Arabian Sea branch moves eastward
+- the Himalayas block the winds in the east
+- the west is closer to the sea
+:mcq Give the reason: The Coromandel coast is dry in June to September.
++ it lies in the rain shadow of the Western Ghats and the winds blow parallel to the coast
+- the north-east monsoon blows then
+- it receives the loo
+- it is too far north
+:mcq The weather phenomenon in which the monsoon fails to bring rain for weeks is called
++ a break in the monsoon
+- the burst of the monsoon
+- October heat
+- a western disturbance
+:mcq Which factor makes the climate of Delhi extreme?
++ its distance from the sea
+- its high altitude
+- its location south of the Tropic of Cancer
+- the Western Ghats
+:tf Western disturbances originate over the Mediterranean region. | T
+:order Arrange the monsoon events in the order they happen in a year
+Hot season low pressure over north-west India
+Burst of the monsoon in Kerala
+Monsoon covers the whole country
+October heat and retreat
+@board soils
+:mcq Give the reason: Black soil does not need much irrigation.
++ it is clayey and retains moisture for a long time
+- it is rich in nitrogen
+- it is sandy and porous
+- it is renewed every year by floods
+:mcq Give the reason: Laterite soil is not very fertile.
++ heavy rain leaches away soluble nutrients
+- it is formed by river deposits
+- it is rich in humus
+- it contains too much lime
+:mcq Which practice is best to control soil erosion on steep hill slopes?
++ terrace farming
+- shifting cultivation
+- ploughing up and down the slope
+- overgrazing
+:mcq The soil that covers the largest area in India is
++ alluvial soil
+- black soil
+- red soil
+- laterite soil
+:mcq The black colour of regur is due to
++ titaniferous magnetite and iron
+- iron oxide only
+- humus
+- aluminium oxide
+:tf Bhangar is more fertile than khadar. | F
+:match Match the soil with a crop
+Black = Cotton
+Laterite = Cashew
+Alluvial = Rice
+Red = Millets
+@board vegetation
+:mcq Give the reason: Tropical evergreen forests are not commercially exploited.
++ trees grow densely in mixed stands and the area lacks transport
+- they have no hardwood
+- they shed all their leaves in summer
+- they grow only in deserts
+:mcq Give the reason: Trees of thorn forests have long roots.
++ to reach water deep under the ground
+- to fix nitrogen
+- to breathe in tidal mud
+- to support tall trunks in storms
+:mcq Mangrove trees can survive in salty, flooded mud because they have
++ breathing roots
+- thorns
+- needle-like leaves
+- very thick bark
+:mcq The forests with the most commercial value in India are
++ tropical deciduous
+- tropical evergreen
+- alpine
+- tidal
+:tf Social forestry means planting trees on public and community land. | T
+:mcq Montane forests have trees like deodar and pine because
++ temperature falls with altitude
+- rainfall is above 300 cm
+- the soil is saline
+- they are near the sea
+@board water
+:mcq State one disadvantage of drip irrigation.
++ high initial cost of pipes and emitters
+- it wastes a lot of water
+- it causes waterlogging
+- it increases salinity of soil
+:mcq State one advantage of sprinkler irrigation over flooding.
++ it can be used on uneven and sandy land with less water
+- it needs no power
+- it is the cheapest method for poor farmers
+- it is not affected by wind
+:mcq Give the reason: Tank irrigation is common in peninsular India.
++ the hard rocky surface has natural hollows and little ground water seeps in
+- rivers there are perennial
+- the plains are alluvial
+- it rains all the year
+:mcq Give the reason: Canal irrigation is most developed in the northern plains.
++ rivers are perennial and the land is flat and soft
+- the land is rocky
+- ground water is absent
+- the rivers are seasonal
+:mcq One disadvantage of canal irrigation is
++ waterlogging and salinity of soil
+- it is very costly per farmer to dig
+- it works only in deserts
+- it lowers the water table sharply
+:mcq Over-use of tube wells in Punjab has led to
++ a falling water table
+- waterlogging everywhere
+- more surface water
+- increased rainfall
+:tf Rainwater harvesting helps recharge ground water. | T
+:match Match the irrigation method with a feature
+Drip = Water reaches the roots drop by drop
+Sprinkler = Water sprayed like rain
+Canal = Needs a perennial river
+Tank = Stores rainwater in hollows
+@board minerals
+:mcq Give the reason: Most steel plants are located in the Chota Nagpur plateau region.
++ iron ore and coal are found close together
+- it has the largest ports
+- it is a desert
+- it has perennial rivers only
+:mcq Give the reason: Bituminous coal is used in steel making.
++ it can be converted into coke
+- it has the lowest carbon
+- it is found only in Assam
+- it is brown in colour
+:mcq Give the reason: Aluminium is used to make aircraft.
++ it is light and strong
+- it is heavy and cheap
+- it rusts easily
+- it is a poor conductor
+:mcq Name the source that gives both fuel and manure.
++ biogas
+- coal
+- nuclear power
+- wind energy
+:mcq Give the reason: Wind energy is not a dependable source everywhere.
++ wind does not blow steadily at the same speed
+- it causes air pollution
+- it produces radioactive waste
+- it needs coal
+:mcq The Hirakud dam is important because it
++ controls floods in the Mahanadi delta
+- supplies water to Punjab
+- is built on the Sutlej
+- is a nuclear plant
+:tf Mumbai High is an offshore oil field. | T
+@board agriculture
+:mcq Give the reason: Tea is grown on hill slopes.
++ the slopes are well drained and water does not stand at the roots
+- tea needs low rainfall
+- tea needs black soil
+- tea grows only in frost
+:mcq Give the reason: Jute is grown in the delta of West Bengal.
++ it needs fresh alluvium renewed by floods, high temperature and heavy rain
+- it needs dry weather
+- it needs frost-free 200 days only
+- it grows in laterite soil
+:mcq Give the reason: Pulses are grown in rotation with other crops.
++ they fix nitrogen and restore soil fertility
+- they need a lot of water
+- they are plantation crops
+- they ripen in frost
+:mcq Give the reason: Rice is transplanted.
++ it gives a higher yield and uses the field better
+- rice cannot germinate in soil
+- it avoids the monsoon
+- it needs dry soil
+:mcq State one drawback of the Green Revolution.
++ it was limited to a few crops and regions
+- it reduced wheat output
+- it stopped irrigation
+- it banned fertilisers
+:mcq Give the reason: Sugar mills are shifting to peninsular India.
++ cane there has higher sugar content and a longer crushing season
+- the north has no sugarcane
+- peninsular India has no cooperatives
+- cane is light and easy to carry
+:tf Cotton needs bright sunshine at the time of picking. | T
+@board industries
+:mcq Give the reason: Iron and steel is called a basic industry.
++ it provides raw material for many other industries
+- it uses only agricultural raw materials
+- it is a cottage industry
+- it makes only consumer goods
+:mcq Give the reason: Visakhapatnam steel plant has an advantage over inland plants.
++ it is a port, so coal can be imported and steel exported
+- it is close to Jharia coal
+- it is in the Himalayas
+- it uses only scrap metal
+:mcq TISCO gets its water from
++ the Subarnarekha and Kharkai rivers
+- the Brahmani and Sankh rivers
+- the Damodar river
+- the Mahanadi river
+:mcq Give the reason: Bengaluru is a centre of the electronics industry.
++ skilled manpower, research institutes and a pleasant climate
+- iron ore mines
+- a sea port
+- jute mills
+:mcq Products of the petrochemical industry include
++ plastics, synthetic fibres and fertilisers
+- tea and coffee
+- iron ore and coal
+- silk and jute
+:tf India produces all four varieties of natural silk. | T
+@board transport
+:mcq Give the reason: Roadways are more useful than railways in hilly areas.
++ roads can be built on steep slopes at lower cost
+- trains cannot carry people
+- roads are cheapest for bulky goods
+- railways do not need tracks
+:mcq Give the reason: Waterways are the cheapest means of transport.
++ no track has to be built and they are fuel-efficient for bulky goods
+- they are the fastest
+- they reach every village
+- they are not affected by silting
+:mcq Give the reason: Airways are important in the North-East.
++ the region is hilly with dense forests and few roads and railways
+- it has the largest ports
+- it is a flat plain
+- railways are cheapest there
+:mcq The East-West corridor links
++ Silchar and Porbandar
+- Srinagar and Kanniyakumari
+- Delhi and Kolkata
+- Mumbai and Chennai
+:mcq NW2 is on the river Brahmaputra between
++ Sadiya and Dhubri
+- Allahabad and Haldia
+- Kottapuram and Kollam
+- Patna and Kolkata
+:tf Railways are flexible and can provide door-to-door service. | F
+@board waste
+:mcq Give the reason: Segregation of waste at source is important.
++ it makes recycling and composting easier
+- it increases the volume of waste
+- it produces acid rain
+- it spreads disease
+:mcq Give the reason: Landfills are harmful.
++ leachate pollutes ground water and methane is released
+- they produce manure
+- they reduce global warming
+- they recycle plastic
+:mcq Give the reason: Eutrophication kills fish.
++ algae use up the dissolved oxygen in water
+- water becomes too cold
+- it adds DDT to fish
+- it makes water acidic
+:mcq Give the reason: Acid rain damages the Taj Mahal.
++ the acid reacts with marble (calcium carbonate)
+- it adds algae to marble
+- it is caused by methane
+- it raises the sea level
+:mcq Burning hospital waste at high temperature is called
++ incineration
+- composting
+- segregation
+- landfilling
+:tf Biomagnification means toxic chemicals increase along a food chain. | T
