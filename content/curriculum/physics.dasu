@@ -229,6 +229,32 @@ Energy conversions: **electric motor** (electrical → mechanical), **loudspeake
 :num A 1 kg ball falls from 20 m. Find its speed in m/s just before hitting the ground. (g = 10) | 20 | m/s
 :tf Work done by friction is negative. | T
 
+@lesson Conservation of energy and the falling body
+:card The principle
+Energy can **neither be created nor destroyed**; it only changes from one form to another. The **total energy** of an isolated system stays constant.
+For a body moving under gravity alone (no friction), **mechanical energy** = PE + KE stays the same.
+
+:card A freely falling body
+Take a ball of mass m dropped from height h.
+**At the top**: PE = mgh, KE = 0, total = mgh.
+**Halfway down**: PE = mgh/2, KE = mgh/2, total = mgh.
+**Just before the ground**: PE = 0, KE = ½mv² = mgh, so **v = √(2gh)**.
+Draw the graph: PE falls in a straight line and KE rises in a straight line as height falls; their sum is a **horizontal line**.
+
+:card The simple pendulum
+At the **extreme positions** the bob is momentarily at rest: energy is all **potential**.
+At the **mean position** it moves fastest: energy is all **kinetic**.
+In between it is partly PE and partly KE. The swing slowly dies out because energy is lost to **air friction** as heat, not destroyed.
+
+:mcq At the mean position of a simple pendulum the energy of the bob is
++ wholly kinetic
+- wholly potential
+- zero
+- half kinetic and half potential
+:num A body falls freely from 5 m (g = 10 m s⁻²). Find its speed just before it hits the ground, in m s⁻¹. | 10 | m s⁻¹
+:tf For a freely falling body, the sum of potential and kinetic energy stays constant if air resistance is ignored. | T
+:fill A pendulum stops swinging because its energy changes into ___ due to air friction. | heat | light, sound, mass
+
 @unit machines | Machines | bank: Machines
 @lesson Levers and pulleys
 :card Mechanical advantage and efficiency
@@ -962,6 +988,35 @@ Bulbs: 4 × 60 × 5 = 1200 Wh = 1.2 kWh per day. Heater: 1 × 2 = 2 kWh per day.
 - a three-pin plug
 :tf An MCB can be reset after it trips. | T
 
+@lesson Earthing, the ring circuit and electrical safety
+:card Earthing
+The **earth wire** joins the **metal body** of an appliance to a copper plate buried deep in moist ground.
+If the live wire touches the metal body, a large current flows to earth, the **fuse blows**, and the user does not get a shock.
+Appliances with metal bodies (iron, fridge, heater) use **three-pin plugs**; the earth pin is **longer and thicker** so it connects first and breaks last.
+
+:card The ring main circuit
+Sockets are joined in **parallel** on a **ring** of live, neutral and earth wires that starts and ends at the distribution board.
+**Advantages**: current reaches each socket by **two paths**, so **thinner wire** can be used; every appliance gets the **full 220 V**; one appliance can be switched off without affecting others.
+Each socket has its own **fuse** in the plug. Power sockets (15 A) and light sockets (5 A) use separate circuits.
+
+:card Safety rules
+**Fuse and switch** always go in the **live** wire, so the appliance is dead when switched off or when the fuse blows.
+An **MCB** trips automatically on overload and can be reset; it replaces the fuse.
+Never touch switches with **wet hands**; replace damaged insulation; do not overload one socket.
+
+:mcq In the ring main, sockets are connected in
++ parallel
+- series
+- a mix of series and parallel
+- no particular way
+:mcq The earth pin of a three-pin plug is longer so that it
++ connects first and disconnects last
+- carries more current
+- looks different
+- fits loosely
+:tf If the live wire touches an earthed metal body, the fuse blows. | T
+:fill A fuse is always connected in the ___ wire. | live | neutral, earth, ring
+
 @unit magnetism | Electromagnetism | bank: Electromagnetism
 @lesson Electricity makes magnets
 :card Solenoid and electromagnet | diagram: phy-solenoid
@@ -1080,6 +1135,40 @@ DC motor = Electrical to mechanical
 AC generator = Mechanical to electrical
 Loudspeaker = Electrical to sound
 Microphone = Sound to electrical
+
+@lesson Electromagnetic induction: Faraday and Lenz
+:card Faraday's experiment
+Move a **magnet into a coil** joined to a galvanometer: the needle **deflects**. Hold it still: **no deflection**. Pull it out: the needle deflects the **other way**.
+A current is **induced** whenever the **magnetic flux** linked with a coil **changes**. This is **electromagnetic induction**.
+
+:card Faraday's laws
+1. An emf is induced in a coil whenever the magnetic flux linked with it changes.
+2. The **size** of the induced emf is proportional to the **rate of change** of flux.
+So the induced current is larger when the magnet moves **faster**, is **stronger**, or the coil has **more turns**.
+
+:card Lenz's law
+The induced current flows in a direction that **opposes the change** that produces it.
+When the **N pole** approaches a coil, the near face of the coil becomes an **N pole** and repels it; when it moves away, the near face becomes **S** and attracts it.
+Lenz's law follows from the **conservation of energy**: work must be done against this opposition, and that work becomes electrical energy.
+**Fleming's right-hand rule** gives the direction of the induced current: **thumb motion, first finger field, middle finger current**.
+
+:mcq The size of the induced emf depends on
++ the rate of change of magnetic flux
+- only the colour of the wire
+- the resistance of the galvanometer only
+- whether the magnet is at rest
+:mcq When the north pole of a magnet approaches a coil, the near face of the coil becomes
++ a north pole, to oppose the motion
+- a south pole, to attract the magnet
+- neutral
+- a north pole, to help the motion
+:tf Lenz's law is a consequence of the law of conservation of energy. | T
+:mcq The direction of induced current in a generator is given by
++ Fleming's right-hand rule
+- Fleming's left-hand rule
+- the right-hand thumb rule
+- Lenz's law of reflection
+:fill No current is induced when the magnet is held ___ inside the coil. | still | moving, reversed, heated
 
 @section Heat and modern physics
 @unit calorimetry | Calorimetry | bank: Calorimetry
