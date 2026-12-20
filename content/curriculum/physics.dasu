@@ -163,6 +163,27 @@ Sugar tongs = Class III
 Bottle opener = Class II
 :fill In a block and tackle system with 4 pulleys, the velocity ratio is ___. | 4 | 2, 8, 1
 
+@lesson MA, VR and efficiency of pulleys
+:card Pulley numbers
+**MA** = load / effort; **VR** = distance moved by effort / distance moved by load; **efficiency** η = MA / VR (x 100%).
+Single **fixed** pulley: VR = 1, changes only the direction of effort.
+Single **movable** pulley: VR = 2. Block and tackle with **n** pulleys: VR = **n**.
+In a real machine MA < VR because of **friction** and the **weight of the movable parts**.
+Levers: **Class I** (fulcrum in the middle, scissors), **Class II** (load in the middle, nutcracker, MA > 1), **Class III** (effort in the middle, forceps, MA < 1).
+
+:num A block and tackle has 4 pulleys and efficiency 75%. Find its MA. | 3 | 
+:mcq A single fixed pulley is used because it
++ changes the direction of effort conveniently
+- multiplies force by 2
+- has efficiency above 100%
+- reduces friction to zero
+:mcq A nutcracker is a lever of class
++ II
+- I
+- III
+- IV
+:tf In a class III lever, MA is always less than 1. | T
+
 @section Light
 @unit refraction | Refraction at a plane surface | bank: Refraction of light; Light
 @lesson Bending of light
@@ -200,6 +221,26 @@ All the light is reflected back into the denser medium
 - dispersion
 - total internal reflection
 
+@lesson Critical angle and total internal reflection
+:card When light cannot escape
+Going from a **denser** to a **rarer** medium, light bends **away** from the normal. At the **critical angle C**, the refracted ray grazes the surface (r = 90°).
+**μ = 1 / sin C**. For glass (μ = 1.5) C is about **42°**.
+If i > C, **total internal reflection** (TIR) occurs. Uses: **optical fibres**, **total reflecting prisms** (periscopes, binoculars), sparkle of **diamond**, mirage.
+**Real and apparent depth**: **μ = real depth / apparent depth**. A pool looks shallower than it is.
+
+:mcq Two conditions for total internal reflection are
++ light goes from denser to rarer medium and i > critical angle
+- light goes from rarer to denser medium and i < critical angle
+- any medium and i = 0
+- light goes from denser to rarer medium and i < critical angle
+:num A coin in a tank of water (μ = 4/3) is 12 cm deep. Find its apparent depth in cm. | 9 | cm
+:mcq Diamond sparkles mainly because of
++ total internal reflection due to its small critical angle
+- dispersion only
+- its colour
+- reflection from its surface only
+:tf Light bends away from the normal when it goes from glass to air. | T
+
 @unit lenses | Refraction through a lens | bank: Lenses
 @lesson Convex and concave lenses
 :card Convex lens | diagram: phy-convex
@@ -226,6 +267,28 @@ Beyond 2F = Diminished, real, between F and 2F
 At 2F = Same size at 2F
 Between F and lens = Virtual, magnified, erect
 :fill A lens with negative power is a ___ lens. | concave | convex, plano, cylindrical
+
+@lesson Lens formula and ray diagrams
+:card Sign convention and formula
+Use the **Cartesian sign convention**: distances measured from the optical centre; along the incident light are **positive**. Focal length of a **convex** lens is positive, **concave** negative.
+**Lens formula**: **1/v − 1/u = 1/f**. Magnification **m = v/u**. **Power** **P = 1/f** (f in metres), unit **dioptre (D)**.
+Convex lens: object **beyond 2F** gives a real, inverted, **diminished** image between F and 2F (camera). Object **between F and O** gives a virtual, erect, **magnified** image (magnifying glass).
+A concave lens always gives a **virtual, erect, diminished** image.
+$ 1/v - 1/u = 1/f
+
+:num Find the power of a convex lens of focal length 25 cm, in dioptres. | 4 | D
+:num An object is 30 cm from a convex lens of focal length 10 cm. Find the image distance in cm. | 15 | cm
+:mcq A magnifying glass uses a convex lens with the object placed
++ between F and the optical centre
+- at 2F
+- beyond 2F
+- at infinity
+:mcq A concave lens always forms an image that is
++ virtual, erect and diminished
+- real and inverted
+- real and magnified
+- virtual and magnified
+:tf The power of a concave lens is negative. | T
 
 @unit spectrum | Spectrum | bank: Spectrum
 @lesson Dispersion and the electromagnetic spectrum
@@ -342,6 +405,24 @@ Terminal voltage V is less than emf when current flows.
 :num A cell of emf 2 V and internal resistance 1 Ω is joined to a 3 Ω resistor. Current in amperes? | 0.5 | A
 = I = ε / (R + r) = 2 / 4 = 0.5 A.
 
+@lesson Series, parallel and internal resistance
+:card Combining resistors
+**Series**: **R = R₁ + R₂ + …**; same current through each; voltages add.
+**Parallel**: **1/R = 1/R₁ + 1/R₂**; same p.d. across each; currents add. Two equal resistors R in parallel give **R/2**.
+A cell has **internal resistance r**: **I = E / (R + r)**, terminal voltage **V = E − Ir**. On open circuit V = E.
+Electrical **power** **P = VI = I²R = V²/R**; energy in **kWh** = kW x hours.
+$ I = E / (R + r)
+
+:num Find the total resistance of 4 Ω and 12 Ω in parallel (in Ω). | 3 | Ω
+:num A cell of e.m.f. 2 V and internal resistance 0.5 Ω is connected to a 3.5 Ω resistor. Find the current in A. | 0.5 | A
+:num In the same circuit (E = 2 V, r = 0.5 Ω, I = 0.5 A), find the terminal voltage in V. | 1.75 | V
+:mcq In a parallel combination, which quantity is the same for every resistor?
++ potential difference
+- current
+- resistance
+- power
+:num A 1000 W heater runs for 3 hours. Energy used in kWh? | 3 | kWh
+
 @unit household | Household circuits and electrical energy | bank: Household circuits (electrical energy); Household circuits
 @lesson Wiring a safe home
 :card Electrical power and energy
@@ -410,6 +491,31 @@ Electric bell = Electromagnet
 - copper
 - aluminium
 
+@lesson Motor, generator and transformer
+:card Three machines on one rule
+**Electric motor**: electrical to mechanical energy; works on force on a current-carrying conductor in a magnetic field (**Fleming's left-hand rule**). The **split-ring commutator** reverses current every half turn.
+**AC generator**: mechanical to electrical energy by **electromagnetic induction**; direction from **Fleming's right-hand rule**; uses **slip rings**.
+**Transformer** works only on **AC**: **Vs / Vp = Ns / Np**. **Step-up** has more turns in the secondary. The core is **soft iron** and **laminated** to reduce eddy-current loss.
+
+:mcq The split-ring commutator in a DC motor
++ reverses the current in the coil every half rotation
+- increases the speed
+- produces AC
+- stores charge
+:num A transformer has 100 primary turns and 2000 secondary turns. With 220 V input, find the output voltage in V. | 4400 | V
+:mcq The core of a transformer is laminated to
++ reduce eddy current losses
+- increase resistance of the coil
+- make it heavier
+- store magnetic energy
+:mcq Fleming's right-hand rule gives the direction of
++ induced current in a generator
+- force on a conductor in a motor
+- magnetic field of a solenoid
+- current in a cell
+:tf A transformer can step up DC voltage. | F
+= A transformer needs a changing magnetic flux, so it works only on AC.
+
 @section Heat and modern physics
 @unit calorimetry | Calorimetry | bank: Calorimetry
 @lesson Heat lost equals heat gained
@@ -437,6 +543,23 @@ Specific latent heat of fusion of ice = 336 J/g. Burns from steam are worse than
 - is hotter than 100 °C
 - has more specific heat
 - moves faster
+
+@lesson Mixtures and latent heat problems
+:card Principle of mixtures
+**Heat lost by the hot body = heat gained by the cold body** (no loss to surroundings).
+Heat for temperature change: **Q = mcΔT**. Heat for change of state: **Q = mL**.
+Specific heat of water: **4200 J kg⁻¹ K⁻¹**. Specific latent heat of fusion of ice: **336000 J kg⁻¹** (336 J g⁻¹).
+Water's **high specific heat** is used in hot-water bottles, as a coolant, and keeps coastal climate moderate. Ice at 0°C cools better than water at 0°C because it also absorbs latent heat.
+$ Q = m c ΔT
+
+:num How much heat (in J) is needed to raise 2 kg of water from 20°C to 70°C? (c = 4200 J/kg K) | 420000 | J
+:num Heat needed to melt 50 g of ice at 0°C, in J? (L = 336 J/g) | 16800 | J
+:num Equal masses of water at 80°C and 20°C are mixed. Final temperature in °C? | 50 | °C
+:mcq Ice at 0°C is a better coolant than water at 0°C because ice
++ absorbs latent heat while melting
+- is colder
+- is heavier
+- has a higher specific heat
 
 @unit nucleus | Radioactivity | bank: Radioactivity
 @lesson Inside the nucleus

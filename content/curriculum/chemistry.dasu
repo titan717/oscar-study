@@ -42,6 +42,30 @@ Ionisation potential = Increases
 Metallic character = Decreases
 Electron affinity = Increases
 
+@lesson Trends you must explain
+:card Across a period vs down a group
+**Across a period** (left to right): nuclear charge increases, so **atomic size decreases**, **ionisation potential increases**, **electron affinity increases**, **electronegativity increases**, metallic character **decreases**.
+**Down a group**: new shells are added, so **atomic size increases**, ionisation potential **decreases**, metallic character **increases**.
+Halogens (group 17) are the most electronegative; **fluorine** is the most electronegative element. Noble gases have **zero** electron affinity.
+Elements in the same **group** have the same number of **valence electrons**; the same **period** means the same number of **shells**.
+
+:mcq Down a group, ionisation potential
++ decreases
+- increases
+- stays the same
+- first rises then falls
+:mcq The most electronegative element is
++ fluorine
+- chlorine
+- oxygen
+- caesium
+:mcq Across period 3 from Na to Cl, atomic size
++ decreases
+- increases
+- remains constant
+- doubles
+:tf Elements of the same group have the same number of valence electrons. | T
+
 @unit bonding | Chemical bonding | bank: Chemical bonding
 @lesson Ionic, covalent and coordinate bonds
 :card Ionic bond | diagram: chem-ionic
@@ -65,6 +89,31 @@ A **coordinate bond** forms when **both shared electrons come from one atom** (a
 :num How many lone pairs of electrons are present on the oxygen atom in a water molecule? | 2 | 
 :tf Ionic compounds conduct electricity in the solid state. | F
 = The ions are fixed in the crystal; they move only when molten or dissolved.
+
+@lesson Ionic vs covalent and the coordinate bond
+:card Comparing compounds
+**Electrovalent (ionic)**: transfer of electrons, e.g. NaCl, MgCl₂, CaO. High melting points, conduct when **molten or in solution**, soluble in water.
+**Covalent**: sharing of electrons, e.g. H₂, Cl₂, CH₄, NH₃, H₂O. Low melting points, usually non-conductors, soluble in organic solvents.
+**Coordinate bond**: both shared electrons come from one atom (a **lone pair**). **H₃O⁺** (hydronium) and **NH₄⁺** (ammonium) contain coordinate bonds.
+**Polar covalent**: unequal sharing, e.g. **HCl, H₂O**. **Non-polar**: H₂, Cl₂, CH₄.
+NH₃ has **1 lone pair**; H₂O has **2 lone pairs**.
+
+:mcq The ammonium ion contains a
++ coordinate bond
+- ionic bond only
+- metallic bond
+- hydrogen bond only
+:mcq Which compound conducts electricity in the molten state?
++ sodium chloride
+- methane
+- carbon tetrachloride
+- hydrogen
+:num How many lone pairs are on the oxygen atom in a water molecule? | 2 | 
+:mcq Methane is a
++ non-polar covalent compound
+- polar covalent compound
+- ionic compound
+- coordinate compound
 
 @unit acids | Acids, bases and salts | bank: Acids, bases and salts
 @lesson Acids, bases and the salts they make
@@ -96,6 +145,31 @@ Na₂SO₄ = Normal salt
 NaHCO₃ = Acid salt
 Pb(OH)Cl = Basic salt
 Potash alum = Double salt
+
+@lesson Preparing salts the right way
+:card Choose the method from solubility
+**Soluble salts** (sodium, potassium, ammonium): **titration** of acid with alkali, e.g. NaOH + HCl → NaCl + H₂O.
+**Other soluble salts**: acid + **insoluble base, metal or carbonate** in excess, then filter, e.g. CuO + H₂SO₄ → CuSO₄ + H₂O.
+**Insoluble salts**: **precipitation** (double decomposition), e.g. BaCl₂ + Na₂SO₄ → BaSO₄↓ + 2NaCl; PbCl₂ and AgCl too.
+**Direct combination**: Fe + Cl₂ → FeCl₃ (anhydrous iron(III) chloride).
+Salts: **normal**, **acid salt** (NaHSO₄, NaHCO₃), **basic salt**. Water of crystallisation: blue vitriol **CuSO₄·5H₂O**, washing soda **Na₂CO₃·10H₂O**.
+
+:mcq Which method is used to prepare barium sulphate?
++ precipitation
+- titration
+- direct combination
+- action of acid on metal
+:mcq Sodium chloride is best prepared by
++ titration of NaOH with HCl
+- precipitation
+- heating sodium with chlorine gas in the lab
+- adding Cu to HCl
+:mcq Sodium hydrogen carbonate is an example of
++ an acid salt
+- a normal salt
+- a basic salt
+- a double salt
+:tf Lead chloride can be prepared by precipitation. | T
 
 @unit analytical | Analytical chemistry | bank: Analytical chemistry
 @lesson Identifying cations
@@ -129,6 +203,36 @@ Fe²⁺ = Dirty green
 Fe³⁺ = Reddish brown
 Cu²⁺ = Pale blue
 Zn²⁺ = White gelatinous
+
+@lesson Precipitate colour table
+:card Add NaOH or NH₄OH drop by drop, then in excess
+**Ca²⁺**: white ppt with NaOH, insoluble in excess. With NH₄OH: **no ppt**.
+**Fe²⁺**: **dirty green** ppt (both); insoluble in excess.
+**Fe³⁺**: **reddish brown** ppt (both); insoluble in excess.
+**Cu²⁺**: **pale blue** ppt; insoluble in excess NaOH but **dissolves in excess NH₄OH** giving an **inky (deep) blue** solution.
+**Zn²⁺**: white gelatinous ppt; **dissolves in excess of both** NaOH and NH₄OH.
+**Pb²⁺**: white chalky ppt; **dissolves in excess NaOH**, not in NH₄OH.
+**Amphoteric** metals (Zn, Al, Pb) react with NaOH to form salt + hydrogen: Zn + 2NaOH → Na₂ZnO₂ + H₂.
+
+:mcq A salt solution gives a pale blue ppt with NH₄OH that dissolves in excess to form an inky blue solution. The cation is
++ Cu²⁺
+- Fe²⁺
+- Zn²⁺
+- Pb²⁺
+:mcq Which cation gives a white ppt soluble in excess of both NaOH and NH₄OH?
++ Zn²⁺
+- Pb²⁺
+- Ca²⁺
+- Fe³⁺
+:mcq Iron(III) ions give a precipitate that is
++ reddish brown
+- dirty green
+- white
+- blue
+:match Match the ion with the precipitate colour
+Fe²⁺ = dirty green
+Fe³⁺ = reddish brown
+Cu²⁺ = pale blue
 
 @unit mole | Mole concept and stoichiometry | bank: Mole concept and stoichiometry; Mole concept (vapour density); Mole concept (molar volume); Mole concept (percentage composition); Mole concept; Chemical formulae
 @lesson Moles, gas volumes and vapour density
@@ -200,6 +304,36 @@ Cu²⁺
 H⁺
 Na⁺
 
+@lesson Electroplating and electrode reactions
+:card Board-favourite electrolyses
+**Acidified water** (Pt electrodes): H₂ at cathode, O₂ at anode, volume ratio **2 : 1**.
+**Copper sulphate with copper electrodes**: Cu²⁺ + 2e⁻ → Cu at cathode; the **copper anode dissolves**, so the blue colour stays. Used for **refining copper**.
+**Electroplating with silver**: article to be plated is the **cathode**, **pure silver** is the anode, electrolyte is **sodium argentocyanide** Na[Ag(CN)₂] (gives a smooth, even coat). Use a **low current** for a long time.
+**Electroplating with nickel**: nickel anode, electrolyte **nickel sulphate**.
+**Oxidation occurs at the anode**, reduction at the cathode.
+
+:mcq In electroplating an article with silver, the article is made the
++ cathode
+- anode
+- electrolyte
+- salt bridge
+:mcq Sodium argentocyanide is preferred to silver nitrate for silver plating because
++ it releases Ag⁺ ions slowly, giving a smooth, even coating
+- it is cheaper
+- it is a strong acid
+- it does not conduct
+:mcq During electrolysis of CuSO₄ with copper electrodes, the blue colour
++ remains unchanged because the anode dissolves
+- fades away
+- turns green
+- turns colourless at once
+:tf Reduction takes place at the cathode. | T
+:mcq The ratio of H₂ to O₂ by volume in electrolysis of acidified water is
++ 2 : 1
+- 1 : 2
+- 1 : 1
+- 8 : 1
+
 @section Inorganic Chemistry
 @unit metallurgy | Metallurgy | bank: Metallurgy
 @lesson Extraction of aluminium and alloys
@@ -233,6 +367,34 @@ Brass = Copper and zinc
 Bronze = Copper and tin
 Solder = Lead and tin
 Duralumin = Aluminium, copper, magnesium, manganese
+
+@lesson Extraction of aluminium
+:card From bauxite to aluminium
+Ore: **bauxite** Al₂O₃·2H₂O. **Baeyer's process** concentrates it: bauxite + NaOH gives **sodium aluminate**, which yields pure alumina.
+**Hall-Heroult process**: electrolysis of alumina dissolved in **molten cryolite** (Na₃AlF₆) with **fluorspar** (CaF₂). Cryolite **lowers the melting point** and **increases conductivity**.
+Cathode: **carbon lining** of the tank; Al³⁺ + 3e⁻ → Al. Anode: **thick carbon rods**; the oxygen burns them, so they must be **replaced periodically**.
+A layer of **powdered coke** on top reduces heat loss and stops the anode burning in air.
+Alloys: **duralumin** (Al, Cu, Mg, Mn) for aircraft; **brass** (Cu, Zn); **bronze** (Cu, Sn); **solder** (Pb, Sn); **stainless steel** (Fe, Cr, Ni).
+
+:mcq Cryolite is added to alumina during electrolysis to
++ lower its melting point and increase conductivity
+- act as the cathode
+- remove impurities
+- produce oxygen
+:mcq Why are the carbon anodes replaced periodically?
++ oxygen released at the anode burns them away
+- they melt
+- aluminium sticks to them
+- they dissolve in cryolite
+:match Match the alloy with its use
+Duralumin = aircraft bodies
+Solder = joining electrical wires
+Stainless steel = cutlery and surgical instruments
+:mcq The ore of aluminium is
++ bauxite
+- haematite
+- zinc blende
+- galena
 
 @unit hcl | Study of compounds: hydrogen chloride | bank: Study of compounds: hydrogen chloride
 @lesson Hydrogen chloride and hydrochloric acid
@@ -325,6 +487,27 @@ Burn sulphur to make SO₂
 Oxidise SO₂ to SO₃ over V₂O₅
 Absorb SO₃ in conc. H₂SO₄ to form oleum
 Dilute oleum to get sulphuric acid
+
+@lesson Properties of sulphuric acid
+:card Dilute vs concentrated
+**Dilute H₂SO₄** is a typical acid: with metals gives H₂, with carbonates gives CO₂, with bases gives salt + water.
+**Concentrated H₂SO₄** is a **dehydrating agent**: chars sugar to carbon (C₁₂H₂₂O₁₁ → 12C + 11H₂O); turns blue CuSO₄·5H₂O white.
+It is an **oxidising agent**: with copper gives SO₂; with carbon gives CO₂ and SO₂.
+It is **non-volatile**, so it is used to prepare volatile acids: NaCl + H₂SO₄ → NaHSO₄ + HCl; KNO₃ + H₂SO₄ → KHSO₄ + HNO₃.
+Always add **acid to water**, never water to acid, because the reaction is highly **exothermic**.
+
+:mcq Concentrated sulphuric acid turns sugar black because it is a
++ dehydrating agent
+- reducing agent
+- volatile acid
+- weak acid
+:mcq Its use in preparing HCl and HNO₃ depends on it being
++ non-volatile
+- a dehydrating agent
+- an oxidising agent
+- dibasic
+:tf Water should be added slowly to concentrated sulphuric acid. | F
+= Always add the acid slowly to water; adding water to acid can boil and spatter.
 
 @section Organic Chemistry
 @unit organic | Organic chemistry | bank: Organic chemistry; Chemical reactions
