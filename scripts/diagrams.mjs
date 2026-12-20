@@ -602,6 +602,45 @@ D['lit-caesar'] = () => svg(
   card(270, 30, 110, 170, C.redL) + tx(325, 70, 'Act V', { size: 16 }) + tx(325, 100, 'Philippi', { size: 12 }) + tx(325, 120, 'Cassius and', { size: 12 }) + tx(325, 140, 'Brutus die', { size: 12 })
 );
 
+// ---- Water resources: irrigation methods
+D['geo-wells'] = () => svg(
+  rc(0, 70, 400, 170, C.orangeL, 0) + rc(0, 170, 400, 70, C.skyL, 0) + tx(380, 200, 'ground water', { size: 11, a: 'end', c: C.skyD }) + ln(0, 170, 400, 170, C.sky, 2, '6 5') + tx(380, 164, 'water table', { size: 11, a: 'end', c: C.skyD }) +
+  ln(0, 70, 400, 70, C.greenD, 4) +
+  rc(70, 70, 40, 120, C.white, 4, C.ink, 3) + rc(74, 172, 32, 16, C.sky, 2) + ln(60, 40, 120, 40, C.brown, 4) + ln(65, 40, 65, 70, C.brown, 4) + ln(115, 40, 115, 70, C.brown, 4) + ln(90, 40, 90, 130, C.ink, 2) + rc(82, 130, 16, 14, C.brown, 3) +
+  tx(90, 26, 'open well', { size: 14 }) + tx(90, 228, 'shallow, cheap', { size: 11, c: C.mute }) +
+  rc(268, 70, 10, 160, C.mute, 3, C.ink, 2) + rc(250, 46, 46, 24, C.red, 6) + tx(273, 63, 'pump', { size: 11, c: C.white }) + ar(296, 58, 350, 58, C.sky, 4) +
+  tx(273, 26, 'tube well', { size: 14 }) + tx(300, 228, 'deep, needs power', { size: 11, c: C.mute, a: 'start' })
+);
+D['geo-tank'] = () => svg(
+  pa('M10 120 Q60 60 120 110 L280 110 Q340 60 390 120', C.greenL, C.greenD, 3) +
+  pa('M120 110 Q200 190 280 110 Z', C.sky, C.skyD, 3) + tx(200, 140, 'tank', { size: 16, c: C.white }) +
+  rc(270, 96, 40, 18, C.brown, 4) + tx(290, 90, 'bund', { size: 12 }) +
+  ar(310, 110, 380, 170, C.sky, 4) + rc(330, 172, 60, 36, C.goldL, 6, C.ink, 2) + tx(360, 195, 'fields', { size: 12 }) +
+  [60, 110, 160].map((x) => ln(x, 10, x - 6, 30, C.sky, 3)).join('') + tx(110, 50, 'rain fills the hollow', { size: 12 }) +
+  tx(200, 226, 'hard rock below: little seeps in', { size: 12, c: C.mute })
+);
+D['geo-canal'] = () => svg(
+  pa('M20 40 Q120 70 200 50 T380 60', 'none', C.sky, 16) + tx(40, 26, 'perennial river', { size: 12, a: 'start', c: C.skyD }) +
+  rc(130, 30, 16, 46, C.ink, 3) + tx(96, 96, 'barrage', { size: 12 }) +
+  pa('M140 70 Q150 140 200 160 T330 200', 'none', C.skyD, 9) + tx(250, 150, 'main canal', { size: 12, c: C.skyD }) +
+  pa('M200 160 L170 220', 'none', C.sky, 5) + pa('M270 186 L290 230', 'none', C.sky, 5) + tx(120, 228, 'distributaries', { size: 11 }) +
+  [[40, 140], [300, 110], [340, 160]].map(([x, y]) => rc(x, y, 50, 30, C.goldL, 6, C.ink, 2)).join('') + tx(65, 130, 'fields', { size: 11 })
+);
+D['geo-drip'] = () => svg(
+  rc(0, 170, 400, 70, C.orangeL, 0) + ln(0, 170, 400, 170, C.brown, 3) +
+  rc(16, 70, 50, 80, C.skyL, 8, C.sky, 3) + tx(41, 62, 'tank', { size: 12 }) + rc(76, 140, 34, 22, C.mute, 6) + tx(93, 134, 'filter', { size: 11 }) +
+  ln(41, 150, 41, 152, C.ink, 5) + pl([[41, 150], [41, 151], [76, 151]], C.ink, 5) + ln(110, 162, 390, 162, C.ink, 5) + tx(120, 154, 'lateral pipe', { size: 11, a: 'start' }) +
+  [190, 270, 350].map((x) => ln(x, 170, x, 100, C.greenD, 5) + ci(x, 82, 24, C.green) + ci(x - 14, 162, 5, C.purple) + ci(x - 14, 176, 3, C.sky) +
+    pa(`M${x - 34} 172 Q${x - 10} 236 ${x + 14} 172`, C.skyL, C.sky, 2)).join('') +
+  tx(200, 30, 'emitters drip water at each plant', { size: 13 }) + tx(270, 230, 'wet root zone only', { size: 11, c: C.skyD })
+);
+D['geo-sprinkler'] = () => svg(
+  rc(0, 190, 400, 50, C.greenL, 0) + ln(0, 190, 400, 190, C.greenD, 3) + ln(20, 200, 380, 200, C.ink, 5) + tx(200, 228, 'pipe carrying water under pressure', { size: 12 }) +
+  [110, 290].map((x) => ln(x, 200, x, 110, C.ink, 4) + rc(x - 16, 100, 32, 14, C.red, 5) +
+    [-70, -45, -20, 20, 45, 70].map((a) => { const r = Math.PI * (a - 90) / 180; return pa(`M${x} 100 Q${x + Math.cos(r) * 50} ${100 + Math.sin(r) * 50} ${x + Math.cos(r) * 80} ${150}`, 'none', C.sky, 2, '3 6'); }).join('')).join('') +
+  [60, 160, 240, 340].map((x) => ln(x, 190, x, 172, C.greenD, 3) + ci(x, 168, 8, C.green)).join('') + tx(200, 30, 'spray falls like rain', { size: 14 })
+);
+
 let n = 0;
 for (const [id, fn] of Object.entries(D)) { fs.writeFileSync(path.join(outDir, `${id}.svg`), fn()); n++; }
 console.log('diagrams:', n);
