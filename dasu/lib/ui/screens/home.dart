@@ -200,38 +200,7 @@ class _HomeShellState extends State<HomeShell> {
                 Expanded(child: _page()),
               ]),
             ),
-            bottomNavigationBar: Container(
-              decoration: BoxDecoration(color: pal.bg, border: Border(top: BorderSide(color: pal.line, width: 2))),
-              child: SafeArea(
-                top: false,
-                child: SizedBox(
-                  height: 64,
-                  child: Row(children: [
-                    for (final id in phoneTabs)
-                      Expanded(
-                        child: Tooltip(
-                          message: _tabs.firstWhere((t) => t.id == id).label,
-                          child: InkWell(
-                            onTap: () => go(id),
-                            child: Center(
-                              child: AnimatedContainer(
-                                duration: const Duration(milliseconds: 200),
-                                padding: const EdgeInsets.all(7),
-                                decoration: BoxDecoration(
-                                  color: tab == id ? (pal.dark ? const Color(0xFF1B3A4B) : DasuColors.skyLight) : Colors.transparent,
-                                  borderRadius: BorderRadius.circular(12),
-                                  border: Border.all(color: tab == id ? DasuColors.sky.withValues(alpha: .7) : Colors.transparent, width: 2),
-                                ),
-                                child: DIcon(_tabs.firstWhere((t) => t.id == id).icon, size: 30),
-                              ),
-                            ),
-                          ),
-                        ),
-                      ),
-                  ]),
-                ),
-              ),
-            ),
+            bottomNavigationBar: _BottomNav(tabs: [for (final id in phoneTabs) _tabs.firstWhere((t) => t.id == id)], current: tab, onTap: go),
           );
         }
         return Scaffold(
@@ -402,6 +371,96 @@ class SidePanel extends StatelessWidget {
           decoration: BoxDecoration(borderRadius: BorderRadius.circular(16), border: Border.all(color: pal.line, width: 2)),
           child: child,
         ),
+      ),
+    );
+  }
+}
+
+
+/// Phone tab bar: chunky 3D icons, a raised pill and a label for the active tab.
+class _BottomNav extends StatelessWidget {
+  final List<_Tab> tabs;
+  final String current;
+  final ValueChanged<String> onTap;
+  const _BottomNav({required this.tabs, required this.current, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    final pal = Dasu.of(context);
+    return Container(
+      decoration: BoxDecoration(
+        color: pal.bg,
+        border: Border(top: BorderSide(color: pal.line, width: 2)),
+      ),
+      child: SafeArea(
+        top: false,
+        child: SizedBox(
+          height: 74,
+          child: Row(children: [
+            for (final t in tabs)
+              Expanded(
+                child: Semantics(
+                  button: true,
+                  selected: t.id == current,
+                  label: t.label,
+                  child: GestureDetector(
+                    behavior: HitTestBehavior.opaque,
+                    onTap: () {
+                      if (t.id != current) {
+                        Sfx.play('tap');
+                        Sfx.haptic();
+                      }
+                      onTap(t.id);
+                    },
+                    child: _NavItem(tab: t, on: t.id == current),
+                  ),
+                ),
+              ),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+class _NavItem extends StatelessWidget {
+  final _Tab tab;
+  final bool on;
+  const _NavItem({required this.tab, required this.on});
+  @override
+  Widget build(BuildContext context) {
+    final pal = Dasu.of(context);
+    final fill = pal.dark ? const Color(0xFF1B3A4B) : DasuColors.skyLight;
+    final label = tab.label == 'Ask Oscar' ? 'Oscar' : tab.label;
+    return Center(
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 220),
+        curve: Curves.easeOutBack,
+        padding: EdgeInsets.fromLTRB(8, on ? 4 : 6, 8, on ? 3 : 6),
+        margin: const EdgeInsets.symmetric(horizontal: 3),
+        decoration: BoxDecoration(
+          color: on ? fill : Colors.transparent,
+          borderRadius: BorderRadius.circular(14),
+          border: Border.all(color: on ? DasuColors.sky : Colors.transparent, width: 2),
+          boxShadow: on ? [BoxShadow(color: DasuColors.sky.withValues(alpha: .55), offset: const Offset(0, 3))] : null,
+        ),
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          AnimatedScale(
+            scale: on ? 1.0 : .96,
+            duration: const Duration(milliseconds: 260),
+            curve: Curves.elasticOut,
+            child: AnimatedOpacity(
+              opacity: on ? 1 : .9,
+              duration: const Duration(milliseconds: 200),
+              child: DIcon(tab.icon, size: on ? 32 : 38),
+            ),
+          ),
+          if (on)
+            Padding(
+              padding: const EdgeInsets.only(top: 1),
+              child: Text(label.toUpperCase(), maxLines: 1, overflow: TextOverflow.clip, style: DasuText.small(DasuColors.skyDark).copyWith(fontSize: 9.5, fontWeight: FontWeight.w900, letterSpacing: .4, height: 1.1)),
+            ),
+        ]),
       ),
     );
   }
