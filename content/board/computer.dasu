@@ -1,0 +1,116 @@
+@board oop
+:mcq Wrapping data and the methods that work on it into a single unit is
++ encapsulation
+- inheritance
+- polymorphism
+- abstraction
+:mcq A class is
++ a blueprint from which objects are created
+- an instance of an object
+- a primitive data type
+- a loop
+:mcq Hiding details and showing only essential features is
++ abstraction
+- encapsulation
+- inheritance
+- overloading
+:tf Function overloading is an example of polymorphism. | T
+@board operators
+:mcq What is the value of 5 / 2 in Java when both are int?
++ 2
+- 2.5
+- 3
+- 2.0
+:mcq int a = 5; int b = a++ + ++a; What is b?
++ 12
+- 11
+- 10
+- 13
+= a++ gives 5 (a becomes 6), then ++a makes a 7: 5 + 7 = 12.
+:num What is the value of 17 % 5 in Java? | 2 | 
+:mcq The ternary operator in Java is
++ ? :
+- &&
+- ==
+- instanceof
+@board loops
+:num How many times does for(int i = 1; i <= 10; i += 3) run? | 4 | 
+= i takes 1, 4, 7, 10.
+:mcq A loop that always runs at least once is the
++ do-while loop
+- while loop
+- for loop
+- none
+:mcq The continue statement
++ skips the rest of the current iteration
+- ends the loop
+- ends the program
+- restarts the program
+:tf for( ; ; ) is an infinite loop. | T
+@board constructors
+:mcq A constructor
++ has the same name as the class and no return type
+- must return void
+- is called manually after creating the object
+- cannot take parameters
+:mcq Two constructors with different parameter lists in one class show
++ constructor overloading
+- inheritance
+- recursion
+- encapsulation
+:tf If no constructor is written, Java provides a default constructor. | T
+@board library
+:mcq Math.round(2.5) returns
++ 3
+- 2
+- 2.5
+- 3.0
+:mcq Math.ceil(4.2) returns
++ 5.0
+- 4.0
+- 4
+- 5
+:mcq Integer.parseInt("25") returns
++ the int 25
+- the String "25"
+- the char '2'
+- an error always
+:mcq Converting a primitive into its wrapper object automatically is
++ autoboxing
+- unboxing
+- typecasting
+- parsing
+@board arrays
+:mcq For int a[] = new int[5], the last index is
++ 4
+- 5
+- 6
+- 0
+:mcq Binary search works only on
++ a sorted array
+- an unsorted array
+- strings
+- two-dimensional arrays only
+:mcq Bubble sort repeatedly
++ compares and swaps adjacent elements
+- picks the smallest and puts it first
+- splits the array into halves
+- searches for one element
+:tf The length of an array a is given by a.length. | T
+@board strings
+:mcq "COMPUTER".charAt(3) is
++ 'P'
+- 'M'
+- 'U'
+- 'O'
+:mcq "COMPUTER".substring(1, 4) is
++ "OMP"
+- "OMPU"
+- "COM"
+- "MPU"
+:num What does "Hello".indexOf('l') return? | 2 | 
+:mcq To compare the contents of two strings you should use
++ equals()
+- ==
+- =
+- compare
