@@ -1,12 +1,12 @@
 # Paper-style patterns per unit (case-insensitive regex, separated by " | ").
 # A paper counts as a hit when it matches at least 2 patterns (1 if the unit lists 3 or fewer).
-mathematics.gst: gst | input tax | cgst | sgst | igst
+mathematics.gst: gst | input tax | cgst | sgst | vat|value added tax | sales tax
 mathematics.banking: recurring deposit | maturity value | monthly instal
 mathematics.shares: dividend | shares? of | market value | face value
 mathematics.inequations: inequation | solution set | number line
-mathematics.quadratic: quadratic | discriminant | real roots | x\s*[²2]\s*[-+]
-mathematics.ratio: proportion | componendo | mean proportional | continued proportion
-mathematics.factor: remainder theorem | factor theorem | is a factor of | factorise
+mathematics.quadratic: quadratic | roots | solve.{0,40}(equation|for x)
+mathematics.ratio: componendo | proportion | ratio
+mathematics.factor: remainder | factor theorem|is a factor | factori[sz]e
 mathematics.matrices: matri(x|ces) | order 2 ?x ?2 | identity matrix
 mathematics.ap: arithmetic progression | a\.p\b | common difference
 mathematics.gp: geometric progression | g\.p\b | common ratio
@@ -76,17 +76,17 @@ literature.poems: poem | poet | stanza
 history-civics.parliament: lok sabha | rajya sabha | speaker | no.?confidence | money bill
 history-civics.executive: president | prime minister | council of ministers | vice.?president
 history-civics.judiciary: supreme court | high court | judicial review | lok adalat | writ
-history-civics.revolt1857: 1857 | doctrine of lapse | greased cartridge | subsidiary alliance
+history-civics.revolt1857: 1857 | sepoy|mutiny|revolt | doctrine of lapse | subsidiary alliance
 history-civics.nationalism: indian national congress | early nationalist | moderate | dadabhai naoroji
 history-civics.bengal: partition of bengal | swadeshi | muslim league | lucknow pact
 history-civics.gandhi: non.?cooperation | civil disobedience | quit india | gandhi
-history-civics.ina: forward bloc | i\.?n\.?a\b | subhas | azad hind
+history-civics.ina: forward bloc | subhas|bose | azad hind|indian national army
 history-civics.independence: mountbatten | independence act | cabinet mission | partition
 history-civics.ww1: first world war | triple alliance | triple entente | versailles | sarajevo
-history-civics.dictatorships: fascism | nazism | hitler | mussolini
-history-civics.ww2: second world war | pearl harbour|pearl harbor | appeasement | hiroshima
+history-civics.dictatorships: fascis | nazi | hitler | mussolini
+history-civics.ww2: second world war | pearl harbou?r | appeasement | hiroshima | nazi|hitler
 history-civics.un: united nations | security council | general assembly | unesco|unicef|who
-history-civics.nam: non.?aligned | nehru | tito | nasser
+history-civics.nam: non.?aligned|nam\b | nehru | tito | nasser | panchsheel
 geography.topo: toposheet|topo sheet | contour | grid reference | 4-?figure|6-?figure | scale
 geography.climate: monsoon | climate | rainfall | western disturbance | loo
 geography.soils: soil | alluvial | laterite | black soil | red soil
