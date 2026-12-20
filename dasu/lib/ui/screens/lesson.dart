@@ -483,15 +483,22 @@ class _LessonScreenState extends State<LessonScreen> {
             fill: _optFill(q, bank[i]),
             onTap: locked ? null : () => setState(() => choice = bank[i]),
             child: Row(children: [
-              Container(
-                width: 30,
-                height: 30,
-                alignment: Alignment.center,
-                decoration: BoxDecoration(borderRadius: BorderRadius.circular(8), border: Border.all(color: choice == bank[i] ? DasuColors.sky : pal.line, width: 2)),
-                child: Text('${i + 1}', style: DasuText.small(choice == bank[i] ? DasuColors.sky : pal.soft)),
-              ),
+              Builder(builder: (_) {
+                final c = _optBorder(q, bank[i]) ?? pal.line;
+                final done = phase != _Phase.answering && (bank[i] == q.answer || bank[i] == choice);
+                return AnimatedContainer(
+                  duration: const Duration(milliseconds: 180),
+                  width: 30,
+                  height: 30,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(borderRadius: BorderRadius.circular(8), color: done ? c : null, border: Border.all(color: c, width: 2)),
+                  child: done
+                      ? Icon(bank[i] == q.answer ? Icons.check_rounded : Icons.close_rounded, size: 20, color: Colors.white)
+                      : Text('${i + 1}', style: DasuText.small(c == pal.line ? pal.soft : c)),
+                );
+              }),
               const SizedBox(width: 14),
-              Expanded(child: Text(bank[i], style: DasuText.body1(choice == bank[i] && phase == _Phase.answering ? DasuColors.skyDark : pal.ink))),
+              Expanded(child: Text(bank[i], style: DasuText.body1(choice == bank[i] && phase == _Phase.answering ? DasuColors.skyDark : bank[i] == q.answer && phase != _Phase.answering ? (pal.dark ? DasuColors.green : DasuColors.greenDark) : pal.ink))),
             ]),
           ),
         ),
