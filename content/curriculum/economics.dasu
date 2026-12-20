@@ -42,6 +42,63 @@ Ed > 1: elastic (luxuries). Ed < 1: inelastic (necessities like salt). Ed = 1: u
 - unitary
 :tf When Ed is greater than 1, demand is elastic. | T
 
+@lesson Law of demand: reasons, exceptions and movement vs shift
+:card Why the demand curve slopes downward
+**Law of demand**: other things being equal, when **price falls, quantity demanded rises**, and vice versa.
+**Reasons**: (1) **law of diminishing marginal utility**: each extra unit gives less satisfaction, so a consumer buys more only at a lower price; (2) **income effect**: a lower price raises **real income**; (3) **substitution effect**: the good becomes cheaper than substitutes; (4) **new buyers** enter the market; (5) **multiple uses** of goods (e.g. electricity).
+
+:card Exceptions
+**Giffen goods**: inferior staples bought more when their price rises.
+**Veblen (prestige) goods**: diamonds, luxury cars bought for **status**.
+**Expectation of further price rise**: people buy more now.
+**Ignorance**: high price taken as a sign of quality.
+**Necessities**: demand hardly changes (salt, medicine).
+**Emergencies** like war or famine.
+
+:card Movement along vs shift of the curve
+**Movement along the curve** (change in **quantity demanded**): caused **only by the good's own price**. **Extension**: more bought at a lower price. **Contraction**: less bought at a higher price.
+**Shift of the curve** (change in **demand**): caused by **other factors**: income, tastes, prices of related goods, population, expectations. **Increase** shifts it **right**; **decrease** shifts it **left**.
+**Related goods**: for **substitutes** (tea and coffee), a rise in the price of one **increases demand** for the other. For **complements** (car and petrol), a rise in the price of one **decreases demand** for the other.
+
+:card Elasticity of demand
+**Price elasticity** = \( \frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in price}} \).
+**Types**: perfectly elastic (∞, horizontal curve), perfectly inelastic (0, vertical curve), unitary (=1), relatively elastic (>1), relatively inelastic (<1).
+**Factors**: **availability of substitutes** (more substitutes, more elastic); **nature of good** (necessities inelastic, luxuries elastic); **share of income** spent; **number of uses**; **time period**; **habits**; possibility of **postponing** purchase.
+**Example**: price rises from ₹10 to ₹12 (20%) and demand falls from 100 to 90 (10%). \( E_d = 10/20 = 0.5 \): relatively **inelastic**.
+
+:mcq The law of demand states that, other things equal,
++ quantity demanded falls when price rises
+- demand rises when price rises
+- supply rises when price rises
+- price and demand are unrelated
+:mcq A Giffen good is an
++ inferior good whose demand rises when its price rises
+- luxury good
+- complementary good
+- normal good
+:mcq A rise in income shifts the demand curve for a normal good
++ to the right
+- to the left
+- not at all
+- along the curve
+:mcq A fall in the price of petrol will lead to
++ an increase in demand for cars
+- a decrease in demand for cars
+- no change in demand for cars
+- a contraction in demand for petrol
+:mcq Contraction of demand is caused by
++ a rise in the good's own price
+- a fall in income
+- a change in tastes
+- a fall in the price of a substitute
+:num Price rises from ₹20 to ₹25 and quantity demanded falls from 200 to 150. Find the price elasticity of demand (magnitude). | 1 |
+:mcq Demand for salt is
++ inelastic
+- perfectly elastic
+- highly elastic
+- unitary elastic
+:tf A perfectly elastic demand curve is horizontal. | T
+
 @section Factors of Production
 @unit factors | Factors of production | 
 @lesson Land, labour, capital and entrepreneur
@@ -57,6 +114,82 @@ Labour = Wages
 Capital = Interest
 Entrepreneur = Profit
 :tf The supply of land is fixed. | T
+
+@lesson Land and labour in depth
+:card Land: meaning and characteristics
+**Land** means all **free gifts of nature**: soil, water, forests, minerals, sunlight, air.
+**Characteristics**: (1) a **free gift of nature**; (2) **fixed in supply**; (3) **permanent** (indestructible); (4) **immobile** geographically; (5) a **passive** factor (needs labour to produce); (6) **differs in fertility** and location; (7) subject to the **law of diminishing returns**.
+**Productivity of land** depends on: natural fertility, **location**, improvements (irrigation, manure), **ownership** and use of capital and technology.
+
+:card Labour: meaning and characteristics
+**Labour** is any **physical or mental work** done for a **reward** (wages). Work done for love or pleasure is not labour in economics.
+**Characteristics**: (1) **inseparable** from the labourer; (2) **perishable**: a day's labour lost cannot be stored; (3) labour is a **human** factor with feelings; (4) **less mobile**; (5) weak **bargaining power**; (6) supply cannot be changed quickly; (7) labour is **active**.
+**Division of labour**: splitting work into small processes, each done by a specialist. **Advantages**: higher **efficiency**, saving of **time**, use of **machines**, inventions, **less training** needed. **Disadvantages**: **monotony**, loss of **craftsmanship**, **dependence**, risk of **unemployment**.
+
+:card Efficiency of labour
+**Efficiency** means the ability to produce **more and better** in a given time.
+**Factors**: **health** and physique; **education and training**; **working conditions** (light, ventilation, hours); **wages** and incentives; **climate**; **quality of tools and machines**; **organisation and management**; **hope of promotion**; **personal qualities** (honesty, intelligence).
+
+:mcq Which is a characteristic of land?
++ fixed in supply
+- perfectly mobile
+- perishable
+- created by man
+:mcq Labour is called perishable because
++ labour lost today cannot be stored for tomorrow
+- labourers fall ill
+- wages are low
+- machines replace labour
+:mcq A disadvantage of division of labour is
++ monotony of work
+- higher efficiency
+- saving of time
+- use of machines
+:mcq Which raises efficiency of labour?
++ better education and training
+- longer working hours without breaks
+- lower wages
+- poor working conditions
+:tf Land is a passive factor of production. | T
+:tf Work done by a mother for her own child counts as labour in economics. | F
+
+@lesson Capital formation and the entrepreneur in depth
+:card Capital
+**Capital** is **man-made wealth** used for **further production** (machines, tools, buildings, raw materials).
+**Types**: **fixed** capital (used many times: machines) vs **working/circulating** capital (used once: raw material, fuel); **physical** vs **human** capital; **money** capital; **sunk** (specific use) vs **floating** (many uses).
+**Capital formation**: increase in the **stock of real capital**. **Stages**: (1) **creation of savings** (depends on **ability and willingness** to save); (2) **mobilisation** of savings through **banks** and financial institutions; (3) **investment** of savings in real capital assets.
+**Importance**: raises **productivity**, **employment**, national income, technology and **economic growth**.
+**Low capital formation in India**: low **income** and savings, inflation, lack of financial institutions in rural areas, conspicuous consumption.
+
+:card Entrepreneur
+The **entrepreneur** organises the other factors, **bears risk** and makes decisions; his reward is **profit**.
+**Functions**: (1) **initiating** the business; (2) **organising** and coordinating factors; (3) **risk and uncertainty bearing**; (4) **innovation**: new products, methods and markets; (5) decision making on **what, how and where** to produce; (6) distributing rewards.
+**Role in economic development**: capital formation, **employment**, balanced regional growth, exports, improved standard of living.
+
+:mcq The first stage of capital formation is
++ creation of savings
+- investment
+- mobilisation of savings
+- production
+:mcq Raw material is an example of
++ working capital
+- fixed capital
+- sunk capital
+- human capital
+:mcq The reward of the entrepreneur is
++ profit
+- wages
+- rent
+- interest
+:mcq Introducing a new product or method is the entrepreneur's function of
++ innovation
+- risk bearing
+- organisation
+- initiation
+:order Arrange the stages of capital formation
+Creation of savings
+Mobilisation of savings
+Investment in real capital
 
 @section Money and Banking
 @unit banking | Money, banking and inflation | 
@@ -77,6 +210,80 @@ The **central bank** (RBI in India) issues currency, is the banker to the govern
 - sellers of goods
 - producers
 :tf Commercial banks can create credit. | T
+
+@lesson Banking in India: commercial banks and the RBI
+:card Commercial banks: primary functions
+**Accepting deposits**: **Fixed** (for a fixed period, highest interest, no cheques), **Savings** (moderate interest, limited withdrawals), **Current** (for businesses, **no interest**, unlimited withdrawals, overdraft), **Recurring** (fixed amount every month).
+**Advancing loans**: **loans** (lump sum on security), **cash credit** (borrow up to a limit against security), **overdraft** (withdraw more than the balance in a current account), **discounting bills of exchange**.
+
+:card Secondary functions
+**Agency functions**: collecting cheques and dividends, paying bills and insurance premiums, buying and selling **shares**, acting as **trustee**, executor.
+**General utility functions**: **lockers**, **traveller's cheques**, **demand drafts**, letters of credit, **ATM** and **debit/credit cards**, net banking.
+
+:card Credit creation
+Banks create credit because only a small part of deposits is kept as **cash reserve** (CRR); the rest is lent, and loans come back as new deposits.
+**Credit multiplier** = \( \frac{1}{CRR} \). With an initial deposit of ₹1,000 and CRR of **10%**, total deposits can become ₹1,000 × 10 = **₹10,000**.
+**Limits**: amount of **cash** with banks; **CRR**; availability of **borrowers** and **securities**; banking **habits**; RBI policy.
+
+:card Reserve Bank of India: functions
+Set up in **1935**, nationalised in **1949**.
+1. **Bank of note issue**: sole right to issue currency (except ₹1 notes and coins, issued by the Government).
+2. **Banker to the government**: keeps accounts, gives loans, advises.
+3. **Banker's bank**: keeps their reserves, **lender of last resort**.
+4. **Controller of credit**.
+5. **Custodian of foreign exchange reserves**.
+6. **Clearing house**.
+
+:card Credit control tools
+**Quantitative (general)**:
+**Bank rate**: the rate at which the RBI **rediscounts** bills or lends to banks long term. Raise it, loans become costlier, credit **contracts**.
+**Repo rate**: the rate for **short-term** loans to banks against securities; **reverse repo**: the rate the RBI pays banks for parking funds.
+**Open market operations**: RBI **sells** securities to suck money out (credit contracts), **buys** to inject money.
+**CRR**: share of deposits kept with the RBI as cash. **SLR**: share of deposits kept by the bank itself in liquid assets (cash, gold, approved securities). Raising either **reduces** lending.
+**Qualitative (selective)**: **margin requirements**, **rationing** of credit, **moral suasion**, direct action.
+To control **inflation** the RBI **raises** rates and reserve ratios and **sells** securities.
+
+:mcq Which account pays no interest?
++ current account
+- savings account
+- fixed deposit
+- recurring deposit
+:mcq Withdrawing more than the balance in a current account is
++ an overdraft
+- cash credit
+- a loan
+- discounting
+:mcq Collecting cheques for customers is a bank's
++ agency function
+- primary function
+- general utility function
+- credit control function
+:num With an initial deposit of ₹5,000 and CRR of 20%, what is the maximum total deposit that can be created? | 25000 | ₹
+:mcq The RBI is called the lender of last resort because it
++ helps banks in a crisis when no other source is available
+- lends to farmers only
+- lends to foreign countries
+- lends at the lowest rate
+:mcq To control inflation, the RBI will
++ sell government securities in the open market
+- lower the repo rate
+- reduce the CRR
+- buy government securities
+:mcq Moral suasion is a
++ qualitative method of credit control
+- quantitative method
+- primary function of banks
+- type of deposit
+:mcq One-rupee notes are issued by the
++ Government of India (Ministry of Finance)
+- RBI
+- SBI
+- State governments
+:match Match the tool with its meaning
+Bank rate = Rediscounting rate of RBI
+Repo rate = Short-term lending rate to banks
+CRR = Cash kept with the RBI
+SLR = Liquid assets kept by the bank
 
 @section Demand and Supply in Depth
 @unit determinants | Determinants and shifts | 
@@ -220,6 +427,54 @@ Oligopoly = Few sellers
 - barter
 :tf A monopolist faces a downward sloping demand curve. | T
 
+@lesson Market forms compared
+:card Meaning and classification
+A **market** is any arrangement where **buyers and sellers** come into contact to exchange goods; a physical place is not needed.
+Markets are classified by **area** (local, national, international), **time** (very short period, short period, long period) and **competition** (perfect competition, monopoly, monopolistic competition, oligopoly).
+
+:card Perfect competition
+**Features**: **very large number** of buyers and sellers; **homogeneous** product; **free entry and exit**; **perfect knowledge**; **perfect mobility** of factors; **no transport costs**; a **single uniform price**.
+The firm is a **price taker**: price is set by industry demand and supply; the firm's demand curve is **horizontal (perfectly elastic)**.
+
+:card Monopoly
+**Features**: **single seller**; **no close substitutes**; **barriers to entry** (patents, licences, control of raw materials); the monopolist is a **price maker**; **price discrimination** is possible; demand curve slopes **downward**.
+Example: Indian Railways (passenger service).
+
+:card Monopolistic competition and oligopoly
+**Monopolistic competition**: **many sellers** of **differentiated** products (brands of soap, toothpaste); **heavy advertising** (selling costs); some control over price; free entry.
+**Oligopoly**: **a few large sellers**; firms are **interdependent** (each watches rivals' prices); products may be homogeneous or differentiated; e.g. mobile networks, cars.
+
+:mcq Under perfect competition the firm is a
++ price taker
+- price maker
+- single seller
+- price discriminator
+:mcq A monopolist can charge different prices to different buyers. This is
++ price discrimination
+- product differentiation
+- free entry
+- perfect knowledge
+:mcq Brands of toothpaste competing through advertising show
++ monopolistic competition
+- perfect competition
+- monopoly
+- pure barter
+:mcq A market with a few large interdependent sellers is
++ an oligopoly
+- a monopoly
+- perfect competition
+- monopolistic competition
+:mcq The demand curve of a firm under perfect competition is
++ horizontal
+- vertical
+- downward sloping
+- upward sloping
+:match Match the market with the feature
+Perfect competition = Homogeneous product
+Monopoly = Single seller
+Monopolistic competition = Product differentiation
+Oligopoly = Few interdependent sellers
+
 @section Money, Banking and Public Finance
 @unit money | Money and credit | 
 @lesson Money and its functions
@@ -313,6 +568,65 @@ $ Galloping / hyperinflation: very high, out of control
 - salaried workers
 :tf Cutting government spending is a fiscal measure to control inflation. | T
 
+@lesson Inflation: types, causes and who gains or loses
+:card Meaning and types by speed
+**Inflation**: a **sustained rise** in the general **price level**, which means a **fall in the value of money**.
+**Creeping**: below about **3%** a year; mild and good for growth.
+**Walking**: about **3% to 7%**; a warning sign.
+**Running**: about **10% to 20%**; serious.
+**Hyperinflation** (galloping): prices rise at **very high** rates (e.g. Germany 1923); money loses value.
+
+:card Demand-pull and cost-push
+**Demand-pull inflation**: **too much money chasing too few goods**. Causes: increase in **money supply**, rise in **government spending**, deficit financing, rising incomes, **black money**, population growth, cheap credit.
+**Cost-push inflation**: rise in **costs of production**. Causes: rise in **wages**, costlier **raw materials and fuel** (oil prices), higher **indirect taxes**, rise in **profit margins** by monopolies, rise in **interest** rates.
+
+:card Effects on different groups
+**Gain**: **producers and businessmen** (prices rise faster than costs); **debtors** (repay in money of lower value); **farmers** (higher crop prices); speculators and owners of real assets.
+**Lose**: **creditors** (repaid in cheaper money); **fixed-income groups** like salaried workers and **pensioners**; **consumers**; savers.
+**On the economy**: discourages **savings**, causes **unequal distribution** of income, hurts **exports** (goods become costlier), encourages **hoarding** and black marketing.
+
+:card Measures to control inflation
+**Monetary** (by the RBI): raise **bank rate/repo rate**, raise **CRR/SLR**, **sell securities** (OMO), selective credit controls.
+**Fiscal** (by the government): **cut public spending**, **raise direct taxes**, increase **public borrowing**, avoid **deficit financing**.
+**Other**: increase **production**, **price control and rationing**, imports of scarce goods, action against **hoarders**.
+
+:mcq Inflation means
++ a sustained rise in the general price level
+- a fall in prices
+- a rise in the value of money
+- a rise in one good's price
+:mcq "Too much money chasing too few goods" describes
++ demand-pull inflation
+- cost-push inflation
+- deflation
+- creeping inflation
+:mcq A rise in oil prices that raises production costs causes
++ cost-push inflation
+- demand-pull inflation
+- deflation
+- a fall in wages
+:mcq Who gains during inflation?
++ debtors
+- creditors
+- pensioners
+- salaried workers
+:mcq Which is a fiscal measure to control inflation?
++ reducing public expenditure
+- raising the CRR
+- selling securities
+- raising the repo rate
+:mcq Inflation of about 3% a year is called
++ creeping inflation
+- running inflation
+- hyperinflation
+- galloping inflation
+:tf Inflation encourages savings. | F
+:match Match the group with the effect of inflation
+Creditors = Lose
+Debtors = Gain
+Pensioners = Lose
+Producers = Gain
+
 @unit consumer-eco | Consumer awareness | 
 @lesson Consumer exploitation and protection
 :card Why consumers are exploited
@@ -332,6 +646,53 @@ Electric iron = ISI
 - Hallmark
 - Eco mark
 :tf Adulteration is a form of consumer exploitation. | T
+
+@lesson Consumer rights, standards and redressal
+:card Forms of exploitation
+**Adulteration**, **under-weighing** and short measures, **high prices**, **duplicate** goods, **sub-standard** quality, **false advertisements**, poor **after-sales service**, **hoarding** and black marketing, no **safety** standards.
+**Reasons**: consumers are **illiterate** or unaware, **limited information**, **limited competition**, unorganised consumers, **dishonest** traders.
+
+:card Consumer rights
+Under the **Consumer Protection Act** (1986, replaced by the **2019 Act**):
+1. **Right to safety**: against hazardous goods.
+2. **Right to be informed**: quality, quantity, price, expiry date.
+3. **Right to choose** from a variety at competitive prices.
+4. **Right to be heard**: interests considered in forums.
+5. **Right to seek redressal**: compensation for unfair practices.
+6. **Right to consumer education**.
+**Duties**: buy standardised goods, ask for a **bill**, check **MRP and expiry**, file genuine complaints, do not encourage black marketing.
+
+:card Standardisation marks and redressal
+**ISI** (BIS): industrial and electrical goods. **Agmark**: agricultural produce. **Hallmark**: **gold and silver** jewellery. **FPO**: processed fruit products. **Eco-mark**: environment-friendly goods. **FSSAI**: food safety licence.
+**Three-tier redressal** (Consumer Commissions under the 2019 Act, limits as revised in 2021): **District Commission** up to **₹50 lakh**; **State Commission** from ₹50 lakh to **₹2 crore**; **National Commission** above **₹2 crore**.
+**Consumer awareness** is needed to stop exploitation; a complaint can be filed online (e-Daakhil).
+
+:mcq Hallmark certifies
++ gold and silver jewellery
+- agricultural products
+- electrical goods
+- fruit products
+:mcq Agmark is given to
++ agricultural produce
+- jewellery
+- electrical appliances
+- medicines
+:mcq A case for compensation of ₹30 lakh goes to the
++ District Commission
+- State Commission
+- National Commission
+- Supreme Court directly
+:mcq The right to know the expiry date is the right to
++ be informed
+- choose
+- safety
+- be heard
+:mcq A consumer's duty is to
++ ask for a proper bill
+- buy goods without checking
+- encourage black marketing
+- avoid complaining
+:tf A consumer can file a complaint online. | T
 
 @section Board Booster
 @unit booster-eco | Most likely board questions | 
