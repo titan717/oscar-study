@@ -89,13 +89,13 @@ BEGIN
     BEGIN
         BLOCK "040904e4"
         BEGIN
-            VALUE "CompanyName", "app.dasu" "\0"
-            VALUE "FileDescription", "dasu" "\0"
+            VALUE "CompanyName", "Dasu" "\0"
+            VALUE "FileDescription", "Dasu" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "dasu" "\0"
-            VALUE "LegalCopyright", "Copyright (C) 2026 app.dasu. All rights reserved." "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 Dasu. All rights reserved." "\0"
             VALUE "OriginalFilename", "dasu.exe" "\0"
-            VALUE "ProductName", "dasu" "\0"
+            VALUE "ProductName", "Dasu" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

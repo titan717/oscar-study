@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Dasu
+Comment=Gamified ICSE Class 10 lessons with Oscar the AI tutor
+Exec=dasu
+Icon=dasu
+Categories=Education;
+Terminal=false
