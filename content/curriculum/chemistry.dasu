@@ -938,6 +938,46 @@ NO combines with oxygen to form NO₂
 NO₂ is absorbed in water with oxygen
 Nitric acid is concentrated
 
+@lesson Heating nitrates and the test for a nitrate
+:card What happens when nitrates are heated
+The product depends on the metal. Learn the three patterns.
+**Sodium and potassium nitrate** give the **nitrite** and oxygen only:
+$ 2KNO₃ → 2KNO₂ + O₂
+**Most heavy-metal nitrates** (lead, copper, zinc) give the **oxide**, brown **NO₂** and oxygen:
+$ 2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂
+$ 2Cu(NO₃)₂ → 2CuO + 4NO₂ + O₂
+Lead nitrate **crackles** on heating (decrepitation); the residue is **yellow** when cold (PbO). Copper nitrate leaves a **black** residue (CuO).
+**Ammonium nitrate** gives **nitrous oxide** and steam, with no residue:
+$ NH₄NO₃ → N₂O + 2H₂O
+
+:card Brown ring test for a nitrate
+1. Add freshly prepared **iron(II) sulphate** solution to the nitrate solution.
+2. Pour **conc. sulphuric acid** slowly down the side of the tube so that it forms a layer at the bottom.
+3. A **brown ring** forms where the two layers meet. It is **FeSO₄·NO**, the nitroso ferrous sulphate.
+Nitric acid itself is also identified by heating with **copper turnings**: brown NO₂ gas and a **blue-green** solution.
+
+:mcq On heating, potassium nitrate gives
++ potassium nitrite and oxygen
+- potassium oxide, NO₂ and oxygen
+- potassium and nitrogen
+- nitrous oxide and water
+:mcq Lead nitrate crackles when heated. This is called
++ decrepitation
+- efflorescence
+- sublimation
+- deliquescence
+:mcq The brown ring in the test for a nitrate is due to
++ FeSO₄·NO
+- Fe₂(SO₄)₃
+- NO₂ gas
+- copper nitrate
+:tf Ammonium nitrate leaves no residue when heated. | T
+:fill On heating, copper nitrate leaves a ___ residue. | black | yellow, white, blue
+:order Order the steps of the brown ring test
+Add iron(II) sulphate solution to the nitrate solution
+Pour conc. sulphuric acid slowly down the side
+A brown ring forms where the layers meet
+
 @unit sulphuric | Study of compounds: sulphuric acid | bank: Study of compounds: sulphuric acid
 @lesson Sulphuric acid
 :card Contact process | diagram: chem-contact
