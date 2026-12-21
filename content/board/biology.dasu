@@ -518,3 +518,115 @@ Medulla oblongata = Breathing and heartbeat
 - nitrogen
 - ozone
 :tf Trees along roads can reduce noise pollution. | T
+
+@board cell
+:mcq Chromosomes are most clearly visible during
++ metaphase
+- interphase
+- telophase
+- prophase start
+:num A cell with 46 chromosomes divides by meiosis. How many chromosomes does each daughter cell have? | 23 |
+@board genetics
+:mcq A cross between Tt and tt gives tall and dwarf plants in the ratio
++ 1 : 1
+- 3 : 1
+- 1 : 2 : 1
+- 9 : 3 : 3 : 1
+:mcq The F2 phenotypic ratio of a dihybrid cross is
++ 9 : 3 : 3 : 1
+- 3 : 1
+- 1 : 2 : 1
+- 1 : 1
+:fill The alternative forms of a gene are called ___ . | alleles | chromatids, genomes
+@board absorption
+:mcq Root hairs absorb water mainly by
++ osmosis
+- active transport only
+- diffusion of gases
+- transpiration
+:tf Plasmolysis happens when a cell is kept in a hypertonic solution. | T
+@board transpiration
+:mcq Ganong's potometer measures
++ rate of water uptake
+- rate of photosynthesis
+- rate of respiration
+- amount of oxygen given out
+:tf Transpiration increases with wind and high temperature. | T
+@board photosynthesis
+:mcq In the starch test, the leaf is boiled in alcohol to
++ remove chlorophyll
+- kill bacteria
+- add starch
+- soften the iodine
+:fill Oxygen released in photosynthesis comes from ___ . | water | carbon dioxide, glucose
+@board circulatory
+:mcq The blood vessel carrying oxygenated blood from lungs to heart is
++ pulmonary vein
+- pulmonary artery
+- vena cava
+- aorta
+:mcq The valve between the left atrium and left ventricle is the
++ bicuspid (mitral) valve
+- tricuspid valve
+- semilunar valve
+- pulmonary valve
+:tf A universal donor has blood group O. | T
+@board excretory
+:mcq The functional unit of the kidney is the
++ nephron
+- neuron
+- alveolus
+- glomerulus only
+:fill Ultrafiltration takes place in the ___ . | glomerulus | loop of Henle, ureter
+@board nervous
+:mcq The part of the brain controlling balance and muscle coordination is the
++ cerebellum
+- cerebrum
+- medulla oblongata
+- hypothalamus
+:order Order the reflex arc
+Receptor
+Sensory neuron
+Spinal cord (relay neuron)
+Motor neuron
+Effector
+@board endocrine
+:match
+Insulin = lowers blood sugar
+Thyroxine = controls metabolism
+Adrenaline = fight or flight
+ADH = water reabsorption in kidney
+:mcq Deficiency of growth hormone in childhood causes
++ dwarfism
+- gigantism
+- goitre
+- diabetes insipidus
+@board sense
+:mcq Night blindness is caused by deficiency of
++ vitamin A
+- vitamin C
+- vitamin D
+- vitamin K
+:tf The cornea is transplanted in eye donation. | T
+@board reproductive
+:mcq Fertilisation in humans normally takes place in the
++ oviduct (fallopian tube)
+- uterus
+- vagina
+- ovary
+:fill The ___ connects the foetus to the placenta. | umbilical cord | oviduct, cervix
+@board population
+:num Birth rate 28 per 1000, death rate 8 per 1000. Find the growth rate per 1000. | 20 |
+@board pollution
+:mcq The gas mainly responsible for acid rain is
++ sulphur dioxide
+- oxygen
+- nitrogen
+- helium
+:tf The Ganga Action Plan was started to reduce river pollution. | T
+@board coordination-plants
+:mcq Apical dominance is caused by
++ auxin
+- gibberellin
+- cytokinin
+- ethylene

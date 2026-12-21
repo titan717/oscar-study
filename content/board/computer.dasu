@@ -361,3 +361,62 @@
 - 66
 :num What is "INDIA".length() + "INDIA".indexOf('D')? | 7 |
 :tf "Java".concat("1") gives "Java1". | T
+
+@board operators
+:num int a = 5; int b = a++ + ++a; What is b? | 12 |
+:num What is 17 % 5 + 17 / 5 in Java? | 5 |
+:num int x = 10; x += x++ ; What is x? | 20 |
+:mcq The value of (5 > 3) && (2 > 4) is
++ false
+- true
+- 1
+- error
+@board loops
+:num How many times does this loop run? for (int i = 1; i <= 20; i += 3) | 7 |
+:num int s = 0; for (int i = 1; i <= 5; i++) s += i; What is s? | 15 |
+:num int n = 1234, s = 0; while (n > 0) { s += n % 10; n /= 10; } What is s? | 10 |
+:num int k = 0; do { k++; } while (k < 0); What is k? | 1 |
+@board strings
+:mcq "COMPUTER".substring(2, 5) returns
++ "MPU"
+- "MPUT"
+- "OMP"
+- "PUT"
+:num What is "BOARD EXAM".length()? | 10 |
+:num What is "PROGRAM".indexOf('R')? | 1 |
+:mcq "apple".compareTo("apply") returns a value that is
++ negative
+- positive
+- zero
+- an error
+@board arrays
+:num int a[] = {3, 8, 1, 9, 4}; What is the largest index? | 4 |
+:num int a[] = {2, 4, 6, 8}; int s = 0; for (int x : a) s += x; What is s? | 20 |
+@board library
+:num What is Math.max(Math.abs(-7), 5)? | 7 |
+:num What is Math.round(4.5)? | 5 |
+:num What is Math.ceil(-2.3)? | -2 |
+:mcq Character.isLetterOrDigit('#') returns
++ false
+- true
+- '#'
+- 0
+@board datatypes
+:num How many bytes does a double use in Java? | 8 | bytes
+:mcq (int) 'A' gives
++ 65
+- 97
+- 1
+- error
+@board methods
+:mcq A method that changes the state of an object passed to it is
++ an impure method
+- a pure method
+- a constructor
+- a static block
+@board oop
+:mcq Wrapping data and methods into a single unit is
++ encapsulation
+- inheritance
+- polymorphism
+- abstraction
