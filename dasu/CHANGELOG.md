@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.3.0
+
+Stronger identity, background updates and much more board practice.
+
+- Updates download by themselves: the app checks for a new version on launch and every few hours, downloads it quietly in the background (resuming if interrupted) and tells you when it is ready to install
+- New violet Dasu identity across buttons, tabs, progress and dark mode, with green kept for correct answers
+- Match-the-following fixed: matching is now by position, so pairs with similar text can never get stuck, and 13 unclear match questions were rewritten. Every question is now checked for repeated or ambiguous options before release
+- No more repeated questions: each question appears once per subject
+- 47 new curated lessons (431 in all) with guide cards and practice, for example GST chains with input tax credit, shares, componendo-dividendo, switch fall-through, wrapper classes, the contact process, ammonium hydroxide tests, radiations and fission, the INA campaign, Panchsheel, topo sheet drills, संधि और समास अभ्यास and एकांकी के पात्र
+- About 600 new practice and board questions, many of them the same concept with new values, so you master the idea instead of memorising an answer
+- 14 new hand-drawn diagrams: brain, reflex arc, water path in plants, precipitate colours, fountain experiment, binary search, string methods, supply curve, causes of inflation, letter format, how a bill becomes law, trigonometric table, transformer and crop seasons
+- Commercial Studies content is unchanged in this release
+
 ## 1.2.0
 
 Board study planner and deep syllabus update.
