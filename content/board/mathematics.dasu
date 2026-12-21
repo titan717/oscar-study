@@ -473,3 +473,105 @@
 - 1/7
 - 3/7
 - 53/366
+
+@board gst
+:num An intra-state sale is worth ₹5000 and GST is 12%. Find the CGST in ₹. | 300 | ₹
+:num A dealer buys goods for ₹8000 and sells them for ₹10000 within the state. GST is 18%. Find the net GST he pays to the government in ₹. | 360 | ₹
+:num An article marked ₹2500 is sold at a 10% discount. GST is 12%. Find the amount the customer pays in ₹. | 2520 | ₹
+@board banking
+:num Ravi deposits ₹500 a month in a recurring deposit for 12 months at 8% p.a. Find the interest in ₹. | 260 | ₹
+:num ₹1000 a month is deposited for 2 years at 6% p.a. in an RD. Find the interest in ₹. | 1500 | ₹
+:num Find the maturity value of an RD of ₹500 a month for 12 months at 8% p.a., in ₹. | 6260 | ₹
+@board shares
+:num A ₹100 share paying a 10% dividend is bought at ₹125. Find the rate of return in %. | 8 | %
+:num A man invests ₹12500 in ₹100 shares at ₹125, dividend 10%. Find his annual dividend in ₹. | 1000 | ₹
+:num A ₹50 share is bought at a 20% discount and pays 12% dividend. Find the rate of return in %. | 15 | %
+@board quadratic
+:num Find the larger root of x² − 7x + 12 = 0. | 4 |
+:num For what positive value of k does x² + kx + 16 = 0 have equal roots? | 8 |
+:mcq The equation 2x² − 4x + 3 = 0 has
++ no real roots
+- two equal real roots
+- two distinct real roots
+- one root zero
+@board ratio
+:num Find the mean proportional between 4 and 9. | 6 |
+:num Find the third proportional to 2 and 6. | 18 |
+:num Find the fourth proportional to 3, 5 and 9. | 15 |
+@board matrices
+:num If A = [2 1; 0 3], find the element in row 1, column 2 of A². | 5 |
+:num If A = [1 2; 3 4], find the element in row 2, column 1 of 2A. | 6 |
+@board ap
+:num Find the 20th term of the AP 3, 7, 11, … | 79 |
+:num Find the sum of the first 10 terms of the AP 2, 5, 8, … | 155 |
+:num Find the 6th term of the AP 5, 9, 13, … | 25 |
+@board gp
+:num Find the 6th term of the GP 2, 6, 18, … | 486 |
+:num Find the common ratio of the GP 3, 12, 48, … | 4 |
+@board section
+:num The point dividing (1, 2) and (7, 8) internally in the ratio 1 : 2 has x-coordinate | 3 |
+:num Find the y-coordinate of the midpoint of (2, 4) and (6, 10). | 7 |
+@board line
+:num Find the slope of the line through (1, 2) and (3, 8). | 3 |
+:num Find the y-intercept of 2x + 3y = 12. | 4 |
+:mcq Two lines are perpendicular when the product of their slopes is
++ −1
+- 1
+- 0
+- 2
+@board reflection
+:mcq The image of (3, −5) on reflection in the x-axis is
++ (3, 5)
+- (−3, −5)
+- (−3, 5)
+- (5, 3)
+:mcq The image of (−2, 4) on reflection in the origin is
++ (2, −4)
+- (−2, −4)
+- (2, 4)
+- (4, −2)
+@board circles
+:num An arc subtends 110° at the centre. Find the angle it subtends at any point on the remaining circle. | 55 | °
+:num One angle of a cyclic quadrilateral is 75°. Find its opposite angle. | 105 | °
+:num The angle between a tangent and a chord is 40°. Find the angle in the alternate segment. | 40 | °
+@board mensuration
+:num Find the volume of a cylinder of radius 7 cm and height 10 cm (π = 22/7), in cm³. | 1540 | cm³
+:num Find the surface area of a sphere of radius 3.5 cm (π = 22/7), in cm². | 154 | cm²
+:num A cone has radius 3 cm and height 4 cm. Find its slant height in cm. | 5 | cm
+@board trig
+:num Find sin 30° + cos 60°. | 1 |
+:num Find tan 45° × sin 90° − cos 0°. | 0 |
+:num If sin θ = 0.6 and θ is acute, find cos θ. | 0.8 |
+@board heights
+:num From a point 50 m from the foot of a tower, the angle of elevation of the top is 45°. Find the height in m. | 50 | m
+:num A tower is 30 m high. The angle of elevation of its top from a point on the ground is 60°. Find the distance of the point from the foot as k√3; give k. | 10 |
+@board stats
+:num Find the mean of 4, 6, 8, 10, 12. | 8 |
+:num Find the median of 3, 9, 5, 7, 11. | 7 |
+:num Find the mode of 2, 3, 3, 5, 3, 6. | 3 |
+@board prob
+:num A die is thrown. Find P(a prime number) as a decimal. | 0.5 |
+:num Two coins are tossed. Find P(at least one head) as a decimal. | 0.75 |
+:mcq A card is drawn from a pack of 52. P(a king) is
++ 1/13
+- 1/52
+- 1/4
+- 4/13
+@board inequations
+:num How many natural numbers satisfy 2x − 3 < 7? | 4 |
+:num Find the greatest integer x satisfying 3x + 1 ≤ 16. | 5 |
+@board factor
+:num Find the remainder when x³ − 2x² + 4 is divided by x − 2. | 4 |
+:num If x − 1 is a factor of x² + kx + 3, find k. | -4 |
+@board loci
+:mcq The locus of the centre of a circle touching two intersecting lines is
++ the bisector of the angle between them
+- the perpendicular bisector
+- a parallel line
+- a circle
+@board constructions
+:mcq To draw tangents from an external point P to a circle with centre O, you first
++ bisect OP and draw a circle on OP as diameter
+- draw the perpendicular bisector of the radius
+- draw a chord through P
+- bisect the angle at O

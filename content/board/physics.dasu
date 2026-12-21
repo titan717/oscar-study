@@ -530,3 +530,40 @@
 - nuclear fission of uranium
 - burning of gases
 - radioactive decay of carbon
+
+@board force
+:num A force of 20 N acts at 0.3 m from the pivot. Find the moment in N m. | 6 | N m
+:num A metre rule is balanced at its centre. 40 g hangs at 20 cm from the centre. How far from the centre on the other side must 50 g hang, in cm? | 16 | cm
+@board work
+:num A 5 kg mass is lifted through 4 m (g = 10 m s⁻²). Find the work done in J. | 200 | J
+:num A motor does 1500 J of work in 60 s. Find its power in W. | 25 | W
+:num Find the kinetic energy of a 4 kg body moving at 5 m s⁻¹, in J. | 50 | J
+@board machines
+:num A machine lifts a load of 800 N with an effort of 200 N. Find its MA. | 4 |
+:num A machine has MA 4 and VR 5. Find its efficiency in %. | 80 | %
+:num A block and tackle system has 4 pulleys. Find its velocity ratio. | 4 |
+@board refraction
+:num The refractive index of glass is 1.5. Find the speed of light in glass in units of 10⁸ m s⁻¹ (c = 3 × 10⁸ m s⁻¹). | 2 |
+:num Light travels at 2.25 × 10⁸ m s⁻¹ in water. Find the refractive index of water to 2 decimals. | 1.33 |
+@board lenses
+:num Find the power of a convex lens of focal length 20 cm, in dioptre. | 5 | D
+:num An object is 30 cm from a convex lens of focal length 15 cm. Find the image distance in cm. | 30 | cm
+:num A concave lens has power −2.5 D. Find its focal length in cm (give the magnitude). | 40 | cm
+@board sound
+:num A person hears an echo from a cliff 170 m away. Sound travels at 340 m s⁻¹. Find the echo time in s. | 1 | s
+:num A sound of frequency 500 Hz travels at 340 m s⁻¹. Find its wavelength in m. | 0.68 | m
+@board current
+:num Find the equivalent resistance of 6 Ω and 3 Ω in parallel, in Ω. | 2 | Ω
+:num A 12 V battery is connected to a 4 Ω resistor. Find the current in A. | 3 | A
+:num A heater draws 5 A at 220 V. Find its power in W. | 1100 | W
+@board household
+:num A 100 W bulb is used 5 hours a day for 30 days. Find the energy in kWh. | 15 | kWh
+:num At ₹6 per kWh, find the cost of 15 kWh in ₹. | 90 | ₹
+@board calorimetry
+:num Find the heat needed to raise 2 kg of water by 10 °C (c = 4200 J kg⁻¹ °C⁻¹), in J. | 84000 | J
+:num Find the heat needed to melt 50 g of ice at 0 °C (L = 336 J g⁻¹), in J. | 16800 | J
+@board magnetism
+:num A transformer has 100 primary turns and 500 secondary turns. The primary is at 220 V. Find the secondary voltage in V. | 1100 | V
+@board nucleus
+:num U-238 emits one alpha particle. Find the mass number of the new nucleus. | 234 |
+:num A nucleus of atomic number 90 emits one beta particle. Find the new atomic number. | 91 |

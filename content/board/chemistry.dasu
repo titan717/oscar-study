@@ -626,3 +626,38 @@ Duralumin = Aluminium, copper, magnesium, manganese
 - sodium ethanoate and water
 - ethene and water
 - ethane
+
+@board mole
+:num How many moles are there in 22 g of CO₂ (C = 12, O = 16)? | 0.5 | mol
+:num Find the volume of 0.5 mol of a gas at STP, in litres. | 11.2 | L
+:num Find the vapour density of SO₂ (S = 32, O = 16). | 32 |
+:num Find the percentage of nitrogen in NH₄NO₃ (N = 14, H = 1, O = 16). | 35 | %
+:num How many cm³ of hydrogen react with 100 cm³ of oxygen to form water? | 200 | cm³
+:mcq A compound has 40% C, 6.67% H and 53.3% O. Its empirical formula is
++ CH₂O
+- CHO
+- C₂H₄O
+- CH₃O
+@board electrolysis
+:mcq In electrolysis of acidified water, hydrogen is given off at the
++ cathode
+- anode
+- both electrodes
+- neither electrode
+:mcq In the electrorefining of copper, the anode is
++ impure copper
+- pure copper
+- graphite
+- platinum
+@board organic
+:mcq The third member of the alkane series is
++ propane, C₃H₈
+- butane, C₄H₁₀
+- ethane, C₂H₆
+- propene, C₃H₆
+:mcq The molecular formula of butyne is
++ C₄H₆
+- C₄H₈
+- C₄H₁₀
+- C₃H₄
+:fill The IUPAC name of CH₃CH₂OH is ___ . | ethanol | methanol, ethanal
