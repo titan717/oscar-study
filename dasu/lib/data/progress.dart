@@ -105,7 +105,8 @@ class Progress extends ChangeNotifier {
   // Habit plan (implementation intention): "After [anchor], I will do one lesson."
   String anchor = '';
   bool leaguesOn = true;
-  bool continueNext = false; // set by the complete screen's "keep going" button
+  bool continueNext = false;
+  Map<String, List<int>> mockScores = {}; // subject -> model paper percentages, oldest first // set by the complete screen's "keep going" button
 
   // Learning
   Map<int, int> xpByDay = {};
@@ -205,6 +206,7 @@ class Progress extends ChangeNotifier {
     surpriseCount = j['surpriseCount'] ?? 0;
     anchor = j['anchor'] ?? '';
     leaguesOn = j['leaguesOn'] ?? true;
+    mockScores = {for (final e in Map<String, dynamic>.from(j['mockScores'] ?? {}).entries) e.key: List<int>.from(e.value)};
     xpByDay = {for (final e in Map<String, dynamic>.from(j['xpByDay'] ?? {}).entries) int.parse(e.key): e.value as int};
     nodes = Map<String, int>.from(j['nodes'] ?? {});
     mastery = {for (final e in Map<String, dynamic>.from(j['mastery'] ?? {}).entries) e.key: (e.value as num).toDouble()};
@@ -276,6 +278,7 @@ class Progress extends ChangeNotifier {
         'surpriseCount': surpriseCount,
         'anchor': anchor,
         'leaguesOn': leaguesOn,
+        'mockScores': mockScores,
         'xpByDay': {for (final e in xpByDay.entries) '${e.key}': e.value},
         'nodes': nodes,
         'mastery': mastery,
@@ -589,6 +592,13 @@ class Progress extends ChangeNotifier {
     final up = _touchStreak();
     save();
     return (xp: gain, streakUp: up, gems: gemGain, surprise: surprise);
+  }
+
+  void recordMock(String subject, int pct) {
+    final l = mockScores.putIfAbsent(subject, () => []);
+    l.add(pct);
+    if (l.length > 20) l.removeAt(0);
+    save();
   }
 
   int nodeCount(String id) => nodes[id] ?? 0;

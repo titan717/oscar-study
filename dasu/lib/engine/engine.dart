@@ -77,7 +77,7 @@ class Step {
   bool get isCard => card != null;
 }
 
-enum SessionKind { lesson, practice, test, review, mistakes, drill, jump, placement }
+enum SessionKind { lesson, practice, test, review, mistakes, drill, jump, placement, mock }
 
 class Session {
   final SessionKind kind;
@@ -298,4 +298,63 @@ Future<List<({Unit unit, double mastery, String subject})>> weakUnits(Progress p
   }
   out.sort((a, b) => a.mastery.compareTo(b.mastery));
   return out.take(n).toList();
+}
+
+
+/// Marks a question carries in a model paper (ICSE style: objective 1, working 2).
+int paperMarks(Question q) => (q.type == 'mcq' || q.type == 'tf') ? 1 : 2;
+
+/// A full model question paper in the ICSE pattern, built fresh every time from
+/// board-style questions. Section A is compulsory and covers the whole syllabus;
+/// Section B goes deep into the four chapters CISCE asks most, weighted to your weak spots.
+Future<Session> modelPaper(Progress p, String subjectId, {int? seed}) async {
+  final repo = ContentRepo.instance;
+  final r = Random(seed ?? DateTime.now().millisecondsSinceEpoch);
+  final units = (await repo.units(subjectId)).where((u) => u.allQuestions.isNotEmpty).toList();
+  final used = <String>{};
+  final usedText = <String>{};
+  bool fresh(Question q) => !used.contains(q.id) && !usedText.contains(q.q.trim().toLowerCase());
+  void take(Question q) {
+    used.add(q.id);
+    usedText.add(q.q.trim().toLowerCase());
+  }
+  final steps = <Step>[];
+  final meta = repo.subject(subjectId);
+  steps.add(Step.card(TeachCard('Section A · 40 marks',
+      'Attempt every question. Short questions from the whole ${meta?.name ?? ''} syllabus, the way Section A of the board paper is set. One mark for each objective question, two where working is needed.\n\nNo hearts and no second tries, like the real exam. You see each answer as you go, and your marks out of 80 at the end.', null)));
+  // Section A: spread across every unit, objective-heavy.
+  final a = <Question>[];
+  final order = [...units]..shuffle(r);
+  var marks = 0;
+  var round = 0;
+  while (marks < 40 && round < 30) {
+    for (final u in order) {
+      if (marks >= 40) break;
+      final pool = [...u.board, ...u.allQuestions].where(fresh).toList();
+      if (pool.isEmpty) continue;
+      final q = _pickBank(pool, 1, p.unitMastery(u.id), p, r).firstOrNull ?? pool.first;
+      take(q);
+      a.add(q);
+      marks += paperMarks(q);
+    }
+    round++;
+  }
+  steps.addAll(a.map((q) => Step.q(q)));
+  // Section B: the four most-asked units, weighted towards weaker ones.
+  double w(Unit u) => (u.boardOf == 0 ? .4 : u.boardRate) * (1.25 - p.unitMastery(u.id)) + r.nextDouble() * .3;
+  final deep = [...units]..sort((x, y) => w(y).compareTo(w(x)));
+  steps.add(Step.card(TeachCard('Section B · 40 marks',
+      'Four long questions, ten marks each, from the chapters the board sets most often: ${deep.take(4).map((u) => u.title).join(', ')}.\n\nTake your time on the working. Board examiners give marks for every correct step.', null)));
+  for (final u in deep.take(4)) {
+    var m = 0;
+    final pool = [...u.board, ...u.allQuestions.where((q) => q.difficulty >= 2), ...u.allQuestions];
+    for (final q in pool) {
+      if (m >= 10) break;
+      if (!fresh(q)) continue;
+      take(q);
+      steps.add(Step.q(q));
+      m += paperMarks(q);
+    }
+  }
+  return Session(kind: SessionKind.mock, nodeId: '', title: 'Model paper: ${meta?.name ?? subjectId}', steps: steps, usesHearts: false, seconds: 60 * 60, subject: subjectId);
 }

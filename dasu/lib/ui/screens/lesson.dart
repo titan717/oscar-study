@@ -163,6 +163,10 @@ class _LessonScreenState extends State<LessonScreen> {
     final ok = _isCorrect(q);
     final firstTry = !step.review;
     if (firstTry) answered++;
+    if (firstTry) {
+      marksMax += paperMarks(q);
+      if (ok) marksGot += paperMarks(q);
+    }
     p.recordAnswer(q.id, q.unit, ok, board: q.board);
     if (ok) {
       if (firstTry) correct++;
@@ -204,6 +208,7 @@ class _LessonScreenState extends State<LessonScreen> {
     });
   }
 
+  int marksGot = 0, marksMax = 0;
   bool _finished = false;
   void _finish() {
     if (_finished) return;
@@ -217,6 +222,7 @@ class _LessonScreenState extends State<LessonScreen> {
       SessionKind.test => 20,
       SessionKind.jump => 25,
       SessionKind.drill => max(5, correct * 2),
+      SessionKind.mock => 30 + (acc * 30).round(),
       _ => 10,
     };
     if (s.kind == SessionKind.test) base += (acc * 10).round();
@@ -228,6 +234,7 @@ class _LessonScreenState extends State<LessonScreen> {
     }
     // Practice earns a heart back, so hearts never block learning for long.
     if (s.kind == SessionKind.practice || s.kind == SessionKind.review || s.kind == SessionKind.mistakes) p.gainHeart();
+    if (s.kind == SessionKind.mock && s.subject != null && answered >= 5) p.recordMock(s.subject!, (_mockMarks() * 100 / 80).round());
     final res = p.finishSession(
       nodeId: s.kind == SessionKind.jump ? '' : s.nodeId,
       baseXp: passed ? base : 5,
@@ -246,10 +253,19 @@ class _LessonScreenState extends State<LessonScreen> {
         canContinue: passed && s.kind == SessionKind.lesson,
         perfect: perfect,
         combo: p.dayCombo,
-        title: s.kind == SessionKind.jump ? (passed ? 'You jumped ahead!' : 'Not quite yet') : null,
+        title: s.kind == SessionKind.jump ? (passed ? 'You jumped ahead!' : 'Not quite yet') : (s.kind == SessionKind.mock ? 'Model paper: ${_mockMarks()}/80' : null),
         failed: !passed,
       ),
     ));
+  }
+
+  /// Marks out of 80. Questions left when time runs out score zero, as in the exam.
+  int _mockMarks() {
+    var total = 0;
+    for (final st in queue) {
+      if (st.question != null && !st.review) total += paperMarks(st.question!);
+    }
+    return total == 0 ? 0 : (marksGot * 80 / total).round();
   }
 
   void _markUnitDone(String unitId) async {
@@ -397,7 +413,7 @@ class _LessonScreenState extends State<LessonScreen> {
         Container(
           padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
           decoration: BoxDecoration(color: DasuColors.purple.withValues(alpha: .18), borderRadius: BorderRadius.circular(8)),
-          child: Text('NEW CONCEPT', style: DasuText.small(pal.dark ? DasuColors.purple : DasuColors.purpleDark).copyWith(fontWeight: FontWeight.w900, letterSpacing: 1)),
+          child: Text(widget.session.kind == SessionKind.mock ? 'MODEL PAPER' : 'NEW CONCEPT', style: DasuText.small(pal.dark ? DasuColors.purple : DasuColors.purpleDark).copyWith(fontWeight: FontWeight.w900, letterSpacing: 1)),
         ),
       ]),
       const SizedBox(height: 10),
@@ -407,15 +423,16 @@ class _LessonScreenState extends State<LessonScreen> {
       RichBody(c.body),
       const SizedBox(height: 10),
       Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-        const Mascot(pose: 'read', size: 74),
+        Mascot(pose: widget.session.kind == SessionKind.mock ? 'determined' : 'read', size: 74),
         const SizedBox(width: 6),
-        Expanded(child: Bubble(_cheer(c.title))),
+        Expanded(child: Bubble(widget.session.kind == SessionKind.mock ? 'Read each question fully before answering. Calm and steady.' : _cheer(c.title, c.diagram != null))),
       ]),
     ]);
   }
 
-  String _cheer(String seed) {
-    const lines = ['Read it once, then try the questions. You\'ve got this.', 'Look at the diagram first. Pictures stick better.', 'This one comes up in board papers a lot.', 'Say the formula out loud. It helps.', 'Small steps. One idea at a time.'];
+  String _cheer(String seed, bool diagram) {
+    if (diagram && seed.hashCode.abs() % 3 == 0) return 'Look at the diagram first. Pictures stick better.';
+    const lines = ['Read it once, then try the questions. You\'ve got this.', 'Try to explain it in your own words.', 'This one comes up in board papers a lot.', 'Say the formula out loud. It helps.', 'Small steps. One idea at a time.'];
     return lines[seed.hashCode.abs() % lines.length];
   }
 

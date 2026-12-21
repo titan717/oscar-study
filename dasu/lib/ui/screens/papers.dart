@@ -11,6 +11,9 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../../data/content.dart';
 import '../../data/progress.dart';
+import '../../engine/engine.dart';
+import 'lesson.dart';
+import '../../services/services.dart';
 import '../../theme.dart';
 import '../widgets/widgets.dart';
 import 'ask.dart';
@@ -205,7 +208,7 @@ class PapersScreen extends StatefulWidget {
 
 class _PapersScreenState extends State<PapersScreen> {
   List<PaperDoc>? docs;
-  String tab = 'pyq';
+  String tab = 'model';
   String? subject;
   bool savingAll = false;
 
@@ -280,7 +283,7 @@ class _PapersScreenState extends State<PapersScreen> {
           Row(children: [
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text('Official papers', style: DasuText.h1(pal.ink)),
+                Text('Board papers', style: DasuText.h1(pal.ink)),
                 const SizedBox(height: 4),
                 Text(
                   pyq.isEmpty
@@ -296,7 +299,7 @@ class _PapersScreenState extends State<PapersScreen> {
           SingleChildScrollView(
             scrollDirection: Axis.horizontal,
             child: Row(children: [
-              for (final t in const [('pyq', 'Past papers'), ('specimen', 'Specimens'), ('syllabus', 'Syllabus'), ('guide', 'Guides')])
+              for (final t in const [('model', 'Model papers'), ('pyq', 'Past papers'), ('specimen', 'Specimens'), ('syllabus', 'Syllabus'), ('guide', 'Guides')])
                 Padding(
                   padding: const EdgeInsets.only(right: 8),
                   child: _Tab(label: t.$2, on: tab == t.$1, onTap: () => setState(() => tab = t.$1)),
@@ -304,7 +307,9 @@ class _PapersScreenState extends State<PapersScreen> {
             ]),
           ),
           const SizedBox(height: 14),
-          if (docs == null)
+          if (tab == 'model')
+            _models(pal)
+          else if (docs == null)
             const Padding(padding: EdgeInsets.all(40), child: Center(child: CircularProgressIndicator()))
           else if (tab == 'pyq') ...[
             SizedBox(
@@ -339,6 +344,73 @@ class _PapersScreenState extends State<PapersScreen> {
             for (final d in shown) Padding(padding: const EdgeInsets.only(bottom: 10), child: _DocRow(doc: d, onTap: () => _open(d))),
         ]),
       ),
+    ]);
+  }
+}
+
+extension on _PapersScreenState {
+  /// Model question papers: a fresh full ICSE-pattern paper every time, auto-marked out of 80.
+  Widget _models(Dasu pal) {
+    final p = Progress.instance;
+    final repo = ContentRepo.instance;
+    final mine = [for (final s in repo.subjects) if (p.subjects.isEmpty || p.subjects.contains(s.id)) s];
+    final rest = [for (final s in repo.subjects) if (!mine.contains(s)) s];
+    Widget card(SubjectMeta s) {
+      final scores = p.mockScores[s.id] ?? const <int>[];
+      final last = scores.isEmpty ? null : scores.last;
+      final best = scores.isEmpty ? null : scores.reduce((a, b) => a > b ? a : b);
+      return Padding(
+        padding: const EdgeInsets.only(bottom: 10),
+        child: TileCard(
+          onTap: () async {
+            Sfx.play('tap');
+            final session = await modelPaper(p, s.id);
+            if (!mounted) return;
+            await LessonScreen.open(context, session);
+            if (mounted) setState(() {});
+          },
+          child: Row(children: [
+            DIcon(s.icon, size: 44),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(s.name, style: DasuText.h3(pal.ink)),
+                const SizedBox(height: 2),
+                Text(last == null ? '80 marks · 60 min · Section A + B' : 'Last ${(last * 80 / 100).round()}/80 · best ${(best! * 80 / 100).round()}/80 · ${scores.length} taken', style: DasuText.small(pal.soft)),
+                if (scores.length > 1) ...[
+                  const SizedBox(height: 6),
+                  SizedBox(
+                    height: 18,
+                    child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
+                      for (final v in scores.length > 10 ? scores.sublist(scores.length - 10) : scores)
+                        Container(width: 8, height: 4 + 14 * v / 100, margin: const EdgeInsets.only(right: 3), decoration: BoxDecoration(color: s.color, borderRadius: BorderRadius.circular(2))),
+                    ]),
+                  ),
+                ],
+              ]),
+            ),
+            Container(padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10), decoration: BoxDecoration(color: s.color, borderRadius: BorderRadius.circular(12), boxShadow: [BoxShadow(color: DasuColors.darken(s.color, .14), offset: const Offset(0, 3))]), child: Text(last == null ? 'START' : 'AGAIN', style: DasuText.button(Colors.white).copyWith(fontSize: 13))),
+          ]),
+        ),
+      );
+    }
+
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      Container(
+        padding: const EdgeInsets.all(14),
+        decoration: BoxDecoration(color: DasuColors.brand.withValues(alpha: pal.dark ? .16 : .07), borderRadius: BorderRadius.circular(16), border: Border.all(color: DasuColors.brand.withValues(alpha: .35), width: 2)),
+        child: Row(children: [
+          const Mascot(pose: 'determined', size: 70, animate: false),
+          const SizedBox(width: 12),
+          Expanded(child: Text('A new model paper every time, set like the board: Section A covers the whole syllabus, Section B goes deep into the chapters CISCE asks most. Timed, auto-marked out of 80.', style: DasuText.body2(pal.ink))),
+        ]),
+      ),
+      const SizedBox(height: 14),
+      for (final s in mine) card(s),
+      if (rest.isNotEmpty) ...[
+        const SectionTitle('Other subjects'),
+        for (final s in rest) card(s),
+      ],
     ]);
   }
 }
