@@ -420,6 +420,37 @@ Omit **by + agent** when the doer is unknown or obvious: The thief **was arreste
 - He believes to be a genius.
 - He was believing a genius.
 
+@lesson Passive voice across tenses
+:card The pattern | diagram: eng-voice
+$ simple present: is/are + V3 — Letters are written.
+$ present continuous: is/are being + V3 — Letters are being written.
+$ present perfect: has/have been + V3 — Letters have been written.
+$ simple past: was/were + V3 — Letters were written.
+$ future: will be + V3 — Letters will be written.
+$ modal: can/must be + V3 — Letters must be written.
+Drop "by them / by someone" when the doer is unknown or obvious.
+
+:mcq Passive of "She will finish the work." is
++ The work will be finished by her.
+- The work will finished by her.
+- The work would be finished by her.
+- The work is finished by her.
+:mcq Passive of "You must obey the rules." is
++ The rules must be obeyed.
+- The rules must obeyed.
+- The rules must have obeyed.
+- The rules are obeyed.
+:mcq Passive of "They were painting the house." is
++ The house was being painted.
+- The house was painted.
+- The house has been painted.
+- The house is being painted.
+:mcq Active of "The thief was caught by the police." is
++ The police caught the thief.
+- The police catch the thief.
+- The police had caught the thief.
+- The thief caught the police.
+
 @unit speech | Reported speech | bank: Grammar: reported speech
 @lesson Direct and indirect speech
 :card Rules of reported speech
@@ -602,6 +633,26 @@ Going **off topic**, writing far beyond the word limit, **no paragraphs**, mixin
 - ignore it
 :tf In a picture composition, you must only describe what is in the picture. | F
 
+@lesson Planning a composition in five minutes
+:card Plan before you write
+**Choose** the topic you have the most ideas for, not the one that sounds clever.
+$ narrative: a story with a clear beginning, problem, climax and ending
+$ descriptive: senses, details, mood
+$ argumentative: a stand, three reasons, a counter-point, a conclusion
+Write 450 to 500 words in 5 to 6 paragraphs. Use varied sentences, a few strong words, and **no** spelling slips.
+
+:match
+Narrative = tells a story with a climax
+Descriptive = paints a scene using the senses
+Argumentative = takes a stand with reasons
+Picture composition = based on the given picture
+:mcq An argumentative essay should end with
++ a firm conclusion restating your stand
+- a new unrelated story
+- a question only
+- a list of words
+:tf Spending a few minutes planning makes a composition more organised. | T
+
 @unit letters | Letter writing | 
 @lesson Formal and informal letters
 :card Formats
@@ -663,6 +714,24 @@ Content: share an experience, give advice, congratulate, describe an event; answ
 - a poem
 :tf An informal letter to a cousin does not need a subject line. | T
 
+@lesson Letter to the editor and to a friend
+:card Two formats | diagram: eng-letter
+**Formal (to the Editor)**: sender's address, date, "The Editor, newspaper, city", subject, "Sir/Madam", body (problem, effects, suggestion), "Yours faithfully", name.
+**Informal (to a friend)**: your address, date, "Dear Riya", warm body, "Yours lovingly", name. No subject line.
+Keep formal letters to the point; use a polite, firm tone.
+
+:order Order the body of a complaint letter
+State the problem
+Give details and effects
+Suggest a solution
+Request action and thank
+:mcq A letter to the editor is addressed to
++ The Editor, with the newspaper's name and city
+- Dear Editor Friend
+- The Principal
+- The Minister's home
+:tf An informal letter should sound warm and personal. | T
+
 @unit notice | Notice and email | 
 @lesson Notice and email writing
 :card Notice
@@ -718,6 +787,28 @@ Heading
 Body: what, when, where, who
 Name and designation
 :tf The email subject line should be short and specific. | T
+
+@lesson Notice writing drill
+:card Checklist
+$ institution's name
+$ NOTICE
+$ date
+$ heading in capitals
+$ what, when, where, who, how to register
+$ name and designation of the writer
+About **50 words**. Use the passive voice and short sentences.
+
+:mcq Which is the best heading for a notice about a science fair?
++ INTER-HOUSE SCIENCE FAIR
+- Hello students
+- A long letter
+- Dear all please read
+:mcq A notice is written by
++ the person in charge, with designation
+- any student without a name
+- the newspaper editor
+- parents only
+:tf Notices should be brief and give all key details. | T
 
 @section Reading
 @unit comprehension | Comprehension | 

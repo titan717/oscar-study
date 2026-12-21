@@ -846,6 +846,34 @@ Tilak = Kesari
 Surendranath Banerjee = The Bengalee
 Bipin Chandra Pal = New India
 
+@lesson After the partition: 1905 to 1916
+:card A chain of events | diagram: hist-timeline
+$ 1905 partition of Bengal → Swadeshi and Boycott
+$ 1906 Muslim League founded at Dhaka
+$ 1907 Surat split: Moderates and Radicals part ways
+$ 1909 Morley-Minto Reforms: separate electorates for Muslims
+$ 1911 partition annulled
+$ 1916 Lucknow Pact: Congress and League unite; Moderates and Radicals reunite
+Swadeshi meant using Indian goods; **Boycott** meant refusing British goods, schools and courts.
+
+:order Put these in order
+Partition of Bengal
+Muslim League founded
+Surat split
+Morley-Minto Reforms
+Lucknow Pact
+:mcq The Morley-Minto Reforms introduced
++ separate electorates for Muslims
+- provincial autonomy
+- adult franchise
+- dyarchy
+:mcq The Muslim League was founded in 1906 at
++ Dhaka
+- Lahore
+- Lucknow
+- Aligarh
+:tf The Lucknow Pact of 1916 brought the Congress and the Muslim League together. | T
+
 @unit gandhi | Mahatma Gandhi and the national movement | bank: Mahatma Gandhi and the national movement; Quit India Movement
 @lesson Gandhi's mass movements
 :card Three great movements
@@ -1060,6 +1088,34 @@ Formed by **Subhas Chandra Bose** in **1939** after he resigned as Congress pres
 - Lakshmi Bai Brigade
 :tf The INA trials were held at the Red Fort. | T
 
+@lesson The INA campaign and trials
+:card From Singapore to Imphal
+The INA was first formed by **Mohan Singh** with help from **Rash Behari Bose** (1942). **Subhas Bose** took command in **1943** at Singapore.
+**Azad Hind Government** set up on **21 October 1943**. Slogans: **"Dilli Chalo"** and **"Jai Hind"**.
+The Andaman and Nicobar Islands were renamed **Shaheed** and **Swaraj**.
+In **1944** INA units crossed into India near **Imphal and Kohima** but had to retreat.
+
+:card The Red Fort trials, 1945
+Officers **Shah Nawaz Khan**, **Prem Sahgal** and **Gurbaksh Singh Dhillon** were tried. **Bhulabhai Desai** led the defence, with **Nehru** in the team.
+The trials united Indians and showed the British that the army's loyalty could no longer be relied on.
+
+:match
+Shaheed = Andaman
+Swaraj = Nicobar
+Dilli Chalo = INA war cry
+Azad Hind = provisional government
+:mcq The defence at the INA trials was led by
++ Bhulabhai Desai
+- Gandhi
+- Jinnah
+- Patel
+:mcq The Azad Hind Government was proclaimed in
++ October 1943
+- August 1942
+- June 1944
+- January 1941
+:tf INA units reached Imphal and Kohima in 1944. | T
+
 @unit independence | Independence and Partition | bank: Independence and Partition; Independence and partition
 @lesson The road to 1947
 :card The final steps
@@ -1156,6 +1212,36 @@ Cabinet Mission
 Direct Action Day
 Mountbatten Plan
 Indian Independence Act
+
+@lesson Plans that led to freedom
+:card Cripps to Mountbatten
+**Cripps Mission (1942)**: dominion status after the war; rejected. Gandhi called it "a post-dated cheque".
+**Quit India (8 August 1942)**: "**Do or Die**".
+**Cabinet Mission (1946)**: Pethick-Lawrence, Cripps, A. V. Alexander; rejected Pakistan, proposed a Constituent Assembly and an interim government.
+**Mountbatten Plan (3 June 1947)**: partition into India and Pakistan.
+
+:card Indian Independence Act, 1947
+$ two dominions, India and Pakistan, from 15 August 1947
+$ boundary commissions under Radcliffe
+$ princely states free to join either dominion
+$ the British Crown's rule ends
+
+:mcq Gandhi called the Cripps proposals a
++ post-dated cheque
+- golden opportunity
+- great betrayal
+- final settlement
+:mcq The slogan of the Quit India Movement was
++ Do or Die
+- Dilli Chalo
+- Inquilab Zindabad
+- Swaraj is my birthright
+:mcq The boundary commissions were headed by
++ Cyril Radcliffe
+- Stafford Cripps
+- Lord Wavell
+- Pethick-Lawrence
+:tf Under the Indian Independence Act, princely states could join either dominion. | T
 
 @section The Contemporary World
 @unit ww1 | The First World War | bank: The First World War
@@ -1343,6 +1429,32 @@ Difference to note: Nazism added **racism** (Aryan superiority, anti-Semitism).
 - free press
 :tf Italy got all the territories it was promised after the First World War. | F
 
+@lesson Why dictators rose
+:card Causes in Italy and Germany
+$ anger at the Treaty of Versailles
+$ economic crisis and the Great Depression of 1929
+$ fear of communism
+$ weak democratic governments (Weimar Republic in Germany)
+$ strong leaders, propaganda and private armies
+Mussolini's **Black Shirts**; Hitler's **Brown Shirts** (SA). Hitler's book: **Mein Kampf**.
+
+:mcq Hitler's book is called
++ Mein Kampf
+- Das Kapital
+- The Prince
+- Leviathan
+:mcq Mussolini's private army was the
++ Black Shirts
+- Brown Shirts
+- Red Army
+- Gestapo
+:tf The Great Depression of 1929 helped the rise of Nazism. | T
+:mcq Germany's democratic government after World War I was the
++ Weimar Republic
+- Third Reich
+- Vichy regime
+- Prussian Empire
+
 @unit ww2 | The Second World War | bank: The Second World War
 @lesson The Second World War, 1939 to 1945
 :card Causes and course
@@ -1428,6 +1540,28 @@ Pearl Harbour = 1941
 - India and Pakistan
 - Japan and China
 :tf NATO was formed by the USA and Western nations. | T
+
+@lesson Results of the Second World War
+:card Consequences
+$ about 50 million or more killed; Holocaust of the Jews
+$ end of the Axis powers, Germany divided
+$ USA and USSR became superpowers → the Cold War
+$ United Nations formed in 1945
+$ colonies in Asia and Africa gained freedom (decolonisation)
+$ first use of atomic weapons
+
+:mcq After the Second World War the two superpowers were
++ USA and USSR
+- Britain and France
+- Germany and Japan
+- China and India
+:mcq The rivalry between the USA and USSR after 1945 is called the
++ Cold War
+- Great Depression
+- Hundred Years' War
+- Arms Pact
+:tf The UN was formed after the Second World War to keep peace. | T
+:fill The freeing of colonies after 1945 is called ___ . | decolonisation | appeasement, colonisation
 
 @unit un | The United Nations | bank: The United Nations
 @lesson The UN and its organs
@@ -1600,4 +1734,27 @@ Tito = Yugoslavia
 Sukarno = Indonesia
 Nkrumah = Ghana
 Nehru = India
+
+@lesson Panchsheel and NAM's role
+:card Panchsheel, 1954
+Signed by **Nehru** and **Zhou Enlai**:
+$ respect for each other's territory and sovereignty
+$ non-aggression
+$ non-interference in internal affairs
+$ equality and mutual benefit
+$ peaceful co-existence
+NAM's role: **decolonisation**, opposing **apartheid**, **disarmament**, a fair world economic order.
+
+:mcq Panchsheel was signed between India and
++ China
+- Pakistan
+- USSR
+- USA
+:mcq Which is a principle of Panchsheel?
++ peaceful co-existence
+- military alliance
+- arms race
+- colonial rule
+:tf NAM opposed apartheid in South Africa. | T
+:num How many principles does Panchsheel have? | 5 |
 
