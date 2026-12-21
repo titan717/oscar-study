@@ -1,0 +1,1 @@
+Second, about any point, the sum of the anticlockwise moments must equal the sum of the clockwise moments. <short pause> Then the body does not rotate. <short pause> This second condition is the principle of moments.

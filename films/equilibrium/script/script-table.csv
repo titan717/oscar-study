@@ -1,0 +1,12 @@
+id,scene,text
+r01,balance,"A tightrope walker stops, halfway across. Nothing is moving. Yet forces are everywhere: gravity pulling down, the rope pushing up, the long pole tipping left, and right. Somehow, they all cancel."
+r02,balance,That state has a name. Equilibrium.
+r03,title,"Equilibrium, and the principle of moments."
+r04,kinds,"A body at rest is in static equilibrium. But a body moving with uniform velocity, or spinning with uniform rotation, is in equilibrium too. We call that, dynamic equilibrium."
+r05,cond1,"For equilibrium, two conditions must hold. First, the resultant force must be zero. Then the body does not move from place to place."
+r06,cond2,"Second, about any point, the sum of the anticlockwise moments must equal the sum of the clockwise moments. Then the body does not rotate. This second condition is the principle of moments."
+r07,example,"Let us try a board question. A uniform metre rule is balanced at its fifty centimetre mark. A twenty gram-force weight hangs at the ten centimetre mark. Where must a forty gram-force weight hang, to balance it?"
+r08,solve,"Take moments about the pivot. The twenty gram-force weight is forty centimetres away. So its anticlockwise moment is twenty times forty, eight hundred gram-force centimetres. The clockwise moment is forty times d. Set them equal, and d is twenty centimetres. So the weight hangs at the seventy centimetre mark."
+r09,verify,"In the lab, you can test this. Hang a metre rule from two spring balances, and add slotted weights. The two readings always add up to the total weight, and the moments balance about any point you choose."
+r10,units,One more detail examiners like. The SI unit of moment is the newton metre. The CGS unit is the dyne centimetre. And one newton metre equals ten to the power seven dyne centimetres.
+r11,close,"So. No resultant force: no movement. Balanced moments: no turning. Together, they keep the tightrope walker, exactly where she is."

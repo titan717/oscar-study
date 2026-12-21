@@ -1,0 +1,1 @@
+In the lab, you can test this. Hang a metre rule from two spring balances, and add slotted weights. <short pause> The two readings always add up to the total weight... and the moments balance about any point you choose.

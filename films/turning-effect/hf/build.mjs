@@ -269,7 +269,7 @@ const scenes = {
       <g class="rc rc${i}" opacity="0" transform="translate(${240 + i * 500} 300)"><rect width="440" height="520" rx="34" fill="${C.cream}"/><rect width="440" height="18" rx="9" fill="${col}"/>
       ${serif(220, 250, big, '', i === 2 ? 76 : 96, col)}${label(220, 360, small, '', 34, C.ink)}</g>`).join('')}`),
 
-  end: `<div class="endWrap"><img id="endWord" src="wordmark.svg" alt="Dasu"/><div id="endNext">Next: the principle of moments</div></div>`,
+  end: `<div class="endWrap"><img id="endWord" src="wordmark.svg" alt="Dasu"/><div id="endNext">Next: couple, centre of gravity and circular motion</div></div>`,
 };
 
 // ---- timeline -------------------------------------------------------------
@@ -347,9 +347,13 @@ add(`tl.to('#s-end',{opacity:0,duration:0.8},${(TOTAL - 0.9).toFixed(2)});`);
 // hand-printed boil: grain plates swap 8 times a second
 for (let k = 0, f = 0; f < TOTAL; k++, f = +(k / 8).toFixed(3)) add(`tl.set('#grain',{attr:{href:'#gr${k % 3}'}},${f});`);
 
+// GSAP reads an SVG transform attribute as absolute x/y, so from({y:60}) on a
+// translated group would start at y=60 on screen. Make every from() offset relative.
+const relFrom = (src) => src.replace(/tl\.from\(([^{]*)\{([^}]*)\}/g, (m, head, body) =>
+  `tl.from(${head}{${body.replace(/\b(x|y):(-?\d+(?:\.\d+)?)/g, (q, k, v) => `${k}:'${+v < 0 ? '-=' : '+='}${Math.abs(+v)}'`)}}`);
 // drawSVG isn't in core GSAP; drop that one line.
 const ORIG = { archLever: '520 770', leafA: '560 620', leafB: '460 700', tPlank: '1460 668', pvPlank: '960 620', ssPlank: '960 690', doorLeaf: '700 500' };
-const timeline = L.filter(l => !l.includes('drawSVG')).join('\n')
+const timeline = relFrom(L.filter(l => !l.includes('drawSVG')).join('\n'))
   .replace(/transformOrigin:'(-?\d+)px (-?\d+)px'/g, "svgOrigin:'$1 $2'")
   .replace(/tl\.fromTo\('#(\w+)',\{/g, (m, id) => ORIG[id] ? m + `svgOrigin:'${ORIG[id]}',` : m)
   .replace(/tl\.(to|fromTo)\('#(\w+)',(\{[^}]*\},)?\{/g, (m, fn, id) => ORIG[id] ? m + `svgOrigin:'${ORIG[id]}',` : m)

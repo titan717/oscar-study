@@ -26,6 +26,12 @@ def load(p):
         g = np.gcd(sr, SR); x = resample_poly(x, SR // g, sr // g, axis=0)
     return x
 
+def movavg(x, k):
+    # centred moving average via running sums (same as np.convolve(x, ones(k)/k, 'same'))
+    c = np.concatenate([[0.0], np.cumsum(x)]); h = k // 2
+    i = np.arange(len(x)); lo = np.clip(i - h, 0, len(x)); hi = np.clip(i - h + k, 0, len(x))
+    return (c[hi] - c[lo]) / k
+
 def place(bus, x, t, gain_db=0, pan=0.0):
     k = int(round(t * SR)); x = x * 10 ** (gain_db / 20)
     if pan: x = x * np.array([1 - max(pan, 0), 1 + min(pan, 0)])
@@ -33,12 +39,14 @@ def place(bus, x, t, gain_db=0, pan=0.0):
     if n > 0: bus[k:k + n] += x[:n]
 
 voice = np.zeros((N, 2)); fx = np.zeros((N, 2))
-# narration: gentle high-pass and a little presence, peak-normalised per take so lines sit level
+# narration: gentle high-pass, then each take levelled on its speech-only RMS (pauses excluded) so lines sit level
 hp = butter(2, 70, 'high', fs=SR, output='sos')
 for rid, t in tl['at'].items():
     x = load(os.path.join(A, 'takes', rid + '.wav'))
     x = sosfilt(hp, x, axis=0)
-    rms = np.sqrt((x ** 2).mean()); x = x * (0.1 / rms)
+    m = x[:, 0]; w = int(0.05 * SR); e = np.sqrt(movavg(m ** 2, w))
+    sp = e > 0.1 * e.max()  # speech-only gate
+    rms = np.sqrt((m[sp] ** 2).mean()); x = x * (0.14 / rms)
     place(voice, x, t)
 
 cache = {}
@@ -53,9 +61,9 @@ for c in cues:
 music = load(os.path.join(A, 'music.wav'))[:N]
 music = np.pad(music, ((0, N - len(music)), (0, 0)))
 # duck the score under the voice: envelope of the narration, smoothed
-env = np.sqrt(np.convolve((voice[:, 0] ** 2), np.ones(int(0.25 * SR)) / int(0.25 * SR), 'same'))
+env = np.sqrt(movavg(voice[:, 0] ** 2, int(0.25 * SR)))
 active = (env > 0.02).astype(float)
-k = int(0.4 * SR); active = np.convolve(active, np.ones(k) / k, 'same')
+k = int(0.4 * SR); active = movavg(active, k)
 duck = 10 ** ((-9 * active) / 20)
 mus_gain = 10 ** (-7 / 20)
 mix = voice + fx + music * (duck[:, None] * mus_gain)

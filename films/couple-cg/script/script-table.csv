@@ -1,0 +1,14 @@
+id,scene,text
+r01,wheel,"Grip a steering wheel with both hands. Push up with one hand, and down with the other. The wheel turns, smoothly, on the spot. It does not slide sideways. It only spins."
+r02,wheel,"Two forces. Equal in size, opposite in direction, and not along the same line. Physicists call this pair a couple."
+r03,title,"Couple, centre of gravity, and circular motion."
+r04,cancel,"A couple can only rotate a body. For straight-line motion, the two forces cancel each other, but their turning effects add up."
+r05,arm,"The moment of a couple is one force, times the perpendicular distance between the two forces. That distance is called the arm of the couple."
+r06,uses,You use couples all day. Turning a tap. Winding a clock key. Opening the lid of a jar.
+r07,cg,"Now, a different question. Where does an object's weight act? Every tiny part of it is pulled down by gravity. But together, those pulls behave as if they act at one single point, the centre of gravity."
+r08,rod,"For a uniform rod, it sits exactly in the middle. Balance a metre rule on one finger, and you will find it at the fifty centimetre mark."
+r09,ring,"And here is a favourite board question. For a ring, the centre of gravity lies at its centre, where there is no material at all."
+r10,circle,"Finally, whirl a stone on a string, at a steady speed. Its speed never changes. But its direction changes every instant. And since velocity includes direction, the velocity keeps changing. Uniform circular motion is accelerated motion."
+r11,string,"What pulls the stone off a straight path? The string, pulling inwards, towards the centre. That inward force is the centripetal force. Let go of the string, and the stone flies off in a straight line, along a tangent to the circle."
+r12,fake,"You may hear of a centrifugal force, pushing outwards. It is not a real force. It is only felt by someone inside the rotating frame."
+r13,close,"So. A couple turns a body, but never moves it along. The centre of gravity is where the whole weight acts. And in a circle, a constant speed, still means a changing velocity."

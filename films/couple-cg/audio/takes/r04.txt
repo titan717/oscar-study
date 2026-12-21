@@ -1,0 +1,1 @@
+A couple can only rotate a body. <short pause> For straight-line motion, the two forces cancel each other... but their turning effects add up.
