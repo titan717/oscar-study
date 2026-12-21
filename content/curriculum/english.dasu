@@ -236,6 +236,27 @@ it began to rain.
 - The teams are very happy as they are declared joint champions.
 - The teams were very happy as they have been declared joint champions.
 - The teams will be happy as they will be declared joint champions.
+:mcq Join without and, but, so: "He was ill. He went to school."
++ Despite being ill, he went to school.
+- He was ill but he went to school.
+- He was ill and he went to school.
+- He was ill so he went to school.
+:mcq Join: "The boy is my cousin. He won the race."
++ The boy who won the race is my cousin.
+- The boy which won the race is my cousin.
+- The boy is my cousin and won the race.
+- The boy won the race so he is my cousin.
+:mcq Join using "no sooner": "The bell rang. The children ran out."
++ No sooner had the bell rung than the children ran out.
+- No sooner did the bell ring when the children ran out.
+- No sooner the bell rang than the children ran out.
+- No sooner had the bell rung when the children ran out.
+:mcq Begin with "Hardly": "We reached the station. The train left at once."
++ Hardly had we reached the station when the train left.
+- Hardly we reached the station when the train left.
+- Hardly had we reached the station than the train left.
+- Hardly did we reached the station when the train left.
+= Hardly and scarcely take "when"; no sooner takes "than". The earlier action takes "had" + past participle.
 
 @lesson Begin with: Never, No sooner, I would rather
 :card Inversion and fixed patterns
@@ -336,6 +357,27 @@ $ Close the door → Let the door be closed.
 - The house is painted by them.
 - The house has being painted.
 :fill The work ___ (finish) by tomorrow. (passive, future) | will be finished | will finish, is finished, finished
+:mcq Change to passive: "The gardener waters the plants."
++ The plants are watered by the gardener.
+- The plants were watered by the gardener.
+- The plants have been watered by the gardener.
+- The plants watered the gardener.
+:mcq Change to passive: "They are building a new bridge."
++ A new bridge is being built by them.
+- A new bridge is built by them.
+- A new bridge was being built by them.
+- A new bridge has been built by them.
+:mcq Change to passive: "Someone has stolen my bicycle."
++ My bicycle has been stolen.
+- My bicycle was stolen by someone.
+- My bicycle is stolen.
+- My bicycle had stolen.
+:mcq Change to passive: "Close the door."
++ Let the door be closed.
+- The door is closed.
+- The door was closed.
+- Let close the door.
+:fill The letter ___ written by Priya yesterday. | was | is, has
 
 @lesson Passive voice with modals, questions and commands
 :card Modals and continuous tenses
@@ -398,6 +440,22 @@ Commands: **told / ordered + to**.
 - She said me if I was coming.
 - She asked me if I am coming?
 :fill He said, "I will come tomorrow." → He said that he would come ___ . | the next day | tomorrow, today, yesterday
+:mcq He said, "I am tired." becomes
++ He said that he was tired.
+- He said that I am tired.
+- He said that he is tired.
+- He told that he was tired.
+:mcq She said to me, "Where do you live?" becomes
++ She asked me where I lived.
+- She asked me where did I live.
+- She said me where I lived.
+- She asked me where do you live.
+:mcq The teacher said, "Sit down." becomes
++ The teacher told us to sit down.
+- The teacher said us to sit down.
+- The teacher told that we sit down.
+- The teacher asked that sit down.
+:fill He said, "I will come tomorrow." → He said that he ___ come the next day. | would | will, shall
 
 @lesson Reported speech the board way
 :card Changes to make
@@ -416,6 +474,22 @@ Commands: **told/ordered/requested + to + verb**. Questions: **asked + if/whethe
 - He told me where are you going.
 - He asked me that where I was going.
 :fill "today" in direct speech usually becomes "___" in reported speech. | that day | the day, today, this day
+:mcq "Are you coming?" she asked me. becomes
++ She asked me if I was coming.
+- She asked me was I coming.
+- She asked me if I am coming.
+- She told me if I was coming.
+:mcq He said, "The earth goes round the sun." becomes
++ He said that the earth goes round the sun.
+- He said that the earth went round the sun.
+- He said that the earth had gone round the sun.
+- He said the earth is going round the sun.
+= Universal truths keep the present tense.
+:mcq Mother said, "Don't touch the stove." becomes
++ Mother told me not to touch the stove.
+- Mother told me don't touch the stove.
+- Mother said me not to touch the stove.
+- Mother told me to not touched the stove.
 
 @lesson Reported questions, commands and exclamations
 :card Questions
@@ -482,6 +556,18 @@ Stay on topic; vivid detail and correct grammar earn the marks.
 - be written as a letter
 :tf Planning for a few minutes before writing improves the composition. | T
 :num About how many words should the composition be at most? | 350 | words
+:mcq The ICSE composition should be about
++ 450 to 500 words
+- 150 words
+- 1000 words
+- 50 words
+:tf A descriptive composition should appeal to the senses: sight, sound, smell, touch and taste. | T
+:order Order a strong narrative composition
+Hook opening
+Setting and characters
+Rising events
+Climax
+Resolution and reflection
 
 @lesson Five composition types and how to plan each
 :card The ICSE composition (Section A, 20 marks, 450 to 500 words)
@@ -537,6 +623,18 @@ Subject
 Salutation
 Body
 Subscription
+:mcq A formal letter to the editor ends with
++ Yours faithfully,
+- Yours lovingly,
+- Your dear friend,
+- With love,
+:mcq An informal letter to a friend ends with
++ Yours affectionately, or With love,
+- Yours faithfully,
+- Yours obediently,
+- Respected Sir,
+:tf An informal letter does not need a subject line. | T
+:fill A formal letter must have a ___ line just before the salutation. | subject | closing, greeting
 
 @lesson Letter formats exactly as the board expects
 :card Formal letter layout | diagram: eng-letter
@@ -579,6 +677,18 @@ Fill **To**, **Subject**, then the body: greeting, purpose in the first line, de
 - the writer's feelings
 - the history of the event
 :tf An email should have a clear subject line. | T
+:tf A notice should be placed inside a box with the heading NOTICE. | T
+:mcq The notice should be about
++ 50 words
+- 300 words
+- 500 words
+- 10 words
+:mcq Which must a school notice include?
++ name of the school, date, heading and the issuer's name and designation
+- the student's roll number
+- a poem
+- the principal's home address
+:fill An email has a "To", a "Subject" and a ___ . | body | stamp, margin
 
 @lesson Notice and email: formats and checklist
 :card Notice
@@ -600,6 +710,14 @@ Board emails are often to the **same person** the notice is about (e.g. writing 
 - left blank
 - the full message
 :tf A notice is usually written in the third person. | T
+:order Order the parts of a notice
+Name of institution
+NOTICE
+Date
+Heading
+Body: what, when, where, who
+Name and designation
+:tf The email subject line should be short and specific. | T
 
 @section Reading
 @unit comprehension | Comprehension | 
@@ -616,6 +734,18 @@ Short answers: answer in your own words where asked.
 - add your own opinions
 - exceed the word limit to be safe
 :tf Reading the questions before the passage helps you focus. | T
+:tf In comprehension answers, use your own words instead of copying whole lines. | T
+:mcq To find the meaning of a word in context, you should
++ read the sentences around it
+- guess from the first letter
+- skip the question
+- use the dictionary meaning only
+:mcq A 50-word summary should
++ give only the main points in your own words
+- copy key sentences
+- include examples and quotes
+- be over 100 words
+
 @lesson Vocabulary and the 50-word summary
 :card Scoring the comprehension
 **Word meaning [2]**: pick the meaning **as used in the passage** (satchels = school bags; spare = extra).
@@ -634,6 +764,12 @@ Short answers: answer in your own words where asked.
 - a list of bullet points
 :tf In comprehension answers you should copy whole sentences from the passage. | F
 = Answer in your own words; copied sentences lose marks.
+:mcq "Exhausted" in "After the long walk he was exhausted" means
++ very tired
+- excited
+- angry
+- hungry
+:tf A summary should not include your own opinions. | T
 
 @lesson Comprehension strategies for full marks
 :card Answering method
@@ -654,4 +790,11 @@ Short answers: answer in your own words where asked.
 - connected sentences
 - your own words
 :tf A summary must respect the word limit. | T
+:order Order a good comprehension approach
+Read the questions first
+Read the passage carefully
+Underline key points
+Answer in your own words
+Check the word limit
+:tf Answers to short questions should be complete sentences. | T
 

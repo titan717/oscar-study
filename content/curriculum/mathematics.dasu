@@ -768,6 +768,17 @@ For a map with scale 1 : k, actual length = k × map length and actual area = k�
 = Areas are 9 : 25, so 18 × 25/9 = 50 cm².
 :tf All equilateral triangles are similar. | T
 = All their angles are 60°.
+:num Two similar triangles have corresponding sides in the ratio 3 : 5. What is the ratio of their areas as a fraction (first : second)? Give the decimal value. | 0.36 |
+:num In ΔABC, DE ∥ BC with AD = 4 cm, DB = 6 cm and AE = 6 cm. Find EC in cm. | 9 | cm
+:num In ΔABC, DE ∥ BC, AD = 3, AB = 9 and BC = 12. Find DE. | 4 |
+:num The areas of two similar triangles are 64 cm² and 121 cm². If a side of the first is 16 cm, find the corresponding side of the second. | 22 | cm
+:num A map has scale 1 : 50000. A road on the map is 6 cm long. What is its actual length in km? | 3 | km
+:tf All equilateral triangles are similar. | T
+:mcq Two triangles are similar if
++ their corresponding angles are equal
+- they have the same area
+- they have the same perimeter
+- one side is equal
 
 @lesson Similarity: area ratios and maps
 :card Key results
@@ -813,6 +824,23 @@ The **circumcentre** is where perpendicular bisectors of the sides meet; it is e
 - centroid
 - orthocentre
 :tf The locus of a point at 3 cm from a fixed point is a circle of radius 3 cm. | T
+:mcq The locus of points equidistant from two given points A and B is
++ the perpendicular bisector of AB
+- the bisector of angle A
+- a circle with diameter AB
+- a line parallel to AB
+:mcq The locus of points equidistant from two intersecting lines is
++ the pair of bisectors of the angles between them
+- the perpendicular bisector
+- a circle
+- a parallel line
+:mcq The locus of a point at a fixed distance of 3 cm from a fixed point O is
++ a circle of radius 3 cm with centre O
+- a line 3 cm from O
+- two parallel lines
+- a square
+:fill The locus of points equidistant from two parallel lines is a line ___ to both and midway between them. | parallel | perpendicular, inclined
+:tf The incentre of a triangle lies on the bisectors of all its angles. | T
 
 @lesson Locus theorems and construction sums
 :card Standard loci
@@ -935,6 +963,19 @@ Join OP
 Bisect OP to find its mid-point M
 Draw a circle with centre M and radius MO
 Join P to the points where the two circles meet
+:num From a point 13 cm from the centre of a circle of radius 5 cm, find the length of the tangent. | 12 | cm
+:num A tangent from a point P to a circle of radius 6 cm is 8 cm long. Find the distance of P from the centre. | 10 | cm
+:mcq To construct the circumcircle of a triangle, you draw
++ perpendicular bisectors of the sides
+- bisectors of the angles
+- medians
+- altitudes
+:mcq To construct the incircle of a triangle, you draw
++ bisectors of the angles
+- perpendicular bisectors of the sides
+- medians
+- tangents at vertices
+:tf Two tangents drawn from an external point to a circle are equal in length. | T
 
 @lesson Construction steps the examiner checks
 :card Tangent at a point on a circle

@@ -121,6 +121,18 @@ Errors: **syntax** (missing semicolon), **runtime** (division by zero), **logica
 - no error
 :tf A logical error stops the program from compiling. | F
 = Logical errors compile and run but give wrong output.
+:mcq The Scanner class belongs to the package
++ java.util
+- java.io
+- java.lang
+- java.net
+:match
+nextInt() = reads an int
+nextDouble() = reads a double
+next() = reads one word
+nextLine() = reads a whole line
+:fill To read a single character use sc.next().___(0) . | charAt | indexOf, length
+:tf Scanner sc = new Scanner(System.in); creates a Scanner reading from the keyboard. | T
 
 @lesson Type conversion and tricky expressions
 :card Implicit and explicit conversion
@@ -256,6 +268,18 @@ The **ternary** operator is a short if: **max = (a > b) ? a : b;**
 - the last block
 - all blocks
 :num int x = 10, y = 20; int m = (x > y) ? x : y; What is m? | 20 | 
+:num int a = 7, b = 4; int m = (a > b) ? a - b : b - a; What is m? | 3 |
+:num int x = 15; int y = (x % 2 == 0) ? x / 2 : x * 2; What is y? | 30 |
+:mcq What is printed? int n = 0; if (n > 0) System.out.print("P"); else if (n < 0) System.out.print("N"); else System.out.print("Z");
++ Z
+- P
+- N
+- PNZ
+:mcq int marks = 72; char g = (marks >= 75) ? 'A' : 'B'; What is g?
++ B
+- A
+- 72
+- error
 
 @lesson switch case
 :card The switch statement
@@ -336,6 +360,18 @@ If you write no constructor, Java supplies a default one.
 - a static keyword always
 :tf Constructors can be overloaded. | T
 :fill A constructor is invoked when an object is created using the keyword ___ . | new | this, class, static
+:mcq A constructor has the same name as the
++ class
+- package
+- main method
+- first variable
+:tf A constructor has no return type, not even void. | T
+:mcq A constructor that takes no arguments is called a
++ default (non-parameterised) constructor
+- copy constructor
+- static constructor
+- void constructor
+:fill Defining more than one constructor in a class is constructor ___ . | overloading | overriding, inheritance
 
 @lesson Constructor types and the this keyword
 :card Features
@@ -416,6 +452,17 @@ Board favourite: overload **volume()** for a sphere (double r), cylinder (double
 - encapsulation
 - data hiding
 :tf Two methods differing only in return type are overloaded. | F
+:mcq Methods are overloaded when they have the same name and
++ different parameter lists
+- different return types only
+- the same parameters
+- different access specifiers only
+:tf Two methods differing only in return type cannot be overloaded. | T
+:mcq Given void show(int a) and void show(double a), the call show(5) runs
++ show(int a)
+- show(double a)
+- both
+- neither, it is an error
 
 @lesson Pure vs impure, static vs non-static, call by value vs reference
 :card Pure and impure methods
@@ -548,6 +595,16 @@ An **array** stores elements of the same type: int a[] = new int[5]; Indexes run
 - selection sort
 - binary sort
 - linear sort
+:num int a[] = {4, 9, 2, 7}; What is a[1] + a[3]? | 16 |
+:num int a[] = {5, 3, 8, 1, 6}; What is a.length? | 5 |
+:num Binary search on {2, 5, 8, 12, 16, 23, 38} for 23: how many comparisons are needed? | 2 |
+:num In one full pass of bubble sort (ascending) on {5, 1, 4, 2}, how many swaps happen? | 3 |
+:mcq Binary search needs the array to be
++ sorted
+- unsorted
+- of strings only
+- of even length
+:tf Selection sort selects the smallest remaining element and puts it in place on each pass. | T
 
 @lesson Bubble sort and binary search step by step
 :card Sorting and searching

@@ -303,6 +303,18 @@ The Last Lesson = Alphonse Daudet
 The Pedestrian = Ray Bradbury
 The Girl Who Can = Ama Ata Aidoo
 With the Photographer = Stephen Leacock
+:match
+The Last Lesson = Alphonse Daudet
+The Pedestrian = Ray Bradbury
+The Girl Who Can = Ama Ata Aidoo
+The Elevator = William Sleator
+With the Photographer = Stephen Leacock
+:mcq Adjoa's grandmother in "The Girl Who Can" is
++ Nana
+- Maami
+- Mrs Hamel
+- Martha
+:tf In "The Pedestrian", Leonard Mead is taken to the Psychiatric Center for Research on Regressive Tendencies. | T
 
 @lesson The Last Lesson
 :card Franz's last French lesson
@@ -429,6 +441,18 @@ He bursts out that he wanted a picture that **looked like him**, so friends coul
 - horror
 - patriotic
 :tf The photographer is fully satisfied with the narrator's face. | F
+:mcq The photographer first objects that the narrator's face is
++ quite wrong
+- too handsome
+- too young
+- very sad
+:fill The narrator wants a photograph so that his ___ can remember him. | friends | enemies, customers
+:tf Leacock uses the story to mock vanity and artificial beauty. | T
+:mcq The photographs are delivered on
++ Saturday
+- Monday
+- the same evening
+- the next month
 
 @lesson Stories: themes and character questions
 :card The Last Lesson and The Pedestrian
@@ -485,6 +509,18 @@ A **humorous** story by **Stephen Leacock**: the photographer keeps changing the
 - Longfellow
 - Leigh Hunt
 :tf "When Great Trees Fall" is about the death of a great person. | T
+:match
+Haunted Houses = H. W. Longfellow
+The Glove and the Lions = Leigh Hunt
+When Great Trees Fall = Maya Angelou
+A Considerable Speck = Robert Frost
+The Power of Music = Sukumar Ray
+:mcq Bhisma Lochan Sharma is a character in
++ The Power of Music
+- Haunted Houses
+- A Considerable Speck
+- When Great Trees Fall
+:tf In "A Considerable Speck", the poet spares the mite because it shows a mind of its own. | T
 
 @lesson The Glove and the Lions
 :card King Francis's lion fight
@@ -504,6 +540,17 @@ King Francis: **"Well done!"** and **"No love, but vanity, sets love a task like
 - modesty
 - fear
 :fill "No love, but ___, sets love a task like that." | vanity | pride, folly, courage
+:mcq The king in the poem is
++ King Francis
+- King Henry
+- King Louis
+- King Arthur
+:mcq De Lorge is a
++ count and the lady's lover
+- lion tamer
+- king's son
+- servant
+:tf De Lorge returns the glove politely to the lady with a bow. | F
 
 @lesson The Power of Music
 :card Bhisma Lochan Sharma
