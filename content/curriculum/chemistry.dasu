@@ -410,6 +410,42 @@ Fe²⁺ = dirty green
 Fe³⁺ = reddish brown
 Cu²⁺ = pale blue
 
+@lesson Ammonium hydroxide tests and the full table
+:card Add NH₄OH drop by drop, then in excess | diagram: chem-precipitates
+$ Cu²⁺: pale blue ppt, dissolves in excess to an inky (deep) blue solution
+$ Zn²⁺: white gelatinous ppt, dissolves in excess
+$ Pb²⁺: chalky white ppt, does not dissolve
+$ Fe²⁺: dirty green ppt, does not dissolve
+$ Fe³⁺: reddish brown ppt, does not dissolve
+$ Ca²⁺: no ppt with NH₄OH
+Tip: with **NaOH**, Zn²⁺ and Pb²⁺ both dissolve in excess. With **NH₄OH**, only Zn²⁺ does. This tells them apart.
+
+:mcq A salt solution gives a white ppt with both NaOH and NH₄OH. It dissolves in excess of both. The cation is
++ Zn²⁺
+- Pb²⁺
+- Ca²⁺
+- Fe²⁺
+:mcq A white ppt dissolves in excess NaOH but not in excess NH₄OH. The cation is
++ Pb²⁺
+- Zn²⁺
+- Cu²⁺
+- Fe³⁺
+:mcq Excess NH₄OH added to copper sulphate solution gives
++ an inky blue solution
+- a reddish brown ppt
+- a white ppt
+- a colourless solution
+:mcq A solution gives no ppt with NH₄OH but a white ppt with NaOH that does not dissolve in excess. The cation is
++ Ca²⁺
+- Zn²⁺
+- Pb²⁺
+- Cu²⁺
+:match
+Fe²⁺ = dirty green ppt
+Fe³⁺ = reddish brown ppt
+Cu²⁺ = pale blue ppt
+Pb²⁺ = chalky white ppt
+
 @unit mole | Mole concept and stoichiometry | bank: Mole concept and stoichiometry; Mole concept (vapour density); Mole concept (molar volume); Mole concept (percentage composition); Mole concept; Chemical formulae
 @lesson Moles, gas volumes and vapour density
 :card The mole | diagram: chem-mole
@@ -846,6 +882,37 @@ Made by dissolving HCl in water using an **inverted funnel** arrangement, which 
 :tf The white precipitate of silver chloride dissolves in ammonium hydroxide. | T
 :fill The white fumes formed when HCl meets ammonia are of ___ . | ammonium chloride | sodium chloride, silver chloride, ammonium nitrate
 
+@lesson HCl: lab preparation and board reactions
+:card Lab preparation
+$ NaCl + H₂SO₄ (conc.) → NaHSO₄ + HCl (below 200 °C)
+Dry with **conc. H₂SO₄**. Collect by **upward displacement of air** (HCl is heavier than air).
+The acid is made by dissolving HCl in water using an **inverted funnel** arrangement, which stops back suction and gives a large surface.
+
+:card Reactions to learn
+$ NH₃ + HCl → NH₄Cl (dense white fumes)
+$ AgNO₃ + HCl → AgCl↓ + HNO₃ (white curdy ppt, soluble in NH₄OH)
+$ Pb(NO₃)₂ + 2HCl → PbCl₂↓ + 2HNO₃ (white ppt, soluble in hot water)
+$ MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂
+$ Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂
+
+:mcq The funnel arrangement for dissolving HCl in water is used to
++ prevent back suction
+- dry the gas
+- heat the water
+- collect hydrogen
+:mcq HCl reacts with MnO₂ to give
++ chlorine
+- hydrogen
+- oxygen
+- sulphur dioxide
+:mcq The ppt formed by HCl with lead nitrate is soluble in
++ hot water
+- cold water
+- dilute HNO₃
+- alcohol
+:tf The white ppt of AgCl dissolves in ammonium hydroxide. | T
+:fill Below 200 °C, NaCl and conc. H₂SO₄ give HCl and ___ . | sodium bisulphate | sodium sulphate, sodium sulphite
+
 @unit ammonia | Study of compounds: ammonia | bank: Study of compounds: ammonia
 @lesson Ammonia
 :card Making ammonia | diagram: chem-ammonia
@@ -936,6 +1003,42 @@ FeSO₄ = Dirty green
 FeCl₃ = Reddish brown
 Pb(NO₃)₂ = Chalky white, insoluble in excess
 ZnSO₄ = White, soluble in excess
+
+@lesson Ammonia: preparation, Haber and reactions
+:card Lab preparation | diagram: chem-ammonia
+$ 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃
+Dry with **quicklime (CaO)**, not conc. H₂SO₄, P₂O₅ or CaCl₂ (all react with it).
+Collect by **downward displacement of air** (ammonia is lighter than air).
+
+:card Haber process and reactions
+$ N₂ + 3H₂ ⇌ 2NH₃ + heat
+Conditions: **450 to 500 °C**, **200 to 900 atm**, **iron** catalyst with **molybdenum** promoter.
+$ 3CuO + 2NH₃ → 3Cu + 3H₂O + N₂ (reducing; black to reddish brown)
+$ 8NH₃ + 3Cl₂ → 6NH₄Cl + N₂ (excess ammonia)
+$ NH₃ + 3Cl₂ → NCl₃ + 3HCl (excess chlorine)
+Ammonia burns in oxygen with a **yellowish green** flame.
+
+:mcq Ammonia is dried by
++ quicklime
+- conc. sulphuric acid
+- phosphorus pentoxide
+- anhydrous calcium chloride
+:mcq In Haber's process the promoter used is
++ molybdenum
+- platinum
+- vanadium pentoxide
+- nickel
+:mcq When ammonia is passed over hot copper(II) oxide, the black solid turns
++ reddish brown
+- white
+- green
+- yellow
+:mcq Excess ammonia reacting with chlorine gives
++ ammonium chloride and nitrogen
+- nitrogen trichloride and HCl
+- hydrogen and nitrogen
+- nitric acid
+:tf Ammonia is collected by downward displacement of air because it is lighter than air. | T
 
 @unit nitric | Study of compounds: nitric acid | bank: Study of compounds: nitric acid
 @lesson Nitric acid
@@ -1122,6 +1225,32 @@ Dilute acid = zinc gives hydrogen
 - red
 :tf To dilute conc. H₂SO₄, always add acid slowly to water. | T
 :fill Conc. H₂SO₄ with carbon gives carbon dioxide, sulphur dioxide and ___ . | water | hydrogen, oxygen
+
+@lesson Contact process for sulphuric acid
+:card Steps | diagram: chem-contact
+$ S + O₂ → SO₂
+$ 2SO₂ + O₂ ⇌ 2SO₃ (V₂O₅ catalyst, 450 °C, 1 to 2 atm)
+$ SO₃ + H₂SO₄ → H₂S₂O₇ (oleum)
+$ H₂S₂O₇ + H₂O → 2H₂SO₄
+SO₃ is **not** dissolved directly in water. The reaction is so exothermic that it forms a **dense fog** of acid droplets that is hard to condense.
+
+:mcq The catalyst in the contact process is
++ vanadium pentoxide
+- iron
+- platinum only
+- nickel
+:mcq SO₃ is absorbed in conc. H₂SO₄ instead of water because
++ with water it forms a dense acid fog
+- water does not react with SO₃
+- it makes the acid weaker
+- it is cheaper to use acid
+:fill H₂S₂O₇ is called ___ . | oleum | aqua regia, vitriol
+:order Order the contact process
+Burn sulphur to SO₂
+Purify and dry the gases
+Oxidise SO₂ to SO₃ over V₂O₅
+Absorb SO₃ in conc. H₂SO₄ to form oleum
+Dilute oleum to get sulphuric acid
 
 @section Organic Chemistry
 @unit organic | Organic chemistry | bank: Organic chemistry; Chemical reactions

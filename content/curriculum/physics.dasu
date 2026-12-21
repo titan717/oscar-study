@@ -684,6 +684,41 @@ Ultraviolet = Sterilising water
 X-rays = Seeing bone fractures
 Microwaves = Radar and cooking
 
+@lesson EM spectrum and scattering: board drill
+:card Order to remember | diagram: phy-em-spectrum
+From **longest wavelength** to shortest:
+$ radio → micro → infrared → visible → ultraviolet → X-rays → gamma
+All travel at **3 × 10⁸ m s⁻¹** in vacuum. Frequency rises as wavelength falls.
+Uses: **infrared** for remote controls and night vision, **UV** for sterilising and vitamin D, **X-rays** for bones, **gamma** for cancer treatment, **microwaves** for cooking and radar.
+
+:card Scattering
+Scattering ∝ 1/λ⁴, so **blue** scatters most and **red** least.
+Sky looks **blue** at noon. Sun looks **red** at sunrise and sunset, because light crosses more air and blue is scattered away.
+**Danger signals are red**: red is scattered least, so it is seen from far.
+
+:mcq Arrange in increasing wavelength: X-rays, infrared, UV
++ X-rays, UV, infrared
+- infrared, UV, X-rays
+- UV, X-rays, infrared
+- X-rays, infrared, UV
+:mcq Radiation used in TV remote controls is
++ infrared
+- ultraviolet
+- X-rays
+- microwaves
+:mcq The sky appears blue because
++ blue light is scattered much more than red by air molecules
+- the sea reflects blue light
+- red light is absorbed by ozone
+- the sun gives only blue light
+:tf Red light has the longest wavelength in the visible spectrum. | T
+:fill Radiation that causes sunburn and helps make vitamin D is ___ . | ultraviolet | infrared, microwave
+:mcq The sky would look black to an astronaut on the moon because
++ there is no atmosphere to scatter light
+- the moon absorbs light
+- the sun is too far
+- moonlight is red
+
 @section Sound
 @unit sound | Sound | bank: Sound (wave equation); Sound (echo); Sound
 @lesson Echo and wave equation
@@ -1353,4 +1388,32 @@ Energy in both comes from **mass defect**: E = m c².
 Alpha
 Beta
 Gamma
+
+@lesson Radiations, fission and safety
+:card Alpha, beta, gamma | diagram: phy-radioactive
+$ alpha: ⁴₂He, mass number −4, atomic number −2, most ionising, stopped by paper
+$ beta: an electron, mass number same, atomic number +1, stopped by aluminium
+$ gamma: EM wave, no change in numbers, most penetrating, reduced by lead
+In an electric field alpha bends to the **negative** plate, beta to the **positive** plate, gamma goes **straight**.
+
+:card Fission, fusion and safety
+**Fission**: a heavy nucleus (U-235) splits after absorbing a slow neutron, releasing energy and 2 to 3 neutrons, which can start a **chain reaction**. Used in nuclear reactors.
+**Fusion**: light nuclei join (hydrogen into helium), as in the **sun**.
+Energy comes from the **mass defect**: E = mc².
+Safety: handle sources with **tongs**, store in **lead boxes**, wear **lead aprons**, keep distance.
+
+:num ²²⁶₈₈Ra emits an alpha particle. Find the new atomic number. | 86 |
+:num A nucleus ²³⁴₉₀X emits two beta particles. Find the new atomic number. | 92 |
+:num A nucleus emits one alpha and then one beta particle. By how much does its mass number fall? | 4 |
+:mcq The most penetrating radiation is
++ gamma
+- alpha
+- beta
+- all equal
+:mcq Energy in the sun comes from
++ nuclear fusion
+- nuclear fission
+- burning of hydrogen in oxygen
+- radioactive decay of uranium
+:tf In a magnetic field, gamma rays are not deflected. | T
 

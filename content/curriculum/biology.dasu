@@ -432,6 +432,36 @@ Bleeding = Sap oozing from a cut stem
 Transpiration = Water lost as vapour
 Wilting = Drooping due to water loss
 
+@lesson Transpiration experiments and factors
+:card Experiments | diagram: bio-stomata
+**Cobalt chloride paper** turns from **blue to pink** faster on the **lower** surface of a leaf, since it has more stomata.
+**Bell jar**: a potted plant with the pot covered in polythene shows droplets inside the jar.
+**Ganong's potometer**: the air bubble moves as the shoot takes up water.
+
+:card Factors
+$ faster: high temperature, wind, light, low humidity
+$ slower: high humidity, still air, darkness
+**Guard cells** become turgid in light and the stoma **opens**.
+Significance: cooling, pulls up water and minerals (**transpiration pull**).
+
+:mcq Dry cobalt chloride paper is
++ blue, turning pink with moisture
+- pink, turning blue with moisture
+- white, turning blue
+- green, turning red
+:mcq Transpiration is fastest on a day that is
++ hot, dry, windy and sunny
+- cool, humid and still
+- dark and humid
+- cold and rainy
+:mcq Why is the pot covered with polythene in the bell jar experiment?
++ to stop water evaporating from the soil
+- to keep the plant warm
+- to stop photosynthesis
+- to keep light out
+:tf Stomata open when guard cells become turgid. | T
+:fill The pull on the water column due to transpiration is called ___ pull. | transpiration | root, osmotic
+
 @unit photosynthesis | Photosynthesis | bank: Photosynthesis
 @lesson How plants make food
 :card The equation | diagram: bio-photosynthesis
@@ -650,6 +680,26 @@ Auxin = Apical dominance
 Gibberellin = Bolting
 Cytokinin = Cell division
 Ethylene = Fruit ripening
+
+@lesson Tropism experiments
+:card Experiments to remember | diagram: bio-tropism
+**Phototropism**: a seedling in a box with one window bends **towards** the light.
+**Geotropism**: a seedling kept horizontal grows its root **down** and shoot **up**. A **clinostat** rotating slowly cancels the effect of gravity, so the seedling grows straight.
+**Hydrotropism**: roots in a sieve of moist sawdust bend **towards** the moisture.
+Auxin collects on the **shaded side** of a shoot, which grows faster and bends the shoot towards light.
+
+:mcq A clinostat is used to
++ cancel the effect of gravity on growth
+- measure transpiration
+- measure photosynthesis
+- supply light from all sides only
+:mcq A shoot bends towards light because auxin
++ collects on the shaded side and makes it grow faster
+- collects on the lit side and makes it grow faster
+- is destroyed by gravity
+- stops all growth
+:tf Roots show positive geotropism. | T
+:fill Movement of a plant part in response to touch is ___ . | thigmotropism | hydrotropism, chemotropism
 
 @section Human Anatomy and Physiology
 @unit circulatory | The circulatory system | bank: The circulatory system; Circulatory system
@@ -1533,6 +1583,34 @@ Condom = Barrier
 Copper-T = Intrauterine device
 Vasectomy = Surgical
 Oral pill = Chemical
+
+@lesson Demography terms and India's population
+:card Terms | diagram: bio-population
+**Demography**: the study of human population.
+$ growth rate = birth rate − death rate (per 1000 per year)
+**Infant mortality rate**: deaths of babies under one year per 1000 live births.
+**Sex ratio**: females per 1000 males.
+Causes of rapid growth in India: fall in death rate due to medicine, early marriage, illiteracy, wish for a male child.
+
+:card Control methods
+$ natural: abstinence, safe period
+$ barrier: condoms, diaphragm
+$ chemical: oral pills, spermicides
+$ IUD: Copper-T
+$ surgical: vasectomy (male), tubectomy (female)
+
+:num A state has 940 females for 1000 males. What is its sex ratio? | 940 |
+:num A town had birth rate 35 and death rate 15 per 1000. Its population was 40000. By how many people did it grow in a year? | 800 |
+:mcq Infant mortality rate counts deaths of babies under
++ one year
+- five years
+- one month
+- ten years
+:match
+Barrier method = condom
+Intrauterine device = Copper-T
+Surgical method = vasectomy
+Chemical method = oral pills
 
 @unit pollution | Pollution | bank: Pollution
 @lesson Air, water, soil and noise
