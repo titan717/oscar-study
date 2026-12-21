@@ -236,6 +236,19 @@ The **Vice-President** is elected by **both Houses** of Parliament.
 - 356
 - 360
 - 370
+:num What is the minimum age to be elected President of India? | 35 | years
+:mcq The President is elected by
++ an electoral college of elected MPs and MLAs
+- the people directly
+- the Lok Sabha only
+- the Rajya Sabha only
+:tf The Council of Ministers is collectively responsible to the Lok Sabha. | T
+:fill The President can be removed by the process of ___ . | impeachment | no-confidence, recall
+:mcq The Prime Minister is appointed by
++ the President
+- the Chief Justice
+- the Speaker
+- the Vice-President
 
 @lesson The President: election, impeachment and powers
 :card Election
@@ -387,6 +400,18 @@ District Court
 - advisory jurisdiction
 - writ jurisdiction
 :tf Lok Adalats settle cases through mutual compromise. | T
+:match
+Original jurisdiction = disputes between Centre and states
+Appellate jurisdiction = appeals from High Courts
+Advisory jurisdiction = opinion asked by the President
+Writ jurisdiction = protecting Fundamental Rights
+:tf Judicial review lets the Supreme Court strike down laws that violate the Constitution. | T
+:fill The Supreme Court is a court of ___ , as its records are evidence. | record | appeal, review
+:mcq A judge of the Supreme Court retires at the age of
++ 65
+- 62
+- 60
+- 70
 
 @lesson Supreme Court: independence, jurisdiction and writs
 :card Composition and qualifications
@@ -749,6 +774,18 @@ The **Muslim League** was founded at **Dacca in 1906**. The **Lucknow Pact (1916
 - Lord Ripon
 :num In which year was the partition of Bengal annulled? | 1911 | 
 :fill The Muslim League was founded at ___ in 1906. | Dacca | Lahore, Lucknow, Aligarh
+:mcq Bengal was partitioned by
++ Lord Curzon
+- Lord Minto
+- Lord Ripon
+- Lord Lytton
+:fill The partition of Bengal was annulled in ___ . | 1911 | 1909, 1905
+:tf The real aim of the partition was to divide Hindus and Muslims and weaken nationalism. | T
+:mcq The movement started against the partition was the
++ Swadeshi and Boycott Movement
+- Non-Cooperation Movement
+- Khilafat Movement
+- Quit India Movement
 
 @lesson Partition, Surat Split and the assertive nationalists
 :card Partition of Bengal (1905)
@@ -971,6 +1008,18 @@ The INA trials at the Red Fort in 1945 stirred the whole nation.
 - the Swaraj Party
 - the moderates
 :tf The INA trials were held at the Red Fort. | T
+:mcq Subhas Bose formed the Forward Bloc in
++ 1939
+- 1943
+- 1942
+- 1947
+:fill Bose gave the call "Give me blood, I will give you ___ ". | freedom | victory, power
+:tf The INA's women's regiment was the Rani of Jhansi Regiment. | T
+:mcq The INA trials were held at
++ the Red Fort, Delhi
+- Singapore
+- Andaman Islands
+- Calcutta
 
 @lesson Forward Bloc and the INA in detail
 :card Forward Bloc (1939)
@@ -1027,6 +1076,29 @@ The **Indian Independence Act, 1947** ended British rule on **15 August 1947**.
 Cabinet Mission
 Mountbatten Plan
 Indian Independence Act
+:mcq The Cabinet Mission came to India in
++ 1946
+- 1942
+- 1945
+- 1947
+:mcq The Mountbatten Plan was announced on
++ 3 June 1947
+- 15 August 1947
+- 16 May 1946
+- 20 February 1947
+:fill The Indian Independence Act was passed by the British Parliament in July ___ . | 1947 | 1946, 1942
+:tf The Cabinet Mission proposed a three-tier federal structure with groups of provinces. | T
+:mcq Direct Action Day was called by the Muslim League on
++ 16 August 1946
+- 3 June 1947
+- 8 August 1942
+- 26 January 1930
+:order Put these in order
+Cripps Mission
+Quit India Movement
+Cabinet Mission
+Mountbatten Plan
+Independence Act
 
 @lesson Cabinet Mission, Mountbatten Plan and the 1947 Act
 :card Cabinet Mission Plan (1946)
@@ -1103,6 +1175,18 @@ Results: the **Treaty of Versailles (1919)** humiliated Germany; the **League of
 Triple Alliance = Germany, Austria-Hungary, Italy
 Triple Entente = Britain, France, Russia
 Central Powers = Germany and its allies in the war
+:mcq The immediate cause of the First World War was
++ the assassination of Archduke Franz Ferdinand at Sarajevo
+- the invasion of Poland
+- the sinking of the Lusitania
+- the Treaty of Versailles
+:match
+Triple Alliance = Germany, Austria-Hungary, Italy
+Triple Entente = Britain, France, Russia
+Sarajevo = 1914
+Versailles = 1919
+:tf Militarism, alliances, imperialism and nationalism were underlying causes of the war. | T
+:fill The war ended with the armistice of November ___ . | 1918 | 1919, 1914
 
 @lesson Causes and Treaty of Versailles
 :card Why war came, and how it ended
@@ -1190,6 +1274,28 @@ Mussolini = Fascism
 Hitler = Nazism
 March on Rome = Mussolini's rise, 1922
 :tf Economic depression helped dictators rise to power. | T
+:mcq The Fascist party in Italy was founded by
++ Mussolini
+- Hitler
+- Franco
+- Tojo
+:mcq Mussolini's March on Rome took place in
++ 1922
+- 1933
+- 1919
+- 1939
+:fill Hitler became Chancellor of Germany in ___ . | 1933 | 1923, 1939
+:tf The Treaty of Versailles humiliated Germany and helped the rise of Nazism. | T
+:match
+Mussolini = Italy
+Hitler = Germany
+Tojo = Japan
+Franco = Spain
+:mcq Which was a common feature of Fascism and Nazism?
++ glorification of the state and one-party rule
+- belief in democracy
+- support for the League of Nations
+- freedom of the press
 
 @lesson Fascism and Nazism: causes and similarities
 :card Rise of Fascism in Italy
@@ -1254,6 +1360,23 @@ Japan attacked **Pearl Harbor** in 1941, bringing the USA in. Atomic bombs on **
 - the invasion of Poland
 - the fall of France
 - the Munich Pact
+:mcq The immediate cause of the Second World War was
++ Germany's invasion of Poland
+- the attack on Pearl Harbour
+- the assassination of an Archduke
+- the Munich Pact
+:mcq Japan attacked Pearl Harbour in
++ December 1941
+- September 1939
+- June 1944
+- August 1945
+:fill The policy of giving in to Hitler's demands to avoid war was called ___ . | appeasement | non-alignment, isolation
+:tf The atom bombs on Hiroshima and Nagasaki were dropped in August 1945. | T
+:match
+Axis = Germany, Italy, Japan
+Allies = Britain, France, USA, USSR
+Munich Pact = 1938
+Pearl Harbour = 1941
 
 @lesson Second World War and the Cold War explained
 :card Causes
@@ -1423,6 +1546,23 @@ Nehru = India
 Tito = Yugoslavia
 Nasser = Egypt
 Sukarno = Indonesia
+:mcq The first NAM summit was held in 1961 at
++ Belgrade
+- Bandung
+- New Delhi
+- Cairo
+:match
+Nehru = India
+Nasser = Egypt
+Tito = Yugoslavia
+Sukarno = Indonesia
+:tf Non-alignment means keeping away from military blocs, not being neutral on every issue. | T
+:fill The Bandung Conference of Afro-Asian nations was held in ___ . | 1955 | 1961, 1947
+:mcq Which is an objective of NAM?
++ opposing colonialism and racial discrimination
+- joining NATO
+- supporting the arms race
+- forming a military alliance
 
 @lesson NAM, Panchsheel and Nehru
 :card Meaning and objectives

@@ -65,6 +65,23 @@ Elements in the same **group** have the same number of **valence electrons**; th
 - remains constant
 - doubles
 :tf Elements of the same group have the same number of valence electrons. | T
+:mcq Across period 3 from Na to Cl, atomic size
++ decreases
+- increases
+- stays the same
+- first increases then decreases
+:mcq Down group 1 from Li to Cs, ionisation potential
++ decreases
+- increases
+- stays the same
+- doubles
+:fill The most electronegative element is ___ . | fluorine | chlorine, oxygen
+:tf Metallic character increases down a group. | T
+:mcq Which has the largest atomic radius?
++ K
+- Na
+- Mg
+- Cl
 
 @lesson Periodic properties: definitions and exceptions
 :card Definitions you must write exactly
@@ -272,6 +289,18 @@ Salts: **normal**, **acid salt** (NaHSO₄, NaHCO₃), **basic salt**. Water of 
 - a basic salt
 - a double salt
 :tf Lead chloride can be prepared by precipitation. | T
+:match
+Lead chloride = precipitation
+Zinc sulphate = metal plus dilute acid
+Sodium sulphate = neutralisation by titration
+Iron(III) chloride = direct combination
+:mcq Sodium chloride is best prepared by
++ titration of NaOH with dilute HCl
+- adding sodium to HCl
+- precipitation
+- direct combination of Na and Cl₂ in the lab
+:tf Insoluble salts like barium sulphate are prepared by precipitation. | T
+:fill Copper sulphate is prepared from copper(II) oxide and dilute ___ acid. | sulphuric | hydrochloric, nitric
 
 @lesson Indicators, strength and properties of salts
 :card Strong, weak and indicators
@@ -636,6 +665,29 @@ Stainless steel = cutlery and surgical instruments
 - haematite
 - zinc blende
 - galena
+:mcq Cryolite is added to alumina in Hall-Héroult's process to
++ lower the fusion temperature and increase conductivity
+- reduce alumina to aluminium
+- remove iron impurities
+- form the cathode
+:fill In electrolytic reduction of alumina, the anode is made of ___ . | graphite | iron, aluminium
+:mcq The anodes have to be replaced from time to time because they
++ are oxidised by oxygen to carbon dioxide
+- dissolve in cryolite
+- get coated with aluminium
+- melt at high temperature
+:tf In Baeyer's process, bauxite is concentrated by treating it with concentrated NaOH. | T
+:order Order the steps for aluminium
+Bauxite is powdered
+Heated with conc. NaOH to form sodium aluminate
+Diluted and seeded to get Al(OH)₃
+Al(OH)₃ heated to 1000°C to form alumina
+Alumina electrolysed with cryolite and fluorspar
+:mcq Powdered coke is sprinkled on the electrolyte to
++ reduce heat loss and prevent burning of the anode
+- act as a catalyst
+- increase the melting point
+- dissolve the alumina
 
 @lesson Ores, concentration and reduction
 :card Minerals, ores and the activity series
@@ -726,6 +778,25 @@ With ammonia it forms dense **white fumes** of NH₄Cl.
 - a brown gas
 - a yellow precipitate
 - no reaction
+:mcq HCl gas is dried by passing it through
++ concentrated sulphuric acid
+- quicklime
+- phosphorus pentoxide
+- calcium chloride solution
+= Quicklime is basic and would react with HCl.
+:mcq HCl gas is collected by
++ upward displacement of air
+- downward displacement of air
+- over water
+- over mercury only
+= It is 1.28 times heavier than air and highly soluble in water.
+:fill Dense white fumes form when HCl meets ___ . | ammonia | oxygen, chlorine
+:tf Silver nitrate gives a white curdy precipitate with dilute HCl. | T
+:mcq Aqua regia is a mixture of conc. HCl and conc. HNO₃ in the ratio
++ 3 : 1
+- 1 : 3
+- 1 : 1
+- 2 : 1
 
 @lesson Hydrogen chloride: lab preparation in detail
 :card Reaction and conditions
@@ -884,6 +955,19 @@ Concentrated nitric acid turns **yellow** on standing because of dissolved NO₂
 - vanadium pentoxide
 - nickel
 :tf Concentrated nitric acid looks yellow because of dissolved nitrogen dioxide. | T
+:mcq Commercial nitric acid looks yellow because
++ it contains dissolved NO₂ from its decomposition
+- it contains iron impurities
+- it reacts with glass
+- it absorbs sulphur
+:fill Copper with dilute nitric acid gives ___ gas. | nitric oxide (NO) | nitrogen dioxide, hydrogen
+:fill Copper with concentrated nitric acid gives reddish brown ___ gas. | nitrogen dioxide | nitric oxide, hydrogen
+:tf Nitric acid in the laboratory is prepared from KNO₃ and conc. H₂SO₄ in an all-glass apparatus. | T
+:mcq Nitric acid is not usually used to prepare hydrogen from metals because it
++ is a strong oxidising agent
+- is a weak acid
+- does not ionise
+- is too volatile
 
 @lesson Nitric acid: properties in detail
 :card Lab preparation details
@@ -1026,6 +1110,18 @@ Always add **acid to water**, never water to acid, because the reaction is highl
 - dibasic
 :tf Water should be added slowly to concentrated sulphuric acid. | F
 = Always add the acid slowly to water; adding water to acid can boil and spatter.
+:match
+Dehydrating agent = sugar turns to black carbon
+Oxidising agent = copper gives sulphur dioxide
+Non-volatile acid = preparing HCl from NaCl
+Dilute acid = zinc gives hydrogen
+:mcq When conc. H₂SO₄ is added to blue copper sulphate crystals, they turn
++ white
+- green
+- black
+- red
+:tf To dilute conc. H₂SO₄, always add acid slowly to water. | T
+:fill Conc. H₂SO₄ with carbon gives carbon dioxide, sulphur dioxide and ___ . | water | hydrogen, oxygen
 
 @section Organic Chemistry
 @unit organic | Organic chemistry | bank: Organic chemistry; Chemical reactions

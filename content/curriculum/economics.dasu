@@ -28,6 +28,18 @@ Exceptions: Giffen goods, prestige (Veblen) goods, expectation of further price 
 - substitutes
 - complementary goods
 :tf Supply generally increases when price rises. | T
+:mcq The law of demand says that, other things being equal,
++ quantity demanded rises when price falls
+- quantity demanded rises when price rises
+- demand never changes
+- supply rises when price rises
+:tf Giffen goods are an exception to the law of demand. | T
+:mcq A demand curve normally slopes
++ downward from left to right
+- upward from left to right
+- vertically
+- horizontally
+:fill A rightward shift of the demand curve is called an ___ in demand. | increase | extension, contraction
 
 @lesson Elasticity
 :card Price elasticity of demand
@@ -41,6 +53,18 @@ Ed > 1: elastic (luxuries). Ed < 1: inelastic (necessities like salt). Ed = 1: u
 - highly elastic
 - unitary
 :tf When Ed is greater than 1, demand is elastic. | T
+:num Price falls from 10 to 8 and quantity rises from 100 to 130. Using the percentage method, what is the price elasticity of demand? | 1.5 |
+:num Price rises from 20 to 25 and quantity falls from 200 to 180. What is the price elasticity of demand? | 0.4 |
+:mcq Demand for salt is
++ inelastic
+- perfectly elastic
+- highly elastic
+- unitary elastic
+:mcq Demand for luxury cars is generally
++ elastic
+- inelastic
+- perfectly inelastic
+- zero
 
 @lesson Law of demand: reasons, exceptions and movement vs shift
 :card Why the demand curve slopes downward
@@ -114,6 +138,23 @@ Labour = Wages
 Capital = Interest
 Entrepreneur = Profit
 :tf The supply of land is fixed. | T
+:match
+Land = rent
+Labour = wages
+Capital = interest
+Entrepreneur = profit
+:tf Land is a free gift of nature and its supply is fixed. | T
+:mcq Which factor of production bears the risk?
++ Entrepreneur
+- Labour
+- Land
+- Capital
+:fill Capital is a ___ factor of production because it is made by man. | man-made | natural, passive
+:mcq Labour cannot be separated from the
++ labourer
+- land
+- capital
+- market
 
 @lesson Land and labour in depth
 :card Land: meaning and characteristics
@@ -210,6 +251,13 @@ The **central bank** (RBI in India) issues currency, is the banker to the govern
 - sellers of goods
 - producers
 :tf Commercial banks can create credit. | T
+:mcq Commercial banks accept
++ deposits from the public
+- only foreign currency
+- taxes from citizens
+- government notes for printing
+:tf The RBI is the banker's bank. | T
+:fill Deposits that can be withdrawn by cheque any time are ___ deposits. | demand | fixed, time
 
 @lesson Banking in India: commercial banks and the RBI
 :card Commercial banks: primary functions
@@ -353,6 +401,14 @@ $ Es = % change in Qs ÷ % change in P
 - not affect supply
 :num Price rises by 20% and quantity supplied rises by 10%. What is Es? | 0.5 | 
 :tf A subsidy to producers shifts the supply curve to the left. | F
+:num Price rises from 50 to 60 and quantity supplied rises from 400 to 480. What is the elasticity of supply? | 1 |
+:num Price rises from 10 to 12 and supply rises from 100 to 140. What is the elasticity of supply? | 2 |
+:tf A vertical supply curve shows perfectly inelastic supply. | T
+:mcq Supply of perishable goods in the short run is
++ inelastic
+- perfectly elastic
+- highly elastic
+- always unitary
 
 @section Factors of Production
 @unit labour | Labour and capital | 
@@ -372,6 +428,13 @@ Labour is **inseparable** from the labourer, **perishable** (a day lost is lost)
 - saving of time
 - better use of machines
 :tf Better working conditions raise the efficiency of labour. | T
+:mcq Division of labour increases
++ efficiency and output
+- the time taken for each job
+- the cost per unit
+- monotony being reduced
+:tf Better working conditions raise the efficiency of labour. | T
+:fill Labour is perishable because a day's work lost cannot be ___ . | stored | sold, bought
 
 @lesson Capital and capital formation
 :card Capital
@@ -389,6 +452,17 @@ Investment of savings
 - land
 - entrepreneurship
 :tf Capital is a man-made factor of production. | T
+:mcq Capital formation means
++ an increase in the stock of real capital
+- increase in money supply
+- increase in consumption
+- printing of notes
+:match
+Fixed capital = machinery and buildings
+Working capital = raw materials
+Human capital = skills and education
+Sunk capital = specialised equipment
+:tf Savings are necessary for capital formation. | T
 
 @lesson The entrepreneur
 :card Functions
@@ -400,6 +474,18 @@ Profit is the reward for bearing **uncertainty**, which cannot be insured.
 - owning land
 - lending money
 :tf Innovation is a function of an entrepreneur. | T
+:mcq The main function of an entrepreneur is to
++ bear risk and uncertainty
+- supply land
+- lend money
+- do manual work
+:tf An entrepreneur organises and coordinates the other factors of production. | T
+:fill The reward of the entrepreneur is ___ , which may also be negative. | profit | rent, wages
+:mcq Innovation by an entrepreneur means
++ introducing new products or methods
+- copying rivals
+- reducing wages only
+- keeping the business unchanged
 
 @section Markets
 @unit markets | Market structures | 
@@ -494,6 +580,18 @@ Medium of exchange = Primary
 Store of value = Secondary
 Basis of credit = Contingent
 :tf Money acts as a standard of deferred payments. | T
+:match
+Medium of exchange = buying and selling without barter
+Measure of value = prices in a common unit
+Store of value = saving purchasing power
+Standard of deferred payment = repaying loans later
+:mcq The main difficulty of barter was
++ lack of double coincidence of wants
+- too much money
+- inflation
+- high interest rates
+:tf Fiat money is money declared legal tender by the government. | T
+:fill Money that is accepted by law in settling debts is called ___ tender. | legal | optional, fiat
 
 @lesson Credit creation and credit control
 :card How banks create credit
@@ -516,6 +614,14 @@ To fight inflation the RBI **raises** repo rate, CRR or SLR and **sells** securi
 - type of deposit
 - kind of tax
 :tf Open market operations mean buying and selling government securities. | T
+:num A bank receives a deposit of ₹1000 and the cash reserve ratio is 20%. What is the total credit created (total deposits)? | 5000 | ₹
+:num With a primary deposit of ₹2000 and a reserve ratio of 10%, what are the total deposits? | 20000 | ₹
+:mcq To control inflation, the central bank will
++ raise the bank rate
+- lower the CRR
+- buy securities in open market
+- lower the repo rate
+:tf Moral suasion is a qualitative method of credit control. | T
 
 @unit public-finance | Public finance | 
 @lesson Taxes, spending and debt
@@ -568,6 +674,18 @@ $ Galloping / hyperinflation: very high, out of control
 - pensioners
 - salaried workers
 :tf Cutting government spending is a fiscal measure to control inflation. | T
+:mcq Inflation benefits
++ debtors
+- creditors
+- fixed income earners
+- pensioners
+:mcq Which is a fiscal measure to control inflation?
++ cutting public expenditure
+- raising the CRR
+- selling securities
+- raising the bank rate
+:tf Cost-push inflation can be caused by a rise in wages. | T
+:fill Inflation that rises above 50% a month is called ___ . | hyperinflation | creeping, walking
 
 @lesson Inflation: types, causes and who gains or loses
 :card Meaning and types by speed
@@ -647,6 +765,18 @@ Electric iron = ISI
 - Hallmark
 - Eco mark
 :tf Adulteration is a form of consumer exploitation. | T
+:match
+ISI = industrial products
+AGMARK = agricultural products
+Hallmark = gold jewellery
+FPO = fruit products
+:tf A complaint up to ₹50 lakh is filed with the District Commission. | T
+:mcq Consumer Day in India is observed on
++ 24 December
+- 15 March
+- 5 June
+- 1 May
+= 15 March is World Consumer Rights Day. 24 December is National Consumer Day.
 
 @lesson Consumer rights, standards and redressal
 :card Forms of exploitation

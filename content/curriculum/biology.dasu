@@ -159,6 +159,20 @@ Females are **XX**; males are **XY**. Every egg carries X; a sperm carries X or 
 - carried on the Y chromosome
 - a dominant disorder
 :num What is the percentage chance that a child is a boy? | 50 | %
+:mcq A colour-blind man marries a woman with normal vision who is not a carrier. Their sons will be
++ all normal
+- all colour-blind
+- half colour-blind
+- all carriers
+= Sons get their X from the mother, who has only normal X chromosomes.
+:mcq A carrier woman (XᴴXʰ) marries a normal man. The chance that a son is haemophilic is
++ 50%
+- 25%
+- 100%
+- 0%
+:tf The sex of a child is determined by the chromosome contributed by the father. | T
+:fill A human male has ___ pairs of autosomes. | 22 | 23, 44
+:num How many sex chromosomes does a human body cell have? | 2 |
 
 @lesson Genetic terms and crosses solved
 :card Terms you must define
@@ -560,6 +574,23 @@ Auxin = Apical dominance
 Gibberellin = Stem elongation
 Cytokinin = Cell division
 Abscisic acid = Closes stomata
+:match
+Auxin = cell elongation and apical dominance
+Gibberellin = stem lengthening and seed germination
+Cytokinin = cell division
+Abscisic acid = closing of stomata and dormancy
+:mcq Roots growing towards water is an example of
++ positive hydrotropism
+- negative geotropism
+- phototropism
+- thigmotropism
+:tf A shoot shows positive phototropism and negative geotropism. | T
+:fill The tendril of a pea plant coiling round a support shows ___ . | thigmotropism | chemotropism, hydrotropism
+:mcq Growth of a pollen tube towards the ovule is
++ chemotropism
+- geotropism
+- hydrotropism
+- phototropism
 
 @lesson Plant hormones and tropism experiments in detail
 :card Plant hormones (phytohormones)
@@ -1066,6 +1097,29 @@ Effector
 - fovea
 - iris
 :tf Cones are responsible for colour vision. | T
+:mcq The image formed on the retina is
++ real, inverted and diminished
+- virtual, erect and magnified
+- real, erect and diminished
+- virtual, inverted and same size
+:mcq The blind spot has no
++ rods or cones
+- blood vessels
+- nerve fibres
+- pigment
+= The blind spot is where the optic nerve leaves the eye, so there are no photoreceptors.
+:fill Cells of the retina sensitive to colour and bright light are the ___ . | cones | rods, ganglia
+:tf Rods contain the pigment rhodopsin and work in dim light. | T
+:match
+Myopia = concave lens
+Hypermetropia = convex lens
+Astigmatism = cylindrical lens
+Presbyopia = bifocal lens
+:mcq When we look at a distant object, the ciliary muscles
++ relax and the lens becomes thinner
+- contract and the lens becomes thicker
+- relax and the lens becomes thicker
+- contract and the lens becomes thinner
 
 @lesson The ear
 :card Parts of the ear | diagram: bio-ear
@@ -1082,6 +1136,26 @@ Malleus
 Incus
 Stapes
 :tf The Eustachian tube equalises air pressure on both sides of the eardrum. | T
+:order Order the path of sound to the brain
+Pinna
+Ear canal
+Tympanum
+Malleus, incus, stapes
+Oval window
+Cochlea
+Auditory nerve
+:mcq The part of the ear concerned with dynamic balance is
++ semicircular canals
+- cochlea
+- tympanum
+- Eustachian tube
+:fill The ___ tube equalises air pressure on both sides of the eardrum. | Eustachian | Fallopian, auditory
+:tf The organ of Corti lies inside the cochlea. | T
+:mcq Static balance (position of the head) is sensed by the
++ utriculus and sacculus
+- semicircular canals
+- ear ossicles
+- pinna
 
 @lesson Eye defects, accommodation and the ear in detail
 :card Parts of the eye and their functions
@@ -1394,6 +1468,21 @@ Effects: pressure on food, housing, water, jobs and the environment. Control by 
 - both rates are equal
 - migration stops
 :num A town has a birth rate of 30 per 1000 and a death rate of 12 per 1000. What is the growth rate per 1000? | 18 | 
+:num A city has a birth rate of 24 per 1000 and a death rate of 9 per 1000. What is the natural growth rate per 1000? | 15 |
+:num A village of 2000 people records 50 births and 20 deaths in a year. What is the birth rate per 1000? | 25 |
+:tf Population explosion in India is mainly due to a fall in the death rate while the birth rate remained high. | T
+:mcq Which is a permanent method of birth control in males?
++ Vasectomy
+- Tubectomy
+- Copper-T
+- Oral pills
+= Vasectomy cuts or ties the vas deferens. Tubectomy is the female equivalent.
+:mcq A Copper-T works by
++ preventing implantation in the uterus
+- blocking the oviducts permanently
+- killing sperm in the testes
+- stopping ovulation through hormones
+:fill Tubectomy involves cutting and tying the ___ . | oviducts | vas deferens, ureters
 
 @lesson Population growth: causes, effects and control
 :card Terms

@@ -521,6 +521,18 @@ Tropical evergreen = Ebony
 Tropical deciduous = Teak
 Thorn = Babul
 Mangrove = Sundari
+:match
+Tropical evergreen = above 200 cm rain
+Tropical deciduous = 100 to 200 cm rain
+Desert vegetation = below 50 cm rain
+Mangroves = tidal coasts
+:mcq Teak and sal are trees of the
++ tropical deciduous forests
+- evergreen forests
+- mangrove forests
+- alpine forests
+:tf Mangroves have breathing roots called pneumatophores. | T
+:fill The Sundarbans are named after the ___ tree. | sundari | sal, teak
 
 @lesson Forest types in depth
 :card Tropical evergreen and deciduous forests
@@ -599,6 +611,18 @@ Segregate waste at source into wet and dry. Use the **3 Rs**: reduce, reuse, rec
 Reduce
 Reuse
 Recycle
+:mcq Tank irrigation is common in peninsular India because
++ the hard rocky surface makes digging wells difficult
+- rivers are perennial
+- the land is very flat and soft
+- rainfall is very high all year
+:match
+Wells = Uttar Pradesh plains
+Canals = Punjab and Haryana
+Tanks = Tamil Nadu and Karnataka
+Sprinklers = water-scarce areas
+:tf Drip irrigation saves water by supplying it directly to plant roots. | T
+:fill Collecting and storing rainwater for later use is called ___ . | rainwater harvesting | irrigation, percolation
 
 @lesson Sources of water and why we must conserve it
 :card Surface water and ground water
@@ -897,6 +921,23 @@ Stored in a depression behind a bund = Tank
 - Raniganj
 - Bokaro
 :tf Wind energy is a non-conventional source. | T
+:match
+Haematite = iron ore
+Bauxite = aluminium ore
+Anthracite = best quality coal
+Manganese = steel alloy
+:mcq The best quality coal with the highest carbon content is
++ anthracite
+- lignite
+- peat
+- bituminous
+:fill Mumbai High is an offshore field for ___ . | petroleum | coal, iron
+:tf Solar and wind energy are renewable sources of power. | T
+:mcq Jharia is famous for
++ coal
+- iron ore
+- bauxite
+- petroleum
 
 @lesson Iron ore, manganese, copper and bauxite
 :card Iron ore
@@ -1241,6 +1282,28 @@ Durgapur = United Kingdom
 - a mineral-based industry
 - a forest-based industry
 - a marine-based industry
+:match
+Bhilai = Chhattisgarh
+Rourkela = Odisha
+Bokaro = Jharkhand
+Durgapur = West Bengal
+:mcq The cotton textile industry is concentrated in Maharashtra and Gujarat mainly because of
++ black soil for cotton, humid climate and the port of Mumbai
+- coal fields nearby
+- cheap hydroelectricity only
+- iron ore deposits
+:tf The sugar industry is shifting to the south because sugarcane there has higher sucrose content. | T
+:fill The jute industry is concentrated along the ___ river. | Hooghly | Godavari, Narmada
+:mcq Which is an agro-based industry?
++ Sugar
+- Iron and steel
+- Petrochemicals
+- Electronics
+:mcq Rourkela steel plant was set up with collaboration from
++ Germany
+- Russia
+- Britain
+- Japan
 
 @lesson Agro-based industries: sugar, cotton and silk
 :card Classification of industries
@@ -1346,6 +1409,23 @@ Jamshedpur (TISCO) = Built privately by the Tatas
 - railways
 - roadways
 - waterways
+:mcq The Golden Quadrilateral links
++ Delhi, Mumbai, Chennai and Kolkata
+- Delhi, Jaipur, Agra and Lucknow
+- Mumbai, Pune, Goa and Bengaluru
+- Srinagar, Delhi, Kolkata and Guwahati
+:fill National Waterway 1 runs on the river ___ . | Ganga | Brahmaputra, Godavari
+:tf Railways are best for carrying bulky goods over long distances. | T
+:mcq Which is the cheapest mode for heavy, bulky goods across oceans?
++ Water transport
+- Air transport
+- Roadways
+- Pipelines
+:match
+Roadways = door-to-door service
+Railways = bulky goods over long distances
+Airways = fast, for perishables and remote areas
+Pipelines = oil and gas
 
 @lesson Roadways
 :card Importance of transport
@@ -1445,6 +1525,18 @@ Effects: foul smell, **breeding of flies and mosquitoes** (spread of disease), s
 - composting
 - throwing into rivers
 :tf Open dumps release methane, a greenhouse gas. | T
+:match
+Domestic = kitchen and household waste
+Industrial = fly ash and chemicals
+Agricultural = crop residue and pesticides
+Biomedical = syringes and bandages
+:mcq Which waste is non-biodegradable?
++ Plastic bottles
+- Vegetable peels
+- Paper
+- Cow dung
+:tf Burning crop residue adds to air pollution. | T
+:fill Waste from hospitals is called ___ waste. | biomedical | domestic, e-
 
 @lesson Safe disposal and the 3 Rs
 :card Methods of disposal
