@@ -209,7 +209,9 @@ class Updater extends ChangeNotifier {
         Map<String, dynamic>? asset;
         for (final a in (j['assets'] as List? ?? [])) {
           final n = (a['name'] ?? '') as String;
-          if (n.endsWith(_platformAsset) && _platformAsset.isNotEmpty) asset = Map<String, dynamic>.from(a);
+          if (n.endsWith(_platformAsset) && _platformAsset.isNotEmpty) asset ??= Map<String, dynamic>.from(a);
+          // 64-bit Android phones get the smaller arm64 build.
+          if (Platform.isAndroid && Platform.version.contains('arm64') && n.endsWith('-android-arm64.apk')) asset = Map<String, dynamic>.from(a);
         }
         available = ReleaseInfo(tag.replaceAll('v', ''), (j['body'] ?? '') as String, j['html_url'] ?? 'https://github.com/$repoSlug/releases', asset?['browser_download_url'], asset?['name'], asset?['size']);
         status = null;
@@ -258,34 +260,100 @@ class Updater extends ChangeNotifier {
     }
   }
 
-  Future<void> install() async {
+  /// File for a downloaded update, kept across launches so it is fetched once.
+  File? ready;
+  bool downloading = false;
+  Timer? _timer;
+
+  /// Checks now and every 6 hours while the app is open. When a newer version
+  /// exists it is downloaded quietly in the background.
+  void startAuto() {
+    _timer?.cancel();
+    check().then((_) => downloadInBackground());
+    _timer = Timer.periodic(const Duration(hours: 6), (_) => check().then((_) => downloadInBackground()));
+  }
+
+  Future<Directory> _updatesDir() async {
+    final d = Directory('${(await getApplicationSupportDirectory()).path}/updates');
+    await d.create(recursive: true);
+    return d;
+  }
+
+  /// Downloads the installer for this platform without asking. Resumes a
+  /// partial file and verifies its size before marking it ready.
+  Future<void> downloadInBackground() async {
     final a = available;
-    if (a == null) return;
-    if (a.assetUrl == null || Platform.isMacOS) {
-      await launchUrl(Uri.parse(a.assetUrl ?? a.pageUrl), mode: LaunchMode.externalApplication);
-      return;
-    }
+    if (a == null || a.assetUrl == null || a.assetName == null || downloading || ready != null) return;
+    downloading = true;
     try {
-      status = 'Downloading v${a.version}…';
-      progress = 0;
-      notifyListeners();
-      final dir = await getTemporaryDirectory();
+      final dir = await _updatesDir();
+      // Remove installers of older versions.
+      for (final f in dir.listSync().whereType<File>()) {
+        if (!f.path.endsWith(a.assetName!) && !f.path.endsWith('${a.assetName!}.part')) {
+          try {
+            f.deleteSync();
+          } catch (_) {}
+        }
+      }
       final file = File('${dir.path}/${a.assetName}');
+      if (file.existsSync() && (a.size == null || file.lengthSync() == a.size)) {
+        ready = file;
+        notifyListeners();
+        return;
+      }
+      final part = File('${file.path}.part');
+      var have = part.existsSync() ? part.lengthSync() : 0;
       final client = http.Client();
-      final res = await client.send(http.Request('GET', Uri.parse(a.assetUrl!)));
-      final total = res.contentLength ?? a.size ?? 0;
-      final sink = file.openWrite();
-      var got = 0;
+      final req = http.Request('GET', Uri.parse(a.assetUrl!));
+      if (have > 0) req.headers['range'] = 'bytes=$have-';
+      final res = await client.send(req).timeout(const Duration(seconds: 30));
+      if (res.statusCode != 206) have = 0; // server ignored the range: start over
+      final total = a.size ?? ((res.contentLength ?? 0) + have);
+      final sink = part.openWrite(mode: have > 0 ? FileMode.append : FileMode.write);
+      var got = have;
+      var last = 0.0;
       await for (final c in res.stream) {
         sink.add(c);
         got += c.length;
         if (total > 0) {
           progress = got / total;
-          notifyListeners();
+          if (progress! - last > .02) {
+            last = progress!;
+            notifyListeners();
+          }
         }
       }
       await sink.close();
       client.close();
+      if (a.size != null && part.lengthSync() != a.size) throw 'size mismatch';
+      await part.rename(file.path);
+      ready = file;
+      progress = null;
+      status = null;
+    } catch (e) {
+      debugPrint('background update paused: $e');
+      progress = null;
+    } finally {
+      downloading = false;
+      notifyListeners();
+    }
+  }
+
+  Future<void> install() async {
+    final a = available;
+    if (a == null) return;
+    if (a.assetUrl == null) {
+      await launchUrl(Uri.parse(a.pageUrl), mode: LaunchMode.externalApplication);
+      return;
+    }
+    try {
+      if (ready == null) {
+        status = 'Downloading v${a.version}…';
+        notifyListeners();
+        await downloadInBackground();
+      }
+      final file = ready;
+      if (file == null) throw 'download failed';
       status = 'Installing…';
       notifyListeners();
       if (Platform.isAndroid) {
@@ -293,20 +361,23 @@ class Updater extends ChangeNotifier {
       } else if (Platform.isWindows) {
         await Process.start(file.path, ['/SILENT', '/RESTARTAPPLICATIONS'], mode: ProcessStartMode.detached);
         exit(0);
+      } else if (Platform.isMacOS) {
+        await Process.run('open', [file.path]);
       } else if (Platform.isLinux) {
+        await Process.run('chmod', ['+x', file.path]);
         final self = Platform.environment['APPIMAGE'];
         if (self != null) {
           await file.copy('$self.new');
           await Process.run('chmod', ['+x', '$self.new']);
           await File('$self.new').rename(self);
           await Process.start(self, [], mode: ProcessStartMode.detached);
-          exit(0);
         } else {
-          await Process.run('chmod', ['+x', file.path]);
           await Process.start(file.path, [], mode: ProcessStartMode.detached);
-          exit(0);
         }
+        exit(0);
       }
+      status = null;
+      notifyListeners();
     } catch (e) {
       status = 'Update failed. Opening the download page instead.';
       progress = null;

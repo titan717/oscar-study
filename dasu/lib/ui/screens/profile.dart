@@ -239,18 +239,18 @@ class _Settings extends StatelessWidget {
       group([
         SwitchListTile(
           title: Text('Automatic updates', style: t),
-          subtitle: Text('New lessons download in the background. App updates ask first.', style: s),
+          subtitle: Text('New versions and lessons download in the background. You choose when to restart.', style: s),
           value: p.autoUpdate,
           activeThumbColor: DasuColors.green,
           onChanged: (v) => set(() => p.autoUpdate = v),
         ),
         ListTile(
           title: Text('Check for updates', style: t),
-          subtitle: Text(u.status ?? (u.available != null ? 'Version ${u.available!.version} is ready' : 'Dasu v${u.current} · lessons v${ContentRepo.instance.version}'), style: s),
+          subtitle: Text(u.status ?? (u.ready != null ? 'Version ${u.available?.version} downloaded · tap Install' : u.downloading ? 'Downloading v${u.available?.version} in the background · ${((u.progress ?? 0) * 100).round()}%' : u.available != null ? 'Version ${u.available!.version} is available' : 'Dasu v${u.current} · lessons v${ContentRepo.instance.version}'), style: s),
           trailing: u.available != null
-              ? FilledButton(onPressed: u.install, style: FilledButton.styleFrom(backgroundColor: DasuColors.green), child: const Text('Update'))
+              ? FilledButton(onPressed: u.install, style: FilledButton.styleFrom(backgroundColor: DasuColors.green), child: Text(u.ready != null ? 'Install' : 'Update'))
               : const Icon(Icons.refresh_rounded),
-          onTap: () => u.check(silent: false),
+          onTap: () => u.check(silent: false).then((_) => p.autoUpdate ? u.downloadInBackground() : null),
         ),
         if (u.progress != null) Padding(padding: const EdgeInsets.all(14), child: DasuProgressBar(value: u.progress!, color: DasuColors.sky, height: 10)),
       ]),

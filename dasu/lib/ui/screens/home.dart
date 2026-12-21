@@ -48,7 +48,11 @@ class _HomeShellState extends State<HomeShell> {
     super.initState();
     if (!p.subjects.contains(p.focus) && p.subjects.isNotEmpty) p.focus = p.subjects.first;
     Future.delayed(const Duration(seconds: 3), () {
-      if (p.autoUpdate) Updater.instance.check();
+      if (p.autoUpdate) {
+        Updater.instance.startAuto();
+      } else {
+        Updater.instance.check();
+      }
     });
     Updater.instance.addListener(_onUpdate);
     WidgetsBinding.instance.addPostFrameCallback((_) => _leagueResult());
@@ -63,12 +67,14 @@ class _HomeShellState extends State<HomeShell> {
   bool _shownUpdate = false;
   void _onUpdate() {
     final u = Updater.instance;
-    if (u.available != null && !_shownUpdate && mounted) {
+    // Tell the student once the new version has finished downloading.
+    final readyNow = u.ready != null || (u.available != null && !p.autoUpdate);
+    if (u.available != null && readyNow && !_shownUpdate && mounted) {
       _shownUpdate = true;
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-        duration: const Duration(seconds: 12),
-        content: Text('Dasu ${u.available!.version} is ready.'),
-        action: SnackBarAction(label: 'UPDATE', onPressed: () => u.install()),
+        duration: const Duration(seconds: 20),
+        content: Text(u.ready != null ? 'Dasu ${u.available!.version} is downloaded and ready to install.' : 'Dasu ${u.available!.version} is available.'),
+        action: SnackBarAction(label: u.ready != null ? 'RESTART' : 'UPDATE', onPressed: () => u.install()),
       ));
     }
     if (u.contentUpdated && mounted) {
