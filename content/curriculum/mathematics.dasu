@@ -69,6 +69,30 @@ Discount is applied **first**, then GST on the reduced price.
 - the profit of each dealer
 :tf Discount is given before GST is calculated. | T
 
+@lesson GST chains with input tax credit
+:card Same state or another state?
+**Within a state**: GST splits half and half, **CGST** + **SGST**.
+**Between states**: the full rate is **IGST**.
+$ 18% within a state = 9% CGST + 9% SGST
+**Input tax credit (ITC)**: a dealer subtracts the GST he paid when buying.
+$ GST payable = output GST − input GST
+
+:card Worked chain
+A sells to B in the same state for ₹10,000 at 18%: CGST ₹900 + SGST ₹900.
+B sells to C for ₹12,000: output GST ₹2160, ITC ₹1800, so B pays **₹360** (₹180 CGST + ₹180 SGST).
+Shortcut: net GST = rate × value added = 18% × 2000.
+
+:num A sale of ₹6000 within a state at 5% GST. Find the SGST in ₹. | 150 | ₹
+:num An inter-state sale of ₹15000 at 12%. Find the IGST in ₹. | 1800 | ₹
+:num A dealer buys for ₹20000 and sells for ₹25000 within the state at 12%. Find the net GST paid in ₹. | 600 | ₹
+:num Find the total price of an item worth ₹4000 with 28% GST, in ₹. | 5120 | ₹
+:tf On an inter-state sale, IGST is charged at the full GST rate. | T
+:mcq Input tax credit means
++ GST paid on purchases is set off against GST on sales
+- the buyer gets a discount
+- the government pays the dealer
+- no GST is charged on services
+
 @unit banking | Banking: recurring deposits | bank: Banking (recurring deposit)
 @lesson Recurring deposit accounts
 :card Recurring deposit | diagram: math-rd
@@ -190,6 +214,30 @@ Money = 80 × 160 = ₹ 12 800. New shares = 12 800 ÷ 40 = 320. New income = 32
 - investment
 - return
 :tf A share selling at a discount has market value less than its face value. | T
+
+@lesson Shares: the three formulas
+:card Nominal value and market value
+**NV** (face value) is printed on the share. **MV** is today's price.
+$ number of shares = investment ÷ MV
+$ dividend = number of shares × NV × rate%
+$ return % = (dividend on one share ÷ MV) × 100
+MV > NV: at a **premium**. MV < NV: at a **discount**.
+
+:card Worked example
+₹10,000 in ₹100 shares at ₹80: 125 shares.
+Dividend 8%: ₹8 a share, so ₹1000 a year.
+Return = 8 ÷ 80 × 100 = **10%**.
+
+:num ₹9600 is invested in ₹50 shares at ₹60. How many shares are bought? | 160 |
+:num 160 shares of ₹50 pay a 15% dividend. Find the annual income in ₹. | 1200 | ₹
+:num A ₹100 share at ₹120 pays 12%. Find the rate of return in %. | 10 | %
+:num ₹10 shares at ₹15 pay 10%. How much must be invested to get ₹1500 a year, in ₹? | 22500 | ₹
+:mcq A share is at a premium when
++ market value is more than nominal value
+- market value is less than nominal value
+- dividend is zero
+- the company makes a loss
+:tf Dividend is always calculated on the nominal value. | T
 
 @section Algebra
 @unit inequations | Linear inequations | bank: Linear inequations
@@ -323,6 +371,28 @@ D = b² − 4ac. **D > 0**: real and distinct. **D = 0**: real and equal (x = �
 - rational
 :tf A quadratic equation can have at most two roots. | T
 
+@lesson Quadratics: roots, nature and word problems
+:card Three tools
+$ factorise, or x = [−b ± √(b² − 4ac)] ÷ 2a
+$ D = b² − 4ac: D > 0 two real, D = 0 equal, D < 0 no real roots
+Word problems: let the unknown be x, form the equation, **reject** answers that make no sense (negative lengths or ages).
+
+:card Worked example
+Product of two consecutive positive integers is 132.
+$ x(x + 1) = 132 → x² + x − 132 = 0 → (x + 12)(x − 11) = 0
+x = 11 (reject −12), so the integers are **11 and 12**.
+
+:num Find the smaller root of x² − 5x + 6 = 0. | 2 |
+:num Find the positive root of 2x² + x − 6 = 0. | 1.5 |
+:num Find the discriminant of x² − 4x + 1 = 0. | 12 |
+:num The product of two consecutive positive integers is 90. Find the smaller. | 9 |
+:num A number greater than 1 plus its reciprocal is 10/3. Find the number. | 3 |
+:mcq The roots of x² + 4x + 4 = 0 are
++ real and equal
+- real and distinct
+- not real
+- zero and four
+
 @unit ratio | Ratio and proportion | bank: Ratio and proportion
 @lesson Proportions and properties
 :card Proportion | diagram: math-ratio
@@ -374,6 +444,23 @@ If **a/b = c/d**:
 - dividendo only
 :tf If a, b, c are in continued proportion, then b² = ac. | T
 
+@lesson Proportion and componendo-dividendo
+:card Key results
+$ a, b, c, d in proportion: ad = bc
+$ mean proportional of a and b = √(ab)
+$ if a/b = c/d then (a + b)/(a − b) = (c + d)/(c − d)
+Duplicate ratio of a : b is a² : b². Sub-duplicate is √a : √b.
+
+:card Worked example
+If (x + y)/(x − y) = 5/3, apply componendo-dividendo:
+$ x/y = (5 + 3)/(5 − 3) = 4
+
+:num If (x + y)/(x − y) = 7/3, find x/y. | 2.5 |
+:num If a : b = 3 : 4, find (2a + b)/(a + 2b) as a fraction. | 10/11 |
+:num Find the mean proportional between 9 and 16. | 12 |
+:num What number added to each of 6, 15, 20 and 43 makes them proportional? | 3 |
+:tf The duplicate ratio of 2 : 3 is 4 : 9. | T
+
 @unit factor | Factorisation and the remainder theorem | bank: Factorisation (remainder theorem)
 @lesson Remainder and factor theorems
 :card Remainder theorem | diagram: math-remainder
@@ -424,6 +511,22 @@ To factorise a cubic: find one value a with f(a) = 0 by trial (try ±1, ±2, ±3
 - (x − 1)(x + 2)(x − 3)
 - (x − 1)²(x + 6)
 :tf The remainder when f(x) is divided by (2x − 1) is f(1/2). | T
+
+@lesson Remainder and factor theorem drills
+:card The idea
+Divide f(x) by (x − a): the remainder is **f(a)**.
+If f(a) = 0, then (x − a) is a **factor**.
+For (x + a) put x = −a. For (2x − 1) put x = 1/2.
+
+:card Worked example
+f(x) = x³ − 6x² + 11x − 6. f(1) = 1 − 6 + 11 − 6 = 0, so (x − 1) is a factor.
+Divide: x² − 5x + 6 = (x − 2)(x − 3), so f(x) = (x − 1)(x − 2)(x − 3).
+
+:num Find the remainder when 2x³ + 3x² − 5x + 1 is divided by x + 1. | 7 |
+:num If x + 2 is a factor of x³ + kx² − 4x − 12, find k. | 3 |
+:num x³ − 6x² + 11x − 6 has three factors. Find the largest root. | 3 |
+:num Find the remainder when x² + 3x − 4 is divided by x − 1. | 0 |
+:num Find the remainder when 4x² − 2x + 3 is divided by 2x − 1. | 3 |
 
 @unit matrices | Matrices | bank: Matrices
 @lesson Working with matrices
@@ -539,6 +642,18 @@ $ Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l)
 - n
 :tf The sum of the first n odd natural numbers is n². | T
 
+@lesson AP: which term, and sums
+:card Formulas
+$ tₙ = a + (n − 1)d
+$ Sₙ = n/2 [2a + (n − 1)d] = n/2 (a + l)
+To find "which term is x", solve tₙ = x for n; n must be a positive whole number.
+
+:num Which term of the AP 5, 8, 11, … is 50? | 16 |
+:num Find the sum of the first 20 natural numbers. | 210 |
+:num In an AP, a = 4 and d = −2. Find the 10th term. | -14 |
+:num An AP of 15 terms has first term 2 and last term 44. Find the sum. | 345 |
+:tf The common difference of an AP can be negative. | T
+
 @unit gp | Geometric progression | bank: Geometric progression
 @lesson Terms and sums of a GP
 :card Geometric progression | diagram: math-gp
@@ -579,6 +694,22 @@ Three terms in GP: **a/r, a, ar**. If a, b, c are in GP, **b² = ac**.
 - 13
 - 36
 :tf In a GP, the ratio of any term to the previous term is constant. | T
+
+@lesson GP: terms, sums and the mean
+:card Formulas
+$ tₙ = arⁿ⁻¹
+$ Sₙ = a(rⁿ − 1)/(r − 1), r ≠ 1
+$ geometric mean of a and b = √(ab)
+
+:num Find the 5th term of the GP 3, 6, 12, … | 48 |
+:num Find the sum of the first 5 terms of 1, 2, 4, … | 31 |
+:num Which term of the GP 2, 4, 8, … is 256? | 8 |
+:num Find the geometric mean of 4 and 16. | 8 |
+:mcq The common ratio of 1/2, 1/4, 1/8, … is
++ 1/2
+- 2
+- 1/4
+- −1/2
 
 @section Coordinate Geometry
 @unit reflection | Reflection | bank: Reflection
@@ -632,6 +763,37 @@ Name the figure: A(1, 1), its images in the x-axis, origin and y-axis form a **s
 - (−7, 0)
 :tf Reflection in the x-axis followed by reflection in the y-axis is the same as reflection in the origin. | T
 
+@lesson Reflection in any line
+:card Rules | diagram: math-reflection
+$ in x-axis: (x, y) → (x, −y)
+$ in y-axis: (x, y) → (−x, y)
+$ in origin: (x, y) → (−x, −y)
+$ in x = a: (x, y) → (2a − x, y)
+$ in y = b: (x, y) → (x, 2b − y)
+**Invariant points** lie on the mirror line.
+
+:mcq The image of P(4, −3) in the y-axis is
++ (−4, −3)
+- (4, 3)
+- (−4, 3)
+- (3, −4)
+:mcq The image of (5, 1) in the line x = 2 is
++ (−1, 1)
+- (5, 3)
+- (1, 5)
+- (−5, 1)
+:mcq The image of (2, 3) in the line y = −1 is
++ (2, −5)
+- (2, −3)
+- (−2, 3)
+- (2, 1)
+:num Find the distance between P(3, 4) and its image in the x-axis. | 8 |
+:mcq Points invariant under reflection in the x-axis are
++ points on the x-axis
+- points on the y-axis
+- only the origin
+- no points
+
 @unit section | Section and mid-point formula | bank: Section and mid-point formula; Coordinate geometry
 @lesson Dividing a line segment
 :card Section formula | diagram: math-section
@@ -678,6 +840,18 @@ $ Centroid = ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3)
 - 1 : 1
 - 3 : 4
 :tf Any point on the x-axis has y-coordinate zero. | T
+
+@lesson Section formula drills
+:card Formulas
+$ P divides A(x₁, y₁) and B(x₂, y₂) in m : n
+$ P = ((mx₂ + nx₁)/(m + n), (my₂ + ny₁)/(m + n))
+$ centroid = ((x₁ + x₂ + x₃)/3, (y₁ + y₂ + y₃)/3)
+On the **y-axis** x = 0; on the **x-axis** y = 0. Use this to find the ratio.
+
+:num Find the x-coordinate of the midpoint of (−3, 5) and (7, 1). | 2 |
+:num The y-axis divides the join of (−4, 2) and (6, −3) in the ratio k : 1. Find k as a fraction. | 2/3 |
+:num Find the y-coordinate of the centroid of (1, 2), (3, 4) and (5, 9). | 5 |
+:num P divides (2, 1) and (8, 7) in the ratio 2 : 1. Find the x-coordinate of P. | 6 |
 
 @unit line | Equation of a line | bank: Equation of a line
 @lesson Slope and equation of a line
