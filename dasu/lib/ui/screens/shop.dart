@@ -19,7 +19,7 @@ class ShopScreen extends StatelessWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Row(children: [
               Expanded(child: Text('Shop', style: DasuText.h1(pal.ink))),
-              StatChip('gem', fmtNum(p.gems), DasuColors.sky),
+              StatChip('gem', fmtNum(p.gems), DasuColors.brand),
             ]),
             const SizedBox(height: 4),
             Text('Spend gems you earn from lessons, chests and quests. No real money, ever.', style: DasuText.body2(pal.soft)),
@@ -86,7 +86,7 @@ class ShopScreen extends StatelessWidget {
             leading: const DIcon('gem', size: 20),
             color: enabled && afford ? pal.card : pal.locked,
             lip: pal.line,
-            textColor: enabled && afford ? DasuColors.sky : pal.soft,
+            textColor: enabled && afford ? DasuColors.brand : pal.soft,
             height: 46,
             onTap: !enabled
                 ? null
@@ -232,7 +232,7 @@ class StreakCalendar extends StatelessWidget {
     final active = progress.activeDays.contains(n);
     final frozen = progress.frozenDays.contains(n);
     final today = date.day == now.day;
-    final color = active ? DasuColors.streak : frozen ? DasuColors.sky : Colors.transparent;
+    final color = active ? DasuColors.streak : frozen ? DasuColors.brand : Colors.transparent;
     return Container(
       alignment: Alignment.center,
       decoration: BoxDecoration(

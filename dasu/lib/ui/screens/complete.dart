@@ -75,7 +75,7 @@ class _CompleteScreenState extends State<CompleteScreen> {
         const SizedBox(width: 12),
         Expanded(child: PopIn(delayMs: 380, child: _stat(accLabel, '$acc%', DasuColors.green, 'target'))),
         const SizedBox(width: 12),
-        Expanded(child: PopIn(delayMs: 560, child: _stat(widget.seconds < 150 ? 'SPEEDY' : 'TIME', '$mm:${ss.toString().padLeft(2, '0')}', DasuColors.sky, 'streak'))),
+        Expanded(child: PopIn(delayMs: 560, child: _stat(widget.seconds < 150 ? 'SPEEDY' : 'TIME', '$mm:${ss.toString().padLeft(2, '0')}', DasuColors.brand, 'streak'))),
       ]),
       if (widget.gems > 0) ...[
         const SizedBox(height: 18),
@@ -131,7 +131,7 @@ class _CompleteScreenState extends State<CompleteScreen> {
                   Container(
                     width: 30,
                     height: 30,
-                    decoration: BoxDecoration(shape: BoxShape.circle, color: on ? DasuColors.streak : (frozen ? DasuColors.sky : pal.line)),
+                    decoration: BoxDecoration(shape: BoxShape.circle, color: on ? DasuColors.streak : (frozen ? DasuColors.brand : pal.line)),
                     alignment: Alignment.center,
                     child: on ? const Icon(Icons.check_rounded, color: Colors.white, size: 20) : (frozen ? const DIcon('freeze', size: 18) : null),
                   ),

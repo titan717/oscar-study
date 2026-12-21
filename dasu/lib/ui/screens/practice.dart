@@ -79,7 +79,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
           ]),
           const SizedBox(height: 12),
           _bigCard(
-            color: DasuColors.sky,
+            color: DasuColors.brand,
             icon: 'bulb',
             title: 'Smart review',
             sub: due > 0 ? '$due questions are due today, spaced so you remember them for the exam.' : 'A mix of your weakest topics. Do one every day.',
@@ -147,10 +147,10 @@ class _PracticeScreenState extends State<PracticeScreen> {
                     selected: subject == s.id,
                     showCheckmark: false,
                     avatar: DIcon(s.icon, size: 22),
-                    label: Text(s.short, style: DasuText.body2(subject == s.id ? DasuColors.skyDark : pal.ink)),
-                    selectedColor: pal.dark ? const Color(0xFF1B3A4B) : DasuColors.skyLight,
+                    label: Text(s.short, style: DasuText.body2(subject == s.id ? DasuColors.brandDark : pal.ink)),
+                    selectedColor: pal.dark ? DasuColors.brandNight : DasuColors.brandLight,
                     backgroundColor: pal.card,
-                    side: BorderSide(color: subject == s.id ? DasuColors.sky : pal.line, width: 2),
+                    side: BorderSide(color: subject == s.id ? DasuColors.brand : pal.line, width: 2),
                     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                     onSelected: (_) {
                       setState(() {
@@ -186,7 +186,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
                       ]),
                     ),
                     const SizedBox(width: 12),
-                    const DIcon('node-dumbbell', size: 30, tint: DasuColors.sky),
+                    const DIcon('node-dumbbell', size: 30, tint: DasuColors.brand),
                   ]),
                 ),
               ),

@@ -214,7 +214,7 @@ class _AskScreenState extends State<AskScreen> {
                   p.newChat();
                   setState(turns.clear);
                 },
-          icon: Icon(Icons.add_comment_rounded, color: busy || turns.isEmpty ? pal.line : DasuColors.sky, size: 28),
+          icon: Icon(Icons.add_comment_rounded, color: busy || turns.isEmpty ? pal.line : DasuColors.brand, size: 28),
         ),
       ]),
     );
@@ -317,7 +317,7 @@ class _AskScreenState extends State<AskScreen> {
         child: Container(
           margin: const EdgeInsets.only(left: 60, bottom: 12),
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-          decoration: BoxDecoration(color: DasuColors.sky, borderRadius: BorderRadius.circular(18).copyWith(bottomRight: const Radius.circular(4))),
+          decoration: BoxDecoration(color: DasuColors.brand, borderRadius: BorderRadius.circular(18).copyWith(bottomRight: const Radius.circular(4))),
           child: Column(crossAxisAlignment: CrossAxisAlignment.end, children: [
             for (final f in t.files) Text('Attached: $f', style: DasuText.small(Colors.white70)),
             SelectableText(t.q, style: DasuText.body1(Colors.white)),
@@ -393,7 +393,7 @@ class _AskScreenState extends State<AskScreen> {
                 ]),
               ),
             Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-              IconButton(tooltip: 'Attach a photo or PDF', onPressed: busy ? null : _attach, icon: Icon(Icons.add_photo_alternate_rounded, color: DasuColors.sky, size: 28)),
+              IconButton(tooltip: 'Attach a photo or PDF', onPressed: busy ? null : _attach, icon: Icon(Icons.add_photo_alternate_rounded, color: DasuColors.brand, size: 28)),
               Expanded(
                 child: TextField(
                   controller: ctl,
@@ -409,7 +409,7 @@ class _AskScreenState extends State<AskScreen> {
                     fillColor: pal.raised,
                     contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
                     enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(16), borderSide: BorderSide(color: pal.line, width: 2)),
-                    focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(16), borderSide: const BorderSide(color: DasuColors.sky, width: 2)),
+                    focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(16), borderSide: const BorderSide(color: DasuColors.brand, width: 2)),
                   ),
                 ),
               ),
@@ -421,7 +421,7 @@ class _AskScreenState extends State<AskScreen> {
                   leading: busy
                       ? const SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 3, color: Colors.white))
                       : const Icon(Icons.arrow_upward_rounded, color: Colors.white),
-                  color: DasuColors.sky,
+                  color: DasuColors.brand,
                   onTap: busy ? null : () => _send(),
                   height: 50,
                 ),

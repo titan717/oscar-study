@@ -152,14 +152,14 @@ class _ReviseScreenState extends State<ReviseScreen> {
               child: t.startsWith(r'$ ')
                   ? RichBody(t, size: 14.5)
                   : Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Padding(padding: const EdgeInsets.only(top: 7, right: 8), child: Container(width: 6, height: 6, decoration: BoxDecoration(color: s?.color ?? DasuColors.sky, shape: BoxShape.circle))),
+                      Padding(padding: const EdgeInsets.only(top: 7, right: 8), child: Container(width: 6, height: 6, decoration: BoxDecoration(color: s?.color ?? DasuColors.brand, shape: BoxShape.circle))),
                       Expanded(child: RichBody(t, size: 14.5)),
                     ]),
             ),
           const SizedBox(height: 4),
           Row(children: [
             TextButton(
-              onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => GuideScreen(unit: u, color: s?.color ?? DasuColors.sky, number: (units?.indexOf(u) ?? 0) + 1))),
+              onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => GuideScreen(unit: u, color: s?.color ?? DasuColors.brand, number: (units?.indexOf(u) ?? 0) + 1))),
               child: const Text('FULL NOTES'),
             ),
             TextButton(

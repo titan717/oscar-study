@@ -155,7 +155,7 @@ class _HomeShellState extends State<HomeShell> {
                       if (p.subjects.contains(s.id))
                         SizedBox(width: 52, child: DasuProgressBar(value: _subjectProgress(s), height: 10, color: s.color))
                       else
-                        const Icon(Icons.add_circle_outline_rounded, color: DasuColors.sky),
+                        const Icon(Icons.add_circle_outline_rounded, color: DasuColors.brand),
                     ]),
                   ),
                 ),
@@ -254,15 +254,15 @@ class _HomeShellState extends State<HomeShell> {
                       duration: const Duration(milliseconds: 180),
                       padding: EdgeInsets.symmetric(horizontal: labels ? 14 : 10, vertical: 9),
                       decoration: BoxDecoration(
-                        color: tab == t.id ? (pal.dark ? const Color(0xFF1B3A4B) : DasuColors.skyLight) : Colors.transparent,
+                        color: tab == t.id ? (pal.dark ? DasuColors.brandNight : DasuColors.brandLight) : Colors.transparent,
                         borderRadius: BorderRadius.circular(12),
-                        border: Border.all(color: tab == t.id ? DasuColors.sky.withValues(alpha: .7) : Colors.transparent, width: 2),
+                        border: Border.all(color: tab == t.id ? DasuColors.brand.withValues(alpha: .7) : Colors.transparent, width: 2),
                       ),
                       child: Row(children: [
                         DIcon(t.icon, size: 32),
                         if (labels) ...[
                           const SizedBox(width: 16),
-                          Text(t.label.toUpperCase(), style: DasuText.button(tab == t.id ? DasuColors.sky : pal.soft).copyWith(fontSize: 15)),
+                          Text(t.label.toUpperCase(), style: DasuText.button(tab == t.id ? DasuColors.brand : pal.soft).copyWith(fontSize: 15)),
                         ],
                       ]),
                     ),
@@ -334,7 +334,7 @@ class SidePanel extends StatelessWidget {
         context,
         onTap: () => onGo('league'),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Row(children: [Expanded(child: Text('${p.tier.name} League', style: DasuText.h3(pal.ink))), Text('VIEW', style: DasuText.button(DasuColors.sky).copyWith(fontSize: 13))]),
+          Row(children: [Expanded(child: Text('${p.tier.name} League', style: DasuText.h3(pal.ink))), Text('VIEW', style: DasuText.button(Dasu.of(context).accent).copyWith(fontSize: 13))]),
           const SizedBox(height: 10),
           Row(children: [
             DIcon('league-${p.tier.id}', size: 54),
@@ -347,7 +347,7 @@ class SidePanel extends StatelessWidget {
         context,
         onTap: () => onGo('quests'),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Row(children: [Expanded(child: Text('Daily quests', style: DasuText.h3(pal.ink))), Text('VIEW ALL', style: DasuText.button(DasuColors.sky).copyWith(fontSize: 13))]),
+          Row(children: [Expanded(child: Text('Daily quests', style: DasuText.h3(pal.ink))), Text('VIEW ALL', style: DasuText.button(Dasu.of(context).accent).copyWith(fontSize: 13))]),
           const SizedBox(height: 8),
           for (final q in p.dailyQuests) QuestRow(q: q, compact: true),
         ]),
@@ -441,7 +441,7 @@ class _NavItem extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final pal = Dasu.of(context);
-    final fill = pal.dark ? const Color(0xFF1B3A4B) : DasuColors.skyLight;
+    final fill = pal.dark ? DasuColors.brandNight : DasuColors.brandLight;
     final label = tab.label == 'Ask Oscar' ? 'Oscar' : tab.label;
     return Center(
       child: AnimatedContainer(
@@ -452,8 +452,8 @@ class _NavItem extends StatelessWidget {
         decoration: BoxDecoration(
           color: on ? fill : Colors.transparent,
           borderRadius: BorderRadius.circular(14),
-          border: Border.all(color: on ? DasuColors.sky : Colors.transparent, width: 2),
-          boxShadow: on ? [BoxShadow(color: DasuColors.sky.withValues(alpha: .55), offset: const Offset(0, 3))] : null,
+          border: Border.all(color: on ? DasuColors.brand : Colors.transparent, width: 2),
+          boxShadow: on ? [BoxShadow(color: DasuColors.brand.withValues(alpha: .55), offset: const Offset(0, 3))] : null,
         ),
         child: Column(mainAxisSize: MainAxisSize.min, children: [
           AnimatedScale(
@@ -470,7 +470,7 @@ class _NavItem extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(top: 1),
               // Scale long labels (PRACTICE, PROFILE) down instead of clipping them.
-              child: FittedBox(fit: BoxFit.scaleDown, child: Text(label.toUpperCase(), maxLines: 1, softWrap: false, style: DasuText.small(DasuColors.skyDark).copyWith(fontSize: 9.5, fontWeight: FontWeight.w900, letterSpacing: .2, height: 1.1))),
+              child: FittedBox(fit: BoxFit.scaleDown, child: Text(label.toUpperCase(), maxLines: 1, softWrap: false, style: DasuText.small(Dasu.of(context).accent).copyWith(fontSize: 9.5, fontWeight: FontWeight.w900, letterSpacing: .2, height: 1.1))),
             ),
         ]),
       ),

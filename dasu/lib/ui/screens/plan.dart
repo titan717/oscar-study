@@ -161,8 +161,8 @@ class _PlanScreenState extends State<PlanScreen> {
         decoration: BoxDecoration(
           color: pal.card,
           borderRadius: BorderRadius.circular(16),
-          border: Border.all(color: today ? DasuColors.sky : pal.line, width: 2),
-          boxShadow: [BoxShadow(color: today ? DasuColors.skyDark : pal.line, offset: const Offset(0, 3))],
+          border: Border.all(color: today ? DasuColors.brand : pal.line, width: 2),
+          boxShadow: [BoxShadow(color: today ? DasuColors.brandDark : pal.line, offset: const Offset(0, 3))],
         ),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           head,
@@ -177,7 +177,7 @@ class _PlanScreenState extends State<PlanScreen> {
                   const SizedBox(width: 10),
                   Expanded(child: Text(t.title, style: DasuText.body2(pal.ink), maxLines: 2, overflow: TextOverflow.ellipsis)),
                   const SizedBox(width: 8),
-                  DIcon(_icon(t.kind), size: 24, tint: t.kind == TaskKind.lastMinute || t.kind == TaskKind.revise ? null : DasuColors.sky),
+                  DIcon(_icon(t.kind), size: 24, tint: t.kind == TaskKind.lastMinute || t.kind == TaskKind.revise ? null : DasuColors.brand),
                 ]),
               ),
             ),
@@ -244,7 +244,7 @@ class _PlanScreenState extends State<PlanScreen> {
       decoration: BoxDecoration(color: pal.card, borderRadius: BorderRadius.circular(16), border: Border.all(color: pal.line, width: 2)),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Text('Study time per day: ${p.hoursPerDay.toStringAsFixed(p.hoursPerDay % 1 == 0 ? 0 : 1)} h', style: DasuText.body2(pal.ink).copyWith(fontWeight: FontWeight.w900)),
-        Slider(value: p.hoursPerDay, min: .5, max: 8, divisions: 15, activeColor: DasuColors.sky, onChanged: (v) => setState(() => p.hoursPerDay = v), onChangeEnd: (_) => _changed()),
+        Slider(value: p.hoursPerDay, min: .5, max: 8, divisions: 15, activeColor: DasuColors.brand, onChanged: (v) => setState(() => p.hoursPerDay = v), onChangeEnd: (_) => _changed()),
         const SizedBox(height: 6),
         Text('Rest days', style: DasuText.body2(pal.ink).copyWith(fontWeight: FontWeight.w900)),
         const SizedBox(height: 6),
@@ -276,7 +276,7 @@ class _PlanScreenState extends State<PlanScreen> {
         ListTile(
           contentPadding: EdgeInsets.zero,
           title: Text('Reminder time', style: DasuText.body2(pal.ink).copyWith(fontWeight: FontWeight.w900)),
-          trailing: Text('${h.toString().padLeft(2, '0')}:${m.toString().padLeft(2, '0')}', style: DasuText.stat(DasuColors.sky)),
+          trailing: Text('${h.toString().padLeft(2, '0')}:${m.toString().padLeft(2, '0')}', style: DasuText.stat(Dasu.of(context).accent)),
           onTap: () async {
             final t = await showTimePicker(context: context, initialTime: TimeOfDay(hour: h, minute: m));
             if (t == null) return;
@@ -288,7 +288,7 @@ class _PlanScreenState extends State<PlanScreen> {
           contentPadding: EdgeInsets.zero,
           title: Text('First board paper', style: DasuText.body2(pal.ink).copyWith(fontWeight: FontWeight.w900)),
           subtitle: Text('ICSE 2027 starts Mon 15 Feb (CISCE timetable). Change it if your year is different.', style: DasuText.small(pal.soft)),
-          trailing: Text(fmtDate(p.examStart), style: DasuText.stat(DasuColors.sky)),
+          trailing: Text(fmtDate(p.examStart), style: DasuText.stat(Dasu.of(context).accent)),
           onTap: () async {
             final d = await showDatePicker(context: context, initialDate: p.examStart, firstDate: DateTime(2026), lastDate: DateTime(2030, 12, 31));
             if (d == null) return;

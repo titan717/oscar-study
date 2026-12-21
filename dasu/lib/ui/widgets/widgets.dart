@@ -40,7 +40,7 @@ class ChunkyButton extends StatefulWidget {
     super.key,
     required this.label,
     this.onTap,
-    this.color = DasuColors.green,
+    this.color = DasuColors.brand,
     this.lip,
     this.textColor = Colors.white,
     this.outline = false,
@@ -53,7 +53,7 @@ class ChunkyButton extends StatefulWidget {
   const ChunkyButton.outline({super.key, required this.label, this.onTap, this.leading, this.height = 52, this.expand = true, this.radius = 16, this.sound = 'tap'})
       : color = Colors.transparent,
         lip = null,
-        textColor = DasuColors.sky,
+        textColor = DasuColors.brand,
         outline = true;
   @override
   State<ChunkyButton> createState() => _ChunkyButtonState();
@@ -138,8 +138,8 @@ class _TileCardState extends State<TileCard> {
   @override
   Widget build(BuildContext context) {
     final p = Dasu.of(context);
-    final border = widget.border ?? (widget.selected ? DasuColors.sky : p.line);
-    final fill = widget.fill ?? (widget.selected ? (p.dark ? const Color(0xFF1B3A4B) : DasuColors.skyLight) : p.card);
+    final border = widget.border ?? (widget.selected ? DasuColors.brand : p.line);
+    final fill = widget.fill ?? (widget.selected ? (p.dark ? DasuColors.brandNight : DasuColors.brandLight) : p.card);
     const depth = 3.0;
     return MouseRegion(
       cursor: widget.onTap != null ? SystemMouseCursors.click : SystemMouseCursors.basic,
@@ -176,7 +176,7 @@ class DasuProgressBar extends StatelessWidget {
   final Color color;
   final double height;
   final Color? track;
-  const DasuProgressBar({super.key, required this.value, this.color = DasuColors.green, this.height = 16, this.track});
+  const DasuProgressBar({super.key, required this.value, this.color = DasuColors.brand, this.height = 16, this.track});
   @override
   Widget build(BuildContext context) {
     final p = Dasu.of(context);

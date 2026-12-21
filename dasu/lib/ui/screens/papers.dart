@@ -392,7 +392,7 @@ class _SaveAllBar extends StatelessWidget {
         if (!done)
           busy
               ? const Padding(padding: EdgeInsets.all(8), child: SizedBox(width: 22, height: 22, child: CircularProgressIndicator(strokeWidth: 3)))
-              : TextButton(onPressed: onSave, child: Text('SAVE ALL · ${_mb(left)}', style: DasuText.small(DasuColors.skyDark).copyWith(fontWeight: FontWeight.w900))),
+              : TextButton(onPressed: onSave, child: Text('SAVE ALL · ${_mb(left)}', style: DasuText.small(Dasu.of(context).accent).copyWith(fontWeight: FontWeight.w900))),
       ]),
     );
   }
@@ -406,7 +406,7 @@ class _YearCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final pal = Dasu.of(context);
     final meta = ContentRepo.instance.subject(doc.subject);
-    final color = meta?.color ?? DasuColors.sky;
+    final color = meta?.color ?? DasuColors.brand;
     final saved = PaperStore.instance.isSaved(doc);
     final opened = Progress.instance.papersOpened.contains(doc.id);
     final prog = PaperStore.instance.progress[doc.asset];
@@ -484,11 +484,11 @@ class _Tab extends StatelessWidget {
           duration: const Duration(milliseconds: 150),
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 9),
           decoration: BoxDecoration(
-            color: on ? (pal.dark ? const Color(0xFF1B3A4B) : DasuColors.skyLight) : pal.card,
+            color: on ? (pal.dark ? DasuColors.brandNight : DasuColors.brandLight) : pal.card,
             borderRadius: BorderRadius.circular(12),
-            border: Border.all(color: on ? DasuColors.sky : pal.line, width: 2),
+            border: Border.all(color: on ? DasuColors.brand : pal.line, width: 2),
           ),
-          child: Text(label.toUpperCase(), style: DasuText.small(on ? DasuColors.skyDark : pal.soft).copyWith(fontWeight: FontWeight.w900, letterSpacing: .6)),
+          child: Text(label.toUpperCase(), style: DasuText.small(on ? DasuColors.brandDark : pal.soft).copyWith(fontWeight: FontWeight.w900, letterSpacing: .6)),
         ),
       ),
     );
@@ -563,7 +563,7 @@ class _PaperViewerState extends State<PaperViewer> {
         actions: [
           if (d.kind == 'specimen' || d.kind == 'pyq')
             left == null
-                ? TextButton.icon(onPressed: _startTimer, icon: const DIcon('target', size: 22), label: Text('EXAM MODE', style: DasuText.small(DasuColors.skyDark).copyWith(fontWeight: FontWeight.w900)))
+                ? TextButton.icon(onPressed: _startTimer, icon: const DIcon('target', size: 22), label: Text('EXAM MODE', style: DasuText.small(Dasu.of(context).accent).copyWith(fontWeight: FontWeight.w900)))
                 : Padding(
                     padding: const EdgeInsets.symmetric(horizontal: 8),
                     child: Center(child: Text(_fmt(left!), style: DasuText.stat(left! < 600 ? DasuColors.red : pal.ink))),

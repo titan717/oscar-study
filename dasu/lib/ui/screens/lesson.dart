@@ -279,7 +279,7 @@ class _LessonScreenState extends State<LessonScreen> {
             const SizedBox(height: 6),
             Text('You\'ll lose your progress in this lesson.', style: DasuText.body2(pal.soft), textAlign: TextAlign.center),
             const SizedBox(height: 20),
-            ChunkyButton(label: 'Keep learning', color: DasuColors.sky, onTap: () => Navigator.pop(c, false)),
+            ChunkyButton(label: 'Keep learning', color: DasuColors.brand, onTap: () => Navigator.pop(c, false)),
             const SizedBox(height: 8),
             TextButton(onPressed: () => Navigator.pop(c, true), child: Text('END SESSION', style: DasuText.button(DasuColors.red))),
           ]),
@@ -352,7 +352,7 @@ class _LessonScreenState extends State<LessonScreen> {
                   ),
                   const SizedBox(width: 14),
                   if (secondsLeft != null)
-                    Row(children: [const DIcon('target', size: 24), const SizedBox(width: 4), Text('${secondsLeft! ~/ 60}:${(secondsLeft! % 60).toString().padLeft(2, '0')}', style: DasuText.stat(DasuColors.sky))])
+                    Row(children: [const DIcon('target', size: 24), const SizedBox(width: 4), Text('${secondsLeft! ~/ 60}:${(secondsLeft! % 60).toString().padLeft(2, '0')}', style: DasuText.stat(Dasu.of(context).accent))])
                   else if (widget.session.usesHearts)
                     AnimatedBuilder(
                       animation: p,
@@ -461,7 +461,7 @@ class _LessonScreenState extends State<LessonScreen> {
   }
 
   Color? _optBorder(Question q, String o) {
-    if (phase == _Phase.answering) return choice == o ? DasuColors.sky : null;
+    if (phase == _Phase.answering) return choice == o ? DasuColors.brand : null;
     if (o == q.answer) return DasuColors.green;
     if (o == choice) return DasuColors.red;
     return null;
@@ -502,7 +502,7 @@ class _LessonScreenState extends State<LessonScreen> {
                 );
               }),
               const SizedBox(width: 14),
-              Expanded(child: Text(bank[i], style: DasuText.body1(choice == bank[i] && phase == _Phase.answering ? DasuColors.skyDark : bank[i] == q.answer && phase != _Phase.answering ? (pal.dark ? DasuColors.green : DasuColors.greenDark) : pal.ink))),
+              Expanded(child: Text(bank[i], style: DasuText.body1(choice == bank[i] && phase == _Phase.answering ? DasuColors.brandDark : bank[i] == q.answer && phase != _Phase.answering ? (pal.dark ? DasuColors.green : DasuColors.greenDark) : pal.ink))),
             ]),
           ),
         ),
@@ -527,7 +527,7 @@ class _LessonScreenState extends State<LessonScreen> {
     final pal = Dasu.of(context);
     final parts = q.q.split('___');
     final filled = choice;
-    final blankColor = phase == _Phase.answering ? DasuColors.sky : (phase == _Phase.correct ? DasuColors.green : DasuColors.red);
+    final blankColor = phase == _Phase.answering ? DasuColors.brand : (phase == _Phase.correct ? DasuColors.green : DasuColors.red);
     return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
       Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Mascot(pose: phase == _Phase.correct ? 'happy' : phase == _Phase.wrong ? 'sad' : 'think', size: 76),
@@ -573,7 +573,7 @@ class _LessonScreenState extends State<LessonScreen> {
 
   Widget _num(Question q, bool locked) {
     final pal = Dasu.of(context);
-    final color = phase == _Phase.answering ? DasuColors.sky : (phase == _Phase.correct ? DasuColors.green : DasuColors.red);
+    final color = phase == _Phase.answering ? DasuColors.brand : (phase == _Phase.correct ? DasuColors.green : DasuColors.red);
     return Row(children: [
       Expanded(
         child: TextField(
@@ -697,7 +697,7 @@ class _LessonScreenState extends State<LessonScreen> {
                       }
                       _tryMatch();
                     }),
-            child: SizedBox(width: double.infinity, child: Text(text, textAlign: TextAlign.center, style: DasuText.body2(sel ? DasuColors.skyDark : pal.ink))),
+            child: SizedBox(width: double.infinity, child: Text(text, textAlign: TextAlign.center, style: DasuText.body2(sel ? DasuColors.brandDark : pal.ink))),
           ),
         ),
       );
@@ -826,7 +826,7 @@ Future<bool> showOutOfHearts(BuildContext context, {bool midLesson = false}) asy
               onTap: p.gems >= Progress.shopPrice('refill') ? () => Navigator.pop(c, p.buy('refill')) : null,
             ),
             const SizedBox(height: 10),
-            ChunkyButton(label: midLesson ? 'End lesson' : 'Practise to earn hearts', color: DasuColors.sky, onTap: () => Navigator.pop(c, false)),
+            ChunkyButton(label: midLesson ? 'End lesson' : 'Practise to earn hearts', color: DasuColors.brand, onTap: () => Navigator.pop(c, false)),
           ]);
         }),
       ),

@@ -5,7 +5,7 @@ import '../../data/progress.dart';
 import '../../theme.dart';
 import '../widgets/widgets.dart';
 
-const _avatarColors = [DasuColors.sky, DasuColors.purple, DasuColors.fur, DasuColors.teal, DasuColors.red, DasuColors.gold, DasuColors.green, Color(0xFFFF86D0)];
+const _avatarColors = [DasuColors.brand, DasuColors.purple, DasuColors.fur, DasuColors.teal, DasuColors.red, DasuColors.gold, DasuColors.green, Color(0xFFFF86D0)];
 
 class LeagueScreen extends StatelessWidget {
   const LeagueScreen({super.key});
@@ -88,9 +88,9 @@ class LeagueScreen extends StatelessWidget {
       margin: const EdgeInsets.symmetric(vertical: 2),
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
       decoration: BoxDecoration(
-        color: r.me ? (pal.dark ? const Color(0xFF1B3A4B) : DasuColors.skyLight) : Colors.transparent,
+        color: r.me ? (pal.dark ? DasuColors.brandNight : DasuColors.brandLight) : Colors.transparent,
         borderRadius: BorderRadius.circular(14),
-        border: r.me ? Border.all(color: DasuColors.sky, width: 2) : null,
+        border: r.me ? Border.all(color: DasuColors.brand, width: 2) : null,
       ),
       child: Row(children: [
         SizedBox(
@@ -110,7 +110,7 @@ class LeagueScreen extends StatelessWidget {
             ? CircleAvatar(radius: 22, backgroundColor: const Color(0xFFFFE3CC), child: Padding(padding: const EdgeInsets.all(3), child: SvgPicture.asset('assets/mascot/head.svg', width: 38)))
             : CircleAvatar(radius: 22, backgroundColor: color, child: Text(r.name.characters.first.toUpperCase(), style: DasuText.h3(Colors.white))),
         const SizedBox(width: 12),
-        Expanded(child: Text(r.me ? 'You' : r.name, style: DasuText.body1(r.me ? DasuColors.skyDark : pal.ink).copyWith(fontWeight: FontWeight.w800), overflow: TextOverflow.ellipsis)),
+        Expanded(child: Text(r.me ? 'You' : r.name, style: DasuText.body1(r.me ? DasuColors.brandDark : pal.ink).copyWith(fontWeight: FontWeight.w800), overflow: TextOverflow.ellipsis)),
         Text('${fmtNum(r.xp)} XP', style: DasuText.stat(pal.soft)),
       ]),
     );

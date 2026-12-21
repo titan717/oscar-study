@@ -180,7 +180,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           if (icon != null) ...[DIcon(icon, size: 34), const SizedBox(width: 14)],
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(label, style: DasuText.body1(on ? DasuColors.skyDark : pal.ink).copyWith(fontWeight: FontWeight.w800)),
+              Text(label, style: DasuText.body1(on ? DasuColors.brandDark : pal.ink).copyWith(fontWeight: FontWeight.w800)),
               if (sub != null) Text(sub, style: DasuText.small(pal.soft)),
             ]),
           ),
@@ -207,7 +207,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             filled: true,
             fillColor: pal.raised,
             enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(16), borderSide: BorderSide(color: pal.line, width: 2)),
-            focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(16), borderSide: const BorderSide(color: DasuColors.sky, width: 2)),
+            focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(16), borderSide: const BorderSide(color: DasuColors.brand, width: 2)),
           ),
         );
       case 2:

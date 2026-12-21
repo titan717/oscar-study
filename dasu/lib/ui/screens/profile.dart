@@ -252,7 +252,7 @@ class _Settings extends StatelessWidget {
               : const Icon(Icons.refresh_rounded),
           onTap: () => u.check(silent: false).then((_) => p.autoUpdate ? u.downloadInBackground() : null),
         ),
-        if (u.progress != null) Padding(padding: const EdgeInsets.all(14), child: DasuProgressBar(value: u.progress!, color: DasuColors.sky, height: 10)),
+        if (u.progress != null) Padding(padding: const EdgeInsets.all(14), child: DasuProgressBar(value: u.progress!, color: DasuColors.brand, height: 10)),
       ]),
       group([
         ListTile(
