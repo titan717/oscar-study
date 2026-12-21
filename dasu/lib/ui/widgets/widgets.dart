@@ -7,6 +7,8 @@ import 'package:material_ui/material_ui.dart';
 import '../../services/services.dart';
 import '../../theme.dart';
 
+export 'mascot.dart';
+
 /// Detailed vector icon from assets/icons.
 class DIcon extends StatelessWidget {
   final String name;
@@ -203,67 +205,6 @@ class DasuProgressBar extends StatelessWidget {
         ),
       );
     });
-  }
-}
-
-/// Dasu the fox. Idle poses bob gently and blink every few seconds.
-class Mascot extends StatefulWidget {
-  final String pose;
-  final double size;
-  final bool animate;
-  const Mascot({super.key, this.pose = 'idle', this.size = 140, this.animate = true});
-  @override
-  State<Mascot> createState() => _MascotState();
-}
-
-class _MascotState extends State<Mascot> with SingleTickerProviderStateMixin {
-  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 2200));
-  Timer? _blink;
-  bool _closed = false;
-
-  @override
-  void initState() {
-    super.initState();
-    if (widget.animate) {
-      _c.repeat(reverse: true);
-      _scheduleBlink();
-    }
-  }
-
-  void _scheduleBlink() {
-    _blink = Timer(Duration(milliseconds: 2600 + Random().nextInt(2600)), () {
-      if (!mounted) return;
-      if (widget.pose == 'idle') setState(() => _closed = true);
-      Timer(const Duration(milliseconds: 140), () {
-        if (mounted) setState(() => _closed = false);
-      });
-      _scheduleBlink();
-    });
-  }
-
-  @override
-  void dispose() {
-    _c.dispose();
-    _blink?.cancel();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final pose = (_closed && widget.pose == 'idle') ? 'blink' : widget.pose;
-    final img = SvgPicture.asset('assets/mascot/$pose.svg', width: widget.size, height: widget.size);
-    if (!widget.animate) return img;
-    return AnimatedBuilder(
-      animation: _c,
-      builder: (context, child) {
-        final t = Curves.easeInOut.transform(_c.value);
-        final bounce = ['cheer', 'happy', 'trophy', 'fire'].contains(widget.pose);
-        final dy = bounce ? -10 * t : -4 * t;
-        final s = 1 + (bounce ? .03 : .012) * t;
-        return Transform.translate(offset: Offset(0, dy), child: Transform.scale(scale: s, alignment: Alignment.bottomCenter, child: child));
-      },
-      child: img,
-    );
   }
 }
 

@@ -107,7 +107,7 @@ class LeagueScreen extends StatelessWidget {
         ),
         const SizedBox(width: 10),
         r.me
-            ? CircleAvatar(radius: 22, backgroundColor: const Color(0xFFFFE3CC), child: Padding(padding: const EdgeInsets.all(3), child: SvgPicture.asset('assets/mascot/head.svg', width: 38)))
+            ? CircleAvatar(radius: 22, backgroundColor: DasuColors.brandLight, child: Padding(padding: const EdgeInsets.all(2), child: SvgPicture.asset('assets/mascot/head.svg', width: 40)))
             : CircleAvatar(radius: 22, backgroundColor: color, child: Text(r.name.characters.first.toUpperCase(), style: DasuText.h3(Colors.white))),
         const SizedBox(width: 12),
         Expanded(child: Text(r.me ? 'You' : r.name, style: DasuText.body1(r.me ? DasuColors.brandDark : pal.ink).copyWith(fontWeight: FontWeight.w800), overflow: TextOverflow.ellipsis)),

@@ -75,6 +75,7 @@ flutter:
     - assets/diagrams/
     - assets/icons/
     - assets/mascot/
+    - assets/mascot/parts/
     - assets/brand/
     - assets/sfx/
     - assets/papers/
