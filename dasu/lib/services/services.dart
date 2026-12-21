@@ -102,7 +102,7 @@ class Oscar {
       final res = await client.send(req).timeout(const Duration(seconds: 40));
       if (res.statusCode != 200) {
         final body = await res.stream.bytesToString();
-        String msg = 'Oscar could not answer right now (${res.statusCode}).';
+        String msg = 'Dasu could not answer right now (${res.statusCode}).';
         try {
           msg = jsonDecode(body)['error'] ?? msg;
         } catch (_) {}
@@ -142,9 +142,9 @@ class Oscar {
       }
       yield OscarEvent('done');
     } on TimeoutException {
-      yield OscarEvent('error', text: 'Oscar is taking too long. Check your internet and try again.');
+      yield OscarEvent('error', text: 'Dasu is taking too long. Check your internet and try again.');
     } catch (e) {
-      yield OscarEvent('error', text: 'You seem to be offline. Lessons still work without internet; Oscar needs a connection.');
+      yield OscarEvent('error', text: 'You seem to be offline. Lessons still work without internet; Dasu needs a connection.');
     } finally {
       client.close();
     }

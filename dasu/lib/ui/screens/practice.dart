@@ -147,7 +147,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
                     selected: subject == s.id,
                     showCheckmark: false,
                     avatar: DIcon(s.icon, size: 22),
-                    label: Text(s.short, style: DasuText.body2(subject == s.id ? DasuColors.brandDark : pal.ink)),
+                    label: Text(s.short, style: DasuText.body2(subject == s.id ? DasuColors.brandText : pal.ink)),
                     selectedColor: pal.dark ? DasuColors.brandNight : DasuColors.brandLight,
                     backgroundColor: pal.card,
                     side: BorderSide(color: subject == s.id ? DasuColors.brand : pal.line, width: 2),
@@ -196,7 +196,9 @@ class _PracticeScreenState extends State<PracticeScreen> {
   }
 
   Widget _bigCard({required Color color, required String icon, required String title, required String sub, VoidCallback? onTap}) {
-    return GestureDetector(
+    color = DasuColors.deep(color); // body text on the card needs 4.5:1
+    return Pressable(
+      label: title,
       onTap: onTap,
       child: MouseRegion(
         cursor: SystemMouseCursors.click,
@@ -208,7 +210,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(title, style: DasuText.h2(Colors.white)),
                 const SizedBox(height: 6),
-                Text(sub, style: DasuText.body2(Colors.white.withValues(alpha: .92))),
+                Text(sub, style: DasuText.body2(Colors.white)),
                 const SizedBox(height: 14),
                 Container(
                   padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 9),

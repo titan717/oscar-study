@@ -30,7 +30,7 @@ export function TryLesson() {
         <span className="try-xp"><img src="/icons/xp.svg" alt="" width={20} height={20} />{xp} XP</span>
       </div>
       <div className="try-q">
-        <img className="try-fox" src={done === null ? "/mascot/think.svg" : ok ? "/mascot/cheer.svg" : "/mascot/sad.svg"} alt="Dasu the fox" width={74} height={74} />
+        <img className="try-fox" src={done === null ? "/mascot/think.svg" : ok ? "/mascot/cheer.svg" : "/mascot/sad.svg"} alt="Dasu the monster" width={74} height={74} />
         <div className="try-bubble"><small style={{ color: q.color }}><img src={`/icons/${q.icon}.svg`} alt="" width={16} height={16} />{q.subject}</small>{q.q}</div>
       </div>
       <div className="try-opts" role="radiogroup">

@@ -43,6 +43,8 @@
 .d-nav-in { display: flex; align-items: center; gap: 24px; height: 70px; }
 .d-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
 .d-logo img { border-radius: 11px; }
+.d-logo img.d-word { border-radius: 0; height: 36px; width: auto; }
+.d-logo.light img.d-word { height: 76px; }
 .d-logo span { font-family: var(--d-display), sans-serif; font-weight: 800; font-size: 1.9rem; color: var(--orange); letter-spacing: -.02em; line-height: 1; }
 .d-logo.light span { color: #fff; }
 .d-nav nav { display: flex; gap: 26px; margin-left: auto; }

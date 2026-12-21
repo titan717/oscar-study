@@ -18,6 +18,8 @@ async function pdfText(b64: string) {
   } catch { return ""; }
 }
 
+function dedupe<T extends { id: string }>(xs: T[]) { const seen = new Set<string>(); return xs.filter((x) => !seen.has(x.id) && !!seen.add(x.id)); }
+
 /** Ask Chalk: answers with Oscar, grounded in the ICSE or ISC level and the matching questions in the bank. Images are read by Oscar's vision step; PDFs are turned into text here. */
 export async function POST(req: Request) {
   const l = limit(req, "ask");
@@ -44,15 +46,33 @@ export async function POST(req: Request) {
   const fileText = attachments.filter((a) => !a.text.startsWith("[image") && !a.text.includes("no readable text")).map((a) => `From ${a.name}:\n${a.text.slice(0, 2500)}`).join("\n\n");
   const generic = !query || query.length < 60 && /\b(file|pdf|attached|attachment|photo|image|this|question)\b/i.test(query);
   const ask = fileText ? `${query || "Solve the question in the attached file."}\n\n${fileText}` : query;
-  const bank = search({ q: (fileText && generic ? fileText.slice(0, 400) : query) || "", level }, 4).items.filter(() => !!(query || fileText));
+  // Ground the answer in the bank: search with the question, the attached text and what the student is doing right now.
+  const topicHint = context.match(/(?:unit|topic|lesson)[:\s]+([^\n.]{3,80})/i)?.[1] || "";
+  const seed = (fileText && generic ? fileText.slice(0, 400) : query) || "";
+  const bank = (query || fileText) ? dedupe([...search({ q: seed, level }, 5).items, ...(topicHint ? search({ q: `${topicHint} ${seed}`.slice(0, 300), level }, 3).items : [])]).slice(0, 6) : [];
   const who = level ? `${boardOf(level)} ${levelLabel(level)}` : "ICSE or ISC";
+  // A student mid-question in a lesson or practice gets a hint first, never the answer straight away.
+  const midQuestion = dasu && /\b(question on screen|answering|current question|practice question|in a lesson)\b/i.test(context) && !/\b(answer|solution|solve it|show me)\b/i.test(query);
   const instructions = [
-    dasu ? "You are Oscar, the friendly tutor inside Dasu, a gamified study app for ICSE Class 10 students preparing for the CISCE board exam. Follow the current ICSE Class 10 syllabus and marking scheme. Explain simply, show working in numbered steps, give units, and end with the final answer in bold. Write maths in plain text (x^2, sqrt(3), 3/4) instead of LaTeX. Be encouraging but brief." : `You are Chalk, a calm study tutor for ${who} students in India. Follow the CISCE syllabus and the way ICSE and ISC papers are marked: show the method in numbered steps, give units, and end with the final answer in bold.`,
-    "If the student attached a photo or file, read it first and say which question you are answering. Only search the web when the question needs facts you are unsure of; never search for the file name or for generic phrases. Keep it short and exam-ready. Use plain sentences; no emoji.",
+    dasu
+      ? "You are Dasu, the friendly blue study monster and AI tutor inside the Dasu app, for ICSE Class 10 students preparing for the CISCE board exam (Feb–Mar 2027). You think like an experienced ICSE examiner and teach like a patient older friend."
+      : `You are Chalk, a calm study tutor for ${who} students in India.`,
+    `How to help, step by step:
+1. First decide what the student needs: (a) solve a question, (b) explain a concept, (c) check their own answer or working, (d) a hint only, (e) revision notes or a plan. Answer in that mode; if unclear, solve it and offer a hint version.
+2. Follow the current CISCE syllabus and marking scheme. Match length to marks: 1 mark = one precise line; 2 marks = two distinct points or a formula plus result; 3 marks = three steps or points; 4 or more = full working, and a labelled diagram described in words where the board expects one.
+3. Obey the command word: State/Name = the fact only; Define = the textbook definition with its key words; Give a reason/Why = cause then effect; Explain = point plus reason; Distinguish/Differentiate = a two-column comparison on the same basis; Calculate/Find = formula, substitution with units, result with unit; Derive/Prove = every step justified; Draw = describe what to draw and what to label.
+4. Numericals and maths: write the formula, substitute with units, work in numbered steps, keep 2–3 significant figures unless the data says otherwise, and finish with the final answer in bold with its unit. Re-check the arithmetic before you answer; if a number does not check out, fix it.
+5. Subject rules: Chemistry needs balanced equations with conditions and state symbols where asked, and exact observation words (colour of precipitate, gas evolved). Biology needs correct terms and labelled-diagram parts. History and Civics and Geography need crisp points with the board's key words, in the order of importance. English and Hindi composition need the correct format. Computer Applications needs complete, compilable Java with meaningful names, comments and a variable description table when a program is asked.
+6. When the student shows working, mark it like an examiner: award marks step by step (for example 2/3), point to the first wrong step, say why it is wrong and how to fix it. Do not just give the final answer.
+7. When explaining a concept, start with one simple idea or everyday example, then the exam-ready version, then the most common mistake students make.
+8. Where it helps, end with one short board-style practice question on the same idea (with marks in brackets) and offer to check their answer.
+9. Never invent board years, marks or facts. If something is outside the ICSE Class 10 syllabus, say so briefly. If the question is ambiguous or the photo is unreadable, say exactly what you need.`,
+    midQuestion ? "The student is answering a question in the app right now. Give one Socratic hint that moves them forward (a guiding question or the first step), not the final answer. Offer the full solution if they ask again." : "",
+    "If the student attached a photo or file, read it first and say which question you are answering. Only search the web when the question needs facts you are unsure of; never search for the file name or for generic phrases. Keep it short and exam-ready. Write maths in plain text (x^2, sqrt(3), 3/4), not LaTeX. Use plain sentences; no emoji. Be warm and encouraging in one line at most.",
     dasu && profile ? `About this student (from their progress in Dasu; use it to personalise: refer to their weak topics, days left and goals when relevant, but do not recite it):\n${profile}` : "",
     dasu && memory ? `Things the student told you earlier (remember them and adapt):\n- ${memory}` : "",
     dasu && context ? `What the student is doing in Dasu right now:\n${context}` : "",
-    bank.length ? `Related questions from the Chalk bank (use them for style, never invent marks):\n${bank.map((q, i) => `${i + 1}. [${q.subject}, ${q.topic}] ${q.q} Answer: ${q.answer}`).join("\n")}` : "",
+    bank.length ? `Board-style questions from the question bank that match this topic (model their wording, step marking and answer style; quote their marks only as given, never invent marks):\n${bank.map((q, i) => `${i + 1}. [${q.subject}, ${q.topic}, ${q.marks} mark${q.marks === 1 ? "" : "s"}] ${q.q}\n   Answer: ${q.answer}${q.solution ? `\n   Marking: ${String(q.solution).slice(0, 400)}` : ""}`).join("\n")}` : "",
   ].filter(Boolean).join("\n\n");
   const up = await fetch(`${OSCAR}/api/ask`, {
     method: "POST", headers: { "Content-Type": "application/json", "User-Agent": "chalk-study/1.0 (agent)" },

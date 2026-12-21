@@ -32,7 +32,7 @@ const _tabs = [
   _Tab('practice', 'Practice', 'nav-practice'),
   _Tab('papers', 'Papers', 'nav-papers'),
   _Tab('plan', 'Board plan', 'nav-plan'),
-  _Tab('ask', 'Ask Oscar', 'nav-ask'),
+  _Tab('ask', 'Ask Dasu', 'nav-ask'),
   _Tab('league', 'Leagues', 'nav-league'),
   _Tab('quests', 'Quests', 'chest'),
   _Tab('shop', 'Shop', 'gem'),
@@ -214,7 +214,7 @@ class _HomeShellState extends State<HomeShell> {
                       if (p.subjects.contains(s.id))
                         SizedBox(width: 52, child: DasuProgressBar(value: _subjectProgress(s), height: 10, color: s.color))
                       else
-                        const Icon(Icons.add_circle_outline_rounded, color: DasuColors.brand),
+                        const Glyph('ui-add', color: DasuColors.brand),
                     ]),
                   ),
                 ),
@@ -259,7 +259,7 @@ class _HomeShellState extends State<HomeShell> {
       animation: p,
       builder: (context, _) {
         if (!wide) {
-          final phoneTabs = ['learn', 'practice', 'papers', 'ask', p.leaguesOn ? 'league' : 'plan', 'profile'];
+          final phoneTabs = ['learn', 'practice', 'papers', 'plan', 'ask']; // five, always labelled; profile lives in the top bar
           return Scaffold(
             body: SafeArea(
               bottom: false,
@@ -278,7 +278,7 @@ class _HomeShellState extends State<HomeShell> {
             VerticalDivider(width: 2, thickness: 2, color: pal.line),
             Expanded(child: _page()),
             if (xwide && tab != 'ask') ...[
-              SizedBox(width: 370, child: SidePanel(onGo: go, onPickSubject: pickSubject)),
+              SizedBox(width: 370, child: SidePanel(onGo: go, onPickSubject: pickSubject, tab: tab)),
             ],
           ]),
         );
@@ -297,8 +297,8 @@ class _HomeShellState extends State<HomeShell> {
             Padding(
               padding: EdgeInsets.only(left: labels ? 12 : 4, bottom: 26),
               child: Row(children: [
-                SvgPicture.asset('assets/brand/icon.svg', width: 44, height: 44),
-                if (labels) ...[const SizedBox(width: 10), Text('dasu', style: DasuText.h1(DasuColors.fur).copyWith(fontSize: 34, letterSpacing: -.5))],
+                SvgPicture.asset('assets/brand/icon-rounded.svg', width: 44, height: 44),
+                if (labels) ...[const SizedBox(width: 10), SvgPicture.asset('assets/brand/wordmark-compact.svg', height: 34, semanticsLabel: 'dasu')],
               ]),
             ),
             for (final t in _tabs)
@@ -321,7 +321,7 @@ class _HomeShellState extends State<HomeShell> {
                         DIcon(t.icon, size: 32),
                         if (labels) ...[
                           const SizedBox(width: 16),
-                          Text(t.label.toUpperCase(), style: DasuText.button(tab == t.id ? DasuColors.brand : pal.soft).copyWith(fontSize: 15)),
+                          Text(t.label.toUpperCase(), style: DasuText.button(tab == t.id ? pal.accent : pal.soft).copyWith(fontSize: 15)),
                         ],
                       ]),
                     ),
@@ -347,10 +347,26 @@ class _HomeShellState extends State<HomeShell> {
             child: Padding(padding: const EdgeInsets.all(4), child: DIcon(s?.icon ?? 'subj-physics', size: 34)),
           ),
           const Spacer(),
-          StatChip('nav-plan', '${daysToFirstPaper(p, ContentRepo.instance)}d', DasuColors.red, onTap: () => go('plan')),
+          StatChip('nav-plan', '${daysToFirstPaper(p, ContentRepo.instance)} days', Dasu.of(context).ink, onTap: () => go('plan'), label: 'Days to the first board paper'),
           StatChip(p.streak > 0 ? 'streak' : 'streak-off', '${p.streak}', p.streak > 0 ? DasuColors.streak : DasuColors.mute, onTap: () => go('quests')),
           StatChip('gem', fmtNum(p.gems), DasuColors.purpleDark, onTap: () => go('shop')),
           StatChip(p.unlimitedHearts ? 'heart-infinite' : 'heart', p.unlimitedHearts ? '' : '${p.hearts}', DasuColors.red, onTap: () => go('shop')),
+          Semantics(
+            button: true,
+            label: 'Profile',
+            child: InkResponse(
+              onTap: () => go('profile'),
+              radius: 26,
+              child: Container(
+                width: 44,
+                height: 44,
+                margin: const EdgeInsets.only(left: 4),
+                padding: const EdgeInsets.all(3),
+                decoration: BoxDecoration(shape: BoxShape.circle, color: DasuColors.brandLight, border: Border.all(color: tab == 'profile' ? DasuColors.brand : Colors.transparent, width: 2)),
+                child: SvgPicture.asset('assets/mascot/head.svg'),
+              ),
+            ),
+          ),
         ]),
       ),
     );
@@ -361,7 +377,8 @@ class _HomeShellState extends State<HomeShell> {
 class SidePanel extends StatelessWidget {
   final void Function(String) onGo;
   final VoidCallback onPickSubject;
-  const SidePanel({super.key, required this.onGo, required this.onPickSubject});
+  final String tab;
+  const SidePanel({super.key, required this.onGo, required this.onPickSubject, this.tab = ''});
   @override
   Widget build(BuildContext context) {
     final p = Progress.instance;
@@ -376,7 +393,8 @@ class SidePanel extends StatelessWidget {
         StatChip(p.unlimitedHearts ? 'heart-infinite' : 'heart', p.unlimitedHearts ? '' : '${p.hearts}', DasuColors.red, onTap: () => onGo('shop')),
       ]),
       const SizedBox(height: 18),
-      _panel(
+      // The Plan tab already leads with the countdown.
+      if (tab != 'plan') _panel(
         context,
         child: Row(children: [
           Expanded(
@@ -419,7 +437,7 @@ class SidePanel extends StatelessWidget {
           const SizedBox(width: 10),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('Stuck? Ask Oscar', style: DasuText.h3(pal.ink)),
+              Text('Stuck? Ask Dasu', style: DasuText.h3(pal.ink)),
               const SizedBox(height: 2),
               Text('Your AI tutor explains any ICSE question step by step.', style: DasuText.body2(pal.soft)),
             ]),
@@ -501,12 +519,12 @@ class _NavItem extends StatelessWidget {
   Widget build(BuildContext context) {
     final pal = Dasu.of(context);
     final fill = pal.dark ? DasuColors.brandNight : DasuColors.brandLight;
-    final label = tab.label == 'Ask Oscar' ? 'Oscar' : tab.label;
+    final label = tab.label == 'Ask Dasu' ? 'Dasu' : tab.label;
     return Center(
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 220),
         curve: Curves.easeOutBack,
-        padding: EdgeInsets.fromLTRB(5, on ? 4 : 6, 5, on ? 3 : 6),
+        padding: const EdgeInsets.fromLTRB(4, 5, 4, 4),
         margin: const EdgeInsets.symmetric(horizontal: 2),
         decoration: BoxDecoration(
           color: on ? fill : Colors.transparent,
@@ -516,21 +534,16 @@ class _NavItem extends StatelessWidget {
         ),
         child: Column(mainAxisSize: MainAxisSize.min, children: [
           AnimatedScale(
-            scale: on ? 1.0 : .96,
+            scale: on ? 1.08 : 1.0,
             duration: const Duration(milliseconds: 260),
-            curve: Curves.elasticOut,
-            child: AnimatedOpacity(
-              opacity: on ? 1 : .9,
-              duration: const Duration(milliseconds: 200),
-              child: DIcon(tab.icon, size: on ? 32 : 38),
-            ),
+            curve: Curves.easeOutBack,
+            child: DIcon(tab.icon, size: 30),
           ),
-          if (on)
-            Padding(
-              padding: const EdgeInsets.only(top: 1),
-              // Scale long labels (PRACTICE, PROFILE) down instead of clipping them.
-              child: FittedBox(fit: BoxFit.scaleDown, child: Text(label.toUpperCase(), maxLines: 1, softWrap: false, style: DasuText.small(Dasu.of(context).accent).copyWith(fontSize: 9.5, fontWeight: FontWeight.w900, letterSpacing: .2, height: 1.1))),
-            ),
+          Padding(
+            padding: const EdgeInsets.only(top: 2),
+            // Every tab is labelled; long labels scale down instead of clipping.
+            child: FittedBox(fit: BoxFit.scaleDown, child: Text(label, maxLines: 1, softWrap: false, style: DasuText.small(on ? Dasu.of(context).accent : pal.soft).copyWith(fontSize: 12, fontWeight: FontWeight.w900, height: 1.1))),
+          ),
         ]),
       ),
     );

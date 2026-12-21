@@ -105,11 +105,11 @@ class LeagueScreen extends StatelessWidget {
   Widget _zone(String label, Color c, {required bool up}) => Padding(
         padding: const EdgeInsets.symmetric(vertical: 8),
         child: Row(children: [
-          Icon(up ? Icons.arrow_upward_rounded : Icons.arrow_downward_rounded, color: c, size: 18),
+          Glyph(up ? 'ui-up' : 'ui-down', color: c, size: 18),
           const SizedBox(width: 6),
           Text(label, style: DasuText.small(c).copyWith(fontWeight: FontWeight.w900, letterSpacing: 1)),
           const SizedBox(width: 6),
-          Icon(up ? Icons.arrow_upward_rounded : Icons.arrow_downward_rounded, color: c, size: 18),
+          Glyph(up ? 'ui-up' : 'ui-down', color: c, size: 18),
           const SizedBox(width: 10),
           Expanded(child: Divider(color: c.withValues(alpha: .4), thickness: 2)),
         ]),
@@ -145,7 +145,7 @@ class LeagueScreen extends StatelessWidget {
             ? CircleAvatar(radius: 22, backgroundColor: DasuColors.brandLight, child: Padding(padding: const EdgeInsets.all(2), child: SvgPicture.asset('assets/mascot/head.svg', width: 40)))
             : CircleAvatar(radius: 22, backgroundColor: color, child: Text(r.name.characters.first.toUpperCase(), style: DasuText.h3(Colors.white))),
         const SizedBox(width: 12),
-        Expanded(child: Text(r.me ? 'You' : r.name, style: DasuText.body1(r.me ? DasuColors.brandDark : pal.ink).copyWith(fontWeight: FontWeight.w800), overflow: TextOverflow.ellipsis)),
+        Expanded(child: Text(r.me ? 'You' : r.name, style: DasuText.body1(r.me ? DasuColors.brandText : pal.ink).copyWith(fontWeight: FontWeight.w800), overflow: TextOverflow.ellipsis)),
         Text('${fmtNum(r.xp)} XP', style: DasuText.stat(pal.soft)),
       ]),
     );

@@ -72,7 +72,9 @@ class Progress extends ChangeNotifier {
   List<String> subjects = [];
   int dailyGoal = 30;
   String examMonth = '2027-02';
-  String themeMode = 'system';
+  String themeMode = 'light';
+  /// True once the student picks a theme by hand; until then 1.5 resets the old automatic 'system' value to light.
+  bool themeChosen = false;
   bool sound = true;
   bool haptics = true;
   bool autoUpdate = true;
@@ -128,6 +130,8 @@ class Progress extends ChangeNotifier {
   Map<String, List<int>> unitStats = {};
   // Units whose notes were read in full (guide opened) and lessons started anyway
   Set<String> notesRead = {};
+  /// Timetable tasks finished, keyed 'yyyy-mm-dd|title'. Only the last two weeks are kept.
+  Set<String> planDone = {};
 
   // Board study planner
   String examDate = ''; // yyyy-mm-dd of the first paper; empty = use examMonth
@@ -179,7 +183,8 @@ class Progress extends ChangeNotifier {
     subjects = List<String>.from(j['subjects'] ?? []);
     dailyGoal = j['dailyGoal'] ?? 30;
     examMonth = j['examMonth'] ?? '2027-02';
-    themeMode = j['themeMode'] ?? 'system';
+    themeChosen = j['themeChosen'] ?? false;
+    themeMode = themeChosen ? (j['themeMode'] ?? 'light') : 'light';
     sound = j['sound'] ?? true;
     haptics = j['haptics'] ?? true;
     autoUpdate = j['autoUpdate'] ?? true;
@@ -234,6 +239,7 @@ class Progress extends ChangeNotifier {
     lastLeagueResult = j['lastLeagueResult'];
     unitStats = {for (final e in Map<String, dynamic>.from(j['unitStats'] ?? {}).entries) e.key: List<int>.from(e.value)};
     notesRead = Set<String>.from(j['notesRead'] ?? []);
+    planDone = Set<String>.from(j['planDone'] ?? []);
     examDate = j['examDate'] ?? '';
     hoursPerDay = ((j['hoursPerDay'] ?? 2) as num).toDouble();
     remindersOn = j['remindersOn'] ?? true;
@@ -252,6 +258,7 @@ class Progress extends ChangeNotifier {
         'dailyGoal': dailyGoal,
         'examMonth': examMonth,
         'themeMode': themeMode,
+        'themeChosen': themeChosen,
         'sound': sound,
         'haptics': haptics,
         'autoUpdate': autoUpdate,
@@ -306,6 +313,7 @@ class Progress extends ChangeNotifier {
         'lastLeagueResult': lastLeagueResult,
         'unitStats': unitStats,
         'notesRead': notesRead.toList(),
+        'planDone': planDone.where((k) => DateTime.tryParse(k.split('|').first)?.isAfter(DateTime.now().subtract(const Duration(days: 14))) ?? false).toList(),
         'examDate': examDate,
         'hoursPerDay': hoursPerDay,
         'remindersOn': remindersOn,
@@ -334,7 +342,7 @@ class Progress extends ChangeNotifier {
 
   Future<void> reset() async {
     final keepTheme = themeMode;
-    _load({'themeMode': keepTheme});
+    _load({'themeMode': keepTheme, 'themeChosen': themeChosen});
     save(now: true);
   }
 

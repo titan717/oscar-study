@@ -185,7 +185,7 @@ class _AskScreenState extends State<AskScreen> {
       appBar: AppBar(
         backgroundColor: pal.bg,
         surfaceTintColor: Colors.transparent,
-        title: Row(children: [const DIcon('oscar', size: 28), const SizedBox(width: 10), Text('Ask Oscar', style: DasuText.h3(pal.ink))]),
+        title: Row(children: [const DIcon('oscar', size: 28), const SizedBox(width: 10), Text('Ask Dasu', style: DasuText.h3(pal.ink))]),
       ),
       body: body,
     );
@@ -201,11 +201,11 @@ class _AskScreenState extends State<AskScreen> {
         const SizedBox(width: 10),
         Expanded(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text('Ask Oscar', style: DasuText.h3(pal.ink).copyWith(fontSize: 17)),
-            Text('Knows your progress and remembers ${p.oscarMemory.length} things about you', style: DasuText.small(pal.soft), maxLines: 1, overflow: TextOverflow.ellipsis),
+            Text('Ask Dasu', style: DasuText.h3(pal.ink).copyWith(fontSize: 17)),
+            Text(p.oscarMemory.isEmpty ? 'Knows your progress' : 'Remembers ${p.oscarMemory.length} things about you', style: DasuText.small(pal.soft), maxLines: 1, overflow: TextOverflow.ellipsis),
           ]),
         ),
-        IconButton(tooltip: 'What Oscar remembers', onPressed: _memorySheet, icon: const DIcon('memory', size: 30)),
+        IconButton(tooltip: 'What Dasu remembers', onPressed: _memorySheet, icon: const DIcon('memory', size: 30)),
         IconButton(
           tooltip: 'New chat',
           onPressed: busy || turns.isEmpty
@@ -214,7 +214,7 @@ class _AskScreenState extends State<AskScreen> {
                   p.newChat();
                   setState(turns.clear);
                 },
-          icon: Icon(Icons.add_comment_rounded, color: busy || turns.isEmpty ? pal.line : DasuColors.brand, size: 28),
+          icon: Glyph('ui-new-chat', color: busy || turns.isEmpty ? pal.line : DasuColors.brand, size: 28),
         ),
       ]),
     );
@@ -235,10 +235,10 @@ class _AskScreenState extends State<AskScreen> {
               Row(children: [
                 const DIcon('memory', size: 44),
                 const SizedBox(width: 12),
-                Expanded(child: Text('What Oscar remembers', style: DasuText.h2(pal.ink))),
+                Expanded(child: Text('What Dasu remembers', style: DasuText.h2(pal.ink))),
               ]),
               const SizedBox(height: 8),
-              Text('Oscar also sees your progress: syllabus done, weak topics, days left and today\'s plan. Tell Oscar about yourself, for example "I find circles hard" or "my target is 95%", and it will remember. Everything stays on this device and is sent only with your questions.', style: DasuText.small(pal.soft)),
+              Text('Dasu also sees your progress: syllabus done, weak topics, days left and today\'s plan. Tell Dasu about yourself, for example "I find circles hard" or "my target is 95%", and it will remember. Everything stays on this device and is sent only with your questions.', style: DasuText.small(pal.soft)),
               const SizedBox(height: 12),
               if (p.oscarMemory.isEmpty) Padding(padding: const EdgeInsets.all(12), child: Text('Nothing yet.', style: DasuText.body2(pal.soft))),
               for (final m in [...p.oscarMemory].reversed)
@@ -250,7 +250,7 @@ class _AskScreenState extends State<AskScreen> {
                     Expanded(child: Text(m, style: DasuText.body2(pal.ink))),
                     IconButton(
                       tooltip: 'Forget',
-                      icon: const Icon(Icons.close_rounded, color: DasuColors.mute),
+                      icon: const Glyph('ui-close', color: DasuColors.mute),
                       onPressed: () {
                         p.oscarMemory.remove(m);
                         p.save();
@@ -287,7 +287,7 @@ class _AskScreenState extends State<AskScreen> {
           const SizedBox(height: 10),
           const Mascot(pose: 'think', size: 130),
           const SizedBox(height: 12),
-          Text('Ask Oscar anything', style: DasuText.h1(pal.ink), textAlign: TextAlign.center),
+          Text('Ask Dasu anything', style: DasuText.h1(pal.ink), textAlign: TextAlign.center),
           const SizedBox(height: 6),
           Text('Your ICSE Class 10 tutor. Snap a photo of a question, attach a PDF, or just type. Answers follow the CISCE marking scheme.', style: DasuText.body2(pal.soft), textAlign: TextAlign.center),
           const SizedBox(height: 20),
@@ -343,7 +343,7 @@ class _AskScreenState extends State<AskScreen> {
                 Row(children: [
                   const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 3, color: DasuColors.teal)),
                   const SizedBox(width: 12),
-                  Expanded(child: Text(t.step.isEmpty ? 'Oscar is thinking…' : t.step, style: DasuText.body2(pal.soft))),
+                  Expanded(child: Text(t.step.isEmpty ? 'Dasu is thinking…' : t.step, style: DasuText.body2(pal.soft))),
                 ])
               else
                 MarkdownLite(t.a),
@@ -364,7 +364,7 @@ class _AskScreenState extends State<AskScreen> {
                   alignment: Alignment.centerRight,
                   child: IconButton(
                     tooltip: 'Copy answer',
-                    icon: Icon(Icons.copy_rounded, size: 18, color: pal.soft),
+                    icon: Glyph('ui-copy', size: 18, color: pal.soft),
                     onPressed: () => Clipboard.setData(ClipboardData(text: t.a)),
                   ),
                 ),
@@ -393,7 +393,7 @@ class _AskScreenState extends State<AskScreen> {
                 ]),
               ),
             Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
-              IconButton(tooltip: 'Attach a photo or PDF', onPressed: busy ? null : _attach, icon: Icon(Icons.add_photo_alternate_rounded, color: DasuColors.brand, size: 28)),
+              IconButton(tooltip: 'Attach a photo or PDF', onPressed: busy ? null : _attach, icon: Glyph('ui-photo', color: DasuColors.brand, size: 28)),
               Expanded(
                 child: TextField(
                   controller: ctl,
@@ -418,9 +418,10 @@ class _AskScreenState extends State<AskScreen> {
                 width: 56,
                 child: ChunkyButton(
                   label: '',
+                  semanticLabel: 'Send',
                   leading: busy
                       ? const SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 3, color: Colors.white))
-                      : const Icon(Icons.arrow_upward_rounded, color: Colors.white),
+                      : const Glyph('ui-up', color: Colors.white),
                   color: DasuColors.brand,
                   onTap: busy ? null : () => _send(),
                   height: 50,

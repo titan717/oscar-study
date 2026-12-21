@@ -1,0 +1,1 @@
+Here is a typical board question. <short pause> A spanner is twenty centimetres long. You pull its end with a force of fifty newtons, at right angles. What is the moment? <short pause> First, convert. Twenty centimetres is zero point two metres. <short pause> Then multiply. Fifty... times zero point two... gives ten newton metres.

@@ -1,5 +1,7 @@
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
+
+import 'league.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../data/content.dart';
@@ -26,7 +28,7 @@ class ProfileScreen extends StatelessWidget {
         _Badge('xp', 'Sage', 'xp', 'Earn 5,000 XP', p.xp, 5000),
         _Badge('combo', 'Unstoppable', 'star', 'Get 20 answers right in a row', p.bestCombo, 20),
         _Badge('papers', 'Examiner', 'nav-papers', 'Open 5 official papers', p.papersOpened.length, 5),
-        _Badge('oscar', 'Curious', 'oscar', 'Ask Oscar 10 questions', p.askCount, 10),
+        _Badge('oscar', 'Curious', 'oscar', 'Ask Dasu 10 questions', p.askCount, 10),
         _Badge('league', 'Champion', 'trophy', 'Reach the Diamond league', p.leagueTier, 7),
         _Badge('goal', 'Goal Getter', 'nav-plan', 'Hit your daily goal on 14 days', p.goalDays, 14),
         _Badge('board', 'Board Ready', 'node-trophy', 'Answer 300 board questions right', p.boardCorrect, 300),
@@ -67,7 +69,7 @@ class ProfileScreen extends StatelessWidget {
               return Wrap(spacing: 12, runSpacing: 12, children: [
                 _stat(context, w, 'streak', '${p.streak}', 'Day streak'),
                 _stat(context, w, 'xp', fmtNum(p.xp), 'Total XP'),
-                _stat(context, w, 'league-${p.tier.id}', p.tier.name, 'League'),
+                _stat(context, w, 'league-${p.tier.id}', p.tier.name, 'League', onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => Scaffold(appBar: AppBar(title: const Text('Leagues')), body: const LeagueScreen())))),
                 _stat(context, w, 'target', '${p.accuracy}%', 'Accuracy'),
                 _stat(context, w, 'nav-learn', '${p.lessonsDone}', 'Lessons'),
                 _stat(context, w, 'crown', '${p.longestStreak}', 'Longest streak'),
@@ -131,11 +133,12 @@ class ProfileScreen extends StatelessWidget {
     return s.units.map((u) => p.unitMastery(u.id)).fold(0.0, (a, b) => a + b) / s.units.length;
   }
 
-  Widget _stat(BuildContext context, double w, String icon, String value, String label) {
+  Widget _stat(BuildContext context, double w, String icon, String value, String label, {VoidCallback? onTap}) {
     final pal = Dasu.of(context);
     return SizedBox(
       width: w,
       child: TileCard(
+        onTap: onTap,
         child: Row(children: [
           DIcon(icon, size: 30),
           const SizedBox(width: 10),
@@ -182,7 +185,7 @@ class _Settings extends StatelessWidget {
         ListTile(
           title: Text('Your name', style: t),
           subtitle: Text(p.name.isEmpty ? 'Not set' : p.name, style: s),
-          trailing: const Icon(Icons.edit_rounded),
+          trailing: const Glyph('ui-edit'),
           onTap: () async {
             final c = TextEditingController(text: p.name);
             final v = await showDialog<String>(
@@ -219,7 +222,7 @@ class _Settings extends StatelessWidget {
         ListTile(
           title: Text('My subjects', style: t),
           subtitle: Text('${p.subjects.length} chosen', style: s),
-          trailing: const Icon(Icons.chevron_right_rounded),
+          trailing: const Glyph('ui-chevron'),
           onTap: () => _pickSubjects(context),
         ),
       ]),
@@ -230,7 +233,10 @@ class _Settings extends StatelessWidget {
             showSelectedIcon: false,
             segments: const [ButtonSegment(value: 'system', label: Text('Auto')), ButtonSegment(value: 'light', label: Text('Light')), ButtonSegment(value: 'dark', label: Text('Dark'))],
             selected: {p.themeMode},
-            onSelectionChanged: (v) => set(() => p.themeMode = v.first),
+            onSelectionChanged: (v) => set(() {
+              p.themeMode = v.first;
+              p.themeChosen = true;
+            }),
           ),
         ),
         SwitchListTile(title: Text('Sound effects', style: t), value: p.sound, activeThumbColor: DasuColors.green, onChanged: (v) => set(() => p.sound = v)),
@@ -249,7 +255,7 @@ class _Settings extends StatelessWidget {
           subtitle: Text(u.status ?? (u.ready != null ? 'Version ${u.available?.version} downloaded · tap Install' : u.downloading ? 'Downloading v${u.available?.version} in the background · ${((u.progress ?? 0) * 100).round()}%' : u.available != null ? 'Version ${u.available!.version} is available' : 'Dasu v${u.current} · lessons v${ContentRepo.instance.version}'), style: s),
           trailing: u.available != null
               ? FilledButton(onPressed: u.install, style: FilledButton.styleFrom(backgroundColor: DasuColors.green), child: Text(u.ready != null ? 'Install' : 'Update'))
-              : const Icon(Icons.refresh_rounded),
+              : const Glyph('ui-refresh'),
           onTap: () => u.check(silent: false).then((_) => p.autoUpdate ? u.downloadInBackground() : null),
         ),
         if (u.progress != null) Padding(padding: const EdgeInsets.all(14), child: DasuProgressBar(value: u.progress!, color: DasuColors.brand, height: 10)),
@@ -257,18 +263,18 @@ class _Settings extends StatelessWidget {
       group([
         ListTile(
           title: Text('About Dasu', style: t),
-          subtitle: Text('Made for ICSE Class 10. Answers by Oscar.', style: s),
+          subtitle: Text('Made for ICSE Class 10. Answers powered by Oscar AI.', style: s),
           onTap: () => showAboutDialog(
             context: context,
             applicationName: 'Dasu',
             applicationVersion: 'v${u.current}',
-            applicationIcon: SvgPicture.asset('assets/brand/icon.svg', width: 56),
-            children: const [Text('Dasu turns the ICSE Class 10 syllabus into short, gamified lessons. Official CISCE specimen papers are included for practice. Oscar, the AI tutor, answers questions with the CISCE marking scheme in mind.')],
+            applicationIcon: SvgPicture.asset('assets/brand/icon-rounded.svg', width: 56),
+            children: const [Text('Dasu turns the ICSE Class 10 syllabus into short, gamified lessons. Official CISCE specimen papers are included for practice. Dasu, your AI tutor (powered by Oscar), answers questions with the CISCE marking scheme in mind.')],
           ),
         ),
         ListTile(
           title: Text('Website and source code', style: t),
-          trailing: const Icon(Icons.open_in_new_rounded),
+          trailing: const Glyph('ui-external'),
           onTap: () => launchUrl(Uri.parse('https://github.com/$repoSlug'), mode: LaunchMode.externalApplication),
         ),
         ListTile(

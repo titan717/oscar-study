@@ -7,7 +7,7 @@ import '../data/progress.dart';
 const icse2027Papers = <String, String>{
   'english': '2027-02-15',
   'literature': '2027-02-18',
-  'maths': '2027-02-22',
+  'mathematics': '2027-02-22',
   'history-civics': '2027-02-26',
   'geography': '2027-03-01',
   'hindi': '2027-03-04',
@@ -161,23 +161,93 @@ class PlanDay {
   int get minutes => tasks.fold(0, (n, t) => n + t.minutes);
 }
 
-/// Builds a day-by-day plan up to the last paper. Subjects whose paper is near
-/// get more time; inside a subject, unfinished and weak units that the board
-/// asks often come first. The plan is rebuilt from progress every time, so it
-/// adapts as the student studies.
-List<PlanDay> buildPlan(Progress p, ContentRepo repo, {int maxDays = 120}) {
+/// The full plan plus anything the student should know about it.
+class Plan {
+  final List<PlanDay> days;
+
+  /// Subjects whose remaining work does not fit before their paper at the
+  /// current daily hours. For those, the plan triages: units the board asks
+  /// most often come first.
+  final Map<String, int> shortBy; // subject short name → missing 25-min slots
+  const Plan(this.days, this.shortBy);
+}
+
+const _slot = 25; // minutes in one focused block
+const _reviewMin = 15; // a spaced review is shorter
+const _leaveDays = 2; // days before a paper given to that subject only
+const _spacing = [1, 3, 7, 16]; // days after learning a unit to review it again
+
+/// Builds a day-by-day plan up to the last paper.
+///
+/// How it works:
+/// 1. Each subject's remaining work (lessons left, plus one practice block for
+///    every weak unit and one board block for every frequently asked unit) is
+///    spread evenly over the study days before its study leave. Each day a
+///    subject earns "credit" equal to the blocks it needs per day; slots go to
+///    the subject with the most credit. This is deterministic, never starves a
+///    subject and front-loads subjects whose papers come first.
+/// 2. Units are learnt in syllabus order (foundations first). If a subject
+///    cannot finish in time, it switches to triage and learns the units the
+///    board asks most often first.
+/// 3. Every learnt unit comes back for short spaced reviews 1, 3, 7 and 16 days
+///    later, the most reliable way to make it stick by the paper.
+/// 4. The two days before each paper are study leave for that subject only:
+///    a timed past paper, the weakest units as board questions and the
+///    last-minute sheet.
+/// 5. Everything fits inside the student's daily hours, including the weekly
+///    past paper and mistake review. A day starts with reviews (warm-up), then
+///    new learning while fresh, then practice.
+///
+/// The plan is rebuilt from progress every time, so it adapts as they study.
+List<PlanDay> buildPlan(Progress p, ContentRepo repo, {int maxDays = 120, DateTime? from}) => planFor(p, repo, maxDays: maxDays, from: from).days;
+
+Plan planFor(Progress p, ContentRepo repo, {int maxDays = 120, DateTime? from}) {
   final status = syllabusStatus(p, repo);
-  if (status.isEmpty) return [];
-  final today = _day(DateTime.now());
-  final last = status.map((s) => s.paper).reduce((a, b) => a.isAfter(b) ? a : b);
-  final days = min(maxDays, last.difference(today).inDays + 1);
-  final slot = 25;
-  final perDay = max(1, (p.hoursPerDay * 60 / slot).round());
-  // Work remaining per unit, consumed as the plan is laid out.
-  final remainingLessons = {for (final s in status) for (final u in s.units) u.unit.id: u.lessons - u.lessonsDone};
+  if (status.isEmpty) return const Plan([], {});
+  final today = _day(from ?? DateTime.now());
+  final last = status.map((s) => _day(s.paper)).reduce((a, b) => a.isAfter(b) ? a : b);
+  final horizon = max(0, min(maxDays, last.difference(today).inDays + 1));
+  final budget = max(_slot, (p.hoursPerDay * 60).round());
+  final perDay = max(1, (budget / _slot).floor());
+  final paperDays = {for (final s in status) _day(s.paper)};
+  bool studyDay(DateTime d) => !p.restDays.contains(d.weekday) && !paperDays.contains(d);
+
+  // Remaining work per subject, in slots.
+  final lessonsLeft = {for (final s in status) for (final u in s.units) u.unit.id: max(0, u.lessons - u.lessonsDone)};
+  final practiceLeft = {for (final s in status) for (final u in s.units) u.unit.id: (u.mastery < .7 ? 1 : 0) + (u.boardRate >= .5 ? 1 : 0)};
+  int workLeft(SubjectStatus s) => s.units.fold(0, (n, u) => n + lessonsLeft[u.unit.id]! + practiceLeft[u.unit.id]!);
+  // Study days before each subject's study leave, from today (counted on the full calendar, not just the shown window).
+  int windowFrom(SubjectStatus s, DateTime d) {
+    final end = _day(s.paper).subtract(const Duration(days: _leaveDays));
+    var n = 0;
+    for (var x = d; x.isBefore(end); x = x.add(const Duration(days: 1))) {
+      if (studyDay(x) && !_inLeave(x, status)) n++;
+    }
+    return n;
+  }
+
+  // Feasibility: can each subject's work fit in its window, given every
+  // earlier subject also needs its share? Earliest-deadline-first check.
+  final shortBy = <String, int>{};
+  final triage = <String>{};
+  {
+    var used = 0;
+    for (final s in status) {
+      final cap = (windowFrom(s, today) * perDay * .8).floor(); // ~20% of slots go to spaced reviews
+      used += workLeft(s);
+      if (used > cap) {
+        shortBy[s.subject.short] = used - cap;
+        triage.add(s.subject.id);
+      }
+    }
+  }
+
+  final credit = {for (final s in status) s.subject.id: 0.0};
+  final reviews = <DateTime, List<UnitStatus>>{};
   final reviewed = <String, int>{};
   final out = <PlanDay>[];
-  for (var d = 0; d < days; d++) {
+
+  for (var d = 0; d < horizon; d++) {
     final date = today.add(Duration(days: d));
     final examToday = status.where((s) => _day(s.paper) == date).toList();
     if (examToday.isNotEmpty) {
@@ -188,77 +258,150 @@ List<PlanDay> buildPlan(Progress p, ContentRepo repo, {int maxDays = 120}) {
       out.add(PlanDay(date, const [], rest: true));
       continue;
     }
-    final open = status.where((s) => s.paper.isAfter(date)).toList();
+    final open = status.where((s) => _day(s.paper).isAfter(date)).toList();
     if (open.isEmpty) break;
-    final next = open.first; // nearest paper
-    final gap = next.paper.difference(date).inDays;
     final tasks = <PlanTask>[];
-    if (gap <= 2) {
-      // Study leave right before a paper: only that subject.
-      tasks.add(PlanTask(TaskKind.paper, next.subject, null, gap == 1 ? 'Timed past paper, then mark it' : 'Timed past paper', 50));
-      tasks.add(PlanTask(TaskKind.lastMinute, next.subject, null, 'Last-minute revision sheet', 20));
-      final weak = [...next.units]..sort((a, b) => b.need.compareTo(a.need));
-      for (final u in weak.take(max(0, perDay - 3))) {
-        tasks.add(PlanTask(TaskKind.board, next.subject, u.unit, 'Board questions: ${u.unit.title}', slot));
-      }
-    } else {
-      // Share slots across open subjects by urgency.
-      final weight = <SubjectStatus, double>{};
-      for (final s in open) {
-        final left = s.units.fold<double>(0, (n, u) => n + u.need) + 1;
-        final dl = max(1, s.paper.difference(date).inDays);
-        weight[s] = left / pow(dl, .7);
-      }
-      final r = Random(date.millisecondsSinceEpoch ~/ 86400000);
-      final picks = <SubjectStatus>[];
-      for (var i = 0; i < perDay; i++) {
-        final tot = weight.values.fold<double>(0, (a, b) => a + b);
-        var x = r.nextDouble() * tot;
-        SubjectStatus pick = open.first;
-        for (final e in weight.entries) {
-          x -= e.value;
-          if (x <= 0) {
-            pick = e.key;
-            break;
-          }
-        }
-        picks.add(pick);
-        weight[pick] = weight[pick]! * .55; // spread the day across subjects
-      }
-      for (final s in picks) {
-        final units = [...s.units]..sort((a, b) => b.need.compareTo(a.need));
-        UnitStatus? learn;
-        for (final u in units) {
-          if ((remainingLessons[u.unit.id] ?? 0) > 0) {
-            learn = u;
-            break;
-          }
-        }
-        if (learn != null) {
-          remainingLessons[learn.unit.id] = remainingLessons[learn.unit.id]! - 1;
-          tasks.add(PlanTask(TaskKind.learn, s.subject, learn.unit, 'Learn: ${learn.unit.title}', slot));
-        } else {
-          final u = units.firstWhere((u) => (reviewed[u.unit.id] ?? 0) == units.map((x) => reviewed[x.unit.id] ?? 0).reduce(min), orElse: () => units.first);
-          reviewed[u.unit.id] = (reviewed[u.unit.id] ?? 0) + 1;
-          tasks.add(PlanTask(u.mastery < .7 ? TaskKind.practice : TaskKind.board, s.subject, u.unit, '${u.mastery < .7 ? 'Practise' : 'Board questions'}: ${u.unit.title}', slot));
-        }
-      }
-      if (date.weekday == DateTime.sunday) tasks.add(PlanTask(TaskKind.revise, open.first.subject, null, 'Weekly review of mistakes', 20));
-      // A timed past paper every Saturday once a subject's lessons are mostly done.
-      if (date.weekday == DateTime.saturday) {
-        final ready = open.where((s) => s.units.every((u) => (remainingLessons[u.unit.id] ?? 0) <= u.lessons ~/ 3)).toList();
-        if (ready.isNotEmpty) {
-          final s = ready[(date.day ~/ 7) % ready.length];
-          tasks.add(PlanTask(TaskKind.paper, s.subject, null, 'Timed past paper: ${s.subject.short}', 60));
-        }
-      }
+    var minutes = 0;
+    bool fits(int m) => minutes + m <= budget;
+    void add(PlanTask t) {
+      tasks.add(t);
+      minutes += t.minutes;
     }
+
+    // Study leave: the nearest paper is within two days.
+    final next = open.first;
+    final gap = _day(next.paper).difference(date).inDays;
+    if (gap <= _leaveDays) {
+      add(PlanTask(TaskKind.paper, next.subject, null, gap == 1 ? 'Timed past paper, then mark it' : 'Timed past paper', min(budget, 60)));
+      final weak = [...next.units]..sort((a, b) => b.need.compareTo(a.need));
+      for (final u in weak) {
+        if (!fits(_slot + 20)) break;
+        add(PlanTask(TaskKind.board, next.subject, u.unit, 'Board questions: ${u.unit.title}', _slot));
+      }
+      if (fits(20) || tasks.length < 2) add(PlanTask(TaskKind.lastMinute, next.subject, null, 'Last-minute revision sheet', 20));
+      out.add(PlanDay(date, _merge(tasks)));
+      continue;
+    }
+
+    // 1. Spaced reviews due today (at most a third of the day), oldest first.
+    final due = (reviews.remove(date) ?? [])..removeWhere((u) => !_day(_paperOf(u, status)).isAfter(date));
+    for (final u in due.take(max(1, perDay ~/ 3))) {
+      if (!fits(_reviewMin)) break;
+      add(PlanTask(TaskKind.revise, u.subject, u.unit, 'Quick review: ${u.unit.title}', _reviewMin));
+    }
+
+    // 2. Fixed weekly blocks, inside the budget.
+    PlanTask? weekly;
+    if (date.weekday == DateTime.saturday) {
+      final ready = open.where((s) => s.units.every((u) => lessonsLeft[u.unit.id]! <= u.lessons ~/ 3)).toList();
+      if (ready.isNotEmpty && budget >= 60) {
+        final s = ready[(date.day ~/ 7) % ready.length];
+        weekly = PlanTask(TaskKind.paper, s.subject, null, 'Timed past paper: ${s.subject.short}', 60);
+      }
+    } else if (date.weekday == DateTime.sunday && budget >= 50) {
+      weekly = PlanTask(TaskKind.revise, open.first.subject, null, 'Weekly review of mistakes', 20);
+    }
+    if (weekly != null) minutes += weekly.minutes;
+
+    // 3. Spread today's remaining slots by credit.
+    final studyOpen = open.where((s) => _day(s.paper).difference(date).inDays > _leaveDays).toList();
+    for (final s in studyOpen) {
+      final w = max(1, windowFrom(s, date));
+      credit[s.subject.id] = credit[s.subject.id]! + workLeft(s) / w;
+    }
+    final learnt = <PlanTask>[], practised = <PlanTask>[];
+    var guard = 0;
+    while (fits(_slot) && studyOpen.isNotEmpty && guard++ < 24) {
+      studyOpen.sort((a, b) {
+        final c = credit[b.subject.id]!.compareTo(credit[a.subject.id]!);
+        return c != 0 ? c : a.paper.compareTo(b.paper);
+      });
+      final s = studyOpen.first;
+      credit[s.subject.id] = credit[s.subject.id]! - 1;
+      final t = _nextTask(s, lessonsLeft, practiceLeft, reviewed, triage.contains(s.subject.id));
+      if (t.kind == TaskKind.learn) {
+        learnt.add(t);
+        final u = s.units.firstWhere((x) => x.unit.id == t.unit!.id);
+        if (lessonsLeft[u.unit.id] == 0) {
+          for (final k in _spacing) {
+            (reviews[date.add(Duration(days: k))] ??= []).add(u);
+          }
+        }
+      } else {
+        practised.add(t);
+      }
+      minutes += t.minutes;
+    }
+    // New learning first while fresh, then practice, then the weekly block.
+    tasks
+      ..addAll(_interleave(learnt))
+      ..addAll(_interleave(practised));
+    if (weekly != null) tasks.add(weekly);
     out.add(PlanDay(date, _merge(tasks)));
+  }
+  return Plan(out, shortBy);
+}
+
+DateTime _paperOf(UnitStatus u, List<SubjectStatus> status) => status.firstWhere((s) => s.subject.id == u.subject.id).paper;
+
+bool _inLeave(DateTime d, List<SubjectStatus> status) {
+  for (final s in status) {
+    final g = _day(s.paper).difference(d).inDays;
+    if (g > 0 && g <= _leaveDays) return true;
+  }
+  return false;
+}
+
+/// The next block for a subject: a lesson from the first unfinished unit
+/// (syllabus order, or most-asked first in triage), else practice on the
+/// weakest unit, else board questions on the least-reviewed unit.
+PlanTask _nextTask(SubjectStatus s, Map<String, int> lessonsLeft, Map<String, int> practiceLeft, Map<String, int> reviewed, bool triage) {
+  final order = [...s.units];
+  if (triage) order.sort((a, b) => (b.boardRate * 2 + b.need).compareTo(a.boardRate * 2 + a.need));
+  for (final u in order) {
+    if (lessonsLeft[u.unit.id]! > 0) {
+      lessonsLeft[u.unit.id] = lessonsLeft[u.unit.id]! - 1;
+      return PlanTask(TaskKind.learn, s.subject, u.unit, 'Learn: ${u.unit.title}', _slot);
+    }
+  }
+  final byNeed = [...s.units]..sort((a, b) => b.need.compareTo(a.need));
+  for (final u in byNeed) {
+    if (practiceLeft[u.unit.id]! > 0) {
+      practiceLeft[u.unit.id] = practiceLeft[u.unit.id]! - 1;
+      final weak = u.mastery < .7;
+      return PlanTask(weak ? TaskKind.practice : TaskKind.board, s.subject, u.unit, '${weak ? 'Practise' : 'Board questions'}: ${u.unit.title}', _slot);
+    }
+  }
+  // Everything done: keep rotating board questions, least-reviewed and weakest first.
+  byNeed.sort((a, b) {
+    final c = (reviewed[a.unit.id] ?? 0).compareTo(reviewed[b.unit.id] ?? 0);
+    return c != 0 ? c : b.need.compareTo(a.need);
+  });
+  final u = byNeed.first;
+  reviewed[u.unit.id] = (reviewed[u.unit.id] ?? 0) + 1;
+  return PlanTask(TaskKind.board, s.subject, u.unit, 'Board questions: ${u.unit.title}', _slot);
+}
+
+/// Avoids two blocks of the same subject back to back when there is a choice,
+/// but keeps blocks of the same unit together so they merge.
+List<PlanTask> _interleave(List<PlanTask> ts) {
+  final groups = <String, List<PlanTask>>{};
+  for (final t in ts) {
+    (groups['${t.subject.id}|${t.unit?.id}'] ??= []).add(t);
+  }
+  final keys = groups.keys.toList();
+  final out = <PlanTask>[];
+  String? lastSubject;
+  while (keys.isNotEmpty) {
+    final i = keys.indexWhere((k) => !k.startsWith('$lastSubject|'));
+    final k = keys.removeAt(i < 0 ? 0 : i);
+    out.addAll(groups[k]!);
+    lastSubject = k.split('|').first;
   }
   return out;
 }
 
-/// Joins back-to-back slots on the same unit into one longer task.
+/// Joins slots on the same unit and kind into one longer task.
 List<PlanTask> _merge(List<PlanTask> tasks) {
   final out = <PlanTask>[];
   final count = <PlanTask, int>{};

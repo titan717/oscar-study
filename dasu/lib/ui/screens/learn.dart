@@ -145,6 +145,7 @@ class _LearnScreenState extends State<LearnScreen> {
   Widget _banner(SubjectMeta meta, UnitPath up) {
     final c = meta.color;
     final lip = DasuColors.darken(c, .12);
+    final on = DasuColors.on(c), onSoft = DasuColors.onSoft(c);
     return Container(
       constraints: const BoxConstraints(minHeight: 84),
       decoration: BoxDecoration(color: c, borderRadius: BorderRadius.circular(16), boxShadow: [BoxShadow(color: lip, offset: const Offset(0, 4))]),
@@ -152,20 +153,20 @@ class _LearnScreenState extends State<LearnScreen> {
       child: Row(children: [
         Expanded(
           child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text('${(up.unit.section ?? meta.name).toUpperCase()}, UNIT ${up.number}', maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.small(Colors.white.withValues(alpha: .85)).copyWith(fontWeight: FontWeight.w900, letterSpacing: .6)),
+            Text('${(up.unit.section ?? meta.name).toUpperCase()}, UNIT ${up.number}', maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.small(onSoft).copyWith(fontWeight: FontWeight.w900, letterSpacing: .6)),
             const SizedBox(height: 2),
-            Text(up.unit.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.h3(Colors.white).copyWith(fontSize: 20)),
+            Text(up.unit.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.h3(on).copyWith(fontSize: 20)),
             if (up.unit.boardNote != null && up.unit.boardRate >= .5)
               Padding(
                 padding: const EdgeInsets.only(top: 3),
                 child: Row(children: [
                   Container(
                     padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
-                    decoration: BoxDecoration(color: Colors.white.withValues(alpha: .22), borderRadius: BorderRadius.circular(6)),
-                    child: Text('BOARD FAVOURITE', style: DasuText.small(Colors.white).copyWith(fontSize: 9.5, fontWeight: FontWeight.w900, letterSpacing: .5)),
+                    decoration: BoxDecoration(color: on.withValues(alpha: .16), borderRadius: BorderRadius.circular(6)),
+                    child: Text('BOARD FAVOURITE', style: DasuText.small(on).copyWith(fontSize: 12, fontWeight: FontWeight.w900, letterSpacing: .5)),
                   ),
                   const SizedBox(width: 6),
-                  Flexible(child: Text(up.unit.boardNote!, maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.small(Colors.white.withValues(alpha: .9)).copyWith(fontSize: 11, fontWeight: FontWeight.w800))),
+                  Flexible(child: Text(up.unit.boardShort!, maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.small(onSoft).copyWith(fontSize: 12, fontWeight: FontWeight.w800))),
                 ]),
               ),
           ]),
@@ -177,9 +178,9 @@ class _LearnScreenState extends State<LearnScreen> {
           child: SizedBox(
             width: 78,
             child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-              const Icon(Icons.menu_book_rounded, color: Colors.white, size: 28),
+              DIcon('node-book', size: 30, tint: on),
               const SizedBox(height: 2),
-              Text('GUIDE', style: DasuText.small(Colors.white).copyWith(fontWeight: FontWeight.w900, fontSize: 11)),
+              Text('GUIDE', style: DasuText.small(on).copyWith(fontWeight: FontWeight.w900, fontSize: 12)),
             ]),
           ),
         ),
@@ -226,7 +227,7 @@ class _LearnScreenState extends State<LearnScreen> {
         key: isActive ? _activeKey : null,
         padding: const EdgeInsets.symmetric(vertical: 8),
         child: SizedBox(
-          height: isActive ? 132 : 96,
+          height: isActive ? 148 : 96,
           width: 440,
           child: Stack(alignment: Alignment.bottomCenter, clipBehavior: Clip.none, children: [
             if (i == mascotAt)
@@ -261,7 +262,7 @@ class _LearnScreenState extends State<LearnScreen> {
     };
     Widget body;
     if (n.kind == NodeKind.chest) {
-      body = SizedBox(width: 84, height: 84, child: Opacity(opacity: locked ? .55 : 1, child: DIcon(done ? 'chest-open' : 'chest', size: 84)));
+      body = SizedBox(width: 84, height: 84, child: Opacity(opacity: locked ? .4 : 1, child: DIcon(done ? 'chest-open' : 'chest', size: 84)));
     } else {
       body = _NodeButton(color: color, lip: lip, size: n.kind == NodeKind.test ? 82 : 74, child: SvgPicture.asset('assets/icons/$icon.svg', width: 38, height: 38, colorFilter: ColorFilter.mode(locked ? pal.mute : Colors.white, BlendMode.srcIn)));
     }
@@ -278,7 +279,7 @@ class _LearnScreenState extends State<LearnScreen> {
       child: MouseRegion(
         cursor: SystemMouseCursors.click,
         child: Column(mainAxisSize: MainAxisSize.min, children: [
-          if (active) _StartTip(color: meta.color, label: n.kind == NodeKind.chest ? 'OPEN' : (p.lessonsDone == 0 ? 'START' : 'START')),
+          if (active) _StartTip(color: meta.color, label: n.kind == NodeKind.chest ? 'OPEN' : (p.lessonsDone == 0 ? 'START HERE' : 'START')),
           if (active)
             _PulseRing(color: meta.color, child: body)
           else
@@ -570,9 +571,9 @@ class GuideScreen extends StatelessWidget {
                 child: Row(children: [
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(unit.title, style: DasuText.h2(Colors.white)),
+                      Text(unit.title, style: DasuText.h2(DasuColors.on(color))),
                       const SizedBox(height: 4),
-                      Text('${unit.lessons.length} lessons · ${unit.allQuestions.length} questions', style: DasuText.body2(Colors.white.withValues(alpha: .9))),
+                      Text('${unit.lessons.length} lessons · ${unit.allQuestions.length} questions', style: DasuText.body2(DasuColors.onSoft(color))),
                     ]),
                   ),
                   const Mascot(pose: 'read', size: 90),
@@ -640,7 +641,7 @@ class TodayCard extends StatelessWidget {
             AnimatedSwitcher(
               duration: const Duration(milliseconds: 300),
               child: safe
-                  ? Container(key: const ValueKey('s'), width: 26, height: 26, decoration: const BoxDecoration(color: DasuColors.green, shape: BoxShape.circle), child: const Icon(Icons.check_rounded, color: Colors.white, size: 18))
+                  ? Container(key: const ValueKey('s'), width: 26, height: 26, decoration: const BoxDecoration(color: DasuColors.green, shape: BoxShape.circle), child: const Glyph('ui-check', color: Colors.white, size: 18))
                   : DIcon(p.streak > 0 ? 'streak' : 'streak-off', key: const ValueKey('n'), size: 26),
             ),
             const SizedBox(width: 10),
@@ -661,24 +662,33 @@ class TodayCard extends StatelessWidget {
 
   Widget _choice(BuildContext context, String icon, String title, String sub, Color c, Future<void> Function()? onTap) {
     final pal = Dasu.of(context);
-    return Opacity(
-      opacity: onTap == null ? .5 : 1,
+    final locked = onTap == null;
+    // A locked tile is neutral grey with a lock, never a pale version of its colour (that reads as an error).
+    return Semantics(
+      button: !locked,
+      label: '$title. $sub${locked ? '. Locked' : ''}',
+      excludeSemantics: true,
       child: InkWell(
         borderRadius: BorderRadius.circular(14),
-        onTap: onTap == null
+        onTap: locked
             ? null
             : () {
                 Sfx.play('tap');
                 onTap();
               },
         child: Container(
+          constraints: const BoxConstraints(minHeight: 84),
           padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 6),
-          decoration: BoxDecoration(color: c.withValues(alpha: pal.dark ? .16 : .08), borderRadius: BorderRadius.circular(14), border: Border.all(color: c.withValues(alpha: .4), width: 2)),
+          decoration: BoxDecoration(
+            color: locked ? pal.raised : c.withValues(alpha: pal.dark ? .16 : .08),
+            borderRadius: BorderRadius.circular(14),
+            border: Border.all(color: locked ? pal.line : c.withValues(alpha: .4), width: 2),
+          ),
           child: Column(children: [
-            DIcon(icon, size: 30),
-            const SizedBox(height: 4),
-            Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.small(pal.ink).copyWith(fontWeight: FontWeight.w900)),
-            Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.small(pal.soft).copyWith(fontSize: 11)),
+            locked ? DIcon('lock', size: 26, tint: pal.mute) : DIcon(icon, size: 30),
+            SizedBox(height: locked ? 8 : 4),
+            Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.small(locked ? pal.soft : pal.ink).copyWith(fontWeight: FontWeight.w900)),
+            Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.small(pal.soft).copyWith(fontSize: 12)),
           ]),
         ),
       ),

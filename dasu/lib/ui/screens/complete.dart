@@ -201,7 +201,7 @@ class _CompleteScreenState extends State<CompleteScreen> {
                     height: 30,
                     decoration: BoxDecoration(shape: BoxShape.circle, color: on ? DasuColors.streak : (frozen ? DasuColors.brand : pal.line)),
                     alignment: Alignment.center,
-                    child: on ? const Icon(Icons.check_rounded, color: Colors.white, size: 20) : (frozen ? const DIcon('freeze', size: 18) : null),
+                    child: on ? const Glyph('ui-check', color: Colors.white, size: 20) : (frozen ? const DIcon('freeze', size: 18) : null),
                   ),
                 ]);
               }),

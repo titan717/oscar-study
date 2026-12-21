@@ -1,0 +1,1 @@
+Moment equals force, times perpendicular distance. <short pause> Force in newtons. Distance in metres. <short pause> So a moment is measured in newton metres.

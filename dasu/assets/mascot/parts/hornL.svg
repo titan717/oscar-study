@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -26 224 224" width="224" height="224"><defs>
+<radialGradient id="dfur" cx=".36" cy=".26" r=".9"><stop offset="0" stop-color="#8DD4FF"/><stop offset=".45" stop-color="#45ADF2"/><stop offset="1" stop-color="#2387D8"/></radialGradient>
+<radialGradient id="dfurB" cx=".4" cy=".2" r=".95"><stop offset="0" stop-color="#45ADF2"/><stop offset=".7" stop-color="#2387D8"/><stop offset="1" stop-color="#1A63AE"/></radialGradient>
+<radialGradient id="dbelly" cx=".45" cy=".35" r=".7"><stop offset="0" stop-color="#E4F5FF"/><stop offset=".7" stop-color="#BFE7FF"/><stop offset="1" stop-color="#93D2F7"/></radialGradient>
+<linearGradient id="dhorn" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#E3D2AC"/><stop offset=".55" stop-color="#FBF3DF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+<radialGradient id="dwhite" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".8" stop-color="#F6F9FF"/><stop offset="1" stop-color="#DCE6F5"/></radialGradient>
+<radialGradient id="diris" cx=".4" cy=".3" r=".75"><stop offset="0" stop-color="#3D5BA8"/><stop offset=".6" stop-color="#23315C"/><stop offset="1" stop-color="#121A36"/></radialGradient>
+<linearGradient id="dgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE48A"/><stop offset="1" stop-color="#E89F00"/></linearGradient>
+<linearGradient id="dgreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#89E219"/><stop offset="1" stop-color="#3E9A00"/></linearGradient>
+<linearGradient id="dfire" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF5A2B"/><stop offset=".6" stop-color="#FFB020"/><stop offset="1" stop-color="#FFE66B"/></linearGradient>
+</defs><g><defs><clipPath id="dhornL"><path d="M77 56 C75 42 62 30 50 23 C43 19 34 17 33 22 C34 32 39 40 41 48 L42 56 Z"/></clipPath></defs>
+<path d="M77 56 C75 42 62 30 50 23 C43 19 34 17 33 22 C34 32 39 40 41 48 L42 56 Z" fill="url(#dhorn)"/>
+<g clip-path="url(#dhornL)">
+<path d="M78 46 Q58 41 38 44 M68 35 Q54 31 38 34 M56 26 Q48 23 36 26" stroke="#C7B184" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M68 52 Q64 38 50 28" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+</g>
+<path d="M77 56 C75 42 62 30 50 23 C43 19 34 17 33 22 C34 32 39 40 41 48 L42 56 Z" fill="none" stroke="#1D2A4D" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/></g></svg>

@@ -1,0 +1,13 @@
+id,scene,text
+r01,door,"Try to open a heavy door by pushing right next to its hinges. It barely moves. Now push at the handle, with exactly the same effort. It swings open."
+r02,door,"Same force. A very different result. That difference has a name in physics, and it turns up in almost every board paper."
+r03,title,"The turning effect of a force."
+r04,pivot,"Whenever something can rotate about a fixed point, called the pivot, or fulcrum, a force does more than push. It turns."
+r05,define,"We measure that turning effect as the moment of a force: the force, multiplied by the perpendicular distance from the pivot to the line along which the force acts."
+r06,formula,"Moment equals force times perpendicular distance. Force in newtons, distance in metres. So a moment is measured in newton metres."
+r07,archimedes,"More than two thousand years ago, Archimedes is said to have boasted: give me a place to stand, and I will move the Earth. He understood this idea. A small force, far enough from the pivot, can turn something enormous."
+r08,angle,"But notice the word perpendicular. Push the door at a slant, and only the part of your push at right angles to the door does any turning. Push straight towards the hinge, and the moment is zero, however hard you push."
+r09,direction,"Moments also have a direction. A force can turn things clockwise, or anticlockwise. In your answers, take anticlockwise moments as positive, and clockwise moments as negative."
+r10,spanner,"Here is a typical board question. A spanner is twenty centimetres long. You pull its end with a force of fifty newtons, at right angles. What is the moment? First, convert. Twenty centimetres is zero point two metres. Then multiply. Fifty, times zero point two, gives ten newton metres."
+r11,seesaw,"And when two moments act together, like two children on a seesaw, it balances only when the anticlockwise moment equals the clockwise moment. That is the principle of moments, and we will meet it again soon."
+r12,close,"So, remember three things. Moment is force times perpendicular distance. Its unit is the newton metre. And the farther from the pivot you push, the easier it turns."

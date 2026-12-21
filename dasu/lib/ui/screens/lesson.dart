@@ -341,7 +341,8 @@ class _LessonScreenState extends State<LessonScreen> {
   @override
   Widget build(BuildContext context) {
     final pal = Dasu.of(context);
-    final progress = total == 0 ? 0.0 : (doneCount / total).clamp(0.0, 1.0);
+    // Seeded by one step so the bar reads as progress from the first question.
+    final progress = total == 0 ? 0.0 : ((doneCount + 1) / (total + 1)).clamp(0.0, 1.0);
     return Focus(
       focusNode: _focus,
       autofocus: true,
@@ -355,7 +356,7 @@ class _LessonScreenState extends State<LessonScreen> {
               child: Padding(
                 padding: const EdgeInsets.fromLTRB(8, 10, 16, 6),
                 child: Row(children: [
-                  IconButton(onPressed: _quit, icon: Icon(Icons.close_rounded, color: pal.mute, size: 30), tooltip: 'Quit'),
+                  IconButton(onPressed: _quit, icon: Glyph('ui-close', color: pal.mute, size: 30), tooltip: 'Quit'),
                   const SizedBox(width: 6),
                   Expanded(
                     child: Stack(clipBehavior: Clip.none, children: [
@@ -388,6 +389,8 @@ class _LessonScreenState extends State<LessonScreen> {
             Expanded(
               child: AnimatedSwitcher(
                 duration: const Duration(milliseconds: 260),
+                // Top-aligned so short questions sit under the progress bar like concept cards.
+                layoutBuilder: (cur, prev) => Stack(alignment: Alignment.topCenter, children: [...prev, ?cur]),
                 transitionBuilder: (c, a) => FadeTransition(opacity: a, child: SlideTransition(position: Tween(begin: const Offset(.06, 0), end: Offset.zero).animate(a), child: c)),
                 child: KeyedSubtree(
                   key: ValueKey(index),
@@ -436,6 +439,12 @@ class _LessonScreenState extends State<LessonScreen> {
     return lines[seed.hashCode.abs() % lines.length];
   }
 
+  /// A stem that trails off ("The SI unit of moment is") gets a blank so it reads as a question.
+  String _stem(Question q) => q.type == 'mcq' && !RegExp(r'[?.:!)\]_]\s*$').hasMatch(q.q) ? '${q.q} ___' : q.q;
+
+  /// Number badges hint at keyboard shortcuts, so they only show on desktop.
+  bool get _keys => const {TargetPlatform.linux, TargetPlatform.macOS, TargetPlatform.windows}.contains(Theme.of(context).platform);
+
   // ---------------------------------------------------------------- Questions
   String _prompt(Question q) => switch (q.type) {
         'mcq' => 'Select the correct answer',
@@ -457,15 +466,18 @@ class _LessonScreenState extends State<LessonScreen> {
           child: Row(children: [const DIcon('target', size: 20), const SizedBox(width: 6), Text('PREVIOUS MISTAKE', style: DasuText.small(DasuColors.streak).copyWith(fontWeight: FontWeight.w900, letterSpacing: .8))]),
         ),
       if (q.board && !step.review) _BoardRibbon(note: ContentRepo.instance.loadedUnit(q.unit)?.boardNote),
-      Text(_prompt(q), style: DasuText.h2(pal.ink)),
-      const SizedBox(height: 16),
-      if (q.type != 'match' && q.type != 'fill')
-        Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Padding(padding: const EdgeInsets.only(top: 4), child: Mascot(pose: phase == _Phase.correct ? 'happy' : phase == _Phase.wrong ? 'sad' : 'think', size: 84)),
-          const SizedBox(width: 6),
-          Expanded(child: Bubble(q.q)),
-        ]),
-      if (q.type == 'match') Text(q.q, style: DasuText.body1(pal.soft)),
+      // The question is the headline; the instruction is a quiet label above it.
+      Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(_prompt(q).toUpperCase(), style: DasuText.small(pal.soft).copyWith(fontWeight: FontWeight.w900, letterSpacing: .8)),
+            const SizedBox(height: 6),
+            if (q.type != 'fill') Text(_stem(q), style: q.q.length > 140 ? DasuText.h3(pal.ink) : DasuText.h2(pal.ink).copyWith(fontSize: 22, height: 1.25)),
+          ]),
+        ),
+        const SizedBox(width: 10),
+        Mascot(pose: phase == _Phase.correct ? 'happy' : phase == _Phase.wrong ? 'sad' : 'think', size: 72),
+      ]),
       const SizedBox(height: 20),
       switch (q.type) {
         'mcq' => _mcq(q, locked),
@@ -514,14 +526,14 @@ class _LessonScreenState extends State<LessonScreen> {
                   width: 30,
                   height: 30,
                   alignment: Alignment.center,
-                  decoration: BoxDecoration(borderRadius: BorderRadius.circular(8), color: done ? c : null, border: Border.all(color: c, width: 2)),
+                  decoration: BoxDecoration(shape: BoxShape.circle, color: done ? c : null, border: Border.all(color: c, width: 2)), // round: one answer
                   child: done
-                      ? Icon(bank[i] == q.answer ? Icons.check_rounded : Icons.close_rounded, size: 20, color: Colors.white)
-                      : Text('${i + 1}', style: DasuText.small(c == pal.line ? pal.soft : c)),
+                      ? Glyph(bank[i] == q.answer ? 'ui-check' : 'ui-close', size: 20, color: Colors.white)
+                      : (_keys ? Text('${i + 1}', style: DasuText.small(c == pal.line ? pal.soft : c)) : null),
                 );
               }),
               const SizedBox(width: 14),
-              Expanded(child: Text(bank[i], style: DasuText.body1(choice == bank[i] && phase == _Phase.answering ? DasuColors.brandDark : bank[i] == q.answer && phase != _Phase.answering ? (pal.dark ? DasuColors.green : DasuColors.greenDark) : pal.ink))),
+              Expanded(child: Text(bank[i], style: DasuText.body1(choice == bank[i] && phase == _Phase.answering ? DasuColors.brandText : bank[i] == q.answer && phase != _Phase.answering ? (pal.dark ? DasuColors.green : DasuColors.brandText) : pal.ink))),
             ]),
           ),
         ),
@@ -716,7 +728,7 @@ class _LessonScreenState extends State<LessonScreen> {
                       }
                       _tryMatch();
                     }),
-            child: SizedBox(width: double.infinity, child: Text(text, textAlign: TextAlign.center, style: DasuText.body2(sel ? DasuColors.brandDark : pal.ink))),
+            child: SizedBox(width: double.infinity, child: Text(text, textAlign: TextAlign.center, style: DasuText.body2(sel ? DasuColors.brandText : pal.ink))),
           ),
         ),
       );

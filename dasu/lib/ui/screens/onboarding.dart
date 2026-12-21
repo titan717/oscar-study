@@ -1,3 +1,6 @@
+import 'dart:math';
+
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../data/content.dart';
@@ -103,7 +106,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
             child: Constrained(
               max: 720,
               child: Row(children: [
-                IconButton(onPressed: () => setState(() => step--), icon: Icon(Icons.arrow_back_rounded, color: pal.mute, size: 28)),
+                IconButton(onPressed: () => setState(() => step--), icon: Glyph('ui-back', color: pal.mute, size: 28)),
                 const SizedBox(width: 6),
                 Expanded(child: DasuProgressBar(value: step / (steps - 1))),
               ]),
@@ -152,11 +155,11 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                 const Spacer(),
                 const PopIn(child: Mascot(pose: 'wave', size: 200)),
                 const SizedBox(height: 18),
-                Text('dasu', style: DasuText.h1(DasuColors.fur).copyWith(fontSize: 52, letterSpacing: -1)),
+                SvgPicture.asset('assets/brand/wordmark-compact.svg', height: 58, semanticsLabel: 'dasu'),
                 const SizedBox(height: 8),
                 Text('The fun way to ace ICSE Class 10.', style: DasuText.h3(pal.soft), textAlign: TextAlign.center),
                 const SizedBox(height: 6),
-                Text('Bite-sized lessons, every subject, official papers and Oscar the AI tutor.', style: DasuText.body2(pal.mute), textAlign: TextAlign.center),
+                Text('Bite-sized lessons, every subject, official papers and Dasu as your AI tutor.', style: DasuText.body2(pal.mute), textAlign: TextAlign.center),
                 const Spacer(),
                 ChunkyButton(label: 'GET STARTED', onTap: () => setState(() => step = 1)),
                 const SizedBox(height: 12),
@@ -180,7 +183,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
           if (icon != null) ...[DIcon(icon, size: 34), const SizedBox(width: 14)],
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(label, style: DasuText.body1(on ? DasuColors.brandDark : pal.ink).copyWith(fontWeight: FontWeight.w800)),
+              Text(label, style: DasuText.body1(on ? DasuColors.brandText : pal.ink).copyWith(fontWeight: FontWeight.w800)),
               if (sub != null) Text(sub, style: DasuText.small(pal.soft)),
             ]),
           ),
@@ -224,10 +227,14 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       case 3:
         final subs = ContentRepo.instance.subjects;
         return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Wrap(spacing: 10, runSpacing: 10, children: [
+          LayoutBuilder(builder: (context, box) {
+            // Two columns on phones, more on wider screens.
+            final cols = max(2, (box.maxWidth / 170).floor());
+            final tile = (box.maxWidth - 10 * (cols - 1)) / cols;
+            return Wrap(spacing: 10, runSpacing: 10, children: [
             for (final s in subs)
               SizedBox(
-                width: 158,
+                width: tile,
                 child: TileCard(
                   selected: subjects.contains(s.id),
                   onTap: () => setState(() => subjects.contains(s.id) ? subjects.remove(s.id) : subjects.add(s.id)),
@@ -239,7 +246,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   ]),
                 ),
               ),
-          ]),
+          ]);
+          }),
           const SizedBox(height: 10),
           Text('You can change this any time in your profile.', style: DasuText.small(pal.soft)),
         ]);

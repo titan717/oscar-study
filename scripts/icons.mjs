@@ -97,8 +97,8 @@ icons["subj-geography"] = tile("#22D3EE", "#0891B2", `<circle cx="32" cy="30" r=
 icons["subj-english"] = tile("#F472B6", "#DB2777", `<path d="M14 46 L40 14 C42 12 46 12 48 14 C50 16 50 20 48 22 L22 54 L12 56 Z" fill="#fff"/><path d="M40 14 L48 22" stroke="#DB2777" stroke-width="3"/><path d="M14 46 L22 54" stroke="#DB2777" stroke-width="2.5"/><path d="M36 50 H52" stroke="#FFD23F" stroke-width="4" stroke-linecap="round"/>`);
 icons["subj-literature"] = tile("#F87171", "#DC2626", `<path d="M10 14 C10 12 12 10 14 10 H30 C32 10 34 12 34 14 V30 C34 40 28 46 22 46 C16 46 10 40 10 30 Z" fill="#fff"/><circle cx="17" cy="22" r="2.6" fill="#DC2626"/><circle cx="27" cy="22" r="2.6" fill="#DC2626"/><path d="M16 32 Q22 38 28 32" stroke="#DC2626" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M30 22 C30 20 32 18 34 18 H50 C52 18 54 20 54 22 V38 C54 48 48 54 42 54 C36 54 30 48 30 38 Z" fill="#FFD23F"/><circle cx="37" cy="30" r="2.6" fill="#92400E"/><circle cx="47" cy="30" r="2.6" fill="#92400E"/><path d="M36 44 Q42 38 48 44" stroke="#92400E" stroke-width="3" fill="none" stroke-linecap="round"/>`);
 icons["subj-computer"] = tile("#64748B", "#334155", `<rect x="10" y="12" width="44" height="30" rx="4" fill="#0F172A"/><path d="M20 22 L15 27 L20 32 M44 22 L49 27 L44 32" stroke="#5EEAD4" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M35 19 L29 35" stroke="#FFD23F" stroke-width="3.5" stroke-linecap="round"/><path d="M6 46 H58 L54 52 H10 Z" fill="#CBD5E1"/>`);
-icons["subj-economics"] = tile("#2DD4BF", "#0D9488", `<path d="M12 50 H54" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><rect x="14" y="34" width="8" height="14" rx="2" fill="#fff"/><rect x="27" y="26" width="8" height="22" rx="2" fill="#fff"/><rect x="40" y="16" width="8" height="32" rx="2" fill="#FFD23F"/><path d="M14 26 L28 16 L36 20 L50 8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`);
-icons["subj-commerce"] = tile("#818CF8", "#4F46E5", `<rect x="8" y="20" width="48" height="32" rx="6" fill="#fff"/><path d="M24 20 V14 C24 12 26 10 28 10 H36 C38 10 40 12 40 14 V20" stroke="#fff" stroke-width="4" fill="none"/><rect x="8" y="30" width="48" height="5" fill="#C7D2FE"/><rect x="28" y="28" width="8" height="9" rx="2" fill="#FFD23F"/>`);
+icons["subj-economics"] = tile("#FFD84D", "#E0A800", `<path d="M12 50 H54" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><rect x="14" y="34" width="8" height="14" rx="2" fill="#fff"/><rect x="27" y="26" width="8" height="22" rx="2" fill="#fff"/><rect x="40" y="16" width="8" height="32" rx="2" fill="#B45309"/><path d="M14 26 L28 16 L36 20 L50 8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`);
+icons["subj-commerce"] = tile("#FFB547", "#FF9600", `<rect x="8" y="20" width="48" height="32" rx="6" fill="#fff"/><path d="M24 20 V14 C24 12 26 10 28 10 H36 C38 10 40 12 40 14 V20" stroke="#fff" stroke-width="4" fill="none"/><rect x="8" y="30" width="48" height="5" fill="#FED7AA"/><rect x="28" y="28" width="8" height="9" rx="2" fill="#C2410C"/>`);
 icons["subj-hindi"] = tile("#FACC15", "#CA8A04", `<path d="M44 8 C30 14 22 28 20 46 L24 46 C28 32 36 20 48 12 Z" fill="#fff"/><path d="M44 8 C46 18 40 30 26 40" stroke="#0D9488" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="40" cy="18" r="4" fill="#2563EB"/><circle cx="40" cy="18" r="2" fill="#14B8A6"/><path d="M14 48 H34 L32 56 H16 Z" fill="#1E293B"/><path d="M20 46 L18 50" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>`);
 
 // ---------- Navigation (two-tone, they tint with the theme) ----------
@@ -118,6 +118,28 @@ icons["node-trophy"] = nav(`<path d="M16 8 H48 V22 C48 32 41 38 32 38 C23 38 16 
 icons["node-check"] = nav(`<path d="M12 34 L26 48 L52 18" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`);
 icons["node-paper"] = nav(`<path d="M14 6 H40 L52 18 V58 H14 Z" fill="#fff"/><path d="M40 6 V18 H52" fill="#E5E5E5"/><path d="M22 28 H44 M22 36 H44 M22 44 H36" stroke="#AFAFAF" stroke-width="3.5" stroke-linecap="round"/>`);
 icons["node-flash"] = nav(`<rect x="10" y="14" width="34" height="42" rx="5" fill="#fff" opacity=".6" transform="rotate(-10 27 35)"/><rect x="20" y="8" width="34" height="42" rx="5" fill="#fff"/><path d="M30 22 H44 M30 30 H44 M30 38 H38" stroke="#AFAFAF" stroke-width="3.5" stroke-linecap="round"/>`);
+
+// ---------- UI glyphs: one weight (6.5 on 64), round caps, white so the app tints them ----------
+const ui = (body) => svg([], `<g fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">${body}</g>`);
+icons["ui-close"] = ui(`<path d="M18 18 L46 46 M46 18 L18 46"/>`);
+icons["ui-check"] = ui(`<path d="M14 33 L27 46 L50 20"/>`);
+icons["ui-back"] = ui(`<path d="M50 32 H16 M30 16 L14 32 L30 48"/>`);
+icons["ui-up"] = ui(`<path d="M32 52 V14 M16 30 L32 14 L48 30"/>`);
+icons["ui-down"] = ui(`<path d="M32 12 V50 M16 34 L32 50 L48 34"/>`);
+icons["ui-chevron"] = ui(`<path d="M24 14 L42 32 L24 50"/>`);
+icons["ui-external"] = ui(`<path d="M28 14 H16 C14 14 12 16 12 18 V48 C12 50 14 52 16 52 H46 C48 52 50 50 50 48 V36 M36 12 H52 V28 M52 12 L30 34"/>`);
+icons["ui-download"] = ui(`<path d="M32 10 V40 M18 28 L32 42 L46 28 M12 52 H52"/>`);
+icons["ui-saved"] = svg([], `<circle cx="32" cy="32" r="26" fill="#fff"/><path d="M20 33 L29 42 L45 23" stroke="#000" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>`).replace('<circle', '<mask id="m"><rect width="64" height="64" fill="#fff"/><path d="M20 33 L29 42 L45 23" stroke="#000" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></mask><circle mask="url(#m)"');
+icons["ui-refresh"] = ui(`<path d="M50 30 A18 18 0 1 0 44 46 M50 14 V30 H34"/>`);
+icons["ui-edit"] = ui(`<path d="M14 50 L16 40 L42 14 L50 22 L24 48 Z M36 20 L44 28"/>`);
+icons["ui-add"] = ui(`<circle cx="32" cy="32" r="22"/><path d="M32 22 V42 M22 32 H42"/>`);
+icons["ui-copy"] = ui(`<rect x="22" y="22" width="30" height="30" rx="5"/><path d="M14 40 V16 C14 14 16 12 18 12 H40"/>`);
+icons["ui-photo"] = ui(`<rect x="10" y="14" width="44" height="36" rx="6"/><path d="M12 44 L26 30 L38 42 L44 36 L52 44"/><circle cx="42" cy="25" r="3"/>`);
+icons["ui-new-chat"] = ui(`<path d="M10 16 C10 13 12 11 15 11 H49 C52 11 54 13 54 16 V40 C54 43 52 45 49 45 H26 L14 55 V45 C12 45 10 43 10 40 Z M32 20 V36 M24 28 H40"/>`);
+icons["ui-play"] = svg([], `<path d="M22 12 L52 32 L22 52 Z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>`);
+icons["ui-pause"] = svg([], `<rect x="16" y="12" width="11" height="40" rx="3" fill="#fff"/><rect x="37" y="12" width="11" height="40" rx="3" fill="#fff"/>`);
+icons["ui-video"] = svg([], `<rect x="6" y="12" width="52" height="40" rx="9" fill="#fff"/><path d="M27 23 L42 32 L27 41 Z" fill="#000" opacity=".0"/>`).replace('<rect x="6"', '<mask id="v"><rect width="64" height="64" fill="#fff"/><path d="M27 22 L43 32 L27 42 Z" fill="#000" stroke="#000" stroke-width="3" stroke-linejoin="round"/></mask><rect mask="url(#v)" x="6"');
+icons["ui-captions"] = ui(`<rect x="8" y="14" width="48" height="36" rx="7"/><path d="M28 27 C26 25 20 25 19 30 C18 36 25 39 28 36 M45 27 C43 25 37 25 36 30 C35 36 42 39 45 36"/>`);
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   for (const dir of ["dasu/assets/icons", "public/icons"]) {

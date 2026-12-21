@@ -10,6 +10,20 @@ import '../../theme.dart';
 export 'mascot.dart';
 
 /// Detailed vector icon from assets/icons.
+/// A one-colour UI glyph from the Dasu set (assets/icons/ui-*.svg), sized and
+/// tinted like a Material [Icon] so it drops in anywhere one would.
+class Glyph extends StatelessWidget {
+  final String name;
+  final double? size;
+  final Color? color;
+  const Glyph(this.name, {super.key, this.size, this.color});
+  @override
+  Widget build(BuildContext context) {
+    final t = IconTheme.of(context);
+    return DIcon(name, size: size ?? t.size ?? 24, tint: color ?? t.color ?? Dasu.of(context).soft);
+  }
+}
+
 class DIcon extends StatelessWidget {
   final String name;
   final double size;
@@ -38,6 +52,8 @@ class ChunkyButton extends StatefulWidget {
   final bool expand;
   final double radius;
   final String? sound;
+  /// Spoken name for icon-only buttons (empty [label]).
+  final String? semanticLabel;
   const ChunkyButton({
     super.key,
     required this.label,
@@ -51,11 +67,12 @@ class ChunkyButton extends StatefulWidget {
     this.expand = true,
     this.radius = 16,
     this.sound = 'tap',
+    this.semanticLabel,
   });
-  const ChunkyButton.outline({super.key, required this.label, this.onTap, this.leading, this.height = 52, this.expand = true, this.radius = 16, this.sound = 'tap'})
+  const ChunkyButton.outline({super.key, required this.label, this.onTap, this.leading, this.height = 52, this.expand = true, this.radius = 16, this.sound = 'tap', this.semanticLabel})
       : color = Colors.transparent,
         lip = null,
-        textColor = DasuColors.brand,
+        textColor = DasuColors.brandText,
         outline = true;
   @override
   State<ChunkyButton> createState() => _ChunkyButtonState();
@@ -67,19 +84,28 @@ class _ChunkyButtonState extends State<ChunkyButton> {
   Widget build(BuildContext context) {
     final p = Dasu.of(context);
     final enabled = widget.onTap != null;
-    final face = !enabled ? p.locked : (widget.outline ? p.card : widget.color);
-    final lip = !enabled ? p.lockedLip : (widget.outline ? p.line : (widget.lip ?? DasuColors.darken(widget.color, .12)));
+    // White labels need 3:1 at the button's large bold size, so bright fills are deepened a little.
+    final fill = widget.textColor == Colors.white ? DasuColors.deep(widget.color, 3) : widget.color;
+    final face = !enabled ? p.locked : (widget.outline ? p.card : fill);
+    final lip = !enabled ? p.lockedLip : (widget.outline ? p.line : (widget.lip ?? DasuColors.darken(fill, .12)));
     final text = !enabled ? p.soft : (widget.outline ? (widget.textColor) : widget.textColor);
     const depth = 4.0;
     final child = Row(
       mainAxisSize: widget.expand ? MainAxisSize.max : MainAxisSize.min,
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
-        if (widget.leading != null) ...[widget.leading!, const SizedBox(width: 10)],
-        Flexible(child: Text(widget.label.toUpperCase(), textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis, style: DasuText.button(text))),
+        if (widget.leading != null) widget.leading!,
+        if (widget.leading != null && widget.label.isNotEmpty) const SizedBox(width: 10),
+        if (widget.label.isNotEmpty) Flexible(child: Text(widget.label.toUpperCase(), textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis, style: DasuText.button(text).copyWith(fontSize: 19, letterSpacing: .5))),
       ],
     );
-    return MouseRegion(
+    return Pressable(
+      label: widget.semanticLabel ?? widget.label,
+      onTap: enabled ? () {
+        if (widget.sound != null) Sfx.play(widget.sound!);
+        widget.onTap!();
+      } : null,
+      child: MouseRegion(
       cursor: enabled ? SystemMouseCursors.click : SystemMouseCursors.basic,
       child: GestureDetector(
         onTapDown: enabled ? (_) => setState(() => _down = true) : null,
@@ -97,24 +123,69 @@ class _ChunkyButtonState extends State<ChunkyButton> {
           width: widget.expand ? double.infinity : null,
           child: Stack(children: [
             Positioned.fill(top: depth, child: DecoratedBox(decoration: BoxDecoration(color: lip, borderRadius: BorderRadius.circular(widget.radius)))),
-            AnimatedPositioned(
+            // The face is the sizing child, so a non-expanded button hugs its label.
+            AnimatedPadding(
               duration: const Duration(milliseconds: 60),
-              left: 0,
-              right: 0,
-              top: _down ? depth : 0,
-              height: widget.height,
+              padding: EdgeInsets.only(top: _down ? depth : 0, bottom: _down ? 0 : depth),
               child: Container(
-                padding: const EdgeInsets.symmetric(horizontal: 18),
-                alignment: Alignment.center,
+                height: widget.height,
+                width: widget.expand ? double.infinity : null,
+                padding: EdgeInsets.symmetric(horizontal: widget.label.isEmpty ? 0 : 18),
+                alignment: widget.expand ? Alignment.center : null,
                 decoration: BoxDecoration(
                   color: face,
                   borderRadius: BorderRadius.circular(widget.radius),
                   border: widget.outline ? Border.all(color: p.line, width: 2) : null,
                 ),
-                child: child,
+                child: widget.expand ? child : Center(widthFactor: 1, child: child),
               ),
             ),
           ]),
+        ),
+      ),
+    ));
+  }
+}
+
+/// Accessibility shell for Dasu's custom tappables: a button in the semantics
+/// tree, focusable with Tab, activated with Enter or Space, with a visible
+/// focus ring.
+class Pressable extends StatefulWidget {
+  final Widget child;
+  final VoidCallback? onTap;
+  final String? label;
+  final bool selected;
+  const Pressable({super.key, required this.child, this.onTap, this.label, this.selected = false});
+  @override
+  State<Pressable> createState() => _PressableState();
+}
+
+class _PressableState extends State<Pressable> {
+  bool _focus = false;
+  @override
+  Widget build(BuildContext context) {
+    final enabled = widget.onTap != null;
+    return Semantics(
+      button: true,
+      enabled: enabled,
+      selected: widget.selected,
+      label: widget.label,
+      excludeSemantics: widget.label != null,
+      child: FocusableActionDetector(
+        enabled: enabled,
+        onShowFocusHighlight: (v) => setState(() => _focus = v),
+        actions: {ActivateIntent: CallbackAction<ActivateIntent>(onInvoke: (_) {
+          Sfx.haptic();
+          widget.onTap?.call();
+          return null;
+        })},
+        child: DecoratedBox(
+          position: DecorationPosition.foreground,
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(18),
+            border: _focus ? Border.all(color: DasuColors.fur, width: 3) : null,
+          ),
+          child: widget.child,
         ),
       ),
     );
@@ -143,7 +214,13 @@ class _TileCardState extends State<TileCard> {
     final border = widget.border ?? (widget.selected ? DasuColors.brand : p.line);
     final fill = widget.fill ?? (widget.selected ? (p.dark ? DasuColors.brandNight : DasuColors.brandLight) : p.card);
     const depth = 3.0;
-    return MouseRegion(
+    return Pressable(
+      selected: widget.selected,
+      onTap: widget.onTap == null ? null : () {
+        Sfx.play('tap');
+        widget.onTap!();
+      },
+      child: MouseRegion(
       cursor: widget.onTap != null ? SystemMouseCursors.click : SystemMouseCursors.basic,
       child: GestureDetector(
         onTapDown: widget.onTap != null ? (_) => setState(() => _down = true) : null,
@@ -169,7 +246,7 @@ class _TileCardState extends State<TileCard> {
           child: widget.child,
         ),
       ),
-    );
+    ));
   }
 }
 
@@ -264,20 +341,26 @@ class StatChip extends StatelessWidget {
   final String value;
   final Color color;
   final VoidCallback? onTap;
-  const StatChip(this.icon, this.value, this.color, {super.key, this.onTap});
+  final String? label;
+  const StatChip(this.icon, this.value, this.color, {super.key, this.onTap, this.label});
   @override
   Widget build(BuildContext context) {
-    return MouseRegion(
-      cursor: onTap != null ? SystemMouseCursors.click : SystemMouseCursors.basic,
-      child: GestureDetector(
+    return Semantics(
+      button: onTap != null,
+      label: label ?? value,
+      child: InkResponse(
         onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 6),
-          child: Row(mainAxisSize: MainAxisSize.min, children: [
-            DIcon(icon, size: 26),
-            const SizedBox(width: 6),
-            Text(value, style: DasuText.stat(color)),
-          ]),
+        radius: 28,
+        // 48 px minimum touch target.
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 48, minWidth: 48),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 6),
+            child: Row(mainAxisSize: MainAxisSize.min, children: [
+              DIcon(icon, size: 26),
+              if (value.isNotEmpty) ...[const SizedBox(width: 5), Text(value, style: DasuText.stat(color))],
+            ]),
+          ),
         ),
       ),
     );
@@ -394,6 +477,12 @@ class _ConfettiState extends State<Confetti> with SingleTickerProviderStateMixin
           6 + r.nextDouble() * 7, colors[r.nextInt(colors.length)], r.nextInt(3)));
     }
     if (widget.play) _c.forward();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (MediaQuery.maybeOf(context)?.disableAnimations ?? false) _c.stop();
   }
 
   @override

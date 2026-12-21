@@ -94,6 +94,8 @@ class Unit {
   Unit(this.id, this.title, this.section, this.lessons, this.bank, {this.board = const [], this.boardYears = const [], this.boardOf = 0});
   List<Question> get allQuestions => [for (final l in lessons) ...l.questions, ...board, ...bank];
   double get boardRate => boardOf == 0 ? 0 : boardYears.length / boardOf;
+  /// Short form for tight spaces such as the unit banner.
+  String? get boardShort => boardOf == 0 || boardYears.isEmpty ? null : '${boardYears.length}/$boardOf papers';
   String? get boardNote => boardOf == 0 || boardYears.isEmpty ? null : 'Asked in ${boardYears.length} of $boardOf papers';
 }
 

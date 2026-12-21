@@ -1,8 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -26 224 224" width="224" height="224"><defs>
-<radialGradient id="dw" cx=".42" cy=".32" r=".78"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".72" stop-color="#FBFAFF"/><stop offset="1" stop-color="#ECE8F6"/></radialGradient>
-<linearGradient id="dg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93E29C"/><stop offset=".45" stop-color="#5CC46C"/><stop offset="1" stop-color="#3B9B4E"/></linearGradient>
-<linearGradient id="dgs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B9B4E"/><stop offset=".5" stop-color="#5CC46C"/><stop offset="1" stop-color="#93E29C"/></linearGradient>
+<radialGradient id="dfur" cx=".36" cy=".26" r=".9"><stop offset="0" stop-color="#8DD4FF"/><stop offset=".45" stop-color="#45ADF2"/><stop offset="1" stop-color="#2387D8"/></radialGradient>
+<radialGradient id="dfurB" cx=".4" cy=".2" r=".95"><stop offset="0" stop-color="#45ADF2"/><stop offset=".7" stop-color="#2387D8"/><stop offset="1" stop-color="#1A63AE"/></radialGradient>
+<radialGradient id="dbelly" cx=".45" cy=".35" r=".7"><stop offset="0" stop-color="#E4F5FF"/><stop offset=".7" stop-color="#BFE7FF"/><stop offset="1" stop-color="#93D2F7"/></radialGradient>
+<linearGradient id="dhorn" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#E3D2AC"/><stop offset=".55" stop-color="#FBF3DF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+<radialGradient id="dwhite" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".8" stop-color="#F6F9FF"/><stop offset="1" stop-color="#DCE6F5"/></radialGradient>
+<radialGradient id="diris" cx=".4" cy=".3" r=".75"><stop offset="0" stop-color="#3D5BA8"/><stop offset=".6" stop-color="#23315C"/><stop offset="1" stop-color="#121A36"/></radialGradient>
 <linearGradient id="dgold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE48A"/><stop offset="1" stop-color="#E89F00"/></linearGradient>
+<linearGradient id="dgreen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#89E219"/><stop offset="1" stop-color="#3E9A00"/></linearGradient>
 <linearGradient id="dfire" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF5A2B"/><stop offset=".6" stop-color="#FFB020"/><stop offset="1" stop-color="#FFE66B"/></linearGradient>
-<radialGradient id="deye" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#4B3E6B"/><stop offset="1" stop-color="#33294D"/></radialGradient>
-</defs><ellipse cx="100" cy="112" rx="3.5" ry="3" fill="#7A2E4A"/></svg>
+</defs><ellipse cx="100" cy="110" rx="4.5" ry="3.6" fill="#6B1838" stroke="#1D2A4D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>

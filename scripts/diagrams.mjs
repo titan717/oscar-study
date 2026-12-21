@@ -116,9 +116,10 @@ D['phy-moment'] = () => {
     ci(px, py, 7, C.ink) +
     ar(320, 50, 320, py - 12, C.red, 4) + tx(320, 40, 'F') +
     ln(px, py + 30, 320, py + 30, C.sky, 3, '2 7') + ln(px, py + 22, px, py + 38, C.sky) + ln(320, py + 22, 320, py + 38, C.sky) +
-    tx(285, py + 56, 'd (⊥ distance)', { c: C.skyD, size: 14 }) +
+    tx(260, py + 50, 'd', { c: C.skyD, size: 16 }) +
+    tx(300, py + 72, 'perpendicular distance', { c: C.skyD, size: 13 }) +
     pa('M 150 95 A 60 60 0 0 1 250 95', 'none', C.green, 4) + pg([[250, 95], [238, 84], [254, 82]], C.green) +
-    chip(110, 50, 'Moment = F × d', C.greenL, C.greenD, 16)
+    tx(140, py + 50, 'pivot', { c: C.ink, size: 13 })
   );
 };
 D['phy-induction'] = () => svg(
@@ -520,7 +521,7 @@ D['math-circle'] = () => svg(
 D['math-tangent'] = () => svg(
   ci(150, 120, 70, 'none', C.ink, 3) + ci(150, 120, 5, C.ink) + ln(150, 120, 150, 50, C.sky, 3) + ln(40, 50, 330, 50, C.red, 4) +
   rc(150, 50, 14, 14, 'none', 0, C.ink, 2) + tx(330, 40, 'tangent', { size: 13, c: C.red, a: 'end' }) + tx(140, 96, 'r', { size: 14, a: 'end' }) +
-  chip(280, 160, 'radius ⊥ tangent', C.skyL, C.skyD, 14)
+  chip(280, 160, 'radius meets tangent at 90°', C.skyL, C.skyD, 14)
 );
 D['math-cylinder'] = () => svg(
   pa('M 60 60 L 60 180', 'none') + pa('M 160 60 L 160 180', 'none') + `<ellipse cx="110" cy="60" rx="50" ry="16" fill="${C.skyL}" stroke="${C.ink}" stroke-width="3"/>` + pa('M 60 180 A 50 16 0 0 0 160 180', 'none') +

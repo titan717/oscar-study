@@ -207,6 +207,7 @@ class PapersScreen extends StatefulWidget {
 }
 
 class _PapersScreenState extends State<PapersScreen> {
+  void _refresh() => setState(() {});
   List<PaperDoc>? docs;
   String tab = 'model';
   String? subject;
@@ -296,16 +297,21 @@ class _PapersScreenState extends State<PapersScreen> {
             const Mascot(pose: 'read', size: 92),
           ]),
           const SizedBox(height: 16),
-          SingleChildScrollView(
+          // Fades at the right edge so the row reads as scrollable rather than clipped.
+          ShaderMask(
+            shaderCallback: (r) => const LinearGradient(colors: [Colors.white, Colors.white, Colors.transparent], stops: [0, .9, 1]).createShader(r),
+            blendMode: BlendMode.dstIn,
+            child: SingleChildScrollView(
             scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.only(right: 28),
             child: Row(children: [
-              for (final t in const [('model', 'Model papers'), ('pyq', 'Past papers'), ('specimen', 'Specimens'), ('syllabus', 'Syllabus'), ('guide', 'Guides')])
+              for (final t in const [('model', 'Model papers'), ('pyq', 'Past papers'), ('specimen', "Specimen '27"), ('syllabus', 'Syllabus'), ('guide', 'Guides')])
                 Padding(
                   padding: const EdgeInsets.only(right: 8),
                   child: _Tab(label: t.$2, on: tab == t.$1, onTap: () => setState(() => tab = t.$1)),
                 ),
             ]),
-          ),
+          )),
           const SizedBox(height: 14),
           if (tab == 'model')
             _models(pal)
@@ -367,7 +373,7 @@ extension on _PapersScreenState {
             final session = await modelPaper(p, s.id);
             if (!mounted) return;
             await LessonScreen.open(context, session);
-            if (mounted) setState(() {});
+            if (mounted) _refresh();
           },
           child: Row(children: [
             DIcon(s.icon, size: 44),
@@ -376,7 +382,7 @@ extension on _PapersScreenState {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(s.name, style: DasuText.h3(pal.ink)),
                 const SizedBox(height: 2),
-                Text(last == null ? '80 marks · 60 min · Section A + B' : 'Last ${(last * 80 / 100).round()}/80 · best ${(best! * 80 / 100).round()}/80 · ${scores.length} taken', style: DasuText.small(pal.soft)),
+                Text(last == null ? '80 marks · 60 min' : 'Last ${(last * 80 / 100).round()}/80 · best ${(best! * 80 / 100).round()}/80 · ${scores.length} taken', style: DasuText.small(pal.soft)),
                 if (scores.length > 1) ...[
                   const SizedBox(height: 6),
                   SizedBox(
@@ -389,7 +395,7 @@ extension on _PapersScreenState {
                 ],
               ]),
             ),
-            Container(padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10), decoration: BoxDecoration(color: s.color, borderRadius: BorderRadius.circular(12), boxShadow: [BoxShadow(color: DasuColors.darken(s.color, .14), offset: const Offset(0, 3))]), child: Text(last == null ? 'START' : 'AGAIN', style: DasuText.button(Colors.white).copyWith(fontSize: 13))),
+            Container(padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10), decoration: BoxDecoration(color: DasuColors.deep(s.color), borderRadius: BorderRadius.circular(12), boxShadow: [BoxShadow(color: DasuColors.darken(DasuColors.deep(s.color), .12), offset: const Offset(0, 3))]), child: Text(last == null ? 'START' : 'AGAIN', style: DasuText.button(Colors.white).copyWith(fontSize: 13))),
           ]),
         ),
       );
@@ -499,9 +505,9 @@ class _YearCard extends StatelessWidget {
           else if (opened)
             const DIcon('check', size: 22)
           else if (saved)
-            Icon(Icons.offline_pin_rounded, size: 22, color: DasuColors.green)
+            Glyph('ui-saved', size: 22, color: DasuColors.green)
           else
-            Icon(Icons.download_rounded, size: 22, color: pal.mute),
+            Glyph('ui-download', size: 22, color: pal.mute),
         ]),
         const SizedBox(height: 4),
         Text(doc.note ?? 'Board paper', style: DasuText.small(pal.ink).copyWith(fontWeight: FontWeight.w900)),
@@ -534,7 +540,7 @@ class _DocRow extends StatelessWidget {
             ),
           ]),
         ),
-        if (opened) const DIcon('check', size: 24) else if (d.online) Icon(Icons.open_in_new_rounded, size: 22, color: pal.mute) else Icon(Icons.chevron_right_rounded, size: 30, color: pal.mute),
+        if (opened) const DIcon('check', size: 24) else if (d.online) Glyph('ui-external', size: 22, color: pal.mute) else Glyph('ui-chevron', size: 30, color: pal.mute),
       ]),
     );
   }
@@ -560,7 +566,7 @@ class _Tab extends StatelessWidget {
             borderRadius: BorderRadius.circular(12),
             border: Border.all(color: on ? DasuColors.brand : pal.line, width: 2),
           ),
-          child: Text(label.toUpperCase(), style: DasuText.small(on ? DasuColors.brandDark : pal.soft).copyWith(fontWeight: FontWeight.w900, letterSpacing: .6)),
+          child: Text(label.toUpperCase(), style: DasuText.small(on ? DasuColors.brandText : pal.soft).copyWith(fontWeight: FontWeight.w900, letterSpacing: .6)),
         ),
       ),
     );
@@ -602,7 +608,7 @@ class _PaperViewerState extends State<PaperViewer> {
           context: context,
           builder: (_) => AlertDialog(
             title: const Text("Time's up"),
-            content: const Text('Pens down. Check your answers, then ask Oscar to mark anything you are unsure about.'),
+            content: const Text('Pens down. Check your answers, then ask Dasu to mark anything you are unsure about.'),
             actions: [TextButton(onPressed: () => Navigator.pop(context), child: const Text('OK'))],
           ),
         );
@@ -641,7 +647,7 @@ class _PaperViewerState extends State<PaperViewer> {
                     child: Center(child: Text(_fmt(left!), style: DasuText.stat(left! < 600 ? DasuColors.red : pal.ink))),
                   ),
           IconButton(
-            tooltip: 'Ask Oscar about this paper',
+            tooltip: 'Ask Dasu about this paper',
             icon: const DIcon('oscar', size: 26),
             onPressed: () => AskScreen.openWith(context, 'I am working through the ${d.name} ${d.kind == 'pyq' ? 'board paper' : 'paper'}${d.year != null ? ' (ICSE ${d.year})' : ''}. ', about: 'The learner has the official CISCE document "${d.title}" open.'),
           ),

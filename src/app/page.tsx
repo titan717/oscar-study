@@ -72,7 +72,7 @@ export default async function Landing() {
     <div className={`dasu ${display.variable} ${body.variable}`}>
       <header className="d-nav">
         <div className="d-wrap d-nav-in">
-          <a className="d-logo" href="#top" aria-label="Dasu home"><img src="/dasu/icon.svg" alt="" width={40} height={40} /><span>dasu</span></a>
+          <a className="d-logo" href="#top" aria-label="Dasu home"><img src="/dasu/icon.svg" alt="" width={40} height={40} /><img className="d-word" src="/wordmark-compact.svg" alt="dasu" width={94} height={36} /></a>
           <nav aria-label="Sections"><a href="#how">How it works</a><a href="#oscar">Oscar AI</a><a href="#subjects">Subjects</a><a href="#faq">FAQ</a></nav>
           <a className="btn3d green small" href="#download">Download</a>
         </div>
@@ -84,7 +84,7 @@ export default async function Landing() {
             <div className="d-hero-copy">
               <p className="kicker">ICSE Class 10 · Boards 2027</p>
               <h1>The fun, free way to <em>ace your boards.</em></h1>
-              <p className="lede">Bite-size lessons for every ICSE subject, with streaks, leagues and a fox called Dasu cheering you on. Stuck? Oscar, your AI tutor, explains it step by step.</p>
+              <p className="lede">Bite-size lessons for every ICSE subject, with streaks, leagues and a fluffy blue monster called Dasu cheering you on. Stuck? Ask Dasu, your AI tutor, and get it explained step by step.</p>
               <HeroDownload assets={assets} releases={RELEASES} />
               <ul className="d-trust">
                 <li><b>{n(questions)}+</b> questions</li>
@@ -94,7 +94,7 @@ export default async function Landing() {
               </ul>
             </div>
             <div className="d-hero-art">
-              <img className="hero-fox" src="/mascot/wave.svg" alt="Dasu the fox waving" width={180} height={180} />
+              <img className="hero-fox" src="/mascot/wave.svg" alt="Dasu the monster waving" width={180} height={180} />
               <TryLesson />
               <p className="try-hint">Try it. This is a real Dasu question.</p>
             </div>
@@ -117,7 +117,7 @@ export default async function Landing() {
               {[
                 { img: "p_learn", n: "1", t: "Follow your path", d: "Every subject is one clear path of units, from Force to Organic chemistry. Tap the next circle and go." },
                 { img: "p_l1", n: "2", t: "See it, then try it", d: "Each idea starts with a clean diagram and a short card. Then one question at a time, never a wall of text." },
-                { img: "p_ok", n: "3", t: "Get instant feedback", d: "Right answers earn XP and a happy fox. Wrong ones show the method, and come back later until they stick." },
+                { img: "p_ok", n: "3", t: "Get instant feedback", d: "Right answers earn XP and a happy Dasu. Wrong ones show the method, and come back later until they stick." },
               ].map((s) => (
                 <article className="step" key={s.n}>
                   <div className="phone"><img src={`/dasu/shots/${s.img}.webp`} alt={s.t} width={412} height={880} loading="lazy" /></div>
@@ -232,7 +232,7 @@ export default async function Landing() {
 
       <footer className="d-foot">
         <div className="d-wrap d-foot-in">
-          <div className="d-logo light"><img src="/dasu/icon.svg" alt="" width={34} height={34} /><span>dasu</span></div>
+          <div className="d-logo light"><img className="d-word" src="/wordmark.svg" alt="dasu" width={150} height={76} /></div>
           <p>Made for ICSE Class 10 students. Not affiliated with CISCE. Specimen papers © CISCE, included for study.</p>
           <nav aria-label="Footer"><a href={`https://github.com/${REPO}`}>GitHub</a><a href={RELEASES}>Releases</a><a href="/chalk">Chalk practice site</a></nav>
         </div>
