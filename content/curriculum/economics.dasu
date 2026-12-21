@@ -333,6 +333,35 @@ Repo rate = Short-term lending rate to banks
 CRR = Cash kept with the RBI
 SLR = Liquid assets kept by the bank
 
+@lesson Functions of RBI and commercial banks
+:card Commercial banks
+**Primary**: accept deposits (savings, current, fixed, recurring) and give loans (cash credit, overdraft, loans, discounting bills).
+**Secondary**: agency services (paying bills, collecting cheques) and utility services (lockers, drafts).
+
+:card Reserve Bank of India
+$ bank of issue (sole right to issue notes, except ₹1)
+$ banker to the government
+$ banker's bank and lender of last resort
+$ custodian of foreign exchange reserves
+$ controller of credit
+
+:mcq Lender of last resort is a function of
++ the central bank
+- a commercial bank
+- a cooperative society
+- the stock exchange
+:mcq An overdraft is allowed on a
++ current account
+- fixed deposit
+- recurring deposit
+- locker
+:tf Providing lockers is a utility function of a commercial bank. | T
+:match
+Fixed deposit = locked for a period at higher interest
+Current account = for businesses, many transactions
+Savings account = for households, some interest
+Recurring deposit = fixed amount every month
+
 @section Demand and Supply in Depth
 @unit determinants | Determinants and shifts | 
 @lesson What changes demand
@@ -561,6 +590,31 @@ Monopoly = Single seller
 Monopolistic competition = Product differentiation
 Oligopoly = Few interdependent sellers
 
+@lesson Forms of market
+:card Four markets
+$ perfect competition: many sellers, identical goods, free entry, price taker
+$ monopoly: one seller, no close substitute, price maker, barriers to entry
+$ monopolistic competition: many sellers, differentiated goods, advertising
+$ oligopoly: a few big sellers, firms depend on each other
+**Price taker**: a firm accepts the market price. **Price maker**: a firm sets it.
+
+:match
+Perfect competition = identical products
+Monopoly = single seller
+Monopolistic competition = brand differentiation
+Oligopoly = a few large sellers
+:mcq Selling costs such as advertising matter most in
++ monopolistic competition
+- perfect competition
+- pure monopoly with no rivals
+- barter
+:mcq Under perfect competition a firm is a
++ price taker
+- price maker
+- monopolist
+- government agency
+:tf Indian Railways is an example close to a monopoly. | T
+
 @section Money, Banking and Public Finance
 @unit money | Money and credit | 
 @lesson Money and its functions
@@ -623,6 +677,26 @@ To fight inflation the RBI **raises** repo rate, CRR or SLR and **sells** securi
 - lower the repo rate
 :tf Moral suasion is a qualitative method of credit control. | T
 
+@lesson Evolution and kinds of money
+:card From barter to digital
+$ barter → commodity money → metallic money → paper money → bank (credit) money → plastic and digital money
+**Legal tender**: must be accepted by law (coins and notes). **Optional money**: cheques and drafts, which can be refused.
+**Fiat money**: valuable because the government says so.
+
+:order Order the evolution of money
+Barter
+Commodity money
+Metallic money
+Paper money
+Bank money
+Digital money
+:mcq A cheque is an example of
++ optional (non-legal tender) money
+- legal tender
+- commodity money
+- fiat coin
+:tf Money solves the problem of double coincidence of wants. | T
+
 @unit public-finance | Public finance | 
 @lesson Taxes, spending and debt
 :card Taxes
@@ -650,6 +724,36 @@ GST = Indirect tax on supply of goods and services
 Wealth or property tax = Direct tax on what you own
 Customs duty = Indirect tax on imports and exports
 :tf In a direct tax the burden can easily be shifted to others. | F
+
+@lesson Taxes, expenditure and public debt
+:card Taxes
+**Direct tax**: the person taxed bears the burden (income tax, wealth tax). Cannot be shifted.
+**Indirect tax**: can be shifted to others (GST, customs duty).
+$ progressive: rate rises with income
+$ proportional: same rate for all
+$ regressive: rate falls as income rises
+
+:card Expenditure and debt
+**Developmental**: schools, hospitals, roads. **Non-developmental**: defence, administration, interest.
+**Public debt**: loans taken by the government. **Internal** from people and banks in India; **external** from abroad.
+Merit of direct tax: **equity** and **certainty**. Merit of indirect tax: **convenient** and hard to evade.
+
+:mcq Income tax is a
++ direct and progressive tax
+- indirect tax
+- regressive tax
+- proportional indirect tax
+:mcq Which can be shifted to another person?
++ GST
+- income tax
+- wealth tax
+- corporation tax
+:mcq A loan the government takes from the World Bank is
++ external debt
+- internal debt
+- tax revenue
+- non-tax revenue
+:tf Spending on defence is non-developmental expenditure. | T
 
 @unit inflation | Inflation | 
 @lesson Causes, effects and control
@@ -746,6 +850,26 @@ Debtors = Gain, as they repay in cheaper money
 Fixed-income earners = Lose, as prices rise faster than income
 Producers = Gain, as selling prices rise before costs
 
+@lesson Types of inflation by speed
+:card From creeping to hyper
+**Creeping**: prices rise very slowly. Mild and often good for growth.
+**Walking**: a moderate rise, a warning sign.
+**Running**: fast rise, hurts fixed income groups.
+**Galloping or hyperinflation**: prices rise out of control and money loses its value.
+Effects: **debtors gain**, **creditors lose**, **fixed income earners lose**, producers and traders may gain.
+
+:order Order inflation from slowest to fastest
+Creeping
+Walking
+Running
+Hyperinflation
+:mcq During inflation, who loses most?
++ pensioners on a fixed income
+- debtors
+- traders with stock
+- producers
+:tf Hyperinflation means money loses its value very fast. | T
+
 @unit consumer-eco | Consumer awareness | 
 @lesson Consumer exploitation and protection
 :card Why consumers are exploited
@@ -824,6 +948,30 @@ Under the **Consumer Protection Act** (1986, replaced by the **2019 Act**):
 - encourage black marketing
 - avoid complaining
 :tf A consumer can file a complaint online. | T
+
+@lesson Consumer rights and redressal
+:card Six rights
+$ right to safety
+$ right to information
+$ right to choose
+$ right to be heard
+$ right to seek redressal
+$ right to consumer education
+Redressal under the **Consumer Protection Act, 2019** is three-tier: **District**, **State** and **National** Commissions.
+**Caveat emptor** means "let the buyer beware".
+
+:match
+Right to safety = protection from hazardous goods
+Right to information = know quality, price and expiry
+Right to choose = access to many products at fair prices
+Right to seek redressal = compensation for unfair practices
+:mcq Which is a form of consumer exploitation?
++ underweight and adulteration
+- standard marks
+- fixed printed price
+- receipt on purchase
+:tf "Caveat emptor" means let the buyer beware. | T
+:fill The redressal system has District, State and ___ Commissions. | National | Village, Block
 
 @section Board Booster
 @unit booster-eco | Most likely board questions | 

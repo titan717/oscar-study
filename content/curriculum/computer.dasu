@@ -77,6 +77,27 @@ default = Same package
 protected = Package and subclasses
 public = Everywhere
 
+@lesson Four pillars of OOP
+:card The pillars | diagram: comp-class
+**Encapsulation**: wrapping data and methods into one unit (a class), with data kept private.
+**Abstraction**: showing only essential features, hiding details.
+**Inheritance**: one class takes on the features of another.
+**Polymorphism**: one name, many forms (for example method overloading).
+A **class** is a blueprint, an **object factory**. An **object** is an **instance** of a class.
+
+:match
+Encapsulation = data and methods in one unit
+Abstraction = hiding details
+Inheritance = reusing features of another class
+Polymorphism = method overloading
+:mcq A class is called an object factory because
++ it creates objects of its type
+- it stores only methods
+- it has no data members
+- it runs the program
+:tf An object is an instance of a class. | T
+:fill The keyword used to create an object is ___ . | new | class, this
+
 @unit datatypes | Values, data types and input | bank: Values and data types
 @lesson Primitive types and literals
 :card Eight primitive types
@@ -249,6 +270,33 @@ Operators of equal precedence work **left to right**, except assignment, which w
 - −2
 :tf In a || b, b is not evaluated when a is true. | T
 
+@lesson Precedence, casting and tricky outputs
+:card Precedence you need
+$ () → ++ -- ! → * / % → + - → relational → == != → && → || → ?: → = +=
+Same level runs **left to right**, so 10 / 2 * 5 is 25.
+**Integer division** drops the decimal: 5 / 2 is 2. One double makes it 2.5.
+
+:card Casting
+**Implicit** (widening): int → long → float → double happens on its own.
+**Explicit** (narrowing): (int) 7.9 gives **7** (it cuts, it does not round).
+$ char c = 'A'; c += 2; → 'C'
+$ 'a' + 1 → 98 (an int)
+
+:num What is 10 - 4 - 3? | 3 |
+:num What is 10 / 2 * 5 in Java? | 25 |
+:num What is (int) 7.9 + 5 / 2? | 9 |
+:mcq What is (double) 5 / 2?
++ 2.5
+- 2.0
+- 2
+- 3
+:num What does System.out.println('a' + 1); print? | 98 |
+:mcq char c = 'A'; c += 2; What is c?
++ 'C'
+- 67
+- 'B'
+- error
+
 @section Control and Methods
 @unit conditionals | Conditional constructs | bank: Conditional constructs in Java
 @lesson if, else if and the ternary operator
@@ -305,6 +353,35 @@ switch tests only **equality**, not ranges like x > 5.
 - ABC
 - C
 
+@lesson switch and fall-through
+:card switch rules
+switch works on **int, char, String** (and byte, short). Each case needs a **constant**.
+Without **break**, control **falls through** to the next case.
+**default** runs when no case matches.
+
+:card Trace it
+$ int d = 2;
+$ switch (d) { case 1: print("A"); case 2: print("B");
+$   case 3: print("C"); break; default: print("D"); }
+Output: **BC** (starts at case 2, falls through to 3, stops at break).
+
+:mcq int d = 1; switch (d) { case 1: print("X"); case 2: print("Y"); break; case 3: print("Z"); } prints
++ XY
+- X
+- XYZ
+- Y
+:mcq int d = 5; switch (d) { case 1: print("A"); break; default: print("D"); } prints
++ D
+- A
+- AD
+- nothing
+:mcq Which type cannot be used in a switch?
++ double
+- int
+- char
+- String
+:tf Every case in a switch must be a constant value. | T
+
 @unit loops | Iterative constructs in Java | bank: Iterative constructs in Java
 @lesson Loops
 :card for, while and do-while | diagram: comp-loop
@@ -345,6 +422,23 @@ A **nested loop** runs the inner loop fully for each outer pass: 3 outer x 4 inn
 - for
 - while
 - none
+
+@lesson Nested loops, break and continue
+:card break and continue
+**break** leaves the loop at once. **continue** skips to the next pass.
+$ for (i = 1; i <= 10; i++) { if (i == 5) break; s += i; } → s = 10
+$ for (i = 1; i <= 5; i++) { if (i % 2 == 0) continue; s += i; } → s = 9
+
+:card Nested loops | diagram: comp-loop
+The inner loop runs fully for **every** pass of the outer loop.
+$ for (i = 1; i <= 3; i++) for (j = 1; j <= i; j++) print("*") → 6 stars
+Inner runs 1 + 2 + 3 times.
+
+:num int s = 0; for (int i = 1; i <= 10; i++) { if (i == 4) break; s += i; } What is s? | 6 |
+:num int s = 0; for (int i = 1; i <= 6; i++) { if (i % 3 == 0) continue; s += i; } What is s? | 12 |
+:num How many times does print run? for (int i = 1; i <= 4; i++) for (int j = 1; j <= 3; j++) print("#"); | 12 |
+:num How many stars? for (int i = 1; i <= 4; i++) for (int j = 1; j <= i; j++) print("*"); | 10 |
+:tf An infinite loop can be written as for( ; ; ). | T
 
 @unit constructors | Constructors | bank: Constructors
 @lesson Constructors
@@ -409,6 +503,30 @@ $ Box b = new Box(5);   // b.len is 5
 - class itself
 - parameter
 :tf A constructor is called automatically when an object is created. | T
+
+@lesson Constructors versus methods, and this
+:card Differences
+$ constructor: same name as class, no return type, called once when the object is made
+$ method: any name, has a return type, called any number of times
+**this** refers to the current object. It separates a field from a parameter with the same name:
+$ Student(String name) { this.name = name; }
+
+:mcq A constructor is called
++ automatically when an object is created
+- only by the main method
+- whenever a variable changes
+- by the return statement
+:mcq In this.name = name; this.name refers to
++ the instance variable
+- the parameter
+- the class name
+- a local copy
+:tf If no constructor is written, Java supplies a default one. | T
+:mcq Which is true of constructors?
++ they have no return type
+- they return void
+- they must be static
+- they can have any name
 
 @unit methods | User-defined methods | bank: User-defined methods
 @lesson Writing and calling methods
@@ -576,6 +694,37 @@ $ String s = Integer.toString(12);       // "12"
 - casting
 - parsing
 :num What does Math.cbrt(64) return? | 4 |
+
+@lesson Wrapper classes and Character methods
+:card Wrappers | diagram: comp-class
+Each primitive has a class: int → **Integer**, char → **Character**, double → **Double**, boolean → **Boolean**.
+**Autoboxing**: primitive to object automatically. **Unboxing**: object to primitive.
+$ Integer.parseInt("25") → 25
+$ Double.parseDouble("2.5") → 2.5
+$ Character.isDigit('7') → true
+$ Character.toUpperCase('b') → 'B'
+
+:num What is Integer.parseInt("25") + 5? | 30 |
+:mcq Character.isUpperCase('m') returns
++ false
+- true
+- 'M'
+- error
+:mcq Converting int to Integer automatically is called
++ autoboxing
+- unboxing
+- casting
+- parsing
+:mcq Character.isWhitespace(' ') returns
++ true
+- false
+- 32
+- error
+:match
+int = Integer.parseInt()
+double = Double.parseDouble()
+long = Long.parseLong()
+boolean = Boolean.parseBoolean()
 
 @unit arrays | Arrays | bank: Arrays
 @lesson Arrays, searching and sorting
