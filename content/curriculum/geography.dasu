@@ -114,6 +114,37 @@ Brown dots in a stream bed = Dry sandy bed
 Blue dot = Well
 Red double line = Metalled road
 
+@lesson Topo sheet drill: scale, grid and symbols
+:card Scale and distance | diagram: geo-grid
+$ scale 1 : 50,000 → 1 cm = 0.5 km, 2 cm = 1 km
+$ each grid square is 2 cm × 2 cm = 1 km²
+**Eastings** are read first, then **northings**. Six-figure references divide a square into tenths.
+
+:card Colours and symbols | diagram: geo-contours
+$ blue: water features
+$ brown: contours, sand features
+$ green: wooded areas
+$ yellow: cultivated land
+$ white: uncultivable land
+$ black: survey marks, grid lines, settlements in some sheets
+$ red: roads, huts, grid numbers
+**Triangulated height** (▲ with a number), **spot height** (• with a number), **bench mark** (BM).
+
+:num On a 1 : 50,000 map, two places are 7 cm apart. Find the distance in km. | 3.5 | km
+:num A region covers 6 full grid squares on a 1 : 50,000 sheet. Find its area in km². | 6 | km²
+:num The contour interval is 20 m. How many metres higher is the 5th contour above the 1st? | 80 | m
+:mcq Yellow wash on a topo sheet shows
++ cultivated land
+- water
+- forest
+- barren land
+:mcq In a grid reference, you read first the
++ eastings
+- northings
+- contours
+- spot heights
+:tf A bench mark gives the height of a point above sea level. | T
+
 @unit mapindia | Map of India | bank: Map of India
 @lesson Marking the outline map
 :card What the board asks you to mark
@@ -196,6 +227,33 @@ Bailadila = Chhattisgarh
 Digboi = Assam
 Singhbhum = Jharkhand
 Pulicat = Andhra Pradesh and Tamil Nadu
+
+@lesson Map of India: rivers, passes and lines
+:card Must-know features
+$ Tropic of Cancer (23.5°N) passes through 8 states
+$ Standard Meridian 82.5°E passes near Prayagraj (Mirzapur)
+$ Narmada and Tapi flow **west** into the Arabian Sea through rift valleys
+$ Godavari is the longest peninsular river
+$ passes: Karakoram (Ladakh), Nathu La (Sikkim), Shipki La (Himachal), Palghat Gap (Kerala–Tamil Nadu)
+$ Palk Strait and Gulf of Mannar separate India and Sri Lanka
+
+:mcq Which river flows west into the Arabian Sea?
++ Narmada
+- Godavari
+- Krishna
+- Mahanadi
+:mcq Nathu La pass is in
++ Sikkim
+- Himachal Pradesh
+- Kerala
+- Ladakh
+:num The Standard Meridian of India is at what longitude in degrees east? | 82.5 | °E
+:mcq The Palghat Gap links
++ Kerala and Tamil Nadu
+- Punjab and Haryana
+- Sikkim and Tibet
+- Gujarat and Rajasthan
+:tf The Tropic of Cancer passes through Madhya Pradesh. | T
 
 @section Physical Geography of India
 @unit climate | Climate of India | bank: Climate of India
@@ -589,6 +647,24 @@ Tropical evergreen = Western Ghats
 Tidal = Sundarbans
 Thorn = Rajasthan
 Montane = Himalayas
+
+@lesson Conserving forests
+:card Why and how
+Forests give timber, fuel, medicines and fodder. They **control floods and soil erosion**, keep rainfall and shelter wildlife.
+Threats: deforestation for farming, mining, dams and towns; forest fires; overgrazing.
+Steps: **afforestation**, **social forestry**, **agro-forestry**, protected areas, and people's movements such as **Chipko** (hugging trees, Uttarakhand, 1970s).
+
+:match
+Afforestation = planting trees on new land
+Social forestry = planting on public land for the community
+Agro-forestry = trees with crops on farms
+Chipko = hugging trees to save them
+:mcq Forests help reduce
++ soil erosion and floods
+- rainfall
+- groundwater
+- biodiversity
+:tf The Chipko movement began in the Himalayan region of Uttarakhand. | T
 
 @section Resources and Economy
 @unit water | Water resources | bank: Water resources; Waste management
