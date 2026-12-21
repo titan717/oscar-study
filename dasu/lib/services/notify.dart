@@ -71,6 +71,25 @@ class Notifier {
     return days > 0 ? 'Board prep$who: $days days to go' : (left == 0 ? 'Time to study$who' : 'Board prep$who');
   }
 
+  /// Calm, rotating copy that quotes the student's own if-then plan. Never guilt.
+  String _body(PlanDay d, Progress p, int i) {
+    final plan = planSummary(d);
+    if (d.exam != null) return plan;
+    final a = p.anchor;
+    final templates = [
+      if (a.isNotEmpty) 'After $a: one Dasu lesson, like you planned. $plan',
+      'One short lesson is enough today. $plan',
+      if (p.streak > 0) 'Your ${p.streak}-day streak is waiting. $plan',
+      'Dasu saved your place. $plan',
+      if (p.dueIds().isNotEmpty) '${p.dueIds().length} review cards are fading. A two minute recall keeps them.',
+      'Small steps add up to board marks. $plan',
+    ];
+    return templates[(dayNumber(d.date) + i) % templates.length];
+  }
+
+  /// Keeps reminders out of the sleep window (9:30 pm to 7 am).
+  static int _safeMinute(int m) => m < 7 * 60 ? 7 * 60 : (m > 21 * 60 + 30 ? 21 * 60 + 30 : m);
+
   /// Rebuilds the next two weeks of reminders from the current plan.
   Future<void> schedulePlan() async {
     await init();
@@ -88,15 +107,18 @@ class Notifier {
     if (_scheduled) {
       for (var i = 0; i < plan.length && i < 14; i++) {
         final d = plan[i];
-        final at = DateTime(d.date.year, d.date.month, d.date.day, p.reminderMinute ~/ 60, p.reminderMinute % 60);
+        final rm = _safeMinute(p.reminderMinute);
+        final at = DateTime(d.date.year, d.date.month, d.date.day, rm ~/ 60, rm % 60);
         if (!at.isAfter(now)) continue;
+        // Three ignored days in a row: back off to one gentle reminder a week.
+        if (p.ignoredDays >= 3 && i % 7 != 0 && d.exam == null) continue;
         // Skip today's reminder if the daily goal is already met.
         if (i == 0 && p.goalMet) continue;
         try {
           await _plugin.zonedSchedule(
             id: 100 + i,
             title: _title(d, p),
-            body: planSummary(d),
+            body: _body(d, p, i),
             scheduledDate: tz.TZDateTime.from(at, tz.local),
             notificationDetails: _details,
             androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
@@ -106,11 +128,12 @@ class Notifier {
         }
       }
     } else if (plan.isNotEmpty) {
-      final at = DateTime(now.year, now.month, now.day, p.reminderMinute ~/ 60, p.reminderMinute % 60);
+      final rm = _safeMinute(p.reminderMinute);
+      final at = DateTime(now.year, now.month, now.day, rm ~/ 60, rm % 60);
       Future<void> fire() async {
         if (p.goalMet) return;
         try {
-          await _plugin.show(id: 100, title: _title(plan.first, p), body: planSummary(plan.first), notificationDetails: _details);
+          await _plugin.show(id: 100, title: _title(plan.first, p), body: _body(plan.first, p, 0), notificationDetails: _details);
         } catch (_) {}
       }
 

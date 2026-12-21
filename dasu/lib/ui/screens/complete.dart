@@ -6,11 +6,11 @@ import '../../theme.dart';
 import '../widgets/widgets.dart';
 
 class CompleteScreen extends StatefulWidget {
-  final int xp, seconds, gems, combo;
+  final int xp, seconds, gems, combo, surprise;
   final double accuracy;
-  final bool streakUp, perfect, failed;
+  final bool streakUp, perfect, failed, canContinue;
   final String? title;
-  const CompleteScreen({super.key, required this.xp, required this.accuracy, required this.seconds, required this.streakUp, this.gems = 0, this.perfect = false, this.combo = 0, this.title, this.failed = false});
+  const CompleteScreen({super.key, required this.xp, required this.accuracy, required this.seconds, required this.streakUp, this.gems = 0, this.surprise = 0, this.canContinue = false, this.perfect = false, this.combo = 0, this.title, this.failed = false});
   @override
   State<CompleteScreen> createState() => _CompleteScreenState();
 }
@@ -32,6 +32,12 @@ class _CompleteScreenState extends State<CompleteScreen> {
     Navigator.of(context).pop();
   }
 
+  void _keepGoing() {
+    Progress.instance.continueNext = true;
+    Navigator.of(context).pop();
+    Progress.instance.save();
+  }
+
   @override
   Widget build(BuildContext context) {
     final pal = Dasu.of(context);
@@ -51,7 +57,17 @@ class _CompleteScreenState extends State<CompleteScreen> {
             ),
             Padding(
               padding: const EdgeInsets.fromLTRB(24, 0, 24, 24),
-              child: Constrained(max: 560, child: ChunkyButton(label: 'Continue', color: page == 1 ? DasuColors.streak : DasuColors.green, onTap: _continue)),
+              child: Constrained(
+                max: 560,
+                child: Column(mainAxisSize: MainAxisSize.min, children: [
+                  ChunkyButton(label: 'Continue', color: page == 1 ? DasuColors.streak : DasuColors.green, onTap: _continue),
+                  // Next step right away (an unfinished path pulls you back), unless it's break time.
+                  if (widget.canContinue && !Progress.instance.needsBreak && (page == 1 || !widget.streakUp)) ...[
+                    const SizedBox(height: 10),
+                    ChunkyButton.outline(label: _nextLabel(), leading: const DIcon('nav-learn', size: 20), onTap: _keepGoing),
+                  ],
+                ]),
+              ),
             ),
           ]),
         ]),
@@ -81,7 +97,59 @@ class _CompleteScreenState extends State<CompleteScreen> {
         const SizedBox(height: 18),
         PopIn(delayMs: 750, child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [const DIcon('gem', size: 28), const SizedBox(width: 8), Text('+${widget.gems} gems for hitting your daily goal', style: DasuText.body2(DasuColors.purpleDark))])),
       ],
+      if (!widget.failed) _habitCards(pal),
     ]);
+  }
+
+  String _nextLabel() {
+    final p = Progress.instance;
+    final left = p.dailyGoal - p.todayXp;
+    if (left > 0 && left <= 10) return 'One more lesson hits your goal';
+    if (left > 0) return 'Keep going: next lesson';
+    return 'Next lesson';
+  }
+
+  Widget _habitCards(Dasu pal) {
+    final p = Progress.instance;
+    final cards = <Widget>[];
+    if (widget.surprise > 0) {
+      cards.add(_note(pal, 'chest-open', 'Surprise! +${widget.surprise} gems', 'Dasu found these while you studied. ${_praise()}', DasuColors.purpleDark));
+    }
+    if (p.needsBreak) {
+      cards.add(_note(pal, 'target', 'Time for a 10 minute break', 'You have studied ${p.dayMinutes} minutes today. A short break, water and a stretch help it stick.', DasuColors.green));
+    } else if (p.pastHealthyLimit) {
+      cards.add(_note(pal, 'xp', 'Goal smashed three times over', 'Bonus XP is halved from here, so rest is fine. Come back tomorrow and the review will be ready.', DasuColors.gold));
+    } else if (!p.goalMet) {
+      final left = p.dailyGoal - p.todayXp;
+      cards.add(_note(pal, 'xp', '$left XP to today\'s goal', 'Streak safe for today. The goal is a bonus on top.', DasuColors.brand));
+    }
+    return Column(children: [for (final c in cards) Padding(padding: const EdgeInsets.only(top: 12), child: PopIn(delayMs: 820, child: c))]);
+  }
+
+  String _praise() {
+    final acc = (widget.accuracy * 100).round();
+    if (widget.perfect) return 'Not a single slip in that lesson.';
+    if (widget.combo >= 5) return '${widget.combo} right in a row today.';
+    if (acc >= 80) return '$acc% correct, a strong lesson.';
+    return 'You kept going when it was hard.';
+  }
+
+  Widget _note(Dasu pal, String icon, String title, String body, Color c) {
+    return Container(
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(color: c.withValues(alpha: pal.dark ? .18 : .08), borderRadius: BorderRadius.circular(16), border: Border.all(color: c.withValues(alpha: .45), width: 2)),
+      child: Row(children: [
+        DIcon(icon, size: 36),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(title, style: DasuText.h3(pal.ink).copyWith(fontSize: 16)),
+            const SizedBox(height: 2),
+            Text(body, style: DasuText.body2(pal.soft)),
+          ]),
+        ),
+      ]),
+    );
   }
 
   Widget _stat(String label, String value, Color color, String icon) {
@@ -139,7 +207,13 @@ class _CompleteScreenState extends State<CompleteScreen> {
               }),
           ]),
           const SizedBox(height: 14),
-          Text(p.streak == 1 ? 'You started a streak. Come back tomorrow to keep it alive.' : 'Practise each day so your streak doesn\'t reset.', textAlign: TextAlign.center, style: DasuText.body2(pal.soft)),
+          Text(p.streak == 1 ? 'You started a streak. One lesson tomorrow keeps it alive.' : 'Streak safe for today. One lesson a day is all it takes.', textAlign: TextAlign.center, style: DasuText.body2(pal.soft)),
+          const SizedBox(height: 10),
+          Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+            const DIcon('freeze', size: 22),
+            const SizedBox(width: 6),
+            Flexible(child: Text(p.freezes > 0 ? '${p.freezes} streak freeze${p.freezes == 1 ? '' : 's'} ready. Earn one every 7 days.' : 'Reach ${p.freezeEarnedAt + 7} days to earn a streak freeze.', style: DasuText.small(pal.soft))),
+          ]),
         ]),
       ),
     ]);

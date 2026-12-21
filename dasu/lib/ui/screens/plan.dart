@@ -74,6 +74,8 @@ class _PlanScreenState extends State<PlanScreen> {
               padding: const EdgeInsets.only(top: 6),
               child: ChunkyButton.outline(label: all ? 'SHOW LESS' : 'SHOW ALL ${plan.length} DAYS', onTap: () => setState(() => all = !all)),
             ),
+          const SectionTitle('My study habit'),
+          _habit(pal),
           const SectionTitle('Settings'),
           _settings(pal),
         ]),
@@ -235,6 +237,68 @@ class _PlanScreenState extends State<PlanScreen> {
         await nav.push(MaterialPageRoute(builder: (_) => ReviseScreen(subjectId: t.subject.id)));
     }
     if (mounted) setState(() {});
+  }
+
+  static const _anchors = ['school', 'tuition', 'snacks', 'homework', 'dinner', 'my morning tea'];
+
+  /// Implementation intention: "After [anchor], I will do one Dasu lesson at [time]".
+  /// Reminders quote the student's own plan back to them.
+  Widget _habit(Dasu pal) {
+    final h = p.reminderMinute ~/ 60, m = p.reminderMinute % 60;
+    final time = '${h.toString().padLeft(2, '0')}:${m.toString().padLeft(2, '0')}';
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(color: pal.card, borderRadius: BorderRadius.circular(16), border: Border.all(color: pal.line, width: 2)),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Text(p.anchor.isEmpty ? 'Pick a moment you already have every day. Linking study to it makes it automatic.' : 'After ${p.anchor}, I will do one Dasu lesson at $time.',
+            style: DasuText.body2(pal.ink).copyWith(fontWeight: FontWeight.w900)),
+        const SizedBox(height: 10),
+        Wrap(spacing: 6, runSpacing: 6, children: [
+          for (final a in _anchors)
+            ChoiceChip(
+              label: Text('After $a'),
+              selected: p.anchor == a,
+              showCheckmark: false,
+              onSelected: (v) {
+                p.anchor = v ? a : '';
+                _changed();
+              },
+            ),
+        ]),
+        const SizedBox(height: 14),
+        Row(children: [
+          const DIcon('freeze', size: 30),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(
+                p.pausedTomorrow ? 'Tomorrow is a planned rest day. Your streak is safe.' : 'Need a day off? Plan a rest day and keep your streak (${2 - p.pausesThisMonth} left this month).',
+                style: DasuText.small(pal.soft)),
+          ),
+          const SizedBox(width: 8),
+          TextButton(
+            onPressed: (p.pausedTomorrow || p.pausesThisMonth < 2)
+                ? () {
+                    p.togglePauseTomorrow();
+                    setState(() {});
+                  }
+                : null,
+            child: Text(p.pausedTomorrow ? 'UNDO' : 'REST TOMORROW'),
+          ),
+        ]),
+        const SizedBox(height: 4),
+        SwitchListTile(
+          contentPadding: EdgeInsets.zero,
+          value: p.leaguesOn,
+          activeThumbColor: DasuColors.green,
+          title: Text('Weekly leagues', style: DasuText.body2(pal.ink).copyWith(fontWeight: FontWeight.w900)),
+          subtitle: Text('Off means you only compete with your own last week', style: DasuText.small(pal.soft)),
+          onChanged: (v) {
+            p.leaguesOn = v;
+            _changed();
+          },
+        ),
+      ]),
+    );
   }
 
   Widget _settings(Dasu pal) {

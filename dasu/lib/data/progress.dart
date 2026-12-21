@@ -95,6 +95,17 @@ class Progress extends ChangeNotifier {
   int lastDay = 0;
   Set<int> activeDays = {};
   Set<int> frozenDays = {};
+  Set<int> pauseDays = {}; // planned rest days (2 per month) that protect the streak
+  int freezeEarnedAt = 0; // streak length when the last freeze was earned
+  String? streakNotice; // one-off message: freeze used, freeze earned, welcome back
+  int lastOpenDay = 0;
+  int ignoredDays = 0; // consecutive days a reminder went unanswered
+  int surpriseCount = 0;
+
+  // Habit plan (implementation intention): "After [anchor], I will do one lesson."
+  String anchor = '';
+  bool leaguesOn = true;
+  bool continueNext = false; // set by the complete screen's "keep going" button
 
   // Learning
   Map<int, int> xpByDay = {};
@@ -186,6 +197,14 @@ class Progress extends ChangeNotifier {
     lastDay = j['lastDay'] ?? 0;
     activeDays = Set<int>.from(j['activeDays'] ?? []);
     frozenDays = Set<int>.from(j['frozenDays'] ?? []);
+    pauseDays = Set<int>.from(j['pauseDays'] ?? []);
+    freezeEarnedAt = j['freezeEarnedAt'] ?? 0;
+    streakNotice = j['streakNotice'];
+    lastOpenDay = j['lastOpenDay'] ?? 0;
+    ignoredDays = j['ignoredDays'] ?? 0;
+    surpriseCount = j['surpriseCount'] ?? 0;
+    anchor = j['anchor'] ?? '';
+    leaguesOn = j['leaguesOn'] ?? true;
     xpByDay = {for (final e in Map<String, dynamic>.from(j['xpByDay'] ?? {}).entries) int.parse(e.key): e.value as int};
     nodes = Map<String, int>.from(j['nodes'] ?? {});
     mastery = {for (final e in Map<String, dynamic>.from(j['mastery'] ?? {}).entries) e.key: (e.value as num).toDouble()};
@@ -249,6 +268,14 @@ class Progress extends ChangeNotifier {
         'lastDay': lastDay,
         'activeDays': activeDays.toList(),
         'frozenDays': frozenDays.toList(),
+        'pauseDays': pauseDays.toList(),
+        'freezeEarnedAt': freezeEarnedAt,
+        'streakNotice': streakNotice,
+        'lastOpenDay': lastOpenDay,
+        'ignoredDays': ignoredDays,
+        'surpriseCount': surpriseCount,
+        'anchor': anchor,
+        'leaguesOn': leaguesOn,
         'xpByDay': {for (final e in xpByDay.entries) '${e.key}': e.value},
         'nodes': nodes,
         'mastery': mastery,
@@ -316,23 +343,84 @@ class Progress extends ChangeNotifier {
       dayLessons = dayCorrect = dayCombo = dayPerfect = dayMinutes = 0;
       questsClaimed = {};
     }
-    // Streak breaks if a full day was missed, unless a freeze covers it.
-    if (streak > 0 && lastDay > 0 && today - lastDay > 1) {
-      var gap = today - lastDay - 1;
-      var d = lastDay + 1;
-      while (gap > 0 && freezes > 0) {
-        frozenDays.add(d);
-        freezes--;
-        gap--;
-        d++;
+    // Fresh start after a few days away: say so kindly instead of shaming.
+    if (lastOpenDay > 0 && today - lastOpenDay >= 3 && onboarded) {
+      streakNotice = 'back:${today - lastOpenDay}';
+    }
+    if (lastOpenDay != today) {
+      // A reminder day with no study counts as "ignored"; after 3 we back off to weekly.
+      if (lastOpenDay > 0 && lastDay < today - 1 && remindersOn) {
+        ignoredDays = min(30, ignoredDays + ((today - max(lastOpenDay, lastDay) - 1).clamp(0, 30) as int));
       }
-      if (gap > 0) {
-        streak = 0;
-      } else {
+      lastOpenDay = today;
+    }
+    // Streak breaks if a full day was missed, unless a planned pause or a freeze covers it.
+    if (streak > 0 && lastDay > 0 && today - lastDay > 1) {
+      var used = 0;
+      var ok = true;
+      for (var d = lastDay + 1; d < today; d++) {
+        if (pauseDays.contains(d)) {
+          frozenDays.add(d);
+        } else if (freezes > 0) {
+          frozenDays.add(d);
+          freezes--;
+          used++;
+        } else {
+          ok = false;
+          break;
+        }
+      }
+      if (ok) {
         lastDay = today - 1;
+        if (used > 0) streakNotice = 'freeze:$used';
+      } else {
+        streakNotice = 'lost:$streak';
+        streak = 0;
+        freezeEarnedAt = 0;
       }
     }
   }
+
+  /// Pauses so far this calendar month (max 2): planned rest that keeps the streak.
+  int get pausesThisMonth {
+    final now = DateTime.now();
+    return pauseDays.where((d) {
+      final x = dayDate(d);
+      return x.year == now.year && x.month == now.month;
+    }).length;
+  }
+
+  bool get pausedTomorrow => pauseDays.contains(dayNumber() + 1);
+
+  bool togglePauseTomorrow() {
+    final d = dayNumber() + 1;
+    if (pauseDays.remove(d)) {
+      save();
+      return true;
+    }
+    if (pausesThisMonth >= 2) return false;
+    pauseDays.add(d);
+    save();
+    return true;
+  }
+
+  String? takeNotice() {
+    final n = streakNotice;
+    if (n != null) {
+      streakNotice = null;
+      save();
+    }
+    return n;
+  }
+
+  /// The tiny daily minimum: one lesson or one review session keeps the streak.
+  bool get streakSafe => doneToday;
+
+  /// Bonus XP tapers once the student is far past the goal, so cramming isn't rewarded.
+  bool get pastHealthyLimit => todayXp >= dailyGoal * 3;
+
+  /// Suggest a break after about 50 minutes today.
+  bool get needsBreak => dayMinutes >= 50;
 
   bool get doneToday => lastDay == dayNumber();
   int get todayXp => xpByDay[dayNumber()] ?? 0;
@@ -350,7 +438,16 @@ class Progress extends ChangeNotifier {
     streak = lastDay == today - 1 ? streak + 1 : 1;
     lastDay = today;
     activeDays.add(today);
+    ignoredDays = 0;
     longestStreak = max(longestStreak, streak);
+    // Earn a freeze for every 7 days in a row (hold at most 2).
+    if (streak - freezeEarnedAt >= 7) {
+      freezeEarnedAt = streak;
+      if (freezes < 2) {
+        freezes++;
+        streakNotice = 'earned';
+      }
+    }
     return true;
   }
 
@@ -455,11 +552,12 @@ class Progress extends ChangeNotifier {
   }
 
   /// Applies a finished session. Returns the XP actually awarded and whether the streak grew.
-  ({int xp, bool streakUp, int gems}) finishSession({required String nodeId, required int baseXp, required bool perfect, required int seconds, bool countsAsLesson = true}) {
+  ({int xp, bool streakUp, int gems, int surprise}) finishSession({required String nodeId, required int baseXp, required bool perfect, required int seconds, bool countsAsLesson = true}) {
     _rollDay();
     _rollWeek();
     var gain = baseXp + (perfect ? 5 : 0);
     if (doubleXp) gain *= 2;
+    if (pastHealthyLimit) gain = max(1, gain ~/ 2);
     xp += gain;
     weekXp += gain;
     final today = dayNumber();
@@ -480,9 +578,17 @@ class Progress extends ChangeNotifier {
     var gemGain = 0;
     if (!wasMet && goalMet) gemGain += 10;
     gems += gemGain;
+    // Unannounced small rewards now and then (variable, never needed to progress).
+    var surprise = 0;
+    final r = Random(today * 977 + lessonsDone * 31 + xp);
+    if (countsAsLesson && lessonsDone > 2 && r.nextDouble() < .12) {
+      surprise = 5 + r.nextInt(4) * 5;
+      gems += surprise;
+      surpriseCount++;
+    }
     final up = _touchStreak();
     save();
-    return (xp: gain, streakUp: up, gems: gemGain);
+    return (xp: gain, streakUp: up, gems: gemGain, surprise: surprise);
   }
 
   int nodeCount(String id) => nodes[id] ?? 0;

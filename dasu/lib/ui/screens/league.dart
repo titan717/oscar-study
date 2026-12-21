@@ -10,6 +10,40 @@ const _avatarColors = [DasuColors.brand, DasuColors.purple, DasuColors.fur, Dasu
 class LeagueScreen extends StatelessWidget {
   const LeagueScreen({super.key});
 
+  /// Leagues switched off: race your own last week instead of other people.
+  Widget _selfRace(BuildContext context, Progress p) {
+    final pal = Dasu.of(context);
+    final today = dayNumber();
+    final start = today - ((today + 3) % 7);
+    int sum(int from) => [for (var d = from; d < from + 7; d++) p.xpByDay[d] ?? 0].fold(0, (a, b) => a + b);
+    final mine = sum(start), last = sum(start - 7);
+    final top = (mine > last ? mine : last).clamp(1, 1 << 30);
+    Widget bar(String label, int v, Color c) => Padding(
+          padding: const EdgeInsets.only(bottom: 14),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text('$label  ·  $v XP', style: DasuText.body2(pal.ink).copyWith(fontWeight: FontWeight.w900)),
+            const SizedBox(height: 6),
+            DasuProgressBar(value: v / top, height: 16, color: c),
+          ]),
+        );
+    return ListView(padding: const EdgeInsets.fromLTRB(16, 20, 16, 60), children: [
+      Constrained(
+        child: Column(children: [
+          const Mascot(pose: 'determined', size: 140),
+          const SizedBox(height: 8),
+          Text('You vs last week', style: DasuText.h1(pal.ink)),
+          const SizedBox(height: 4),
+          Text(mine >= last && mine > 0 ? 'You are ahead of last week. Nice and steady.' : '${last - mine} XP to beat last week.', style: DasuText.body2(pal.soft), textAlign: TextAlign.center),
+          const SizedBox(height: 22),
+          bar('This week', mine, DasuColors.brand),
+          bar('Last week', last, DasuColors.mute),
+          const SizedBox(height: 8),
+          Text('Leagues are off. Turn them on in Board plan, My study habit.', style: DasuText.small(pal.soft), textAlign: TextAlign.center),
+        ]),
+      ),
+    ]);
+  }
+
   @override
   Widget build(BuildContext context) {
     final pal = Dasu.of(context);
@@ -17,6 +51,7 @@ class LeagueScreen extends StatelessWidget {
     return ListenableBuilder(
       listenable: p,
       builder: (context, _) {
+        if (!p.leaguesOn) return _selfRace(context, p);
         final board = p.leaderboard();
         final tier = p.tier;
         final last = p.leagueTier >= leagueTiers.length - 1;

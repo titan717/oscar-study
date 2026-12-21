@@ -55,7 +55,10 @@ class _HomeShellState extends State<HomeShell> {
       }
     });
     Updater.instance.addListener(_onUpdate);
-    WidgetsBinding.instance.addPostFrameCallback((_) => _leagueResult());
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _leagueResult();
+      _streakNotice();
+    });
   }
 
   @override
@@ -87,6 +90,10 @@ class _HomeShellState extends State<HomeShell> {
   void _leagueResult() {
     final r = p.lastLeagueResult;
     if (r == null) return;
+    if (!p.leaguesOn) {
+      p.lastLeagueResult = null;
+      return;
+    }
     p.lastLeagueResult = null;
     p.save();
     final parts = r.split(':');
@@ -106,6 +113,58 @@ class _HomeShellState extends State<HomeShell> {
             Text('You finished #${parts[2]} last week.${parts[0] == 'promoted' ? ' +50 gems.' : ''}', style: DasuText.body2(pal.soft)),
             const SizedBox(height: 18),
             ChunkyButton(label: 'Continue', onTap: () => Navigator.pop(c)),
+          ]),
+        ),
+      ),
+    );
+  }
+
+  /// Kind, one-off streak messages: freeze used, freeze earned, welcome back, fresh start.
+  void _streakNotice() {
+    final n = p.takeNotice();
+    final now = DateTime.now();
+    String? title, body;
+    var pose = 'wave';
+    if (n != null && n.startsWith('freeze:')) {
+      final k = int.parse(n.split(':')[1]);
+      title = 'Streak safe';
+      body = k == 1 ? 'You missed a day, so a streak freeze kicked in. Your ${p.streak}-day streak is safe.' : '$k streak freezes covered the days you missed. Your ${p.streak}-day streak is safe.';
+      pose = 'happy';
+    } else if (n == 'earned') {
+      title = 'You earned a streak freeze';
+      body = 'Seven days in a row. If you miss a day, the freeze will protect your streak automatically.';
+      pose = 'cheer';
+    } else if (n != null && n.startsWith('lost:')) {
+      title = 'Fresh start';
+      body = 'Your streak reset, but your best of ${p.longestStreak} days is kept forever. Let\'s restart small: one lesson today.';
+      pose = 'determined';
+    } else if (n != null && n.startsWith('back:')) {
+      title = 'Welcome back${p.name.isEmpty ? '' : ', ${p.name}'}';
+      body = 'No pressure. Start with one short lesson; Dasu saved your place.';
+    } else if (now.weekday == DateTime.monday && p.lastLeagueResult == null && !p.doneToday && p.lessonsDone > 0) {
+      title = 'New week, fresh start';
+      body = 'Mondays are a good day to begin again. One lesson sets up the whole week.';
+    } else if (now.day == 1 && !p.doneToday && p.lessonsDone > 0) {
+      title = 'New month, fresh start';
+      body = 'A new month is a clean page. ${p.daysToExam} days to boards; one lesson today is enough.';
+    }
+    if (title == null) return;
+    final pal = Dasu.of(context);
+    showDialog(
+      context: context,
+      builder: (c) => Dialog(
+        backgroundColor: pal.card,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
+        child: Padding(
+          padding: const EdgeInsets.all(24),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            Mascot(pose: pose, size: 130),
+            const SizedBox(height: 10),
+            Text(title!, style: DasuText.h2(pal.ink), textAlign: TextAlign.center),
+            const SizedBox(height: 8),
+            Text(body!, style: DasuText.body2(pal.soft), textAlign: TextAlign.center),
+            const SizedBox(height: 18),
+            ChunkyButton(label: 'Let\'s go', onTap: () => Navigator.pop(c)),
           ]),
         ),
       ),
@@ -200,7 +259,7 @@ class _HomeShellState extends State<HomeShell> {
       animation: p,
       builder: (context, _) {
         if (!wide) {
-          final phoneTabs = ['learn', 'practice', 'papers', 'ask', 'league', 'profile'];
+          final phoneTabs = ['learn', 'practice', 'papers', 'ask', p.leaguesOn ? 'league' : 'plan', 'profile'];
           return Scaffold(
             body: SafeArea(
               bottom: false,

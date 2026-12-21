@@ -73,6 +73,9 @@ class _LearnScreenState extends State<LearnScreen> {
     _scrolled = true;
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final ctx = _activeKey.currentContext;
+      // Only scroll when the next lesson is off screen, so the Today card stays visible.
+      final box = ctx?.findRenderObject() as RenderBox?;
+      if (box != null && box.attached && box.localToGlobal(Offset.zero).dy < MediaQuery.sizeOf(ctx!).height * .7) return;
       if (ctx != null) Scrollable.ensureVisible(ctx, alignment: .4, duration: const Duration(milliseconds: 500), curve: Curves.easeOutCubic);
     });
   }
@@ -93,13 +96,19 @@ class _LearnScreenState extends State<LearnScreen> {
       builder: (context, _) {
         final path = buildPath(u, p);
         _scrollToActive();
+        if (p.continueNext) {
+          p.continueNext = false;
+          _resumeNext(path);
+        }
         final banner = path.isEmpty ? null : path[_bannerUnit.clamp(0, path.length - 1)];
         return Stack(children: [
           ListView.builder(
             controller: _scroll,
             padding: const EdgeInsets.fromLTRB(16, 108, 16, 120),
-            itemCount: path.length + 1,
+            itemCount: path.length + 2,
             itemBuilder: (context, i) {
+              if (i == 0) return Constrained(max: 600, child: TodayCard(subjectId: widget.subjectId, units: u));
+              i--;
               if (i == path.length) return _finale(meta);
               _unitKeys[i] = _unitKeys[i] ?? GlobalKey();
               return Constrained(max: 600, child: KeyedSubtree(key: _unitKeys[i], child: _unit(meta, path[i], i, i > 0 ? path[i - 1] : null)));
@@ -110,6 +119,27 @@ class _LearnScreenState extends State<LearnScreen> {
         ]);
       },
     );
+  }
+
+  /// "Keep going" from the complete screen: open the next lesson on the path straight away.
+  void _resumeNext(List<UnitPath> path) {
+    PathNode? next;
+    for (final up in path) {
+      for (final n in up.nodes) {
+        if (n.state == NodeState.active && n.kind != NodeKind.chest) next ??= n;
+      }
+    }
+    if (next == null) return;
+    final n = next;
+    Future.delayed(const Duration(milliseconds: 450), () {
+      if (!mounted) return;
+      final s = switch (n.kind) {
+        NodeKind.practice => practiceSession(n, p),
+        NodeKind.test => unitTest(n, p),
+        _ => lessonSession(n, p),
+      };
+      LessonScreen.open(context, s);
+    });
   }
 
   Widget _banner(SubjectMeta meta, UnitPath up) {
@@ -569,6 +599,88 @@ class GuideScreen extends StatelessWidget {
             ]),
           ),
         ],
+      ),
+    );
+  }
+}
+
+
+/// Today's choice (autonomy): fading review first, the weakest chapter, or board questions.
+/// Also shows whether the streak is safe, and the student's own if-then plan.
+class TodayCard extends StatelessWidget {
+  final String subjectId;
+  final List<Unit> units;
+  const TodayCard({super.key, required this.subjectId, required this.units});
+
+  @override
+  Widget build(BuildContext context) {
+    final p = Progress.instance;
+    final pal = Dasu.of(context);
+    final due = p.dueIds().length;
+    Unit? weak;
+    var low = 2.0;
+    for (final u in units) {
+      final m = p.mastery[u.id];
+      if (m != null && m < low) {
+        low = m;
+        weak = u;
+      }
+    }
+    final safe = p.streakSafe;
+    final headline = safe
+        ? (p.goalMet ? 'Goal done. Anything now is a bonus.' : 'Streak safe today. ${p.dailyGoal - p.todayXp} XP to your goal.')
+        : (p.anchor.isNotEmpty ? 'After ${p.anchor}: one lesson keeps your ${p.streak}-day streak.' : (p.streak > 0 ? 'One lesson keeps your ${p.streak}-day streak.' : 'One lesson starts a new streak.'));
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 18),
+      child: Container(
+        padding: const EdgeInsets.fromLTRB(14, 12, 14, 14),
+        decoration: BoxDecoration(color: pal.card, borderRadius: BorderRadius.circular(18), border: Border.all(color: safe ? DasuColors.green.withValues(alpha: .55) : pal.line, width: 2)),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
+            AnimatedSwitcher(
+              duration: const Duration(milliseconds: 300),
+              child: safe
+                  ? Container(key: const ValueKey('s'), width: 26, height: 26, decoration: const BoxDecoration(color: DasuColors.green, shape: BoxShape.circle), child: const Icon(Icons.check_rounded, color: Colors.white, size: 18))
+                  : DIcon(p.streak > 0 ? 'streak' : 'streak-off', key: const ValueKey('n'), size: 26),
+            ),
+            const SizedBox(width: 10),
+            Expanded(child: Text(headline, style: DasuText.body2(pal.ink).copyWith(fontWeight: FontWeight.w800))),
+          ]),
+          const SizedBox(height: 12),
+          Row(children: [
+            Expanded(child: _choice(context, 'memory', due > 0 ? '$due fading' : 'Review', due > 0 ? 'Recall them' : 'Smart mix', DasuColors.brand, () async => LessonScreen.open(context, await reviewSession(p)))),
+            const SizedBox(width: 8),
+            Expanded(child: _choice(context, 'target', 'Weak spot', weak == null ? 'After 1 lesson' : weak.title, DasuColors.red, weak == null ? null : () async => LessonScreen.open(context, await unitPractice(p, weak!)))),
+            const SizedBox(width: 8),
+            Expanded(child: _choice(context, 'nav-papers', 'Board Qs', 'Most likely', DasuColors.gold, () async => LessonScreen.open(context, await boardSession(p, subject: subjectId)))),
+          ]),
+        ]),
+      ),
+    );
+  }
+
+  Widget _choice(BuildContext context, String icon, String title, String sub, Color c, Future<void> Function()? onTap) {
+    final pal = Dasu.of(context);
+    return Opacity(
+      opacity: onTap == null ? .5 : 1,
+      child: InkWell(
+        borderRadius: BorderRadius.circular(14),
+        onTap: onTap == null
+            ? null
+            : () {
+                Sfx.play('tap');
+                onTap();
+              },
+        child: Container(
+          padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 6),
+          decoration: BoxDecoration(color: c.withValues(alpha: pal.dark ? .16 : .08), borderRadius: BorderRadius.circular(14), border: Border.all(color: c.withValues(alpha: .4), width: 2)),
+          child: Column(children: [
+            DIcon(icon, size: 30),
+            const SizedBox(height: 4),
+            Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.small(pal.ink).copyWith(fontWeight: FontWeight.w900)),
+            Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: DasuText.small(pal.soft).copyWith(fontSize: 11)),
+          ]),
+        ),
       ),
     );
   }

@@ -1,0 +1,5 @@
+Dasu sound effects
+
+All sounds here are original, synthesised from scratch by scripts/sfx_calm.py
+(no samples). Released under CC0 1.0. Re-generate with:
+  python3 scripts/sfx_calm.py

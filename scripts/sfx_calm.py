@@ -30,24 +30,25 @@ def env(n, attack=0.006, decay=0.35):
     return a * np.exp(-t / decay)
 
 
-def tone(freq, dur, kind="marimba", vel=1.0, decay=None):
+def tone(freq, dur, kind="marimba", vel=1.0, decay=None, attack=None):
     n = int(dur * SR)
     t = np.arange(n) / SR
     if kind == "marimba":  # wooden bar: fundamental + 4th partial that dies fast
         d = decay or 0.32
-        x = np.sin(2 * np.pi * freq * t) * env(n, 0.004, d)
+        x = np.sin(2 * np.pi * freq * t) * env(n, attack or 0.004, d)
         x += 0.22 * np.sin(2 * np.pi * freq * 3.93 * t) * env(n, 0.002, d * 0.18)
-        x += 0.08 * np.sin(2 * np.pi * freq * 9.2 * t) * env(n, 0.001, d * 0.06)
+        if freq * 9.2 < 9000:  # drop the glassy top partial on high notes
+            x += 0.08 * np.sin(2 * np.pi * freq * 9.2 * t) * env(n, 0.001, d * 0.06)
     elif kind == "kalimba":  # metal tine: warm body, soft inharmonic shimmer
         d = decay or 0.55
         x = np.sin(2 * np.pi * freq * t) * env(n, 0.005, d)
-        x += 0.16 * np.sin(2 * np.pi * freq * 5.4 * t) * env(n, 0.003, d * 0.22)
+        x += 0.08 * np.sin(2 * np.pi * freq * 5.4 * t) * env(n, 0.003, d * 0.22)
         x += 0.10 * np.sin(2 * np.pi * freq * 2.0 * t) * env(n, 0.005, d * 0.6)
     elif kind == "bell":  # glassy, very soft
         d = decay or 0.9
         x = np.sin(2 * np.pi * freq * t) * env(n, 0.008, d)
-        x += 0.25 * np.sin(2 * np.pi * freq * 2.76 * t) * env(n, 0.006, d * 0.35)
-        x += 0.12 * np.sin(2 * np.pi * freq * 5.4 * t) * env(n, 0.004, d * 0.15)
+        x += 0.15 * np.sin(2 * np.pi * freq * 2.76 * t) * env(n, 0.006, d * 0.35)
+        x += 0.04 * np.sin(2 * np.pi * freq * 5.4 * t) * env(n, 0.004, d * 0.15)
     elif kind == "hum":  # soft rounded low tone for "not quite"
         d = decay or 0.22
         vib = 1 + 0.004 * np.sin(2 * np.pi * 5 * t)
@@ -131,30 +132,32 @@ def build():
     # tap: a tiny soft wooden "tok", felt more than heard
     t = tone(note(A5), .09, "marimba", .9, decay=.035)
     t += 0.15 * lowpass(rng.standard_normal(len(t)), 2500) * env(len(t), .001, .006)
-    S["tap"] = finish(lowpass(t, 5000), -22)
-    # correct: two warm kalimba notes rising a fourth (G5 → C6)
-    S["correct"] = finish(reverb(lowpass(mix([(0, tone(note(G5), .6, "kalimba", .8)), (.085, tone(note(C6), .8, "kalimba", 1.0))], .95), 6000), .2), -9)
-    # wrong: a gentle low "hmm" stepping down (A4 → F4), muted
-    S["wrong"] = finish(reverb(lowpass(mix([(0, tone(note(A4) / 2, .3, "hum", .9)), (.13, tone(note(F4) / 2, .4, "hum", .8, decay=.18))], .6), 1400), .12), -14)
-    # combo: a quick bright rising arpeggio (C6 E6 G6)
-    S["combo"] = finish(reverb(lowpass(mix([(i * .07, tone(note(n), .7, "marimba", .7 + .1 * i)) for i, n in enumerate([C6, E6, G6])], 1.0), 7000), .22), -10)
+    S["tap"] = finish(lowpass(t, 5000), -18)
+    # correct: two short warm kalimba notes rising a fourth (G5 -> C6); heard most, so kept quiet and tight
+    S["correct"] = finish(reverb(lowpass(mix([(0, tone(note(G5), .35, "kalimba", .8, decay=.24)), (.085, tone(note(C6), .5, "kalimba", 1.0, decay=.24))], .6), 3500), .12), -13)
+    # wrong: a soft muted wooden step down a tone (D5 -> C5): "not quite", never a buzzer
+    S["wrong"] = finish(reverb(lowpass(mix([(0, tone(note(D5), .25, "marimba", .7, decay=.2, attack=.012)), (.12, tone(note(C5), .3, "marimba", .55, decay=.2, attack=.012))], .45), 2200), .16), -16)
+    # combo: a quick wooden arpeggio (G5 C6 E6)
+    parts = [(i * .06, tone(note(n), .5, "marimba", .7 + .1 * i, decay=.22)) for i, n in enumerate([C6, E6, G6])]
+    parts += [(.12, 0.08 * tone(note(G6), .5, "bell", decay=.3))]
+    S["combo"] = finish(reverb(lowpass(mix(parts, .7), 3500), .18), -12)
     # complete: a calm resolving phrase over a soft pad
-    phrase = [(0, C5), (.13, E5), (.26, G5), (.42, C6)]
-    parts = [(s, tone(note(n), 1.2, "kalimba", .75)) for s, n in phrase]
-    parts += [(.42, 0.18 * tone(note(C4), 1.6, "pad")), (.42, 0.12 * tone(note(G4), 1.6, "pad")), (.58, 0.35 * tone(note(E6), 1.1, "bell"))]
-    S["complete"] = finish(reverb(lowpass(mix(parts, 2.0), 6500), .26, 1.2), -8)
-    # streak: warm "you kept it going" rise (G5 A5 C6 E6) with a soft bell on top
-    parts = [(i * .1, tone(note(n), .9, "marimba", .7)) for i, n in enumerate([G5, A5, C6, E6])]
-    parts += [(.4, 0.4 * tone(note(G6), 1.2, "bell")), (.3, 0.14 * tone(note(C4), 1.3, "pad"))]
-    S["streak"] = finish(reverb(lowpass(mix(parts, 1.6), 6500), .24, 1.1), -9)
-    # unlock: a soft glassy gliss up the scale
-    parts = [(i * .05, tone(note(n), .8, "bell", .5 + .08 * i, decay=.5)) for i, n in enumerate([C6, D6, E6, G6, A6])]
-    S["unlock"] = finish(reverb(lowpass(mix(parts, 1.2), 7000), .25), -12)
-    # chest: a little twinkle of random pentatonic bells over a soft wooden thump
-    notes = [C6, E6, G6, A6, D6, G6, C6 + 12]
-    parts = [(0, 0.6 * tone(note(C4), .3, "marimba", 1, decay=.09))]
-    parts += [(.06 + i * .055 + rng.uniform(0, .02), tone(note(n), .7, "bell", .35 + .05 * rng.random(), decay=.4)) for i, n in enumerate(notes)]
-    S["chest"] = finish(reverb(lowpass(mix(parts, 1.4), 7500), .25), -11)
+    phrase = [(0, C5), (.12, E5), (.24, G5), (.38, C6)]
+    parts = [(s, tone(note(n), 1.0, "kalimba", .75)) for s, n in phrase]
+    parts += [(.38, 0.18 * tone(note(C4), 1.1, "pad", decay=.8)), (.38, 0.12 * tone(note(G4), 1.1, "pad", decay=.8)), (.52, 0.2 * tone(note(E6), .9, "bell"))]
+    S["complete"] = finish(reverb(lowpass(mix(parts, 1.3), 4500), .24, 1.2), -10)
+    # streak: kalimba rise G5 C6 E6 over a warm pad ("you kept it going")
+    parts = [(0, tone(note(E6), .5, "kalimba", .7)), (.14, tone(note(G6), .8, "kalimba", .8, decay=.6))]
+    parts += [(.14, 0.14 * tone(note(G4), .9, "pad", decay=.6)), (.14, 0.1 * tone(note(C5), .9, "pad", decay=.6))]
+    S["streak"] = finish(reverb(lowpass(mix(parts, 1.0), 4000), .22, 1.1), -11)
+    # unlock: a soft gliss up the scale, an octave lower than before
+    parts = [(i * .06, tone(note(n), .7, "bell", .5 + .08 * i, decay=.35)) for i, n in enumerate([C5, D5, E5, G5, A5])]
+    S["unlock"] = finish(reverb(lowpass(mix(parts, .9), 5000), .3), -12)
+    # chest: a wooden lid thump, then a small five-note twinkle
+    notes = [G5, C6, E6, G6, C6]
+    parts = [(0, 0.6 * tone(note(G4), .3, "marimba", 1, decay=.12, attack=.008))]
+    parts += [(.06 + i * .07 + rng.uniform(-.01, .01), tone(note(n), .6, "bell", .35 + .05 * rng.random(), decay=.35)) for i, n in enumerate(notes)]
+    S["chest"] = finish(reverb(lowpass(mix(parts, 1.1), 4500), .22), -10)
     return S
 
 

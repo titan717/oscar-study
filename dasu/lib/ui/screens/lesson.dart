@@ -242,6 +242,8 @@ class _LessonScreenState extends State<LessonScreen> {
         seconds: secs,
         streakUp: res.streakUp,
         gems: res.gems,
+        surprise: res.surprise,
+        canContinue: passed && s.kind == SessionKind.lesson,
         perfect: perfect,
         combo: p.dayCombo,
         title: s.kind == SessionKind.jump ? (passed ? 'You jumped ahead!' : 'Not quite yet') : null,
