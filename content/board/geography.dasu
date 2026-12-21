@@ -109,9 +109,9 @@ Kalbaisakhi = West Bengal
 - dry weather
 - black soil only
 :match Match the crop with its season
-Rice = Kharif
-Wheat = Rabi
-Cotton = Kharif
+Cotton = Kharif crop
+Gram = Rabi crop
+Cucumber = Zaid crop
 :mcq Rabi crops are sown in
 + October to November
 - June to July

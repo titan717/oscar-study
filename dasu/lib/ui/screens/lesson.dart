@@ -66,9 +66,11 @@ class _LessonScreenState extends State<LessonScreen> {
   final numCtl = TextEditingController();
   final numFocus = FocusNode();
   // match
-  List<String> left = [], right = [];
-  String? selLeft, selRight;
-  final Set<String> matched = {};
+  // Pairs are tracked by index so two answers with the same text never get stuck.
+  List<int> left = [], right = [];
+  int? selLeft, selRight;
+  final Set<int> matchedRight = {};
+  final Set<int> matched = {};
   String? flashWrong;
   int matchMistakes = 0;
   bool skipped = false;
@@ -106,6 +108,7 @@ class _LessonScreenState extends State<LessonScreen> {
     picked.clear();
     numCtl.clear();
     matched.clear();
+    matchedRight.clear();
     selLeft = selRight = flashWrong = null;
     matchMistakes = 0;
     skipped = false;
@@ -123,8 +126,8 @@ class _LessonScreenState extends State<LessonScreen> {
       q.type == 'num' ? numFocus.requestFocus() : _focus.requestFocus();
     });
     if (q.type == 'match') {
-      left = q.pairs.map((e) => e[0]).toList()..shuffle(r);
-      right = q.pairs.map((e) => e[1]).toList()..shuffle(r);
+      left = List.generate(q.pairs.length, (i) => i)..shuffle(r);
+      right = List.generate(q.pairs.length, (i) => i)..shuffle(r);
     }
   }
 
@@ -644,18 +647,19 @@ class _LessonScreenState extends State<LessonScreen> {
   void _tryMatch() {
     final q = step.question!;
     if (selLeft == null || selRight == null) return;
-    final ok = q.pairs.any((pr) => pr[0] == selLeft && pr[1] == selRight);
+    final ok = q.pairs[selLeft!][1] == q.pairs[selRight!][1];
     if (ok) {
       matched.add(selLeft!);
+      matchedRight.add(selRight!);
       Sfx.play('tap');
       selLeft = selRight = null;
       if (matched.length == q.pairs.length) Future.delayed(const Duration(milliseconds: 250), () => mounted ? _check() : null);
     } else {
       matchMistakes++;
-      flashWrong = '$selLeft|$selRight';
+      final a = selLeft, b = selRight;
+      flashWrong = '$a|$b';
       Sfx.play('wrong');
       Sfx.haptic(true);
-      final a = selLeft, b = selRight;
       Future.delayed(const Duration(milliseconds: 500), () {
         if (!mounted) return;
         setState(() {
@@ -668,11 +672,11 @@ class _LessonScreenState extends State<LessonScreen> {
 
   Widget _match(Question q, bool locked) {
     final pal = Dasu.of(context);
-    String? partner(String r) => q.pairs.firstWhere((p) => p[1] == r)[0];
-    Widget tile(String text, bool isLeft) {
-      final done = isLeft ? matched.contains(text) : matched.contains(partner(text));
-      final sel = isLeft ? selLeft == text : selRight == text;
-      final wrong = flashWrong != null && (isLeft ? flashWrong!.startsWith('$text|') : flashWrong!.endsWith('|$text'));
+    Widget tile(int i, bool isLeft) {
+      final text = q.pairs[i][isLeft ? 0 : 1];
+      final done = isLeft ? matched.contains(i) : matchedRight.contains(i);
+      final sel = isLeft ? selLeft == i : selRight == i;
+      final wrong = flashWrong != null && (isLeft ? flashWrong!.startsWith('$i|') : flashWrong!.endsWith('|$i'));
       return Padding(
         padding: const EdgeInsets.only(bottom: 10),
         child: AnimatedOpacity(
@@ -687,9 +691,9 @@ class _LessonScreenState extends State<LessonScreen> {
                 ? null
                 : () => setState(() {
                       if (isLeft) {
-                        selLeft = text;
+                        selLeft = i;
                       } else {
-                        selRight = text;
+                        selRight = i;
                       }
                       _tryMatch();
                     }),

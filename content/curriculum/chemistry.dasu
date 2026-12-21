@@ -37,10 +37,10 @@ Metallic character **decreases** across a period and **increases** down a group.
 :fill The element with electronic configuration 2, 8, 1 is in period ___ . | 3 | 1, 2, 8
 = Three shells, so period 3. It is sodium in group 1.
 :match Match the trend across a period
-Atomic radius = Decreases
-Ionisation potential = Increases
-Metallic character = Decreases
-Electron affinity = Increases
+Atomic radius = Decreases, as nuclear charge pulls shells in
+Ionisation potential = Increases, electrons are held more tightly
+Metallic character = Decreases, elements lose electrons less easily
+Number of valence electrons = Increases from 1 to 8
 
 @lesson Trends you must explain
 :card Across a period vs down a group
@@ -705,7 +705,7 @@ A layer of **powdered coke** on top prevents heat loss and burning of the anode.
 Bauxite = Aluminium
 Haematite = Iron
 Zinc blende = Zinc
-Calamine = Zinc
+Cinnabar = Mercury
 
 @unit hcl | Study of compounds: hydrogen chloride | bank: Study of compounds: hydrogen chloride
 @lesson Hydrogen chloride and hydrochloric acid

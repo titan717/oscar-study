@@ -1137,10 +1137,9 @@ Other reforms: **consolidation of holdings**, crop insurance, Kisan Credit Cards
 :tf Kharif crops are sown with the onset of the monsoon. | T
 :tf Plantation farming grows many crops for the family's own use. | F
 :match Match the crop with its season
-Rice = Kharif
-Wheat = Rabi
-Watermelon = Zaid
-Mustard = Rabi
+Rice = Kharif, sown June to July
+Wheat = Rabi, sown October to December
+Watermelon = Zaid, grown March to June
 
 @lesson Food crops: rice, wheat, millets and pulses
 :card Rice
@@ -1224,7 +1223,7 @@ Mustard = Rabi
 Sugarcane = Uttar Pradesh
 Tea = Assam
 Cotton = Gujarat
-Groundnut = Gujarat
+Coffee = Karnataka
 
 @unit industries | Manufacturing industries | bank: Manufacturing industries
 @lesson Industries of India
@@ -1324,10 +1323,10 @@ Called a **basic** (key) industry because it supplies material for all other ind
 - Jamshedpur
 :tf Iron and steel is called a basic industry. | T
 :match Match the steel plant with the country that helped
-Bhilai = Russia
+Bhilai = Former USSR (Russia)
 Rourkela = Germany
 Durgapur = Britain
-Bokaro = Russia
+Jamshedpur (TISCO) = Built privately by the Tatas
 
 @unit transport | Transport | bank: Transport
 @lesson Roads, rails, water and air

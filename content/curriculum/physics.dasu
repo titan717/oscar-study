@@ -290,10 +290,9 @@ In a block and tackle with n pulleys, ideal MA = VR = n.
 :num A machine has MA 4 and VR 5. Efficiency in percent? | 80 | %
 = η = 4/5 = 0.8 = 80%.
 :match Match the lever with its class
-Scissors = Class I
-Nut cracker = Class II
-Sugar tongs = Class III
-Bottle opener = Class II
+Scissors = Class I: fulcrum in the middle
+Nut cracker = Class II: load in the middle
+Sugar tongs = Class III: effort in the middle
 :fill In a block and tackle system with 4 pulleys, the velocity ratio is ___. | 4 | 2, 8, 1
 
 @lesson MA, VR and efficiency of pulleys
@@ -363,10 +362,9 @@ For every practical machine **η < 1** and **MA < VR**, because of **friction** 
 :num A machine has MA 3 and VR 4. Find its efficiency in %. | 75 | %
 :tf A class III lever always has MA less than 1. | T
 :match Match the lever with its class
-Scissors = Class I
-Nut cracker = Class II
-Fishing rod = Class III
-Beam balance = Class I
+Beam balance = Class I, MA can be equal to 1
+Wheelbarrow = Class II, MA always more than 1
+Fishing rod = Class III, MA always less than 1
 
 @lesson Pulleys in detail: fixed, movable, block and tackle
 :card Single fixed pulley

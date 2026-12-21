@@ -539,9 +539,10 @@ Government spends on defence, administration, health, education, subsidies. **Pr
 - is the same for everyone
 - is zero
 :match Match the tax with its type
-Income tax = Direct
-GST = Indirect
-Customs duty = Indirect
+Income tax = Direct tax on income
+GST = Indirect tax on supply of goods and services
+Wealth or property tax = Direct tax on what you own
+Customs duty = Indirect tax on imports and exports
 :tf In a direct tax the burden can easily be shifted to others. | F
 
 @unit inflation | Inflation | 
@@ -622,10 +623,10 @@ $ Galloping / hyperinflation: very high, out of control
 - galloping inflation
 :tf Inflation encourages savings. | F
 :match Match the group with the effect of inflation
-Creditors = Lose
-Debtors = Gain
-Pensioners = Lose
-Producers = Gain
+Creditors = Lose, as money repaid buys less
+Debtors = Gain, as they repay in cheaper money
+Fixed-income earners = Lose, as prices rise faster than income
+Producers = Gain, as selling prices rise before costs
 
 @unit consumer-eco | Consumer awareness | 
 @lesson Consumer exploitation and protection

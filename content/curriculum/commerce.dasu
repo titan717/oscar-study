@@ -181,10 +181,9 @@ It does **not** catch errors of **omission, principle or compensating** errors.
 :tf Purchase of machinery is capital expenditure. | T
 :fill Wages paid for the year are ___ expenditure. | revenue | capital, deferred, fixed
 :match Match the account with its type
-Ravi = Personal
-Furniture = Real
-Salaries = Nominal
-Bank = Personal
+Ravi = Personal account
+Furniture = Real account
+Salaries = Nominal account
 
 @unit banking-com | Banking and insurance | 
 @lesson Banks and insurance

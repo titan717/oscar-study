@@ -271,10 +271,10 @@ UNESCO = Education, science and culture
 :tf There is no joint sitting on a money bill. | T
 :fill The President nominates ___ members to the Rajya Sabha. | 12 | 2, 10, 14
 :match Match the item with the House
-Money bill introduced = Lok Sabha
-Permanent House = Rajya Sabha
-Presided by the Vice-President = Rajya Sabha
-No-confidence motion = Lok Sabha
+Money Bill can be introduced only here = Lok Sabha
+Permanent House, never dissolved = Rajya Sabha
+Joint sitting of both Houses = Presided over by the Speaker
+Can be dissolved by the President = Lok Sabha only, before its term
 @board executive
 :mcq The President is elected indirectly mainly because
 + he is only a nominal head in a parliamentary system

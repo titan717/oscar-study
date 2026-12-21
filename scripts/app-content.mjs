@@ -121,17 +121,26 @@ function finishQ(file, q, items) {
       else err(file, ln, 'mcq option must start with + or -');
     }
     if (!q.a) err(file, ln, 'mcq without correct option');
+    if (items.filter((it) => it.startsWith('+ ')).length > 1) err(file, ln, 'mcq has more than one correct option');
+    if (new Set(q.o).size !== q.o.length) err(file, ln, 'mcq has duplicate options');
     if (q.o.length < 2) err(file, ln, 'mcq needs 2+ options');
   } else if (q.t === 'match') {
     q.o = items.map((it) => it.split(' = ').map((s) => s.trim()));
     if (q.o.some((p) => p.length !== 2)) err(file, ln, 'match lines must be "a = b"');
     if (q.o.length < 3) err(file, ln, 'match needs 3+ pairs');
+    const L = q.o.map((p) => (p[0] || '').toLowerCase()), R = q.o.map((p) => p[1] || '');
+    if (new Set(L).size !== L.length) err(file, ln, 'match has a repeated left item');
+    if (new Set(R).size !== R.length) err(file, ln, 'match has a repeated right item, so answers are ambiguous');
+    if (q.o.some((p) => !p[0] || !p[1])) err(file, ln, 'match pair is empty');
+    if (q.o.some((p) => p[0] && p[1] && p[0].toLowerCase() === p[1].toLowerCase())) err(file, ln, 'match pair matches itself');
   } else if (q.t === 'order') {
     q.o = items;
     if (q.o.length < 3) err(file, ln, 'order needs 3+ items');
+    if (new Set(q.o.map((o) => o.toLowerCase())).size !== q.o.length) err(file, ln, 'order has repeated steps');
   } else if (q.t === 'fill') {
     if (!q.q.includes('___')) err(file, ln, 'fill needs ___');
     if (q.o.length < 3) err(file, ln, 'fill needs 2+ distractors');
+    if (new Set(q.o.map((o) => o.toLowerCase())).size !== q.o.length) err(file, ln, 'fill distractor repeats the answer or another distractor');
   } else if (q.t === 'num') {
     if (q.a == null || (isNaN(Number(q.a)) && !/^-?\d+(\.\d+)?\/\d+(\.\d+)?$/.test(q.a))) err(file, ln, 'num answer must be numeric');
   } else if (q.t !== 'tf') {
