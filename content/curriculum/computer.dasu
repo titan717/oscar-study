@@ -908,3 +908,101 @@ Strings are **immutable**: methods return a **new** string; the original is unch
 :num What is "MISSISSIPPI".lastIndexOf('S')? | 6 |
 :tf Strings in Java are immutable. | T
 
+@section Board exam toolkit
+@unit toolkit | Board exam toolkit
+@lesson Computer Applications paper: pattern and scoring
+:card The Computer Applications paper
+The theory paper has **Section A (40 marks)**, which is compulsory short questions and output tracing, and **Section B (60 marks)**, where you write **four programs out of six** in **Java**, 15 marks each.
+Read every program question twice. Note the exact **class name**, **method names** and **input/output format** asked for.
+
+:card Programs that score full marks
+Write **variable descriptions** (a small table of name, type and purpose) if asked; it carries marks.
+Add a **comment** above each logical block.
+Match the method signature exactly, such as **void display()** or **int sum(int a, int b)**.
+Indent neatly; examiners must be able to follow your loops and braces.
+
+:card Output questions
+**Trace the code line by line** in a table of variable values. Watch for **integer division** (7 / 2 is 3), the `++` before or after a variable, and the **loop exit condition**.
+
+:mcq In Java, the value of 7 / 2 with int operands is
++ 3
+- 3.5
+- 4
+- 2
+:tf Variable descriptions and comments can earn marks in the board programs. | T
+:mcq In Section B of the Computer Applications paper you write
++ four programs out of six
+- all six programs
+- two programs
+- one long program
+:mcq The safest way to answer an output question is to
++ trace each variable in a table, line by line
+- guess from the method name
+- copy the code again
+- write the number of lines
+:num If int a = 5 and b = a++ runs, what is b? | 5 |
+= Post-increment gives the old value to b, then a becomes 6.
+
+@lesson Command words: what the question really wants
+:card Read the command word first
+The first word of a board question tells you how to answer. Examiners mark against it.
+**State / Name**: one word or one line, no explanation.
+**Define**: the exact textbook definition, with the key words.
+**Explain / Give a reason**: a cause and its effect, linked with "because" or "so".
+**Differentiate**: two or more points, written side by side as a table, on the **same basis**.
+**Draw a labelled diagram**: neat pencil lines, labels on the right with straight label lines, and a title.
+
+:card Where marks are lost
+Answering a different question from the one asked.
+Writing a long paragraph where one line was asked for.
+Missing **units** in numericals, or a missing **label** in a diagram.
+Leaving a question blank. A partly correct answer still earns step marks, so always attempt it.
+
+:mcq A board question begins with "State". The best answer is
++ a short, direct fact in one line
+- a long paragraph with all the background
+- a diagram with no words
+- the definition of a different term
+= "State" means short and direct. Extra writing earns no extra marks.
+:mcq "Differentiate between X and Y" is best answered as
++ a two-column table comparing both on the same basis
+- one paragraph about X only
+- a diagram of Y
+- a single definition
+:tf When you can only half answer a question, it is better to leave it blank. | F
+= Step marks reward partly correct answers. Always attempt.
+:match Match the command word with what it asks for
+State = a short fact in one line
+Explain = a cause linked to its effect
+Define = the exact definition with key terms
+Differentiate = points of contrast on the same basis
+:fill For "Give a reason", link the cause and the effect with the word ___. | because | although, unless, however
+
+@lesson Last week before the paper
+:card The week before
+Revise from **your own short notes** and the **Revise** tab, not new books.
+Do **one timed model paper** a day in the subject coming up, then fix the mistakes it shows.
+Sleep **7 to 8 hours**. Memory is consolidated during sleep; an all-nighter costs marks.
+
+:card On the day
+Carry your **admit card**, pens, pencils, eraser, ruler and geometry box (and a calculator only if allowed).
+Use the **15 minutes reading time** to choose your questions and plan.
+Start with the question you know best. Leave a line between answers, and number them exactly as in the paper.
+
+:mcq The best use of the 15 minutes reading time is to
++ read the whole paper and choose your questions
+- start writing answers quickly
+- look around the hall
+- rest with your eyes closed
+:tf Staying up all night before the paper improves your marks. | F
+= Sleep consolidates memory. Tired students make careless mistakes.
+:mcq In the last week, the most useful daily practice is
++ one timed model paper, then fixing its mistakes
+- reading a new reference book cover to cover
+- only watching videos
+- skipping revision to rest completely
+:order Order your work on exam day
+Check your admit card and stationery
+Read the paper and choose questions
+Answer the question you know best first
+Check numbering and units at the end

@@ -1417,3 +1417,109 @@ Safety: handle sources with **tongs**, store in **lead boxes**, wear **lead apro
 - radioactive decay of uranium
 :tf In a magnetic field, gamma rays are not deflected. | T
 
+@section Board exam toolkit
+@unit toolkit | Board exam toolkit
+@lesson Physics paper: pattern and scoring
+:card The Physics paper (Science Paper 1)
+**80 marks, two hours**, plus **15 minutes reading time** at the start when you may not write.
+**Section A (40 marks)** is compulsory. Question 1 is **15 one-mark MCQs**.
+**Section B (40 marks)**: attempt **any four of six** questions, 10 marks each.
+The other 20 marks come from internal assessment (practical work and projects).
+
+:card Full marks in numericals
+Write the **formula** first, then substitute with units, then the answer with its **SI unit**.
+$ Formula → substitution → answer with unit
+Convert to SI first: cm to m, g to kg, minutes to s.
+Round only at the end. A correct method with a slip still earns most of the marks.
+
+:card Ray diagrams and circuits
+Use a sharp pencil and a ruler. Put **arrows on every ray**. Show virtual rays as **dotted lines**.
+In circuit diagrams use standard symbols, and place the **ammeter in series** and the **voltmeter in parallel**.
+
+:mcq In Section B of the ICSE Physics paper you must attempt
++ any four of the six questions
+- all six questions
+- any five questions
+- any two questions
+:mcq The best first line of a numerical answer is
++ the formula you will use
+- the final answer
+- a diagram of the apparatus
+- the unit only
+:tf In a ray diagram, virtual rays are drawn as dotted lines. | T
+:num Section A of the Physics paper carries how many marks? | 40 | marks
+:mcq In a circuit diagram a voltmeter is connected
++ in parallel with the component
+- in series with the component
+- across the battery only
+- anywhere, it does not matter
+= A voltmeter measures the potential difference across a component, so it goes in parallel.
+:order Order the steps of a full-marks numerical
+Write the formula
+Convert quantities to SI units
+Substitute the values with units
+Write the answer with its SI unit
+
+@lesson Command words: what the question really wants
+:card Read the command word first
+The first word of a board question tells you how to answer. Examiners mark against it.
+**State / Name**: one word or one line, no explanation.
+**Define**: the exact textbook definition, with the key words.
+**Explain / Give a reason**: a cause and its effect, linked with "because" or "so".
+**Differentiate**: two or more points, written side by side as a table, on the **same basis**.
+**Draw a labelled diagram**: neat pencil lines, labels on the right with straight label lines, and a title.
+
+:card Where marks are lost
+Answering a different question from the one asked.
+Writing a long paragraph where one line was asked for.
+Missing **units** in numericals, or a missing **label** in a diagram.
+Leaving a question blank. A partly correct answer still earns step marks, so always attempt it.
+
+:mcq A board question begins with "State". The best answer is
++ a short, direct fact in one line
+- a long paragraph with all the background
+- a diagram with no words
+- the definition of a different term
+= "State" means short and direct. Extra writing earns no extra marks.
+:mcq "Differentiate between X and Y" is best answered as
++ a two-column table comparing both on the same basis
+- one paragraph about X only
+- a diagram of Y
+- a single definition
+:tf When you can only half answer a question, it is better to leave it blank. | F
+= Step marks reward partly correct answers. Always attempt.
+:match Match the command word with what it asks for
+State = a short fact in one line
+Explain = a cause linked to its effect
+Define = the exact definition with key terms
+Differentiate = points of contrast on the same basis
+:fill For "Give a reason", link the cause and the effect with the word ___. | because | although, unless, however
+
+@lesson Last week before the paper
+:card The week before
+Revise from **your own short notes** and the **Revise** tab, not new books.
+Do **one timed model paper** a day in the subject coming up, then fix the mistakes it shows.
+Sleep **7 to 8 hours**. Memory is consolidated during sleep; an all-nighter costs marks.
+
+:card On the day
+Carry your **admit card**, pens, pencils, eraser, ruler and geometry box (and a calculator only if allowed).
+Use the **15 minutes reading time** to choose your questions and plan.
+Start with the question you know best. Leave a line between answers, and number them exactly as in the paper.
+
+:mcq The best use of the 15 minutes reading time is to
++ read the whole paper and choose your questions
+- start writing answers quickly
+- look around the hall
+- rest with your eyes closed
+:tf Staying up all night before the paper improves your marks. | F
+= Sleep consolidates memory. Tired students make careless mistakes.
+:mcq In the last week, the most useful daily practice is
++ one timed model paper, then fixing its mistakes
+- reading a new reference book cover to cover
+- only watching videos
+- skipping revision to rest completely
+:order Order your work on exam day
+Check your admit card and stationery
+Read the paper and choose questions
+Answer the question you know best first
+Check numbering and units at the end

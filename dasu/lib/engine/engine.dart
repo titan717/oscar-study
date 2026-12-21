@@ -310,7 +310,7 @@ int paperMarks(Question q) => (q.type == 'mcq' || q.type == 'tf') ? 1 : 2;
 Future<Session> modelPaper(Progress p, String subjectId, {int? seed}) async {
   final repo = ContentRepo.instance;
   final r = Random(seed ?? DateTime.now().millisecondsSinceEpoch);
-  final units = (await repo.units(subjectId)).where((u) => u.allQuestions.isNotEmpty).toList();
+  final units = (await repo.units(subjectId)).where((u) => u.allQuestions.isNotEmpty && !u.id.endsWith('.toolkit')).toList();
   final used = <String>{};
   final usedText = <String>{};
   bool fresh(Question q) => !used.contains(q.id) && !usedText.contains(q.q.trim().toLowerCase());
