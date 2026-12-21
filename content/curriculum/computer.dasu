@@ -581,7 +581,7 @@ Sort {5, 3, 8, 1} ascending.
 **Pass 3**: smallest in {8, 5} is 5; swap → {1, 3, 5, 8}.
 Compare: **bubble sort** pass 1 on {5, 3, 8, 1} gives {3, 5, 1, 8}.
 
-:card Binary search trace
+:card Binary search trace | diagram: comp-binary
 Array {2, 5, 8, 12, 16, 23, 38, 56, 72, 91}, search **23**.
 low 0, high 9 → mid 4 (16); 23 > 16 so low = 5.
 low 5, high 9 → mid 7 (56); 23 < 56 so high = 6.
@@ -619,7 +619,7 @@ The **right diagonal** of an n × n matrix has i + j = n − 1.
 
 @unit strings | String handling | bank: String handling
 @lesson String methods
-:card Common String methods
+:card Common String methods | diagram: comp-string
 $ "HELLO".length() → 5
 $ "HELLO".charAt(1) → 'E'
 $ "HELLO".indexOf('L') → 2

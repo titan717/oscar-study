@@ -320,7 +320,7 @@ Hydrated = CuSO₄·5H₂O
 
 @unit analytical | Analytical chemistry | bank: Analytical chemistry
 @lesson Identifying cations
-:card Tests with NaOH and NH₄OH
+:card Tests with NaOH and NH₄OH | diagram: chem-precipitates
 Add a few drops, then excess, of the alkali to the salt solution.
 $ Fe²⁺: dirty green ppt
 $ Fe³⁺: reddish brown ppt
@@ -735,7 +735,7 @@ The temperature is kept **below 200 °C**. Above it, more fuel is used, the glas
 **Collection**: by **upward displacement of air**, since HCl is **heavier** than air (vapour density 18.25). It is **not collected over water** because it is very soluble.
 Test: a rod dipped in **ammonia** gives dense **white fumes** of NH₄Cl.
 
-:card Fountain experiment
+:card Fountain experiment | diagram: chem-fountain
 A dry flask filled with HCl is fitted with a jet dipping into **blue litmus solution**. A few drops of water injected inside dissolve so much HCl that the **pressure inside falls**. Litmus rushes up as a **fountain** and turns **red**.
 This shows HCl is **highly soluble** and its solution is **acidic**.
 

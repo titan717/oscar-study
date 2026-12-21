@@ -1084,7 +1084,7 @@ Uses: **electric bell, cranes** to lift scrap iron, MRI, loudspeakers, relays.
 The commutator **reverses the current** in the coil every half rotation so that the coil keeps turning in the same direction.
 **Energy**: **electrical → mechanical**. Uses: fans, mixers, pumps.
 
-:card AC generator and transformer
+:card AC generator and transformer | diagram: phy-transformer
 **Electromagnetic induction**: a changing magnetic field through a coil **induces an emf**. Faraday.
 **Fleming's right-hand rule**: forefinger = field, thumb = motion, middle finger = **induced current**.
 **AC generator** parts: coil, magnet, **slip rings**, brushes. **Energy**: **mechanical → electrical**.

@@ -286,7 +286,7 @@ A cell in water becomes **turgid**. In a strong salt solution it loses water and
 Uses of plasmolysis: salting **pickles** and **jams** kills bacteria; excess fertiliser "burns" plants; **weeds** die when salt is sprinkled.
 **Turgidity** keeps plants upright, opens stomata, helps young stems stay erect.
 
-:card Root pressure and the pathway
+:card Root pressure and the pathway | diagram: bio-waterpath
 Water moves from root hair → **cortex** (cell to cell by osmosis) → **endodermis** → **pericycle** → **xylem**.
 **Root pressure**: pressure built in the xylem of roots that pushes water **upward** a little way. Seen when a stem is cut: sap oozes (**bleeding**). It is shown by a **manometer** attached to a cut stump.
 Water rises mainly by the **transpiration pull** (cohesion and adhesion of water in xylem).
@@ -933,7 +933,7 @@ A **neuron** has dendrites, a cell body (cyton) and an axon. The gap between neu
 **Medulla oblongata**: involuntary actions such as heartbeat and breathing.
 There are 12 pairs of cranial nerves and 31 pairs of spinal nerves.
 
-:card Reflex action
+:card Reflex action | diagram: bio-reflex
 A **reflex** is a quick, automatic response, such as pulling your hand off a hot plate.
 $ receptor → sensory neuron → spinal cord → motor neuron → effector
 This path is the **reflex arc**.
@@ -957,7 +957,7 @@ Effector
 :num How many pairs of spinal nerves are there in humans? | 31 | 
 
 @lesson The brain and the reflex arc
-:card Parts of the brain
+:card Parts of the brain | diagram: bio-brain
 **Cerebrum**: thinking, memory, intelligence, voluntary actions. **Cerebellum**: **balance** and coordination of muscles. **Medulla oblongata**: involuntary actions like **heartbeat, breathing, swallowing, coughing**.
 **Reflex arc**: receptor → **sensory neuron** → spinal cord (**relay/interneuron**) → **motor neuron** → effector (muscle or gland).
 Reflexes are quick, automatic and protective, e.g. pulling back the hand from a hot object, knee jerk.

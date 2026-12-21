@@ -1068,7 +1068,7 @@ Nuclear = Kudankulam
 
 @unit agriculture | Agriculture | bank: Agriculture
 @lesson Crops of India
-:card Seasons and crops
+:card Seasons and crops | diagram: geo-seasons
 **Kharif** (sown June, harvested October): rice, cotton, jute, maize.
 **Rabi** (sown October, harvested March): wheat, mustard, gram.
 **Rice**: high temperature (over 25 °C) and over 100 cm rain. **Wheat**: cool growing season, warm ripening.

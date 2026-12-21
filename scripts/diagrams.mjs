@@ -139,6 +139,111 @@ D['geo-drainage'] = () => {
     tx(70, 226, 'Dendritic', { size: 14 }) + tx(200, 226, 'Radial', { size: 14 }) + tx(330, 226, 'Trellis', { size: 14 }) +
     chip(200, 28, 'Drainage patterns on toposheets', C.skyL, C.skyD, 13));
 };
+D['bio-brain'] = () => svg(
+  pa('M 70 130 Q 60 50 170 40 Q 290 30 320 100 Q 330 140 290 150 L 120 160 Q 75 160 70 130 Z', C.pinkL || '#FFE1F2', C.ink, 3) +
+  pa('M 110 80 Q 140 60 170 80 M 190 70 Q 220 55 250 78 M 140 115 Q 180 100 220 118 M 250 110 Q 275 98 295 115', 'none', C.purpleD, 2) +
+  pa('M 250 150 Q 300 150 305 175 Q 300 200 265 198 Q 235 196 240 170 Z', C.purpleL, C.ink, 3) +
+  rc(205, 150, 26, 70, C.goldL, 10, C.ink, 3) +
+  tx(190, 100, 'Cerebrum', { size: 15 }) + tx(190, 120, 'thinking, memory, senses', { size: 11 }) + tx(330, 222, 'Cerebellum: balance', { size: 12, c: C.purpleD }) + ln(290, 196, 310, 208, C.purpleD, 2) +
+  tx(104, 214, 'Medulla: breathing, heartbeat', { size: 12, c: '#B8860B' }) + ln(170, 204, 203, 196, '#B8860B', 2) +
+  chip(200, 26, 'Parts of the human brain', C.purpleL, C.purpleD, 13)
+);
+D['bio-reflex'] = () => {
+  const box = (x, y, s, f, c) => rc(x, y, 84, 40, f, 10, c, 2) + tx(x + 42, y + 25, s, { size: 12, c });
+  return svg(
+    box(10, 40, 'Receptor', C.goldL, '#B8860B') + box(158, 40, 'Spinal cord', C.purpleL, C.purpleD) + box(306, 40, 'Effector', C.greenL, C.greenD) +
+    ar(94, 60, 156, 60, C.sky, 3) + ar(242, 60, 304, 60, C.red, 3) +
+    tx(125, 50, 'sensory', { size: 11, c: C.skyD }) + tx(273, 50, 'motor', { size: 11, c: C.red }) +
+    tx(200, 104, 'relay neuron inside the cord joins them', { size: 12 }) +
+    rc(30, 130, 340, 62, C.skyL, 14) +
+    tx(200, 156, 'Touch a hot plate → hand pulls back', { size: 14, c: C.skyD }) + tx(200, 178, 'before the brain feels the pain', { size: 12, c: C.skyD }) +
+    chip(200, 224, 'Reflex arc: quick, automatic, via the spinal cord', C.goldL, '#B8860B', 12)
+  );
+};
+D['bio-waterpath'] = () => {
+  const steps = [['Soil water', C.brown], ['Root hair (osmosis)', C.greenD], ['Cortex cells', C.greenD], ['Xylem vessels', C.skyD], ['Leaf mesophyll', C.greenD], ['Stomata → water vapour', C.skyD]];
+  return svg(steps.map(([s, c], i) => { const y = 14 + i * 37; return rc(70, y, 210, 28, i % 2 ? C.skyL : C.greenL, 10) + tx(175, y + 19, s, { size: 13, c }) + (i < steps.length - 1 ? ar(175, y + 28, 175, y + 37, C.ink, 2, 6) : ''); }).join('') +
+    ar(340, 214, 340, 20, C.sky, 3) + tx(352, 110, 'pulled', { size: 11, a: 'start' }) + tx(352, 124, 'up by', { size: 11, a: 'start' }) + tx(352, 138, 'transpi-', { size: 11, a: 'start' }) + tx(352, 152, 'ration', { size: 11, a: 'start' }));
+};
+D['chem-precipitates'] = () => {
+  const t = [['Fe²⁺', '#7A9A4A', 'dirty, green'], ['Fe³⁺', '#A0522D', 'reddish, brown'], ['Cu²⁺', '#7EC8E3', 'pale, blue'], ['Zn²⁺', '#F2F2F2', 'white, dissolves'], ['Pb²⁺', '#F2F2F2', 'white, dissolves'], ['Ca²⁺', '#F2F2F2', 'white, stays']];
+  return svg(t.map(([ion, col, lab], i) => { const x = 22 + i * 63; return rc(x + 8, 50, 34, 110, C.skyL, 16, C.ink, 2) + rc(x + 10, 118, 30, 40, col, 14) + tx(x + 25, 40, ion, { size: 14 }) + tx(x + 25, 182, lab.split(', ')[0], { size: 11 }) + (lab.includes(',') ? tx(x + 25, 196, lab.split(', ')[1], { size: 11, c: lab.includes('dissolves') ? C.greenD : lab.includes('stays') ? C.red : C.ink }) : ''); }).join('') +
+    chip(200, 228, 'Add NaOH solution drop by drop, then in excess', C.goldL, '#B8860B', 12));
+};
+D['chem-fountain'] = () => svg(
+  ci(200, 70, 48, C.white, C.ink, 3) + rc(192, 112, 16, 80, C.white, 4, C.ink, 3) +
+  rc(110, 172, 180, 40, C.skyL, 10, C.ink, 3) + ln(200, 120, 200, 196, C.sky, 4) +
+  pa('M 200 40 Q 185 60 178 80 M 200 40 Q 215 60 222 80 M 200 40 L 200 26', 'none', C.red, 3) +
+  tx(256, 54, 'flask of HCl', { size: 12, a: 'start' }) + tx(256, 70, 'or NH₃ gas', { size: 12, a: 'start' }) + tx(300, 160, 'water +', { size: 12, a: 'start', c: C.skyD }) + tx(300, 174, 'indicator', { size: 12, a: 'start', c: C.skyD }) +
+  chip(90, 40, 'red fountain', C.redL, C.red, 12) +
+  tx(200, 232, 'gas dissolves fast → pressure falls → water rushes up', { size: 11 })
+);
+D['comp-binary'] = () => {
+  const a = [3, 8, 12, 17, 23, 31, 40];
+  return svg(a.map((v, i) => { const x = 25 + i * 50; const mid = i === 3; return rc(x, 70, 46, 46, mid ? C.goldL : C.skyL, 10, mid ? '#B8860B' : C.skyD, 2) + tx(x + 23, 99, v, { size: 16 }) + tx(x + 23, 134, i, { size: 11, c: C.mute }); }).join('') +
+    tx(48, 160, 'low', { size: 13, c: C.greenD }) + ar(48, 150, 48, 138, C.greenD, 2, 6) +
+    tx(198, 160, 'mid = (0 + 6) / 2 = 3', { size: 13, c: '#B8860B' }) +
+    tx(348, 160, 'high', { size: 13, c: C.red }) + ar(348, 150, 348, 138, C.red, 2, 6) +
+    chip(200, 36, 'Search 31: 17 < 31, so low = mid + 1', C.purpleL, C.purpleD, 13) +
+    tx(200, 210, 'Array must be sorted · each step halves the search', { size: 12 }));
+};
+D['comp-string'] = () => {
+  const s = 'COMPUTER';
+  return svg(s.split('').map((ch, i) => { const x = 40 + i * 41; return rc(x, 40, 38, 40, C.skyL, 8, C.skyD, 2) + tx(x + 19, 67, ch, { size: 17 }) + tx(x + 19, 98, i, { size: 11, c: C.mute }); }).join('') +
+    tx(30, 132, 's.length() → 8', { size: 13, a: 'start' }) + tx(210, 132, 's.charAt(3) → \'P\'', { size: 13, a: 'start' }) +
+    tx(30, 160, 's.indexOf(\'U\') → 4', { size: 13, a: 'start' }) + tx(210, 160, 's.substring(3, 6) → "PUT"', { size: 13, a: 'start' }) +
+    tx(30, 188, 's.toLowerCase() → "computer"', { size: 12, a: 'start' }) + tx(232, 188, 's.lastIndexOf(\'E\') → 6', { size: 12, a: 'start' }) +
+    chip(200, 226, 'Index starts at 0 · substring end is excluded', C.goldL, '#B8860B', 12));
+};
+D['eco-supply'] = () => svg(
+  ln(60, 200, 360, 200, C.ink, 3) + ln(60, 200, 60, 30, C.ink, 3) + tx(210, 228, 'Quantity supplied', { size: 13 }) + tx(36, 115, 'P', { size: 14 }) +
+  ln(90, 190, 330, 50, C.green, 4) + tx(338, 48, 'S', { size: 15, c: C.greenD, a: 'start' }) +
+  ln(60, 150, 160, 150, C.mute, 2, '5 5') + ln(160, 150, 160, 200, C.mute, 2, '5 5') + ln(60, 90, 262, 90, C.mute, 2, '5 5') + ln(262, 90, 262, 200, C.mute, 2, '5 5') +
+  ci(160, 150, 6, C.ink) + ci(262, 90, 6, C.ink) + chip(130, 40, 'Price ↑ → supply ↑', C.greenL, C.greenD, 13)
+);
+D['eco-inflation'] = () => svg(
+  rc(16, 40, 176, 150, C.redL, 14) + rc(208, 40, 176, 150, C.orangeL, 14) +
+  tx(104, 66, 'Demand-pull', { size: 15, c: C.red }) + tx(296, 66, 'Cost-push', { size: 15, c: C.orange }) +
+  ['more money supply', 'deficit spending', 'black money', 'rising population'].map((s, i) => tx(104, 96 + i * 22, s, { size: 12 })).join('') +
+  ['higher wages', 'costly raw materials', 'higher taxes', 'hoarding'].map((s, i) => tx(296, 96 + i * 22, s, { size: 12 })).join('') +
+  chip(200, 222, '"Too much money chasing too few goods"', C.goldL, '#B8860B', 12)
+);
+D['eng-letter'] = () => svg(
+  rc(70, 12, 260, 218, C.white, 10, C.ink, 2) +
+  [["Sender's address", 24, 'start'], ['Date', 44, 'start'], ['The Principal, School address', 70, 'start'], ['Subject: (one line, underlined)', 96, 'start'], ['Sir / Madam,', 118, 'start'], ['Body: 3 short paragraphs', 142, 'start'], ['Yours faithfully,', 190, 'start'], ['Name', 210, 'start']]
+    .map(([s, y]) => rc(84, y, 232, 16, y === 142 ? C.skyL : C.goldL, 5) + tx(92, y + 12, s, { size: 11, a: 'start' })).join('') +
+  rc(84, 160, 232, 16, C.skyL, 5) + tx(92, 172, 'purpose · details · request', { size: 11, a: 'start' }) +
+  tx(356, 120, 'formal', { size: 13, c: C.purpleD }) + tx(356, 136, 'letter', { size: 13, c: C.purpleD })
+);
+D['civ-bill'] = () => {
+  const st = ['First reading', 'Second reading + committee', 'Third reading: vote', 'Other House: same 3 stages', "President's assent → Act"];
+  return svg(st.map((s, i) => { const y = 12 + i * 44; return rc(80, y, 240, 32, i === 4 ? C.greenL : C.purpleL, 10) + tx(200, y + 21, s, { size: 13, c: i === 4 ? C.greenD : C.purpleD }) + (i < 4 ? ar(200, y + 32, 200, y + 44, C.ink, 2, 6) : ''); }).join('') +
+    tx(330, 120, 'deadlock →', { size: 11, a: 'start' }) + tx(330, 135, 'joint sitting', { size: 11, a: 'start' }));
+};
+D['math-trigtable'] = () => {
+  const hd = ['', '0°', '30°', '45°', '60°', '90°'], rows = [['sin', '0', '1/2', '1/√2', '√3/2', '1'], ['cos', '1', '√3/2', '1/√2', '1/2', '0'], ['tan', '0', '1/√3', '1', '√3', '—']];
+  const cw = 62, x0 = 14;
+  return svg(hd.map((h, i) => rc(x0 + i * cw, 20, cw - 4, 34, C.purpleL, 8) + tx(x0 + i * cw + (cw - 4) / 2, 43, h, { size: 14, c: C.purpleD })).join('') +
+    rows.map((r, j) => r.map((v, i) => rc(x0 + i * cw, 62 + j * 44, cw - 4, 36, i ? C.skyL : C.goldL, 8) + tx(x0 + i * cw + (cw - 4) / 2, 86 + j * 44, v, { size: 14 })).join('')).join('') +
+    tx(200, 222, 'sin rises 0 → 1, cos falls 1 → 0, tan = sin / cos', { size: 12 }));
+};
+D['phy-transformer'] = () => svg(
+  rc(110, 50, 180, 140, 'none', 6, C.mute, 14) +
+  [0, 1, 2, 3].map((i) => pa(`M 104 ${80 + i * 22} Q 92 ${91 + i * 22} 104 ${102 + i * 22}`, 'none', C.orange, 4) + pa(`M 104 ${80 + i * 22} L 128 ${80 + i * 22}`, 'none', C.orange, 4)).join('') +
+  [0, 1, 2, 3, 4, 5, 6].map((i) => pa(`M 272 ${66 + i * 16} L 296 ${66 + i * 16} Q 308 ${74 + i * 16} 296 ${82 + i * 16}`, 'none', C.sky, 3)).join('') +
+  tx(60, 130, 'Np', { size: 15, c: C.orange }) + tx(340, 130, 'Ns', { size: 15, c: C.skyD }) +
+  tx(200, 126, 'soft iron core', { size: 12, c: C.ink }) +
+  chip(200, 226, 'Vs / Vp = Ns / Np · more secondary turns = step-up', C.goldL, '#B8860B', 12)
+);
+D['geo-seasons'] = () => {
+  const m = ['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'], cw = 30, x0 = 22;
+  const bar = (a, b, y, f, c, s) => rc(x0 + a * cw, y, (b - a) * cw, 30, f, 10) + tx(x0 + ((a + b) / 2) * cw, y + 20, s, { size: 13, c });
+  return svg(m.map((x, i) => tx(x0 + i * cw + cw / 2, 30, x, { size: 13, c: C.mute })).join('') +
+    bar(5, 10, 46, C.greenL, C.greenD, 'Kharif') + tx(x0 + 7.5 * cw, 92, 'June to Oct: rice, cotton, jute', { size: 11, c: C.greenD }) +
+    bar(2, 6, 150, C.goldL, '#B8860B', 'Zaid: melons') +
+    rc(x0 + 9.5 * cw, 100, 2.5 * cw, 30, C.skyL, 10) + rc(x0, 100, 3.5 * cw, 30, C.skyL, 10) + tx(x0 + 10.75 * cw, 120, 'Rabi', { size: 13, c: C.skyD }) + tx(x0 + 1.75 * cw, 120, 'Rabi: wheat', { size: 13, c: C.skyD }) +
+    tx(200, 210, 'Rabi is sown in winter (Oct to Dec) and harvested in spring', { size: 12 }));
+};
 D['phy-couple'] = () => svg(
   ci(200, 120, 70, C.skyL, C.sky, 3) + ci(200, 120, 6, C.ink) + ln(130, 120, 270, 120, C.ink, 3, '3 7') +
   ar(270, 120, 270, 40, C.red, 4) + ar(130, 120, 130, 200, C.red, 4) + tx(286, 50, 'F', { a: 'start' }) + tx(112, 200, 'F', { a: 'end' }) +

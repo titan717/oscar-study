@@ -341,7 +341,7 @@ Nature of the good (necessity or luxury), availability of substitutes, number of
 :tf Goods with many close substitutes tend to have elastic demand. | T
 
 @lesson Supply and its elasticity
-:card Law of supply
+:card Law of supply | diagram: eco-supply
 Other things being equal, **higher price → more quantity supplied**. The supply curve slopes **upward**.
 **Determinants**: price, cost of production, technology, prices of other goods, government policy (taxes, subsidies), number of firms, natural factors.
 Tax on a good raises cost → supply **decreases** (shifts left). A subsidy shifts it right.
@@ -547,7 +547,7 @@ Customs duty = Indirect tax on imports and exports
 
 @unit inflation | Inflation | 
 @lesson Causes, effects and control
-:card Types and causes
+:card Types and causes | diagram: eco-inflation
 $ Creeping: about 2–3% a year
 $ Walking: under 10%
 $ Running: 10–20%

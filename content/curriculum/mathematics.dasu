@@ -1051,7 +1051,7 @@ $ 1 + tan²θ = sec²θ
 $ 1 + cot²θ = cosec²θ
 To prove an identity, start from the more complicated side, change everything to sin and cos, and simplify.
 
-:card Complementary angles and values
+:card Complementary angles and values | diagram: math-trigtable
 sin(90° − θ) = cos θ, tan(90° − θ) = cot θ, sec(90° − θ) = cosec θ.
 sin 30° = 1/2, sin 45° = 1/√2, sin 60° = √3/2, tan 45° = 1.
 
