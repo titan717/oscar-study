@@ -196,7 +196,17 @@ for (const f of files) {
     const fr = freq[u.id];
     if (fr) u.bf = fr;
   }
-  const bq = bankFor(s.name, s.units);
+  // A question is asked once per subject: drop later exact repeats.
+  const seenQ = new Set();
+  let dropped = 0;
+  const qkey = (q) => (q.t === 'match' || q.t === 'order' ? q.q + JSON.stringify(q.o) : q.q).trim().toLowerCase().replace(/\s+/g, ' ');
+  const keep = (q) => { const k = qkey(q); if (seenQ.has(k)) { dropped++; return false; } seenQ.add(k); return true; };
+  for (const u of s.units) {
+    for (const l of u.lessons) l.questions = l.questions.filter(keep);
+    if (u.bq) u.bq = u.bq.filter(keep);
+  }
+  const bq = bankFor(s.name, s.units).filter(keep);
+  if (dropped) console.log(`${s.id}: ${dropped} repeated questions removed`);
   const counts = {};
   for (const q of bq) counts[q.u] = (counts[q.u] || 0) + 1;
   const full = { id: s.id, name: s.name, units: s.units.map((u) => ({ ...u, bankCount: counts[u.id] || 0 })), bank: bq };
