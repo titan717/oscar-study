@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.4.0
+
+A new mascot, calm sounds, and a study habit that sticks.
+
+- Meet the new Dasu: a soft plush sprout in a green hood, drawn from 30 separate parts. It breathes, blinks (sometimes twice), looks around, sways its sprouts, hops when happy and giggles when you tap it. New app icons on every platform
+- Brand-new calm sound set, made from scratch: soft wooden and kalimba tones on one musical scale, short tails and gentle levels. "Wrong" is a quiet "hmm", not a buzzer. Refined over three rounds of review
+- Today card on the learning path: see at a glance if your streak is safe, then choose fading review cards, your weakest chapter or the most likely board questions
+- Streaks that forgive: one lesson keeps the streak, you earn a freeze every 7 days (hold 2) and it is used automatically, and you can plan up to 2 rest days a month. Your best streak is kept forever
+- Your own study plan: "After school, I will do one Dasu lesson". Reminders quote it back to you, change their wording, never arrive between 9:30 pm and 7 am, and back off to weekly if you are busy
+- Kind fresh starts after a break, on Mondays and at the start of each month
+- "Keep going" jumps straight into the next lesson, with a nudge when one more lesson meets your goal. After about 50 minutes Dasu suggests a break, and bonus XP tapers once you are well past your goal
+- Surprise gem finds now and then, with praise for what you actually did
+- Leagues are optional: switch them off to race only your own last week
+- Model question papers: a new full ICSE-pattern paper every time for every subject, with Section A across the whole syllabus and Section B from the chapters asked most. Timed, marked out of 80, with your score history
+- New Board exam toolkit unit in every subject: the 2027 paper pattern from the official specimens, how marks are given, command words, diagram rules, the last week and exam day
+
 ## 1.3.0
 
 Stronger identity, background updates and much more board practice.
