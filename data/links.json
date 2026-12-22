@@ -1,97 +1,97 @@
 {
- "icse-2026-bio": {
+ "cisce-icse-x-2025": {
   "status": 403,
   "ok": true,
-  "at": "2026-12-21T05:59:23.666Z"
- },
- "cisce-icse-pubs": {
-  "status": 403,
-  "ok": true,
-  "at": "2026-12-21T05:59:23.668Z"
- },
- "icse-2026-phy": {
-  "status": 403,
-  "ok": true,
-  "at": "2026-12-21T05:59:23.668Z"
+  "at": "2026-12-22T06:53:42.904Z"
  },
  "cisce-icse-sqp": {
   "status": 403,
   "ok": true,
-  "at": "2026-12-21T05:59:23.669Z"
+  "at": "2026-12-22T06:53:42.906Z"
  },
- "cisce-icse-ix-2026": {
+ "icse-2026-bio": {
   "status": 403,
   "ok": true,
-  "at": "2026-12-21T05:59:23.673Z"
+  "at": "2026-12-22T06:53:42.907Z"
  },
- "icse-2026-geo": {
+ "icse-2026-phy": {
   "status": 403,
   "ok": true,
-  "at": "2026-12-21T05:59:23.673Z"
- },
- "cisce-isc-regs": {
-  "status": 403,
-  "ok": true,
-  "at": "2026-12-21T05:59:23.674Z"
- },
- "icse-2026-hc": {
-  "status": 403,
-  "ok": true,
-  "at": "2026-12-21T05:59:23.675Z"
- },
- "cisce-icse-x-2025": {
-  "status": 403,
-  "ok": true,
-  "at": "2026-12-21T05:59:23.676Z"
- },
- "cisce-exams": {
-  "status": 403,
-  "ok": true,
-  "at": "2026-12-21T05:59:23.677Z"
- },
- "cisce-icse-syllabus-2027": {
-  "status": 403,
-  "ok": true,
-  "at": "2026-12-21T05:59:23.677Z"
- },
- "icse-2027-eng1": {
-  "status": 403,
-  "ok": true,
-  "at": "2026-12-21T05:59:23.678Z"
+  "at": "2026-12-22T06:53:42.912Z"
  },
  "cisce-isc-pubs": {
   "status": 403,
   "ok": true,
-  "at": "2026-12-21T05:59:23.678Z"
+  "at": "2026-12-22T06:53:42.913Z"
  },
- "cisce-isc-sqp-2027": {
+ "icse-2026-hc": {
   "status": 403,
   "ok": true,
-  "at": "2026-12-21T05:59:23.679Z"
+  "at": "2026-12-22T06:53:42.914Z"
  },
- "cisce-home": {
+ "cisce-isc-regs": {
   "status": 403,
   "ok": true,
-  "at": "2026-12-21T05:59:23.680Z"
+  "at": "2026-12-22T06:53:42.914Z"
+ },
+ "icse-2026-geo": {
+  "status": 403,
+  "ok": true,
+  "at": "2026-12-22T06:53:42.914Z"
+ },
+ "icse-2027-eng1": {
+  "status": 403,
+  "ok": true,
+  "at": "2026-12-22T06:53:42.915Z"
  },
  "cisce-library": {
   "status": 403,
   "ok": true,
-  "at": "2026-12-21T05:59:23.681Z"
+  "at": "2026-12-22T06:53:42.916Z"
+ },
+ "cisce-icse-ix-2026": {
+  "status": 403,
+  "ok": true,
+  "at": "2026-12-22T06:53:42.917Z"
+ },
+ "cisce-icse-syllabus-2027": {
+  "status": 403,
+  "ok": true,
+  "at": "2026-12-22T06:53:42.917Z"
+ },
+ "cisce-home": {
+  "status": 403,
+  "ok": true,
+  "at": "2026-12-22T06:53:42.918Z"
+ },
+ "cisce-isc-sqp-2027": {
+  "status": 403,
+  "ok": true,
+  "at": "2026-12-22T06:53:42.919Z"
+ },
+ "cisce-icse-pubs": {
+  "status": 403,
+  "ok": true,
+  "at": "2026-12-22T06:53:42.920Z"
  },
  "cisce-icse-regs": {
   "status": 403,
   "ok": true,
-  "at": "2026-12-21T05:59:23.683Z"
+  "at": "2026-12-22T06:53:42.921Z"
  },
- "nptel": {
-  "status": 200,
+ "cisce-exams": {
+  "status": 403,
   "ok": true,
-  "at": "2026-12-21T05:59:24.877Z"
+  "at": "2026-12-22T06:53:42.932Z"
  },
  "swayam": {
   "status": 200,
   "ok": true,
-  "at": "2026-12-21T05:59:24.963Z"
+  "at": "2026-12-22T06:53:43.357Z"
+ },
+ "nptel": {
+  "status": 200,
+  "ok": true,
+  "at": "2026-12-22T06:53:43.856Z"
  }
 }
