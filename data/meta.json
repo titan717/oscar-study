@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-22T06:53:43.905Z",
- "total": 17118,
+ "updated": "2026-12-23T06:22:16.511Z",
+ "total": 17625,
  "levels": {
   "1": {
-   "count": 155,
+   "count": 160,
    "subjects": {
-    "Mathematics": 121,
+    "Mathematics": 126,
     "EVS": 9,
     "English": 25
    }
   },
   "2": {
-   "count": 358,
+   "count": 367,
    "subjects": {
     "EVS": 10,
-    "Mathematics": 323,
+    "Mathematics": 332,
     "English": 25
    }
   },
   "3": {
-   "count": 675,
+   "count": 698,
    "subjects": {
-    "Mathematics": 648,
+    "Mathematics": 671,
     "EVS": 2,
     "English": 25
    }
   },
   "4": {
-   "count": 658,
+   "count": 670,
    "subjects": {
-    "Mathematics": 616,
+    "Mathematics": 628,
     "EVS": 1,
     "English": 11,
     "Geography": 28,
@@ -37,103 +37,103 @@
    }
   },
   "5": {
-   "count": 800,
+   "count": 823,
    "subjects": {
-    "Mathematics": 649,
+    "Mathematics": 666,
     "EVS": 1,
     "Hindi": 1,
     "Geography": 28,
-    "English": 119,
+    "English": 125,
     "Science": 2
    }
   },
   "6": {
-   "count": 1116,
+   "count": 1155,
    "subjects": {
-    "Mathematics": 812,
+    "Mathematics": 838,
     "Biology": 15,
     "Chemistry": 6,
-    "Geography": 129,
-    "English": 105,
-    "Physics": 41,
+    "Geography": 132,
+    "English": 111,
+    "Physics": 45,
     "History and Civics": 8
    }
   },
   "7": {
-   "count": 1580,
+   "count": 1634,
    "subjects": {
-    "Mathematics": 1116,
-    "Physics": 184,
+    "Mathematics": 1153,
+    "Physics": 191,
     "Biology": 12,
-    "Chemistry": 49,
-    "Geography": 105,
+    "Chemistry": 50,
+    "Geography": 110,
     "Hindi": 1,
     "History and Civics": 8,
-    "English": 105
+    "English": 109
    }
   },
   "8": {
-   "count": 1501,
+   "count": 1541,
    "subjects": {
-    "Mathematics": 739,
+    "Mathematics": 760,
     "Biology": 14,
-    "Physics": 422,
-    "Geography": 79,
-    "English": 109,
-    "Chemistry": 129,
+    "Physics": 432,
+    "Geography": 80,
+    "English": 114,
+    "Chemistry": 132,
     "History and Civics": 9
    }
   },
   "9": {
-   "count": 2740,
+   "count": 2814,
    "subjects": {
-    "Mathematics": 539,
-    "Physics": 1063,
-    "Chemistry": 536,
+    "Mathematics": 558,
+    "Physics": 1093,
+    "Chemistry": 544,
     "Biology": 56,
-    "Geography": 168,
-    "Computer Applications": 209,
+    "Geography": 175,
+    "Computer Applications": 214,
     "History and Civics": 58,
-    "English": 111
+    "English": 116
    }
   },
   "10": {
-   "count": 4564,
+   "count": 4678,
    "subjects": {
-    "Mathematics": 2316,
-    "Physics": 1128,
-    "Chemistry": 181,
-    "Biology": 200,
-    "Geography": 143,
-    "English": 121,
-    "Computer Applications": 347,
+    "Mathematics": 2382,
+    "Physics": 1153,
+    "Chemistry": 182,
+    "Biology": 206,
+    "Geography": 144,
+    "English": 127,
+    "Computer Applications": 356,
     "History and Civics": 128
    }
   },
   "11": {
-   "count": 1267,
+   "count": 1318,
    "subjects": {
-    "Mathematics": 579,
-    "Physics": 132,
-    "Chemistry": 192,
-    "Computer Science": 189,
+    "Mathematics": 601,
+    "Physics": 138,
+    "Chemistry": 196,
+    "Computer Science": 199,
     "Biology": 15,
-    "Economics": 68,
-    "Accounts": 78,
+    "Economics": 72,
+    "Accounts": 83,
     "Commerce": 8,
     "English": 6
    }
   },
   "12": {
-   "count": 933,
+   "count": 976,
    "subjects": {
-    "Physics": 281,
-    "Mathematics": 268,
-    "Chemistry": 93,
+    "Physics": 292,
+    "Mathematics": 280,
+    "Chemistry": 97,
     "Biology": 27,
-    "Economics": 93,
-    "Accounts": 58,
-    "Computer Science": 99,
+    "Economics": 97,
+    "Accounts": 64,
+    "Computer Science": 105,
     "Commerce": 8,
     "English": 6
    }
@@ -156,10 +156,10 @@
    }
   },
   "ug": {
-   "count": 463,
+   "count": 482,
    "subjects": {
-    "Mathematics": 354,
-    "Computer Science": 104,
+    "Mathematics": 370,
+    "Computer Science": 107,
     "Electrical engineering": 1,
     "Economics": 1,
     "Management": 1,
@@ -168,9 +168,9 @@
    }
   },
   "ukg": {
-   "count": 107,
+   "count": 108,
    "subjects": {
-    "Mathematics": 69,
+    "Mathematics": 70,
     "EVS": 8,
     "General awareness": 6,
     "English": 24
@@ -178,18 +178,18 @@
   }
  },
  "subjects": {
-  "Mathematics": 9282,
+  "Mathematics": 9568,
   "EVS": 39,
-  "English": 840,
-  "Physics": 3251,
-  "Chemistry": 1186,
-  "Biology": 339,
-  "Geography": 680,
-  "Computer Applications": 556,
+  "English": 872,
+  "Physics": 3344,
+  "Chemistry": 1207,
+  "Biology": 345,
+  "Geography": 697,
+  "Computer Applications": 570,
   "History and Civics": 211,
-  "Computer Science": 392,
-  "Economics": 162,
-  "Accounts": 136,
+  "Computer Science": 411,
+  "Economics": 170,
+  "Accounts": 147,
   "Commerce": 16,
   "Science": 4,
   "Hindi": 2,
@@ -200,9 +200,9 @@
   "Medicine": 1
  },
  "difficulty": {
-  "easy": 9772,
-  "medium": 6686,
-  "hard": 660
+  "easy": 10039,
+  "medium": 6902,
+  "hard": 684
  },
  "sources": 19
 }
